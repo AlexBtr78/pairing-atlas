@@ -4,9 +4,9 @@
 const OPT = { Season: ['spring', 'summer', 'autumn', 'winter'], Taste: ['sweet', 'sour', 'salty', 'bitter', 'hot', 'pungent', 'astringent'], Weight: Model.ORD.Weight, Volume: Model.ORD.Volume, Function: ['cooling', 'heating'] };
 /* 24-unit drawings and a colour for each choice */
 const PIC = {
-  spring: ['M12 14v7M12 21c-4 0-6-2-7-5 4 0 6 1 7 5zM12 21c4 0 6-2 7-5-4 0-6 1-7 5zM12 8.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5zM9.500 6a2.500 2.500 0 1 0 1 4.500M14.500 6a2.500 2.500 0 1 1-1 4.500M10.500 10.500a1.800 1.800 0 0 0 3 0', '#5f7a2c'], summer: ['M12 7.500a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9zM12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M5 5l1.700 1.700M17.300 17.300L19 19M19 5l-1.700 1.700M6.700 17.300L5 19', '#b07a1c'],
+  spring: ['M12 14v7M12 21c-4 0-6-2-7-5 4 0 6 1 7 5zM12 21c4 0 6-2 7-5-4 0-6 1-7 5zM12 8.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5zM9.500 6a2.500 2.500 0 1 0 1 4.500M14.500 6a2.500 2.500 0 1 1-1 4.500M10.500 10.500a1.800 1.800 0 0 0 3 0', '#5f7a2c'], summer: ['M12 7.500a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9zM12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M5 5l1.700 1.700M17.300 17.300L19 19M19 5l-1.700 1.700M6.700 17.300L5 19', '#94620d'],
   autumn: ['M5 21c2-5 5-9 9-12M8 16C4 9 9 4 20 4c1 10-4 16-12 12z', '#b4491f'], winter: ['M12 2v20M3.300 7l17.400 10M20.700 7L3.300 17M9.500 3.500L12 6l2.500-2.500M9.500 20.500L12 18l2.500 2.500M4 10.500L7 9.500 6.200 6.500M20 13.500l-3 1 .800 3M20 10.500l-3-1 .800-3M4 13.500l3 1-.800 3', '#2f7288'],
-  sweet: ['M12 7.500a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9zM8 10L3 7v10l5-3M16 10l5-3v10l-5-3M12 10c1.500 0 2 1 2 2', '#a84a70'], sour: ['M3 8h18a9 9 0 0 1-18 0zM12 8v9M12 8l-6 6M12 8l6 6', '#8d7a12'], salty: ['M8 8h8l1.500 13h-11zM8 8c0-6 8-6 8 0M10.500 5.500v.100M13.500 5.500v.100M12 4.500v.100', '#3f5a94'], bitter: ['M17 4c5 4 3 12-2 15S5 21 4 17 6 7 10 4s5-2 7 0zM17 4c-1 5-3 6-6 8s-6 4-6 7', '#6f4526'],
+  sweet: ['M12 7.500a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9zM8 10L3 7v10l5-3M16 10l5-3v10l-5-3M12 10c1.500 0 2 1 2 2', '#a84a70'], sour: ['M3 8h18a9 9 0 0 1-18 0zM12 8v9M12 8l-6 6M12 8l6 6', '#7a6914'], salty: ['M8 8h8l1.500 13h-11zM8 8c0-6 8-6 8 0M10.500 5.500v.100M13.500 5.500v.100M12 4.500v.100', '#3f5a94'], bitter: ['M17 4c5 4 3 12-2 15S5 21 4 17 6 7 10 4s5-2 7 0zM17 4c-1 5-3 6-6 8s-6 4-6 7', '#6f4526'],
   hot: [Wheel.ICON.heat, '#9c2b20'], pungent: ['M12 3c0 4-7 5-7 11 0 4 3 7 7 7s7-3 7-7c0-6-7-7-7-11zM12 9c-2 4-2 8 0 12M12 9c2 4 2 8 0 12', '#7a4a78'], astringent: ['M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 10h2a2 2 0 0 1 0 5h-2M8 3c-1 1 1 2 0 3.500M12.500 3c-1 1 1 2 0 3.500', '#2f6d49'],
   cooling: ['M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11zM9 14a3 3 0 0 0 3 3', '#2f7288'], heating: ['M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 2.500-5 .500 1.500 1 2 2 2.500C11 9 10.500 6 12 3z', '#b4491f']
 };
@@ -26,16 +26,16 @@ const bindPlus = (root, after) => $$('[data-add]', root).forEach(b => b.onclick 
 let hitsAll = '';
 function searchOut(out, A = []) {
   const s = query.trim().toLowerCase(); if (s.length < 2) return false;
-  const all = findHits(s, 40, e => !A.length || A.every(([k, v]) => e.has[k]?.has(v))), few = hitsAll === s ? all : all.slice(0, 5), pot = findSeveral(query), mine = Notes.live('pages').filter(p => hasWord(p, s)).slice(0, 4), menu = s.length > 2 ? dishFind(s) : [];
+  const all = findHits(s, 40, e => !A.length || A.every(([k, v]) => e.has[k]?.has(v))), few = hitsAll === s ? all : all.slice(0, 5), pot = findSeveral(query) || (all.length ? null : findSeveral(query, 1)), own = Notes.live('pages').filter(p => hasWord(p, s)), mine = own.slice(0, 4), menu = s.length > 2 ? dishFind(s) : [];
   texts ??= K.blocks.filter(b => !['pair', 'aff', 'chart', 'label', 'dishhead'].includes(b.role)).map(b => [b, b.text.toLowerCase()]);
   const X = s.length > 2 ? texts.filter(t => t[1].includes(s)) : [], snip = b => { const i = b.text.toLowerCase().indexOf(s), a = Math.max(0, i - 36); return (a ? '…' : '') + esc(b.text.slice(a, i)) + '<b>' + esc(b.text.slice(i, i + s.length)) + '</b>' + esc(b.text.slice(i + s.length, i + s.length + 70)) + '…'; };
   out.innerHTML = `${pot ? `<button class="card go first" id="several"><span><b>${esc(M.cap(listNames(pot.map(e => e.label))))}</b><small>See how they get on and what else suits them</small></span>${chev}</button>` : ''}
-  ${mine.length ? `<h2>Your recipes</h2>${recipeRows(mine)}` : ''}
+  ${mine.length ? `<h2>Your recipes</h2>${recipeRows(mine)}${own.length > 4 ? `<button class="lnk" id="rmoreq">See all ${own.length}</button>` : ''}` : ''}
   ${few.length ? `${mine.length || pot ? '<h2>Ingredients</h2>' : ''}<ul class="res">${few.map(hitRow).join('')}</ul>${all.length > few.length ? `<button class="lnk" id="hmore">Show ${all.length - few.length} more</button>` : ''}` : pot || mine.length || menu.length ? '' : A.length ? '<p>No ingredient by that name fits your filters. <button class="lnk" id="nofilt">Search without them</button></p>' : `<p>Nothing by that name in the book. Try a shorter word${X.length ? ', or look in the text below' : ''}.</p>`}
   ${menu.length ? `<h2>Dishes in the book</h2><ul class="menu">${menu.slice(0, 3).map(dishRow).join('')}</ul>${menu.length > 3 ? `<a href="#dishes" id="dmore">See all ${menu.length}</a>` : ''}` : ''}
   ${X.length ? `<details class="plain"${all.length + menu.length + mine.length ? '' : ' open'}><summary>In the text <small>${count(X.length, 'passage')}</small></summary>${X.slice(0, 30).map(([b]) => `<a class="snip" href="#b-${b.id}">${snip(b)}<small>page ${b.p}</small></a>`).join('')}</details>` : ''}`;
   bindPlus(out); bindDishes(out); fillPics(out); const again = () => searchOut(out, A);
-  $('#several')?.addEventListener('click', () => { setPicks(pot, ''); go('combine'); }); $('#hmore')?.addEventListener('click', () => { hitsAll = s; again(); }); $('#dmore')?.addEventListener('click', () => { dishQ = query; });
+  $('#several')?.addEventListener('click', () => { setPicks(pot, ''); go('combine'); }); $('#hmore')?.addEventListener('click', () => { hitsAll = s; again(); }); $('#dmore')?.addEventListener('click', () => { dishQ = query; }); $('#rmoreq')?.addEventListener('click', () => { Object.assign(shelfOf, { q: query, tag: '' }); go('cookbook'); });
   $('#nofilt')?.addEventListener('click', () => { filt = {}; findOut(); }); return true;
 }
 
@@ -113,7 +113,7 @@ function familyView(g) {
   app.innerHTML = `<div class="screen fam" style="--c:var(--g-${g})">${bar()}<h1>${icon(g)}${gname(g)}</h1>${S.length > 2 ? `<div class="shelfs">${S.map(([s, W], i) => `<button data-to="${i}">${Fam.subName(s)} <small>${W.length}</small></button>`).join('')}</div>` : ''}
   ${S.map(([s, W], i) => `<h3 id="sh-${i}">${Fam.subName(s)}</h3><ul class="rows two">${W.sort((a, b) => a.label.localeCompare(b.label)).map(entRow).join('')}</ul>`).join('')}
   ${T.length ? `<details class="plain"><summary>Smaller mentions <small>${T.length}, named in other charts only</small></summary>${shelf(T.map(asW)).map(([s, W]) => `<h4>${Fam.subName(s)}</h4><ul class="rows two">${W.map(entRow).join('')}</ul>`).join('')}</details>` : ''}</div>`;
-  $$('[data-to]').forEach(b => b.onclick = () => $('#sh-' + b.dataset.to).scrollIntoView({ behavior: 'smooth' }));
+  $$('[data-to]').forEach(b => b.onclick = () => $('#sh-' + b.dataset.to).scrollIntoView({ behavior: smooth() }));
 }
 function azView() {
   const L = K.charts.map(c => ({ s: M.ofChartSlug[c.id], n: c.name, note: c.ref ? c.note : '' })), by = {}; L.forEach(x => (by[x.n[0]] ||= []).push(x)); const A = Object.keys(by).sort();
@@ -126,8 +126,9 @@ const GAUGE = { Season: OPT.Season, Weight: Model.ORD.Weight, Volume: Model.ORD.
 const wordsOf = e => e.words.length ? e.words : [...e.in].map(([id, r]) => ({ e: M.ents[id], label: M.ents[id].label, lvl: r.lvl, lines: [], back: 1 }));
 /* what to show first: the strongest, with no family taking over */
 function best(W, n, cap = 4) { const c = {}, S = ranked(W), out = []; for (const w of S) { if (out.length >= n) break; if ((c[w.e.group] || 0) >= cap) continue; c[w.e.group] = (c[w.e.group] || 0) + 1; out.push(w); } return out; }
-/* the same, for a cook who already knows about salt and lemon: foods only, everyday basics and unwanted ones left out */
-const worth = W => { const F = W.filter(w => isFood(w.e) && !barred(w.e)), L = F.filter(w => !isBasic(w.e)); return L.length > 2 ? L : F; };
+/* the same, for a cook who already knows about salt and oil: foods only, without the unwanted ones. An everyday basic stays when the match is great */
+const isStaple = e => e.group === 'oil' || e.slug === 't-butter' || /\b(salt|salts|sugar)$|^salt|^(black |white )?pepper$|^pepper, /i.test(e.label), isVague = e => /\bdishes$|^(meats?|sauces?|fish|cheese|vegetables|poultry)$/i.test(e.label);
+const worth = (W, great = 3) => { const F = W.filter(w => isFood(w.e) && !barred(w.e)), L = F.filter(w => !isStaple(w.e) && !isVague(w.e) && (!isBasic(w.e) || w.lvl >= great)); return L.length > 2 ? L : F; };
 let state = {}; const states = new Map(); // one per ingredient, so going back finds the same tab and family
 function photosFor(c) {
   const f = K.blocks[c.from], n = K.blocks[c.to + 1], l = K.blocks[c.to], o = []; for (let p = c.p; p <= l.pEnd; p++) K.pages[p - 1].g.forEach(g => { if (g[2] > 40 && (p > f.p || g[1] < f.y) && (!n || p < n.p || g[1] > n.y)) o.push([p, g]); }); return o;
@@ -135,7 +136,7 @@ function photosFor(c) {
 /* the wheel in two steps: every family first, then one family opened. st holds {focus, sub} */
 const ranked = L => L.slice().sort((a, b) => (b.rank || 0) - (a.rank || 0) || b.lvl - a.lvl || b.e.in.size - a.e.in.size);
 function wheelPane(p, W, st, o) {
-  const counts = {}; W.forEach(w => counts[w.e.group] = (counts[w.e.group] || 0) + 1); const F = counts[st.focus] ? st.focus : null, go = (g, s = null) => { st.focus = g; st.sub = s; wheelPane(p, W, st, o); o.moved?.(); };
+  const counts = {}; W.forEach(w => counts[w.e.group] = (counts[w.e.group] || 0) + 1); const F = counts[st.focus] ? st.focus : null, go = (g, s = null) => { st.focus = g; st.sub = s; wheelPane(p, W, st, o); if (document.activeElement === document.body) $(g ? '.hub' : '.slice[role]', p)?.focus({ preventScroll: true }); o.moved?.(); };
   const row = w => `<li${o.onAdd ? ' class="plus"' : ''}><button data-w="${w.e.id}"><span class="who" style="--c:var(--g-${w.e.group})">${icon(w.e.group)}<span>${esc(M.cap(w.label))}${w.sub ? `<small>${w.sub}</small>` : ''}</span></span>${w.bars ? bars(w.bars, w.bars.length > 8) : stars(w.lvl)}</button>${o.onAdd ? `<button data-plus="${w.e.id}" aria-label="Add ${esc(w.label)}">+</button>` : ''}</li>`;
   const bind = () => { $$('[data-w]', p).forEach(b => b.onclick = () => o.onWord(W.find(w => w.e.id === +b.dataset.w))); $$('[data-plus]', p).forEach(b => b.onclick = () => o.onAdd(M.ents[+b.dataset.plus])); };
   if (W.length <= 12) { redraw = null; p.innerHTML = `<ul class="rows wide">${ranked(W).map(row).join('')}</ul>${o.key || key()}`; return bind(); } // too few for a wheel
@@ -171,15 +172,15 @@ function entView(e, back) {
   recent = [e.slug, ...recent.filter(s => s !== e.slug)].slice(0, 12); store.set('recent', recent); seen('food', e.slug, M.cap(e.label), e.group);
   const B = K.blocks, C = e.charts, W = wordsOf(e), pairs = C.flatMap(c => c.pairs), avoid = C.flatMap(c => c.avoid), aff = C.flatMap(c => c.aff), prose = C.flatMap(c => B.slice(c.from, c.to + 1).filter(b => ['prose', 'by', 'side'].includes(b.role))), dish = M.menu.filter(d => d.ents.includes(e)), loose = C.flatMap(c => c.dishes).filter(i => !M.menu.some(d => d.i === i));
   const notes = C.flatMap(c => c.notes), had = new Set(), fields = C.flatMap(c => c.fields).filter(f => { const k = f.k + f.v; if (had.has(k)) return false; had.add(k); return true; }), G = fields.filter(f => GAUGE[f.k]), rest = fields.filter(f => !GAUGE[f.k]), ph = C.flatMap(photosFor), also = [...new Set(C.flatMap(c => c.targets).map(t => M.ofChart[t]).filter(x => x && x !== e))], m = starOf(e), bad = [...e.bad].filter(([, r]) => !r.lines.some(i => avoid.includes(i)));
-  const tabs = [W.length && ['wheel', W.length > 12 ? 'Wheel' : 'Goes with'], W.length > 12 && ['list', 'List'], aff.length && ['aff', 'Groups', aff.length], dish.length + loose.length && ['menu', 'Dishes', dish.length + loose.length], prose.length && ['chefs', 'Chefs say']].filter(Boolean); if (!tabs.some(t => t[0] === state.tab)) state.tab = tabs[0]?.[0];
-  const val = f => rich({ runs: tail(B[f.b].runs, f.k.length) }), top = W.length > 12 ? best(worth(W), 8, 2) : [], not = [...e.bad.keys()].map(id => M.ents[id].label), facts = G.map(f => esc(f.v.toLowerCase())).join(' · ');
+  const tabs = [W.length && ['wheel', W.length > 12 ? 'Wheel' : 'Goes with'], W.length > 12 && ['list', 'List'], aff.length && ['aff', 'Groups', aff.length], dish.length + loose.length && ['menu', 'Dishes', dish.length + loose.length], prose.length && ['chefs', 'Chefs']].filter(Boolean); if (!tabs.some(t => t[0] === state.tab)) state.tab = tabs[0]?.[0];
+  const val = f => rich({ runs: tail(B[f.b].runs, f.k.length) }), top = W.length > 12 ? best(worth(W), 8, 3) : [], not = [...e.bad.keys()].map(id => M.ents[id].label), facts = G.map(f => esc(f.v.toLowerCase())).join(' · ');
   const tech = rest.filter(f => /^Tech/.test(f.k)), others = rest.filter(f => !/^Tech/.test(f.k));
   app.innerHTML = `<article class="screen ent" style="--c:var(--g-${e.group})">${bar(`<button id="star" aria-pressed="${!!m.star}" aria-label="Favourite ${esc(e.label)}">${HEART}</button><button id="addp" class="main"></button>`)}
   <div class="title"><div><p class="fam-of">${icon(e.group)}<a href="#f-${e.group}">${gname(e.group)}</a></p><h1>${esc(M.cap(e.label))}</h1>${facts ? `<p class="facts1">${facts}</p>` : ''}${C.map(c => c.note && !/^\(see also/i.test(c.note) ? `<p class="note">${esc(c.note)}</p>` : '').join('')}</div>${ph.length ? figure(ph[0], 'hero') : ''}</div>
   ${also.length ? `<div class="strip">${also.map(x => tag(x)).join('')}</div>` : ''}
   ${top.length ? `<h2>Best with ${esc(e.label)}</h2><div class="chips best">${top.map(w => `<button class="tag" data-best="${w.e.id}" style="--c:var(--g-${w.e.group})">${icon(w.e.group)}<span>${esc(w.label)}</span>${stars(w.lvl)}</button>`).join('')}</div>` : ''}
   ${avoid.length || bad.length ? `<button class="warn one" id="avoid"><b>${not.length ? `Not with ${esc(nameMany(not))}` : 'The book has a warning'}</b>${chev}</button>` : ''}
-  ${tabs.length ? `<div class="tabs">${tabs.length > 1 ? seg('tab', tabs, state.tab) : ''}</div><div id="pane"></div>` : ''}
+  ${tabs.length ? `<section>${tabs.length > 1 ? `<div class="tabs">${seg('tab', tabs, state.tab)}</div>` : W.length ? `<h2>Goes with ${esc(e.label)}</h2>` : ''}<div id="pane"></div></section>` : ''}
   <section class="mine about"><h2>About ${esc(e.label)}</h2>
   ${G.length ? `<div class="gauges">${G.map(f => `<div><b>${f.k}</b><span class="g${GAUGE[f.k].length}" aria-hidden="true">${GAUGE[f.k].map(o => `<i class="${Model.ORD[f.k] && [...e.has[f.k]].includes(o) ? 'on' : ''}"></i>`).join('')}</span><small>${val(f)}</small></div>`).join('')}</div>` : ''}
   ${others.length ? `<dl>${others.map(f => `<div><dt>${esc(f.k)}</dt><dd>${val(f)}</dd></div>`).join('')}</dl>` : ''}
@@ -206,13 +207,13 @@ function entView(e, back) {
       else if (state.view === 'print') h = C.filter(c => c.pairs.length).map(c => { const lab = B.slice(c.from, c.to + 1).filter(b => b.role === 'label' && !/^(Flavor Affinities|AVOID)$/i.test(b.text.trim())); let last = ''; return `${C.length > 1 ? `<h3>${esc(c.name)}, page ${c.p}</h3>` : ''}${lab.map(l => `<p class="fine">Includes the group “${esc(l.text.trim())}”.</p>`).join('')}<ul class="printed">${c.pairs.map(i => { const a = (K.norm(B[i].text)[0] || '').toUpperCase(), n = a !== last; last = a; return `<li${n ? ` data-a="${a}"` : ''}><button data-i="${i}">${rich(B[i])}</button></li>`; }).join('')}</ul>`; }).join('');
       else h = `<p class="cap">Other charts that name ${esc(e.label)}, with the strength they give it.</p>${folds(inn, row)}`;
       p.innerHTML = `<div class="views">${seg('view', V, state.view)}</div>${h}`;
-      $$('[data-view]', p).forEach(b => b.onclick = () => { state.view = b.dataset.view; pane(); });
+      $$('[data-view]', p).forEach(b => b.onclick = () => { state.view = b.dataset.view; hold(pane); });
       $$('[data-w]', p).forEach(b => b.onclick = () => wordSheet(e, (state.view === 'listed' ? inn : W).find(w => w.e.id === +b.dataset.w)));
       $$('[data-i]', p).forEach(b => b.onclick = () => { const w = W.find(w => w.lines.includes(+b.dataset.i)); if (w) wordSheet(e, w); });
     } else if (state.tab === 'aff') {
       const A = M.aff.filter(a => a.e === e), n = new Map(); A.forEach(a => new Set(a.parts.map(x => x.e)).forEach(x => { if (x && x !== e) n.set(x, (n.get(x) || 0) + 1); })); const F = [...n].filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, 12), L = state.aff != null ? A.filter(a => a.parts.some(x => x.e && x.e.id === state.aff)) : A;
-      p.innerHTML = `<p class="cap">Groups the book prints together.${F.length ? ' Narrow them by one partner.' : ''}</p>${F.length ? `<div class="strip">${F.map(([x, c]) => `<button class="tag" data-a="${x.id}" aria-pressed="${state.aff === x.id}" style="--c:var(--g-${x.group})">${icon(x.group)}${esc(x.label)} <small>${c}</small></button>`).join('')}</div>` : ''}${affCards(L)}`;
-      $$('[data-a]', p).forEach(b => b.onclick = () => { state.aff = state.aff === +b.dataset.a ? null : +b.dataset.a; pane(); }); bindCards(p, L);
+      p.innerHTML = `<p class="cap">Groups the book prints together.${F.length ? ' Narrow them by one partner.' : ''}</p>${F.length ? `<div class="strip">${F.map(([x, c]) => `<button class="tag" data-a="${x.id}" aria-pressed="${state.aff === x.id}" style="--c:var(--g-${x.group})">${icon(x.group)}${esc(x.label)} <small>${c}</small></button>`).join('')}</div>` : ''}<div id="acards"></div>`;
+      $$('[data-a]', p).forEach(b => b.onclick = () => { state.aff = state.aff === +b.dataset.a ? null : +b.dataset.a; state.affs = 0; hold(pane); }); moreCards($('#acards'), L, null, state.affs || 8, n => { state.affs = n; });
     } else if (state.tab === 'menu') {
       p.innerHTML = `<p class="cap">From chefs’ menus in the book. Tap one to start your own version.</p><ul class="menu">${dish.slice(0, state.more ? 200 : 12).map(dishRow).join('')}</ul>${dish.length > 12 && !state.more ? `<button id="dmoreb">Show all ${dish.length}</button>` : ''}${loose.length ? `<ul class="dish">${loose.flatMap(i => dishes(B[i].runs)).map(r => `<li>${rich({ runs: r })}</li>`).join('')}</ul>` : ''}`;
       bindDishes(p); $('#dmoreb')?.addEventListener('click', () => { state.more = 1; pane(); });
@@ -223,8 +224,10 @@ function entView(e, back) {
   pane(); paintPhotos($('.title'));
 }
 const affCards = (L, n = 1e9) => `<ul class="cards">${L.slice(0, n).map((a, i) => `<li><p>${rich(K.blocks[a.i])}</p>${a.on ? `<div class="miss">${a.miss.map((x, j) => x.e ? `<button data-m="${i}|${j}">+ ${esc(x.t)}</button>` : `<span>${esc(x.t)}</span>`).join('') || '<span>You have it all</span>'}<small>${a.e ? `<a href="#${a.e.slug}">${esc(a.e.label)}</a>` : ''}</small></div>` : `<button data-use="${i}">Combine these</button>`}</li>`).join('')}</ul>`;
+/* cards a handful at a time, so that a long list is never dumped */
+function moreCards(box, L, add, n, kept) { box.innerHTML = affCards(L, n) + (L.length > n ? `<button data-morec>Show ${Math.min(8, L.length - n)} more of ${L.length}</button>` : ''); bindCards(box, L, add); $('[data-morec]', box)?.addEventListener('click', () => { kept?.(n + 8); moreCards(box, L, add, n + 8, kept); }); }
 function bindCards(root, L, add) {
   $$('[data-use]', root).forEach(b => b.onclick = () => { const E = [...new Set(L[+b.dataset.use].parts.map(x => x.e).filter(Boolean))]; const had = picks; setPicks(E, ''); go('combine'); if (had.some(x => !E.includes(x))) setTimeout(() => toast('This group replaced what was in the pot.', ['Undo', () => setPicks(had, '', false)]), 350); });
-  $$('[data-m]', root).forEach(b => b.onclick = () => { const [i, j] = b.dataset.m.split('|'); const x = L[+i].miss[+j].e; if (add) return add(x); addPick(x); scrollTo({ top: 0, behavior: 'smooth' }); });
+  $$('[data-m]', root).forEach(b => b.onclick = () => { const [i, j] = b.dataset.m.split('|'); const x = L[+i].miss[+j].e; if (add) return add(x); addPick(x); scrollTo({ top: 0, behavior: smooth() }); });
 }
 const refView = r => { app.innerHTML = `<div class="screen">${bar()}<h1>${esc(r.ref.name)}</h1><p class="note">${esc(r.ref.note)}</p><p class="fine">${pageLink(r.ref.p, r.ref.from)}</p><div class="chips">${r.targets.map(x => tag(x)).join('')}</div></div>`; };

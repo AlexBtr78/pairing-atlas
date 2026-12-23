@@ -4,7 +4,7 @@ const Fam = (() => {
   'use strict';
   const GROUPS = {
     veg: ['Vegetables & mushrooms', '#5f7a2c', 'Vegetables'], root: ['Greens, roots & onions', '#66752c', 'Greens & roots'], fruit: ['Fruits', '#b05a12', 'Fruits'], meat: ['Meat & poultry', '#9c3528', 'Meat'], fish: ['Fish & shellfish', '#2f7288', 'Fish'],
-    dairy: ['Dairy & eggs', '#8d6a12', 'Dairy'], herb: ['Herbs', '#2f6d49', 'Herbs'], spice: ['Spices', '#b4491f', 'Spices'], heat: ['Salt, pepper & chiles', '#7d1f1f', 'Salt & chiles'], sauce: ['Condiments & sauces', '#7a4a78', 'Sauces'], oil: ['Oils & vinegars', '#857317', 'Oils'],
+    dairy: ['Dairy & eggs', '#8d6a12', 'Dairy'], herb: ['Herbs', '#2f6d49', 'Herbs'], spice: ['Spices', '#b4491f', 'Spices'], heat: ['Salt, pepper & chiles', '#7d1f1f', 'Salt & chiles'], sauce: ['Condiments & sauces', '#7a4a78', 'Sauces'], oil: ['Oils & vinegars', '#7a6914', 'Oils'],
     grain: ['Grains, bread & beans', '#94693a', 'Grains'], nut: ['Nuts & seeds', '#6f4526', 'Nuts'], sweet: ['Sweets & baking', '#a84a70', 'Sweets'], drink: ['Drinks', '#69304f', 'Drinks'],
     world: ['Cuisines', '#3f5a94', 'Cuisines'], dish: ['Dishes', '#6a6055', 'Dishes'], idea: ['Seasons & ideas', '#46756f', 'Seasons']
   };

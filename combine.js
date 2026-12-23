@@ -1,7 +1,7 @@
 /* Combine: any number of ingredients in one pot, how they get on, and what else suits them. */
 'use strict';
 /* ---------- Combine ---------- */
-let must = null, tier = null, cst = {}, cview = 'wheel', moreAff = false;
+let must = null, tier = null, cst = {}, cview = 'wheel';
 /* the box to add ingredients. many: it stays open, and a tap on an added name takes it out again */
 function picker(title, done, free, many) {
   const got = [];
@@ -21,7 +21,7 @@ const bars = (lv, one) => Wheel.bars(lv, one), pc = (j, n) => n <= 8 ? `var(--p$
 /* the two charts of a pair can disagree, so each one's mark is shown instead of the better of the two */
 const marks = (a, b, q) => q.a && q.b ? q.a.lvl === q.b.lvl ? stars(q.a.lvl) : `<span class="both"><small>${esc(a.label)} chart</small>${stars(q.a.lvl)}<small>${esc(b.label)} chart</small>${stars(q.b.lvl)}</span>` : `<span class="both"><small>only in the ${esc((q.a ? a : b).label)} chart</small>${stars((q.a || q.b).lvl)}</span>`;
 /* who a suggestion leaves out, by name when that is short */
-function suitText(lv, P) { const miss = P.filter((_, j) => !lv[j]), n = P.length; return n === 1 ? '' : !miss.length ? n === 2 ? 'Suits both' : `Suits all ${n}` : n > 3 && miss.length <= 2 || n === 3 && miss.length === 1 ? `Not with ${esc(listNames(miss.map(p => p.label)))}` : `Suits ${n - miss.length} of ${n}`; }
+function suitText(lv, P) { const miss = P.filter((_, j) => !lv[j]), n = P.length; return n === 1 ? '' : !miss.length ? n === 2 ? 'Suits both' : `Suits all ${n}` : n > 3 && miss.length <= 2 || n === 3 && miss.length === 1 ? `Not listed with ${esc(listNames(miss.map(p => p.label)))}` : `Suits ${n - miss.length} of ${n}`; }
 function comboSheet(r, P = picks, act = null) {
   const x = r.e, Q = P.map((p, j) => [p, j, M.rate(p, x)]), bad = Q.filter(q => q[2].bad), yes = Q.filter(q => !q[2].bad && q[2].lvl).sort((a, b) => b[2].s - a[2].s), none = Q.filter(q => !q[2].bad && !q[2].lvl), dot = j => `<i class="dot" style="--c:${pc(j, P.length)}"></i>`;
   const lines = q => [...new Set([...(q.bad || []), ...(q.a ? q.a.lines : []), ...(q.b ? q.b.lines : [])])].map(line).join('');
@@ -30,7 +30,7 @@ function comboSheet(r, P = picks, act = null) {
   ${bad.length ? `<div class="warn"><b>The book advises against it with</b>${bad.map(([p, , q]) => `<p><b>${esc(M.cap(p.label))}</b></p>${lines(q)}`).join('')}</div>` : ''}
   ${none.length ? `<div class="gaps"><b>Not in the book with</b><p>${none.map(([p, j]) => `${dot(j)}${esc(p.label)}`).join(', ')}</p></div>` : ''}
   ${yes.length ? `${P.length > 1 ? '<h3>Goes with</h3>' : ''}${yes.map(([p, j, q]) => `<div class="pairrow"><div class="prh"><span>${dot(j)}<b>${esc(M.cap(p.label))}</b></span>${marks(p, x, q)}</div>${lines(q)}</div>`).join('')}` : ''}
-  <div class="act"><button class="main" data-plus>${act ? act[0] : 'Add to the pot'}</button><a class="btn" href="#${x.slug}">Open ${esc(x.label)}</a></div>`, s => { $('[data-plus]', s).onclick = () => { closeSheet(); if (act) return act[1](x); addPick(x); scrollTo({ top: 0, behavior: 'smooth' }); }; });
+  <div class="act"><button class="main" data-plus>${act ? act[0] : 'Add to the pot'}</button><a class="btn" href="#${x.slug}">Open ${esc(x.label)}</a></div>`, s => { $('[data-plus]', s).onclick = () => { closeSheet(); if (act) return act[1](x); addPick(x); scrollTo({ top: 0, behavior: smooth() }); }; });
 }
 function pairSheet(a, b) { const q = M.rate(a, b), part = (e, r) => r ? `<h3>In the ${esc(e.label)} chart</h3><p class="mark">${stars(r.lvl)} <b>${GRADE[r.lvl]}</b></p>${r.lines.map(line).join('')}` : ''; openSheet(`<h2>${esc(M.cap(a.label))} and ${esc(b.label)}</h2>${q.bad ? `<div class="warn"><b>The book advises against it</b>${q.bad.map(line).join('')}</div>` : ''}${q.lvl || q.bad ? '' : '<p>Neither chart lists the other. That is not a warning: the book just does not mention them together.</p>'}${part(a, q.a)}${part(b, q.b)}<div class="act"><a class="btn" href="#${a.slug}">Open ${esc(a.label)}</a><a class="btn" href="#${b.slug}">Open ${esc(b.label)}</a></div>`); }
 /* how the ingredients of a list get on: warnings, pairs the book never mentions (gathered under the fewest names), and pairs it does */
@@ -70,9 +70,9 @@ function combineView() {
   let T = Array.from({ length: n }, (_, i) => n - i).map(k => [k, ok.filter(r => r.n === k).length]).filter(t => t[0] === n || t[1]); let few = 0; if (T.length > 4) { few = T[3][0]; T = [...T.slice(0, 3), ['few', T.slice(3).reduce((a, t) => a + t[1], 0)]]; }
   if (must && (must.size === n || !must.size)) must = null; if (tier == null || !T.some(t => t[0] === tier)) tier = (T.find(t => t[1]) || [n])[0];
   const L = must ? ok.filter(r => [...must].every(j => r.lv[j])) : ok.filter(r => tier === 'few' ? r.n <= few : r.n === tier), asWord = r => ({ e: r.e, label: r.e.label, r, rank: r.n * 1e4 + r.sum * 10 + r.min, lvl: Math.max(1, Math.round(r.sum / r.n)), bars: n > 1 ? r.lv : null, sub: n > 1 && r.n < n ? suitText(r.lv, picks) : '', lines: [] }), W = L.map(asWord);
-  const one = L.length === 1 ? 's' : '', say = must ? `suit${one} ${nameMany([...must].map(j => picks[j].label))}` : n === 1 ? `go${one && 'es'} with ${picks[0].label}` : tier === n ? `suit${one} all ${n}` : tier === 'few' ? `suit${one} ${few} or fewer` : `suit${one} ${tier} of your ${n}`;
+  const one = L.length === 1 ? 's' : '', say = must ? `suit${one} ${nameMany([...must].map(j => picks[j].label))}` : n === 1 ? `go${one && 'es'} with ${picks[0].label}` : tier === n ? `suit${one} ${n === 2 ? 'both' : `all ${n}`}` : tier === 'few' ? `suit${one} ${few} or fewer` : `suit${one} ${tier} of your ${n}`;
   /* ideas first: foods that suit all or nearly all, the everyday basics kept to one line */
-  const near = ok.filter(r => r.n >= Math.max(1, n - 1) && isFood(r.e)).map(asWord), new1 = best(near.filter(w => !isBasic(w.e)), 6, 2), base = ranked(near.filter(w => isBasic(w.e))).slice(0, 7), menu = n > 1 ? M.menu.map(d => [d, picks.filter(p => d.ents.includes(p)).length]).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1] || a[0].ents.length - b[0].ents.length).map(x => x[0]) : [];
+  const near = ok.filter(r => r.n >= Math.max(1, n - 1) && isFood(r.e) && !isVague(r.e)).map(asWord), plainOnes = w => isBasic(w.e) || isStaple(w.e), new1 = best(near.filter(w => !plainOnes(w)), 6, 2), base = ranked(near.filter(plainOnes)).slice(0, 7), menu = n > 1 ? M.menu.map(d => [d, picks.filter(p => d.ents.includes(p)).length]).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1] || a[0].ents.length - b[0].ents.length).map(x => x[0]) : [];
   const mine = n > 1 ? Notes.live('pages').map(p => [p, picks.filter(e => (p.items || []).some(i => i.s === e.slug)).length]).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, 3).map(x => x[0]) : [];
   const yesRows = G.yes.map(([a, b, q]) => `<li><button data-pair="${a.id}|${b.id}"><span>${esc(M.cap(a.label))} and ${esc(b.label)}</span>${marks(a, b, q)}</button></li>`).join(''), v = n > 1 ? verdict(G) : '';
   app.innerHTML = `<div class="screen combine"><header class="top flat"><h1>Combine</h1><span class="grow"></span><button id="save" class="main">Start a recipe</button></header>
@@ -82,21 +82,21 @@ function combineView() {
   ${base.length ? `<div class="basics"><b>Basics that fit</b> <div class="chips">${base.map(w => `<button class="tag" data-ideaplus="${w.e.id}" style="--c:var(--g-${w.e.group})">${esc(w.label)}<em>+</em></button>`).join('')}</div></div>` : ''}
   ${mine.length ? `<h2>Your recipes with these</h2>${recipeRows(mine)}` : ''}
   ${menu.length ? `<h2>Chefs who put these together</h2><ul class="menu">${menu.slice(0, 3).map(dishRow).join('')}</ul>` : ''}
-  ${n > 1 ? `<h2>Pair by pair</h2>${G.yes.length ? n === 2 ? `<ul class="rows">${yesRows}</ul>` : `<details class="pd"><summary><span><b>${G.yes.length === G.all ? G.all === 3 ? 'All three pairs' : `All ${G.all} pairs` : `${G.yes.length} of ${G.all} pairs`}</b> are in the book</span></summary><ul class="rows">${yesRows}</ul></details>` : ''}${G.gaps.length > 3 ? `<details class="pd"><summary><span>The book says nothing about <b>${count(G.none.length, 'pair')}</b></span></summary>${gapBox(G.gaps, n)}</details>` : gapBox(G.gaps, n)}` : ''}
-  <h2>Everything that fits</h2>${must ? `<div class="now"><button id="allin">Match all ${n} again</button></div>` : n > 1 ? seg('tier', T.map(([k, c]) => [k, k === n ? `All ${n}` : k === 'few' ? 'Fewer' : k === 1 ? 'Just 1' : `${k} of ${n}`, c]), tier) : ''}
+  ${n > 1 && (G.yes.length || G.gaps.length) ? `<h2>Pair by pair</h2>${G.yes.length ? n === 2 ? `<ul class="rows">${yesRows}</ul>` : `<details class="pd"><summary><span><b>${G.yes.length === G.all ? G.all === 3 ? 'All three pairs' : `All ${G.all} pairs` : `${G.yes.length} of ${G.all} pairs`}</b> are in the book</span></summary><ul class="rows">${yesRows}</ul></details>` : ''}${G.gaps.length > 3 ? `<details class="pd"><summary><span>The book says nothing about <b>${count(G.none.length, 'pair')}</b></span></summary>${gapBox(G.gaps, n)}</details>` : gapBox(G.gaps, n)}` : ''}
+  <h2>Everything that fits</h2>${must ? `<div class="now"><button id="allin">Match all ${n} again</button></div>` : n > 1 ? seg('tier', T.map(([k, c]) => [k, k === n ? n === 2 ? 'Both' : `All ${n}` : k === 'few' ? 'Fewer' : k === 1 ? 'Just 1' : `${k} of ${n}`, c]), tier) : ''}
   <div class="capline"><p class="cap"><b>${fmt(L.length)}</b> ${esc(say)}.</p>${W.length > 12 ? seg('cv', [['wheel', 'Wheel'], ['list', 'List']], cview) : ''}</div>
   <div id="cp"></div>
   ${warn.length ? `<details class="plain warned"><summary>Better left out <small>${warn.length}, the book advises against ${warn.length === 1 ? 'it' : 'them'}</small></summary>${warn.map(r => `<p class="print"><button class="lnk" data-bad="${r.e.id}">${esc(M.cap(r.e.label))}</button> with ${esc(listNames(r.bad.map(p => p.label)))}</p>`).join('')}</details>` : ''}
-  ${aff.length ? `<h2>Groups that use ${n > 2 ? 'at least two' : 'both'}</h2><p class="cap">Printed together in the book. Tap a missing part to add it.</p><div id="affs">${affCards(aff, moreAff ? 1e9 : 6)}</div>${aff.length > 6 && !moreAff ? `<p><button id="more">Show all ${aff.length}</button></p>` : ''}` : ''}</div>`;
-  $('#add').onclick = more; bindPairs(app); bindDishes(app); fillPics(app); const again = () => { const y = scrollY; combineView(); scrollTo(0, y); };
-  $$('[data-idea]').forEach(b => b.onclick = () => comboSheet(new1[+b.dataset.idea].r)); $$('[data-ideaplus]').forEach(b => b.onclick = () => { addPick(M.ents[+b.dataset.ideaplus], 1); toast(`${M.cap(M.ents[+b.dataset.ideaplus].label)} is in the pot.`, ['Undo', () => dropPick(M.ents[+b.dataset.ideaplus], 1)]); });
+  ${aff.length ? `<h2>Groups that use ${n > 2 ? 'at least two' : 'both'}</h2><p class="cap">Printed together in the book. Tap a missing part to add it.</p><div id="affs"></div>` : ''}</div>`;
+  $('#add').onclick = more; bindPairs(app); bindDishes(app); fillPics(app); const again = () => { const y = scrollY; hold(combineView); scrollTo(0, y); };
+  $$('[data-idea]').forEach(b => b.onclick = () => comboSheet(new1[+b.dataset.idea].r)); $$('[data-ideaplus]').forEach(b => b.onclick = () => { addPick(M.ents[+b.dataset.ideaplus], 1); toast(`Added ${M.ents[+b.dataset.ideaplus].label} to the pot.`, ['Undo', () => dropPick(M.ents[+b.dataset.ideaplus], 1)]); });
   $$('[data-rm]').forEach(b => b.onclick = () => dropPick(picks[+b.dataset.rm])); $('#empty')?.addEventListener('click', () => { keepPot(); setPicks([], 'The pot is empty.'); });
   $$('.pot [data-in]').forEach(b => b.onclick = () => { if (n < 2) return; const s = must || new Set(picks.map((_, i) => i)), j = +b.dataset.in; if (s.has(j)) { if (s.size > 1) must = new Set([...s].filter(x => x !== j)); } else must = new Set([...s, j]); cst = {}; again(); });
   $('#allin')?.addEventListener('click', () => { must = null; cst = {}; again(); });
   $$('[data-tier]').forEach(b => b.onclick = () => { tier = b.dataset.tier === 'few' ? 'few' : +b.dataset.tier; cst = {}; again(); });
   $$('[data-cv]').forEach(b => b.onclick = () => { cview = b.dataset.cv; again(); });
   $$('[data-bad]').forEach(b => b.onclick = () => comboSheet(R.find(r => r.e.id === +b.dataset.bad)));
-  $('#more')?.addEventListener('click', () => { moreAff = true; again(); moreAff = false; }); if (aff.length) bindCards($('#affs'), aff);
+  if (aff.length) moreCards($('#affs'), aff, null, 6);
   $('#save').onclick = () => { // the same pot opens the recipe it already started
     const S = picks.map(p => p.slug), old = Notes.live('pages').find(p => !(p.steps || '').trim() && (p.items || []).length === S.length && p.items.every(i => S.includes(i.s))); if (old) { go(to('e', old.id)); return; }
     newRec({ title: M.cap(nameMany(picks.map(p => p.label))), items: picks.map(p => ({ s: p.slug, t: p.label, q: '' })) });

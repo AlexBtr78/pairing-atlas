@@ -98,12 +98,16 @@ const Model = (() => {
     const trios = picks => aff.map(a => { const on = picks.filter(p => a.parts.some(x => x.e === p) || a.e === p); return { ...a, on, miss: a.parts.filter(x => !picks.includes(x.e)) }; }).filter(a => a.on.length >= Math.min(2, picks.length) && a.parts.filter(x => picks.includes(x.e)).length >= Math.min(2, picks.length)).sort((a, b) => b.on.length - a.on.length || a.miss.length - b.miss.length);
     /* the dishes chefs put on their menus: "Title — Chef, Restaurant (City)", tied to the ingredients their title names */
     const named = s => { const w = K.norm(s.toLowerCase().replace(/[^\p{L}\s’'-]/gu, ' ')).split(' ').filter(Boolean), L = []; for (let i = 0; i < w.length;) { let hit = 0; for (let n = Math.min(4, w.length - i); n; n--) { const e = find(w.slice(i, i + n).join(' ')); if (e && e.out && !['idea', 'dish', 'world'].includes(e.group)) { if (!L.includes(e)) L.push(e); hit = n; break; } } i += hit || 1; } return L; };
-    const menu = [], told = new Set();
-    for (const c of C) for (const i of c.dishes) for (const runs of U.dishes(B[i].runs)) {
+    const menu = [], told = new Set(), FILL = new Set('in general and the of fresh dried cuisine'.split(' '));
+    /* does a title name the ingredient of a chart? by its entry, or by every telling word of its name */
+    const tells = (c, title, L) => { if (!c) return false; if (L.includes(ofChart[c.id])) return true; const T = ' ' + K.norm(title.replace(/[^\p{L}\s]/gu, ' ')), w = K.norm(c.name.toLowerCase().replace(/[^\p{L}\s]/gu, ' ')).split(' ').filter(x => x.length > 2 && !FILL.has(x)); return w.length > 0 && w.every(x => T.includes(' ' + x)); };
+    C.forEach((c, at) => { const mine = []; for (const i of c.dishes) for (const runs of U.dishes(B[i].runs)) {
       const text = runs.map(r => r.t).join('').trim(), cut = text.indexOf('—'); if (cut < 4 || told.has(text)) continue; told.add(text);
-      const title = text.slice(0, cut).trim(), own = ofChart[c.id], L = named(title); if (own && !['idea', 'dish', 'world'].includes(own.group) && !L.includes(own)) L.unshift(own);
-      menu.push({ id: menu.length, title, by: text.slice(cut + 1).trim(), i, p: B[i].p, ents: L });
+      const title = text.slice(0, cut).trim(), L = named(title), of = [c, C[at + 1], C[at + 2], C[at + 3]].find(x => tells(x, title, L)); // the PDF often prints a chart's dishes just before its heading
+      const d = { id: menu.length, title, by: text.slice(cut + 1).trim(), i, p: B[i].p, ents: L }; menu.push(d); mine.push([d, of]);
     }
+    /* a title that names neither belongs to the chart when most of its neighbours do */
+    const most = mine.filter(x => x[1] === c).length * 2 > mine.length; for (const [d, of] of mine) { const e = ofChart[(of || (most ? c : null))?.id]; if (e && !['idea', 'dish', 'world'].includes(e.group) && !d.ents.includes(e)) d.ents.unshift(e); } });
     return { K, ofChartSlug, ents, bySlug, ofChart, ofTerm, find, rate, combine, trios, aff, ORD, cap, menu };
   }
   return { build, ORD, SEAS };

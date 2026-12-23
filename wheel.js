@@ -30,7 +30,7 @@ const Wheel = (() => {
 
   /* one bar per ingredient, 16 high: [bar, step, whole width] */
   const barSize = (n, max = 76) => { const step = Math.min(10, max / n), b = Math.max(1.5, step * .72); return [b, step, step * n - (step - b)]; };
-  const barShapes = (lv, one, max) => { const [b, step] = barSize(lv.length, max); return lv.map((v, j) => { const h = v ? 3 + v * 3.25 : 2; return `<rect x="${f1(j * step)}" y="${f1(16 - h)}" width="${f1(b)}" height="${f1(h)}" rx="${v ? Math.min(1.5, b / 3) : 0}" style="fill:${v ? one ? 'var(--gold)' : `var(--p${j})` : 'var(--nonei)'}"/>`; }).join(''); };
+  const barShapes = (lv, one, max) => { const [b, step] = barSize(lv.length, max); return lv.map((v, j) => { const h = v ? 3 + v * 3.25 : 2; return `<rect x="${f1(j * step)}" y="${f1(16 - h)}" width="${f1(b)}" height="${f1(h)}" rx="${v ? Math.min(1.5, b / 3) : 0}" style="fill:${v ? one ? 'var(--gold)' : `var(--p${j})` : 'var(--soft)'}"/>`; }).join(''); };
   const bars = (lv, one) => { const w = Math.ceil(barSize(lv.length)[2]); return `<svg class="bars" viewBox="0 0 ${w} 16" width="${w}" height="16" role="img" aria-label="Suits ${lv.filter(Boolean).length} of ${lv.length}">${barShapes(lv, one)}</svg>`; };
 
   /* o: {title, hub:[lines], counts:{group:n}, onGroup} */

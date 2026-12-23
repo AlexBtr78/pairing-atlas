@@ -13,9 +13,9 @@ const ROUTES = /^(home|find|az|dishes|combine|cookbook|list|week|history|setting
 /* which tab each screen belongs to */
 const TAB = { home: 'home', settings: 'home', check: 'home', combine: 'combine', cookbook: 'cookbook', week: 'cookbook', history: 'cookbook', list: 'list' };
 function route() {
-  if (!K) return; let h = decodeURIComponent(location.hash.slice(1)); const swap = instead; instead = false; closeSheet(); if (here !== h) $('#toast').hidden = true; const x = M.bySlug.get(h); redraw = null;
+  if (!K) return; let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch {} const swap = instead; instead = false; closeSheet(); if (here !== h) $('#toast').hidden = true; const x = M.bySlug.get(h); redraw = null;
   if (!x && !ROUTES.test(h)) h = 'home'; const rid = /^[rkei]-/.test(h) ? 'r' + h.slice(2) : '';
-  if (here === 'combine' && h !== here) keepPot(); if (!/^k-/.test(h)) { wake(false); cook = null; window.speechSynthesis?.cancel(); } document.body.classList.toggle('cooking', /^k-/.test(h));
+  if (here === 'combine' && h !== here) keepPot(); if (!/^k-/.test(h)) { cook = null; wake(false); window.speechSynthesis?.cancel(); } document.body.classList.toggle('cooking', /^k-/.test(h));
   if (/^e-/.test(here) && h !== here) { const id = 'r' + here.slice(2), p = Notes.get('pages', id); if (p && isBlank(p)) Notes.drop('pages', id); } // a recipe opened by mistake leaves nothing behind
   const st = solo ? history.state : null, was = cur; let back = goingBack; goingBack = false;
   if (st?.trail) { back = st.n < cur; cur = st.n; trail = st.trail.slice(); } // an entry the browser already knows: its own back or forward, or a reload
@@ -26,20 +26,26 @@ function route() {
   else if (h === 'book' || /^[pb]-/.test(h)) { own = true; const b = h[0] === 'b' && h !== 'book' ? K.blocks[+h.slice(2)] : null; Reader.book(app, h === 'book' ? store.get('page', 1) : b ? b.p : +h.slice(2) || 1, b ? b.id : null); if (b) seen('page', h, `Page ${b.p}`, ''); }
   else ({ home: homeView, find: findView, az: azView, dishes: dishesView, combine: combineView, cookbook: cookbookView, list: listView, week: weekView, history: historyView, settings: settingsView }[h] || homeView)();
   if (here !== h) return; // the screen sent us on to another one
-  $$('#nav a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); if (!own) scrollTo(0, back ? scrolls[h] || 0 : 0); if (slid) $$('.stage svg', app).forEach(x => x.classList.add('still')); if (pending) { toast(...pending); pending = null; }
+  $$('#nav a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); if (!own) scrollTo(0, back ? scrolls[h] || 0 : 0); if (slid) $$('.stage svg', app).forEach(x => x.classList.add('still')); if (pending) { toast(...pending); pending = null; } drawnOn = today(); stale = false;
 }
+/* a screen left open overnight must not call yesterday today */
+let drawnOn = ''; const newDay = () => { if (K && !document.hidden && drawnOn && drawnOn !== today() && !$('#sheet').open && /^(home|week|history|cookbook)$/.test(here)) route(); }; document.addEventListener('visibilitychange', newDay); setInterval(newDay, 3e4);
 /* a tab always opens its first screen, fresh. The tab of the screen on show goes back to its top */
-$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; query = ''; filt = {}; if (here !== a.hash.slice(1)) return; e.preventDefault(); if (here === 'find' || here === 'home') route(); scrollTo({ top: 0, behavior: 'smooth' }); });
+$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; query = ''; filt = {}; if (here !== a.hash.slice(1)) return; e.preventDefault(); if (here === 'find' || here === 'home') route(); scrollTo({ top: 0, behavior: smooth() }); });
 /* recipes changed by a sync, or in another window. Nobody is interrupted while typing or in a sheet */
 Notes.on(why => {
-  if (!K) return; $$('.savest').forEach(x => x.textContent = saveText()); shopBadge(); if (why !== 'list' || /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName) || $('#sheet').open) return; const y = scrollY;
-  if (/^r-/.test(here) && Notes.get('pages', 'r' + here.slice(2))) recipeView('r' + here.slice(2)); else if (state.e && here === state.e.slug) { const m = starOf(state.e); $('#star')?.setAttribute('aria-pressed', !!m.star); if ($('#mynote')) $('#mynote').value = m.note || ''; } else ({ home: homeView, find: () => query || findOut(), cookbook: cookbookView, list: listView, week: weekView, history: historyView, settings: settingsView })[here]?.(); scrollTo(0, y);
+  if (!K) return; $$('.savest').forEach(x => x.textContent = saveText()); shopBadge(); if (why === 'list') { stale = true; refresh(); }
 });
+let stale = false; const later = () => setTimeout(refresh, 400); document.addEventListener('focusout', later); $('#sheet').addEventListener('close', later);
+function refresh() {
+  if (!stale || !K || /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName) || $('#sheet').open) return; stale = false; const y = scrollY, rid = /^[re]-/.test(here) && 'r' + here.slice(2);
+  if (rid) { if (Notes.get('pages', rid)) hold(() => here[0] === 'r' ? recipeView(rid) : editView(rid, 1)); else return go('cookbook', 1); } else if (state.e && here === state.e.slug) { const m = starOf(state.e); $('#star')?.setAttribute('aria-pressed', !!m.star); if ($('#mynote')) $('#mynote').value = m.note || ''; } else ({ home: homeView, find: () => query || findOut(), cookbook: cookbookView, list: listView, week: weekView, history: historyView, settings: settingsView })[here]?.(); scrollTo(0, y);
+}
 addEventListener('hashchange', route); addEventListener('scroll', () => { if (here) scrolls[here] = scrollY; }, { passive: true });
 document.addEventListener('click', e => { if (e.target.closest('[data-back]')) goBack(); });
 /* ---------- slide the screen to the right to go back ---------- */
 const Slide = (() => {
-  let s = null, busy = 0, under = null, wait = 0; const px = v => `translateX(${v}px)`;
+  let s = null, busy = 0, under = null, wait = 0, ctl = null; const px = v => `translateX(${v}px)`;
   /* what a slide closes first: the original page, a sheet, an opened family, a cooking step, then the screen itself */
   function level() {
     if ($('#page').open) return { el: $('#page'), go: () => $('#page').close() }; if ($('#sheet').open) return { el: $('#sheet'), go: closeSheet };
@@ -66,18 +72,18 @@ const Slide = (() => {
   const sideways = (n, x) => { for (; n && n !== document.body; n = n.parentElement) if (n.scrollWidth > n.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(n).overflowX)) return x > 28; return false; };
   document.addEventListener('touchstart', e => {
     if (s?.l) return end(false); s = null; const t = e.touches[0]; if (busy || !K || e.touches.length > 1 || (window.visualViewport?.scale || 1) > 1.02) return;
-    if (e.target === document.activeElement && /^(INPUT|TEXTAREA)$/.test(e.target.tagName) || sideways(e.target, t.clientX)) return; s = { x: t.clientX, y: t.clientY, pts: [[e.timeStamp, t.clientX]] };
+    if (e.target === document.activeElement && /^(INPUT|TEXTAREA)$/.test(e.target.tagName) || sideways(e.target, t.clientX)) return; s = { x: t.clientX, y: t.clientY, pts: [[e.timeStamp, t.clientX]] }; ctl?.abort(); ctl = new AbortController();
+    for (const [type, f] of ON) e.target.addEventListener(type, x => { if (!x.target.isConnected) f(x); }, { passive: false, signal: ctl.signal }); // a redraw can take the touched element away: its events then stop here
   }, { passive: true });
-  document.addEventListener('touchmove', e => {
+  const move1 = e => {
     if (!s) return; const t = e.touches[0], dx = t.clientX - s.x, dy = t.clientY - s.y;
     if (!s.l) { if (dx < -8 || Math.abs(dy) > 8 && Math.abs(dy) > dx * .7) { s = null; return; } if (dx < 10) return; if (!e.cancelable || !(s.l = level())) { s = null; return; } document.activeElement?.blur?.(); start(s.l); s.x += 10; }
     e.preventDefault(); s.pts.push([e.timeStamp, t.clientX]); if (s.pts.length > 6) s.pts.shift(); move(s.l, Math.max(0, t.clientX - s.x));
-  }, { passive: false });
-  document.addEventListener('touchend', e => {
+  }, up = e => {
     if (!s?.l) { s = null; return; } const a = s.pts[0], b = s.pts[s.pts.length - 1], v = (b[1] - a[1]) / Math.max(1, b[0] - a[0]), dx = b[1] - s.x, held = e.timeStamp - b[0] > 90;
     end(dx > innerWidth * .36 && v > -.2 || !held && v > .45 && dx > 36);
-  });
-  document.addEventListener('touchcancel', () => { if (s?.l) end(false); s = null; });
+  }, off = () => { if (s?.l) end(false); s = null; }, ON = [['touchmove', move1], ['touchend', up], ['touchcancel', off]];
+  for (const [type, f] of ON) document.addEventListener(type, f, { passive: false });
   return { done };
 })();
 

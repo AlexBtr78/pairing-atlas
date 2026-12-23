@@ -63,15 +63,15 @@ const Reader = (() => {
   function book(root, n, hl) {
     const K = M().K, N = K.pages.length; n = Math.max(1, Math.min(N, n)); const a = Math.floor((n - 1) / STEP) * STEP + 1, z = Math.min(N, a + STEP - 1), T = contents(); store.set('page', n);
     let ci = -1; T.forEach((t, i) => { if (t[0] <= n) ci = i; }); const links = T.map(([p, t], i) => `<a href="#p-${p}"${i === ci ? ' aria-current="true"' : ''}>${esc(t)}</a>`).join('');
-    const nav = `<div class="pn"><button data-go="${a - 1}"${a === 1 ? ' disabled' : ''} aria-label="Earlier pages">←</button><label>Page <input class="goto" type="number" inputmode="numeric" min="1" max="${N}" value="${n}" aria-label="Page number"> of ${N}</label><button data-go="${z + 1}"${z === N ? ' disabled' : ''} aria-label="Later pages">→</button></div>`;
+    const nav = `<div class="pn"><button data-go="${a - 1}"${a === 1 ? ' disabled' : ''} aria-label="Earlier pages">←</button><label><span class="pgw">Page </span><input class="goto" type="number" inputmode="numeric" min="1" max="${N}" value="${n}" aria-label="Page number"><span class="pgw"> of ${N}</span></label><button data-go="${z + 1}"${z === N ? ' disabled' : ''} aria-label="Later pages">→</button></div>`;
     let html = ''; for (let p = a; p <= z; p++) html += pageHTML(p, hl);
     root.innerHTML = `<div class="screen read"><div class="rbar"><button class="round" data-back aria-label="Back"><svg viewBox="0 0 24 24" class="ico"><path d="M15 5l-7 7 7 7"/></svg></button><button id="tocb">Contents</button><span class="grow"></span>${nav}</div><div class="rcols"><nav id="toc" aria-label="Contents">${links}</nav><article id="leaf">${html}${nav}<p class="fine"><a href="#check">Check these pages against the PDF</a></p></article></div></div>`;
-    $$('[data-go]', root).forEach(b => b.onclick = () => { location.hash = 'p-' + b.dataset.go; });
-    $$('.goto', root).forEach(i => i.onchange = () => { location.hash = 'p-' + (parseInt(i.value) || 1); });
-    $('#tocb').onclick = () => openSheet(`<h2>Contents</h2><nav class="tocs">${links}</nav>`, s => $('[aria-current]', s)?.scrollIntoView({ block: 'center' }));
+    $$('[data-go]', root).forEach(b => b.onclick = () => go('p-' + b.dataset.go, 1));
+    $$('.goto', root).forEach(i => i.onchange = () => go('p-' + (parseInt(i.value) || 1), 1));
+    $('#tocb').onclick = () => openSheet(`<h2>Contents</h2><nav class="tocs">${links}</nav>`, s => { $('[aria-current]', s)?.scrollIntoView({ block: 'center' }); s.onclick = e => { const a = e.target.closest('.tocs a'); if (a) { e.preventDefault(); go(a.hash.slice(1), 1); } }; }, () => { $('#sheet').onclick = null; });
     const t = $('#toc'), c = $('[aria-current]', t); if (c) t.scrollTop = c.offsetTop - t.offsetTop - 120;
     /* the page on show is the one the book opens at next time */
-    eye?.disconnect(); eye = new IntersectionObserver(E => { for (const x of E) if (x.isIntersecting && x.target.isConnected) store.set('page', +x.target.dataset.p); }, { rootMargin: '-15% 0px -70% 0px' }); $$('.pg', root).forEach((x, i) => { x.dataset.p = a + i; eye.observe(x); });
+    eye?.disconnect(); eye = new IntersectionObserver(E => { for (const x of E) if (x.isIntersecting && x.target.isConnected) { store.set('page', +x.target.dataset.p); $$('.goto', root).forEach(i => { if (i !== document.activeElement) i.value = x.target.dataset.p; }); } }, { rootMargin: '-15% 0px -70% 0px' }); $$('.pg', root).forEach((x, i) => { x.dataset.p = a + i; eye.observe(x); });
     const to = hl != null ? document.getElementById('b-' + hl) : $$('.pg', root)[n - a]; if (n !== a || hl != null) to?.scrollIntoView({ block: hl != null ? 'center' : 'start' }); else scrollTo(0, 0);
     paintPhotos(root);
   }

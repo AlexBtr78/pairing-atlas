@@ -11,11 +11,11 @@ const Notes = (() => {
   /* Files, other devices and other tabs are not trusted: only these fields get in, each with the right type and a sane length. */
   const txt = (v, n = 300) => typeof v !== 'string' ? '' : v.length > n ? v.slice(0, n).replace(/[\ud800-\udbff]$/, '') : v;
   const few = v => txt(typeof v === 'number' && isFinite(v) ? String(v) : v, 40), yes = v => v === true || v === 1, num = (v, max) => typeof v === 'number' && v > 0 ? Math.min(Math.floor(v), max) : 0;
-  const list = (v, n) => Array.isArray(v) ? v.slice(0, n) : [], key = v => typeof v === 'string' && KEY.test(v) ? v : '', slug = v => typeof v === 'string' && /^[\w-]{1,90}$/.test(v) ? v : '', day = v => typeof v === 'string' && /^\d{4}-(0\d|1[0-2])-[0-3]\d$/.test(v) ? v : '';
+  const list = (v, n) => Array.isArray(v) ? v.slice(0, n) : [], key = v => typeof v === 'string' && KEY.test(v) && !(v in {}) ? v : '', slug = v => typeof v === 'string' && /^[\w-]{1,90}$/.test(v) ? v : '', day = v => typeof v === 'string' && /^\d{4}-(0\d|1[0-2])-[0-3]\d$/.test(v) ? v : '';
   const ids = v => list(v, 99).filter(x => typeof x === 'string' && /^[a-z][\w-]{0,30}$/.test(x) && !(x in {})), picks = o => ({ yes: ids(o?.yes), no: ids(o?.no) });
   const link = v => /^(javascript|data|vbscript|blob|file):/i.test(txt(v).replace(/[\s\0-\x1f]/g, '')) ? '' : txt(v, 2000);
   const SHAPE = {
-    pages: v => ({ title: txt(v.title), items: list(v.items, 300).map(i => ({ s: slug(i?.s), t: txt(i?.t), q: txt(i?.q, 80) })), steps: txt(v.steps, 4e4), notes: txt(v.notes, 2e4), serves: few(v.serves), time: txt(v.time, 60),
+    pages: v => ({ title: txt(v.title), items: list(v.items, 300).map(i => ({ s: slug(i?.s), t: txt(i?.t), q: txt(i?.q, 80), ...(txt(i?.g, 60) && { g: txt(i.g, 60) }) })), steps: txt(v.steps, 4e4), notes: txt(v.notes, 2e4), serves: few(v.serves), time: txt(v.time, 60),
       how: picks(v.how), tools: picks(v.tools), tags: [...new Set(list(v.tags, 50).map(t => txt(t, 40).trim()).filter(Boolean))], fav: yes(v.fav), pic: key(v.pic), src: link(v.src), made: num(v.made, 1e5) }),
     marks: v => ({ star: yes(v.star), note: txt(v.note, 2e4), no: yes(v.no) }),
     log: v => ({ r: key(v.r), t: txt(v.t), d: day(v.d), v: num(v.v, 3), n: txt(v.n, 5000), serves: few(v.serves), pic: key(v.pic) }),
@@ -23,7 +23,7 @@ const Notes = (() => {
     plan: v => ({ d: day(v.d), r: key(v.r), t: txt(v.t), serves: few(v.serves) }),
     pics: v => ({ asset: slug(v.asset) }),
   }, KINDS = Object.keys(SHAPE);
-  const plain = o => !!o && typeof o === 'object' && !Array.isArray(o), rows = o => plain(o) ? Object.entries(o).filter(x => KEY.test(x[0]) && plain(x[1])) : [];
+  const plain = o => !!o && typeof o === 'object' && !Array.isArray(o), rows = o => plain(o) ? Object.entries(o).filter(x => key(x[0]) && plain(x[1])) : [];
   const clean = (kind, v) => { const edited = v.edited > 0 && v.edited <= FAR ? Math.floor(v.edited) || 1 : 1; return v.gone ? { gone: 1, edited } : { ...SHAPE[kind](v), edited }; }; // an impossible date loses to any real one
   const parse = s => { try { const o = JSON.parse(s); return plain(o) ? o : null; } catch { return null; } };
 
@@ -31,7 +31,10 @@ const Notes = (() => {
   /* wait: 1 on an entry means that the artifact's store has not confirmed it yet */
   const all = {}; for (const kind of KINDS) all[kind] = Object.create(null);
   let rev = 0, last = null, full = false, mirrorAt = 0, asked = false;
-  const tell = why => subs.forEach(f => { try { f(why); } catch (e) { console.error(e); } });
+  let hush = 0, unsaid = '';
+  const tell = why => { if (hush) { if (unsaid !== 'list') unsaid = why; return; } subs.forEach(f => { try { f(why); } catch (e) { console.error(e); } }); };
+  /* many changes at once: written once, told once */
+  function batch(f) { hush++; try { f(); } finally { if (!--hush) { const why = unsaid; unsaid = ''; keep(); if (why) tell(why); } } }
   const bare = ({ wait, ...v }) => v, json = v => JSON.stringify(bare(v)), old = v => v.gone && v.edited < Date.now() - KEEP, each = f => { for (const kind of KINDS) for (const id in all[kind]) f(kind, id, all[kind][id]); };
   /* Take v if it is newer than ours. Two edits of the same millisecond are settled the same way on every device. Says whether the user would see a difference. */
   function take(kind, id, v, wait) {
@@ -51,6 +54,7 @@ const Notes = (() => {
 
   /* ---------- the copies in this browser ---------- */
   function keep() {
+    if (hush) return;
     let now = null, n = 0; purge();
     try { now = localStorage.getItem(K); if (now && now !== last) n = absorb(parse(now)); } catch {} // another tab wrote since: take its edits along
     const s = JSON.stringify(all);
@@ -133,27 +137,29 @@ const Notes = (() => {
   const get = (kind, id) => { const v = KINDS.includes(kind) && all[kind][id]; return v && !v.gone ? bare(v) : null; };
   const live = kind => Object.entries(all[kind] || {}).filter(x => !x[1].gone).map(([id, v]) => ({ id, ...bare(v) })).sort((a, b) => b.edited - a.edited);
   function save(kind, id, v) { put(kind, id, v || {}, 700); tell('state'); persist(); }
-  const patch = (kind, id, o) => save(kind, id, { ...get(kind, id), ...o });
+  /* patch changes what is there. It does not bring back what was deleted meanwhile, except marks, which start from nothing */
+  const patch = (kind, id, o) => { const v = get(kind, id); if (v || kind === 'marks') save(kind, id, { ...v, ...o }); };
   /* drop hands back what it removed, for restore() to undo */
   function drop(kind, id) { const was = get(kind, id); put(kind, id, null, 0); tell('list'); return was; }
   function restore(kind, id, v) { if (!v) return; put(kind, id, v, 0); tell('list'); }
   /* everything, markers included, for a sync; and the way in */
   const every = () => { purge(); return Object.fromEntries(KINDS.map(kind => [kind, Object.fromEntries(Object.keys(all[kind]).sort().map(id => [id, bare(all[kind][id])]))])); };
   function merge(o) { const n = absorb(o, 1); keep(); flush(); if (n) tell('list'); return n; }
-  /* a file with everything in it, and the way back: the newer copy of each entry wins, and what was deleted since comes back */
+  /* a file with everything in it, and the way back: the newer copy of each entry wins, and what was deleted since comes back.
+     {n, older}: n entries taken; older of them differ from a newer one here, and are taken too when force is set */
   const dump = () => JSON.stringify({ app: 'pairing-atlas', saved: new Date().toISOString(), ...Object.fromEntries(KINDS.map(kind => [kind, Object.fromEntries(live(kind).map(({ id, ...v }) => [id, v]))])) }, null, 1);
-  function load(text) {
-    if (text.length > 3e7) throw Error('too big'); const o = JSON.parse(text); if (o?.app !== 'pairing-atlas') throw Error('not a backup'); let n = 0;
+  function load(text, force) {
+    if (text.length > 3e7) throw Error('too big'); const o = JSON.parse(text); if (o?.app !== 'pairing-atlas') throw Error('not a backup'); let n = 0, older = 0;
     for (const kind of KINDS) for (const [id, raw] of rows(o[kind]).slice(0, 20000)) {
-      const v = clean(kind, raw), mine = all[kind][id]; if (v.gone || mine && !mine.gone && mine.edited >= v.edited) continue;
+      const v = clean(kind, raw), mine = all[kind][id]; if (v.gone) continue; if (mine && !mine.gone && mine.edited >= v.edited) { const bald = x => JSON.stringify({ ...bare(x), edited: 0 }); if (bald(mine) === bald(v)) continue; older++; if (!force) continue; }
       all[kind][id] = { ...v, edited: Math.max(v.edited, mine ? mine.edited + 1 : 1), wait: 1 }; n++;
     }
-    if (n) rev++; keep(); flush(); tell('state'); return n;
+    if (n) rev++; keep(); flush(); tell(n ? 'list' : 'state'); return { n, older };
   }
   /* time, never the same twice in this tab, then chance, for the other tabs and devices */
   let tick = 0; const newId = (prefix = 'r') => { tick = Math.max(Date.now(), tick + 1); return (/^[a-z][\w-]{0,20}$/.test(prefix) ? prefix : 'x') + tick.toString(36) + Math.random().toString(36).slice(2, 6).padEnd(4, '0'); };
   return {
-    start, save, patch, drop, restore, dump, load, get, live, all: every, merge, same, newId, ready, on: f => subs.push(f), isGone: (kind, id) => !!all[kind]?.[id]?.gone, get rev() { return rev; },
+    start, save, patch, batch, drop, restore, dump, load, get, live, all: every, merge, same, newId, ready, on: f => subs.push(f), isGone: (kind, id) => !!all[kind]?.[id]?.gone, get rev() { return rev; },
     get state() { return full ? 'full' : !db || !heard || trouble || stuck.size ? 'local' : timers.size || queue.size || flying.size ? 'saving' : 'saved'; },
   };
 })();

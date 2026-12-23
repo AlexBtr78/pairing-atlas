@@ -433,8 +433,9 @@ const Amt = (() => {
     const list = (items || []).map(i => (i && i.t) || ''), texts = (steps || []).map(s => String(s ?? '')), french = isFrench(texts.join(' ').slice(0, 5000) + ' ' + list.join(' ')), index = new Map(), used = new Set(), named = new Set();
     list.forEach((t, item) => { for (const n of namesOf(t, french)) { const k = n.words[0]; if (!index.has(k)) index.set(k, []); index.get(k).push({ ...n, item }); } });
     /* every mention, longest name first; when several items fit, the exact one */
+    const blend = list.some(t => /seasoning|assaisonnement/i.test(t)); // "Italian seasoning" is an ingredient, not a call for salt
     const read = text => {
-      const s = text.replace(/\bsalted (?=(?:boiling |simmering )?water)/gi, 'salt, ').replace(/(\beau (?:bouillante )?)sal[ée]e/gi, '$1, sel, ').replace(/\b(?:season(?:ing|ed)?|assaisonn(?:ez|er|ement))\b(?! (?:[a-zà-öø-ÿœ]+ ){0,3}(?:with|de|avec)\b)(?! d['’])/gi, ', salt, pepper, sel, poivre, '), W = words(s), found = [];
+      const s = text.replace(/\bsalted (?=(?:boiling |simmering )?water)/gi, 'salt, ').replace(/(\beau (?:bouillante )?)sal[ée]e/gi, '$1, sel, ').replace(blend ? /\b(?:season(?:ed)?|assaisonn(?:ez|er))\b(?! (?:[a-zà-öø-ÿœ]+ ){0,3}(?:with|de|avec)\b)(?! d['’])/gi : /\b(?:season(?:ing|ed)?|assaisonn(?:ez|er|ement))\b(?! (?:[a-zà-öø-ÿœ]+ ){0,3}(?:with|de|avec)\b)(?! d['’])/gi, ', salt, pepper, sel, poivre, '), W = words(s), found = [];
       for (let i = 0; i < W.length;) {
         const fits = (index.get(W[i].w) || []).filter(n => n.words.every((w, j) => W[i + j]?.w === w && (!j || joined(W[i + j])))), size = Math.max(0, ...fits.map(n => n.words.length));
         const next = W[i + (size || 1)], prev = W[i - 1], alone = !size || TURNS.has(next?.w) && !next.cut && !next.link || french && TURNS_FR.has(prev?.w) && joined(W[i]) && !W[i].cut;
@@ -451,6 +452,14 @@ const Amt = (() => {
       }
       return found;
     };
+    /* in a recipe made of parts, "the butter" of the pastry step is the pastry's own */
+    const parts = (items || []).map(i => (i && i.g) || ''), KEYS = [...new Set(parts)].filter(Boolean).map(g => [g, words(g).map(x => x.w).filter(x => x.length > 2 && !/^(?:for|the|pour|les|des|and|your)$/.test(x))]); let where = '';
+    const partAt = (text, M1) => {
+      if (!KEYS.length) return ''; const W = words(text).map(x => x.w); let first = 1e9, hit = '';
+      for (const [g, k] of KEYS) for (const x of k) { const i = W.indexOf(x); if (i >= 0 && i < first) { first = i; hit = g; } }
+      if (hit) return where = hit; const votes = {}; for (const m of M1) if (m.items?.length === 1) { const g = parts[m.items[0]]; votes['.' + g] = (votes['.' + g] || 0) + 1; }
+      const top = Object.entries(votes).sort((a, b) => b[1] - a[1])[0]; return top ? where = top[0].slice(1) : where;
+    };
     const mentions = texts.map(read); for (const m of mentions.flat()) if (m.sure && m.items.length === 1) named.add(m.items[0]);
     /* what belongs to a group; once some of it is in the pan, the group means the others */
     const kindOf = kind => {
@@ -458,10 +467,11 @@ const Amt = (() => {
       const left = all.filter(i => !used.has(i)); return left.length ? left : all;
     };
     return texts.map((text, n) => {
-      const t = plain(text), got = new Set(), rest = REST.test(t), all = !rest && ALL.test(t), but = (rest || all) && BUT.exec(t);
+      const spot = partAt(text, mentions[n]), t = plain(text), got = new Set(), rest = REST.test(t), all = !rest && ALL.test(t), but = (rest || all) && BUT.exec(t);
       if (!but) for (const m of mentions[n]) {
         let L = m.kind ? kindOf(m.kind) : m.items;
         if (!m.kind && !m.sure && L.length > 1) { const free = L.filter(i => !named.has(i)); if (free.length) L = free; }      // "the oil" is the one that is not called by its full name elsewhere
+        if (KEYS.length && L.length > 1) { const same = L.filter(i => parts[i] === spot); if (same.length) L = same; }
         L.forEach(i => got.add(i));
       }
       if (rest || all) { const out = new Set(but ? read(text.slice(but.index)).flatMap(m => m.items || []) : []); list.forEach((_, i) => { if ((all || !used.has(i)) && !out.has(i)) got.add(i); }); }
@@ -527,8 +537,8 @@ const Amt = (() => {
   const JUNK = new RegExp('\\b(?:' + ("jump to (?:the )?(?:recipe|video)|(?:print|pin|save|share|rate|email|review|download|copy) (?:this |the )?recipe|print|pin(?: it)?|saved?|share|tweet|rate|email|facebook|pinterest|twitter|instagram|whatsapp|tiktok|youtube|reddit|copy link|copy|cook mode|prevent your screen from going dark|keep (?:your )?screen (?:awake|on)|" +
     "advertise?ments?|ads?|sponsored|publicite|us customary|us|metric|imperial|cups|deselect all|select all|scale|skip to (?:main )?content|aller au contenu|menu|search|rechercher|log ?in|sign (?:in|up)|se connecter|connexion|subscribe|s'abonner|newsletter|home|accueil|read more|continue reading|lire la suite|watch (?:the )?video|play video|video|voir la video|photos?|images?|" +
     "imprimer(?: la recette)?|enregistrer(?: la recette)?|sauvegarder|partager(?: la recette)?|envoyer|copier(?: le lien)?|epingler|noter(?: cette recette| la recette)?|je note|ajouter (?:a|aux) (?:mes |ma |la )?(?:favoris|carnets?|recettes?|liste(?: de courses)?|panier)|mode cuisine|donner (?:mon|votre) avis|voir (?:tous )?les avis|laisser un commentaire|" +
-    "add to (?:my )?(?:shopping list|favou?rites|cart|collection|recipe box)|(?:view|see|read|write a|leave a) (?:all )?(?:reviews?|comments?)|shop ingredients|buy (?:now|ingredients)|this post may contain affiliate links|as an amazon associate i earn from qualifying purchases|tres facile|facile|bon marche|easy|note moyenne|votes?|reviews?|ratings?|avis|commentaires?|comments?|stars?|etoiles?|from|sur|out of|of|and|et|on") + ')\\b', 'g');
-  const JUNK_START = /^(?:[\d½]+ ?x$|\d[.,]\d$|\(\d+\)$|jump to |i made it$|(?:(?:amount|quantity|qty|quantites?|ingredients?|unit|unites?)(?: |$)){2,4}$|original recipe \(1x\)|oops! something went wrong|this recipe was developed at its original yield|(?:#[^\s#]+ ?){1,30}$|.{2,30}'s photo$|(?:home|accueil) ?[»>/›]|(?:updated|published|modified|posted)(?: on| at)?:? .*\d{4}|(?:publie|mis a jour|modifie) le |photo(?:graphy)?(?: credit)?s? ?(?:by|:)|credits? photos?|did you make this|tag @|mention @|follow (?:me|us)|suivez[- ](?:moi|nous)|(?:keywords?|mots[- ]cles|course|cuisine|category|categorie|diet|difficulty|difficulte|cout|cost|budget|type de plat|niveau) ?: |click (?:here|on)|cliquez|rate this|notez cette|tap (?:the )?stars|(?:bon appetit|enjoy|regalez[- ]vous)[ !.]*$|please (?:rate|leave a )|this (?:post|page|site|article|recipe) (?:may )?contains? affiliate)/;
+    "add to (?:my )?(?:shopping list|favou?rites|cart|collection|recipe box)|(?:view|see|read|write a|leave a) (?:all )?(?:reviews?|comments?)|shop ingredients|buy (?:now|ingredients)|(?:get|view|see) (?:the )?(?:recipe |full )?ingredients|(?:voir|afficher) (?:les |la |le )?(?:ustensiles|ingredients|recette|etapes|materiel)|this post may contain affiliate links|as an amazon associate i earn from qualifying purchases|tres facile|facile|bon marche|easy|note moyenne|votes?|reviews?|ratings?|avis|commentaires?|comments?|stars?|etoiles?|from|sur|out of|of|and|et|on") + ')\\b', 'g');
+  const JUNK_START = /^(?:[\d½]+ ?x$|\d[.,]\d$|\(\d+\)$|jump to |i made it$|(?:(?:amount|quantity|qty|quantites?|ingredients?|unit|unites?)(?: |$)){2,4}$|original recipe \(1x\)|oops! something went wrong|this recipe was developed at its original yield|(?:#[^\s#]+ ?){1,30}$|.{2,30}'s photo$|(?:home|accueil) ?[»>/›]|(?:updated|published|modified|posted)(?: on| at)?:? .*\d{4}|(?:publie|mis a jour|modifie) le |photo(?:graphy)?(?: credit)?s? ?(?:by|:)|credits? photos?|did you make this|tag @|mention @|follow (?:me|us)|suivez[- ](?:moi|nous)|(?:keywords?|mots[- ]cles|course|cuisine|category|categorie|diet|difficulty|difficulte|cout|cost|budget|type de plat|niveau) ?: |click (?:here|on)|cliquez|rate this|notez cette|tap (?:the )?stars|(?:bon appetit|enjoy|regalez[- ]vous)[ !.]*$|(?:recipe |recette |written |words )?(?:by|par|author:?|auteur:?) (?:[a-z][a-z'.-]+ ?){1,4}$|please (?:rate|leave a )|this (?:post|page|site|article|recipe) (?:may )?contains? affiliate)/;
   const FOOD_FACTS = /\b(?:calories|kcal|kj|carbohydrates?|carbs|protein|proteines|glucides|lipides|matieres grasses|fat|saturated|polyunsaturated|monounsaturated|trans fat|cholesterol|sodium|potassium|fiber|fibre|fibres|sugars?|sucres|vitamin [abcdek]|calcium|iron)\b/g;
   /* a line of the nutrition table; "100 g sugar (or 50 g brown sugar)" is not one */
   const isFacts = t => /\d/.test(t) && (/^(?:per serving|par portion|calories|energie|kcal)\b.*\d|^serving(?: size)? ?:|^\d+ ?(?:kcal|calories|cal)$/.test(t) || new Set(t.match(FOOD_FACTS)).size > 1 && /kcal|calor|carb|glucides|lipides|saturated|sodium|cholesterol|protein/.test(t) && !amount(t));
@@ -588,6 +598,20 @@ const Amt = (() => {
     const out = [];
     for (const x of s.replace(/\([^()]*\)/g, m => m.replace(/,/g, '\u0001')).split(/ ?[;•·] ?|, (?!\d{3}\b)/)) { const t = x.replace(/\u0001/g, ',').trim(); if (!t) continue; if (out.length && !amountLine(t) && DETAIL.test(t)) out[out.length - 1] += ', ' + t; else out.push(t.replace(/^(?:and|et) (?=\d)/i, '').replace(/\.$/, '')); }
     return out;
+  }
+  const oneName = s => { s = s.replace(/^[^\p{L}\d]+| ?:$/gu, '').trim(); if (s === s.toUpperCase()) s = s.toLowerCase(); return s.replace(/^./, c => c.toUpperCase()).slice(0, 60); };
+  /* the name of the part a line opens ("For the sauce"), and what follows on the same line */
+  function partOf(lines, i) {
+    const s = lines[i], next = lines.slice(i + 1, i + 4).find(Boolean) || '', m = /^([^:]{2,60}?) ?: ?(.*)$/.exec(s);
+    if (m && !amountLine(m[1]) && (!m[2] || isPart(m[1]))) return { name: m[1], rest: m[2] };
+    return isPart(s) && (SUB.test(headText(s)) || amountLine(next) || solo(next)) && !(EITHER.test(headText(s)) && lines[i - 1] && s !== s.toUpperCase()) ? { name: s, rest: '' } : null;
+  }
+  /* the ingredients of a list, and for each one the part of the dish it is for */
+  function inParts(lines) {
+    const items = [], parts = []; let name = '', L = [];
+    const end = () => { if (L.some(Boolean)) { const X = itemsOf(L); items.push(...X); parts.push(...X.map(() => name)); } L = []; };
+    lines.forEach((s, i) => { const h = s && partOf(lines, i); if (!h) return L.push(s); end(); name = oneName(h.name); if (h.rest) L.push(...splitList(h.rest)); }); end();
+    return { items, parts };
   }
   function itemsOf(lines) {
     let L = [];
@@ -714,7 +738,7 @@ const Amt = (() => {
       cur.push(s);
     }
     /* a blog post often holds the list twice, or an ingredient chat before the real list */
-    let lists = ing.map(g => ({ at: g.at, items: itemsOf(g.lines) })).filter(g => g.items.length); const names = g => g.items.map(x => plain(line(x)?.t || x).split(',')[0]);
+    let lists = ing.map(g => ({ at: g.at, ...inParts(g.lines) })).filter(g => g.items.length); const names = g => g.items.map(x => plain(line(x)?.t || x).split(',')[0]);
     if (lists.length > 1) lists = lists.filter((g, i) => {
       const N = names(g), twice = lists.slice(i + 1).some(o => { const O = names(o).join('|'); return N.filter(n => O.includes(n)).length >= N.length * .6; }), chat = !g.items.some(amountLine) && g.items.some(x => x.split(' ').length > 8) && lists.some(o => o.items.some(amountLine));
       if (chat) notes.push(...g.items); return !twice && !chat;
@@ -723,12 +747,12 @@ const Amt = (() => {
     for (const g of ways) if (!real.includes(g)) notes.push(...g.lines);
     for (const g of real) { const c = stepsOf(g.lines); steps.push(...c.steps); notes.push(...c.notes); }
     const total = time.total || (['prep', 'cook', 'rest'].filter(k => time[k]).length === 1 ? time.prep || time.cook || time.rest : null), added = ['prep', 'cook', 'rest'].reduce((n, k) => n + (time[k]?.sec || 0), 0);
-    return { ...r, ...titleOf(top, known), time: total ? total.text.trim() : added ? spell(added / 60) : '', items: lists.flatMap(g => g.items), steps, more: notes };
+    return { ...r, ...titleOf(top, known), time: total ? total.text.trim() : added ? spell(added / 60) : '', items: lists.flatMap(g => g.items), parts: lists.flatMap(g => g.parts), steps, more: notes };
   }
   /* the title among the lines before the ingredients; the others become notes */
   function titleOf(top, known) {
     const L = top.map(s => s.trim()), ok = s => s && s.length < 100 && !GREETING.test(plain(s)) && !(/[.;,]$/.test(s) && s.split(' ').length > 3) && s.split(' ').length < 16, seen = new Set(), twice = L.find(s => s && (seen.has(s) ? ok(s) : void seen.add(s)));
-    const pick = known.title || twice || L.find(ok) || '', title = pick.replace(/^(?:title|titre|recipe|recette|nom) ?: ?/i, '').replace(/ ?:$/, '');
+    const pick = known.title || twice || L.find(ok) || L.find(s => s && s.length < 200 && !GREETING.test(plain(s)) && !/[.;,!?]$/.test(s)) || '', title = pick.replace(/^(?:title|titre|recipe|recette|nom) ?: ?/i, '').replace(/ ?:$/, '');
     const said = !title && /(?:recette (?:du |de la |de l['’]|des |de |d['’])|recipe for (?:the |my |a )?)([^:.!,]{3,50})/i.exec(L.join('\n'));             // "here is the recipe for ..."
     return { title: said ? said[1].trim().replace(/^./, c => c.toUpperCase()) : title, intro: L.filter(s => s !== pick) };
   }
@@ -757,7 +781,7 @@ const Amt = (() => {
       else if (title.split(' ').length > 8) { rest.unshift(title); title = ''; }                                                  // a thought, not a recipe
     }
     const aside = !serves && /(?:^|[^\wÀ-ÿ])(serves \d+(?: ?[-–] ?\d+)?|(?:for|pour) \d+(?: ?[-–à] ?\d+)? (?:people|personnes|pers))(?![\wÀ-ÿ])/i.exec(rest.join('\n')); if (aside) serves = servesIn(aside[1]);
-    return { title, serves, time: r.time, items, steps, notes: paragraphs(rest), source: r.source };
+    return { title, serves, time: r.time, items, parts: items === r.items ? r.parts : [], steps, notes: paragraphs(rest), source: r.source };
   }
 
   return { line, scale, sum, times, uses, minutes, recipe, clock };
