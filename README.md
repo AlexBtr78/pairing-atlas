@@ -15,6 +15,7 @@ It is a static site with no build step: serve this folder with any web server, f
 | `read.js` | Opens the PDF and stores it on the device |
 | `parser.js` | Turns the PDF's text layer into charts, pairings and prose |
 | `families.js` | The app's own sorting of ingredients into 18 families |
+| `kit.js` | Cooking techniques (from the PDF) and the tools they need (the app's own list) |
 | `model.js` | Links the charts together, and rates and combines ingredients |
 | `wheel.js` | Draws the two wheels |
 | `notes.js` | Recipes, notes, favourites and backups |

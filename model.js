@@ -1,6 +1,6 @@
 /* From printed charts to ingredients: one entry per ingredient, with evidence read in both directions. */
 const Model = (() => {
-  'use strict';
+  'use strict'; /* needs Fam and Kit */
   /* heads that say little without their variety: "cheese: feta" is feta, but "lemon: juice" is still lemon */
   const LOOSE = new Set('cheese,fish,nut,oil,vinegar,wine,meat,shellfish,seafood,fruit,herb,chile pepper,sauce,stock,liqueur,mushroom,bean,rice,bread,pasta,berry,sugar,salt,pepper,cuisine,game,poultry,seed,spice,bell pepper,onion,cabbage,squash,sausage,vegetable,green,olive,mustard,liquor,spirit,tea,noodle,truffle,melon'.split(','));
   const SEAS = ['spring', 'summer', 'autumn', 'winter'], ORD = { Season: SEAS, Weight: ['light', 'medium', 'heavy'], Volume: ['quiet', 'moderate', 'loud'] };
@@ -76,15 +76,16 @@ const Model = (() => {
     }
     /* attributes */
     for (const e of ents) {
-      e.has = {}; for (const c of e.charts) for (const f of c.fields) { const k = /^Technique/.test(f.k) ? 'Techniques' : f.k; const set = e.has[k] ??= new Set(); if (k === 'Techniques') f.v.toLowerCase().replace(/\([^)]*\)/g, '').split(/[,;:]/).forEach(x => { x = x.trim().replace(/\.$/, ''); if (x && x.length < 22) set.add(x); }); else covers(k, f.v).forEach(x => set.add(x)); }
+      e.has = {}; for (const c of e.charts) for (const f of c.fields) { const k = /^Technique/.test(f.k) ? 'Techniques' : f.k; const set = e.has[k] ??= new Set(); if (k === 'Techniques') f.v.toLowerCase().replace(/\([^)]*\)/g, '').split(/[,;:]/).forEach(x => { x = Kit.canon(x.trim().replace(/\.$/, '')); if (x) set.add(x); }); else covers(k, f.v).forEach(x => set.add(x)); }
       e.title = cap(e.label);
     }
     /* flavor affinities, each part tied to an ingredient */
     const aff = []; for (const c of C) for (const i of c.aff) { const b = B[i]; aff.push({ i, c, e: ofChart[c.id], parts: b.parts.map(p => ({ t: p.t, e: find(p.k) || (p.id != null ? ofChart[p.id] : null) })) }); }
 
-    /* how two ingredients sit together: the best mark either chart gives, and any warning */
-    function rate(a, b) { const x = a.out.get(b.id), y = a.in.get(b.id), z = a.bad.get(b.id); return { lvl: Math.max(x ? x.lvl : 0, y ? y.lvl : 0), a: x, b: y, bad: z ? z.lines : null }; }
-    const links = e => { const m = new Map(); for (const src of [e.out, e.in]) for (const [id, r] of src) if ((m.get(id) || 0) < r.lvl) m.set(id, r.lvl); return m; };
+    /* how two ingredients sit together: s is the average of the marks their two charts give, never the better one alone; lvl is s rounded, halves down */
+    const mean = (x, y) => x && y ? (x + y) / 2 : x || y || 0;
+    function rate(a, b) { const x = a.out.get(b.id), y = a.in.get(b.id), z = a.bad.get(b.id), s = mean(x?.lvl, y?.lvl); return { s, lvl: Math.ceil(s - .5), a: x, b: y, bad: z ? z.lines : null }; }
+    const links = e => { const m = new Map(); for (const id of new Set([...e.out.keys(), ...e.in.keys()])) m.set(id, mean(e.out.get(id)?.lvl, e.in.get(id)?.lvl)); return m; };
     /* everything that goes with at least one pick, best first */
     function combine(picks) {
       const L = picks.map(links), all = new Map();

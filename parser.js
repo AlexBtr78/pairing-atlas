@@ -74,7 +74,7 @@ function toBlocks(lines) {
     let join = false;
     if (cur && cur.k === k && k !== 'cell') {
       if (k === 'head' || k === 'title') join = (!sameP || gap < 21) && (wraps(prev, l) || open(cur) || /—\s*$/.test(textOf(cur.runs)) || /^\s*[=—]/.test(textOf(l.runs)));
-      else if (k === 'item') join = (!sameP || gap < 18) && (full(prev) && wraps(prev, l) || /[,;]\s*$/.test(textOf(cur.runs))) || near(l.x, 108, .6);
+      else if (k === 'item') join = !restarts(cur, l) && ((!sameP || gap < 18) && (full(prev) && wraps(prev, l) || /[,;]\s*$/.test(textOf(cur.runs))) || near(l.x, 108, .6));
       else join = (!sameP || gap < (full(prev) ? 20.5 : 18)) && !/^\s*[•]/.test(textOf(l.runs)) &&
         (!near(l.x, 86.4, .6) && full(prev) && wraps(prev, l) || k === 'para' && /^\s*—/.test(textOf(l.runs)) && prev.runs[prev.runs.length - 1].b || k === 'para' && /^\p{Ll}/u.test(textOf(l.runs).trim()) && !/[.!?:”]\s*$/.test(textOf(cur.runs)));
     }
@@ -83,6 +83,8 @@ function toBlocks(lines) {
     prev = l;
   }
   return B;
+  /* a full line can end an affinity: the next one is new when it opens on the same ingredient */
+  function restarts(b, l) { const t = textOf(b.runs), m = /^\s*([^+]+?) \+ /.exec(t); return !!m && !/\+\s*$/.test(t) && textOf(l.runs).trimStart().startsWith(m[1] + ' + '); }
   function open(b) { const t = textOf(b.runs); return (t.split('(').length > t.split(')').length); }
 }
 

@@ -28,6 +28,11 @@ const Wheel = (() => {
     return txt.map((t, i) => el('text', { x: cx, y: cy + (i - (txt.length - 1) / 2) * fs * 1.12, dy: '.34em', 'text-anchor': 'middle', 'font-size': f1(fs) }, t));
   }
 
+  /* one bar per ingredient, 16 high: [bar, step, whole width] */
+  const barSize = (n, max = 76) => { const step = Math.min(10, max / n), b = Math.max(1.5, step * .72); return [b, step, step * n - (step - b)]; };
+  const barShapes = (lv, one, max) => { const [b, step] = barSize(lv.length, max); return lv.map((v, j) => { const h = v ? 3 + v * 3.25 : 2; return `<rect x="${f1(j * step)}" y="${f1(16 - h)}" width="${f1(b)}" height="${f1(h)}" rx="${v ? Math.min(1.5, b / 3) : 0}" style="fill:${v ? one ? 'var(--gold)' : `var(--p${j})` : 'var(--nonei)'}"/>`; }).join(''); };
+  const bars = (lv, one) => { const w = Math.ceil(barSize(lv.length)[2]); return `<svg class="bars" viewBox="0 0 ${w} 16" width="${w}" height="16" role="img" aria-label="Suits ${lv.filter(Boolean).length} of ${lv.length}">${barShapes(lv, one)}</svg>`; };
+
   /* o: {title, hub:[lines], counts:{group:n}, onGroup} */
   function ring(box, o) {
     const W = Math.min(620, Math.max(300, box.clientWidth)), big = W > 520, px = big ? 18 : 14.5, G = Fam.order, step = TAU / G.length;
@@ -46,12 +51,12 @@ const Wheel = (() => {
     svg.append(el('g', { class: 'hub' }, el('circle', { cx, cy, r: f1(R0) }), ...hubText(o.hub, cx, cy, R0, big ? 24 : 18))); box.replaceChildren(svg);
   }
 
-  /* o: {title, group, sub, words:[{id,label,lvl,dots?}], onWord, onBack} */
+  /* o: {title, group, sub, words:[{id,label,lvl,bars?}], onWord, onBack} */
   function open(box, o) {
-    const W = Math.min(720, Math.max(300, box.clientWidth)), big = W > 560, R = big ? 76 : 52, keep = R + (big ? 26 : 15), px = big ? 18 : 15.5, line = px * 1.13, n = o.words.length, even = n > 1 && n % 2 === 0, side = (n - 1 - (even ? 1 : 0)) / 2, c = `var(--g-${o.group})`;
+    const W = Math.min(720, Math.max(300, box.clientWidth)), big = W > 560, room = W < 350 ? 48 : 76, R = big ? 76 : 52, keep = R + (big ? 26 : 15), px = big ? 18 : 15.5, line = px * 1.13, n = o.words.length, even = n > 1 && n % 2 === 0, side = (n - 1 - (even ? 1 : 0)) / 2, c = `var(--g-${o.group})`;
     const at = i => i === 0 ? 'top' : even && i === side + 1 ? 'end' : i <= side ? 'right' : 'left', N = o.words.map((w, i) => ({ ...w, at: at(i), i }));
     const right = N.filter(x => x.at === 'right'), left = N.filter(x => x.at === 'left').reverse(), rowsN = right.length;
-    const fit = (x, max) => { max = Math.min(max, big ? 230 : 190) - 22; x.t = wrap(x.label, px, 700, max, 3); const dw = x.dots ? x.dots.length * 9 + 5 : 0; x.two = dw && 48 + dw > max; const foot = x.two ? 48 : 48 + dw; x.w = Math.max(foot, ...x.t.map(t => measure(t, px, 700))) + 22; x.h = x.t.length * line + (x.two ? 37 : 25); };
+    const fit = (x, max) => { max = Math.min(max, big ? 230 : 190) - 22; x.t = wrap(x.label, px, 700, max, 3); const foot = x.bars ? barSize(x.bars.length, room)[2] : 48; x.w = Math.max(foot, ...x.t.map(t => measure(t, px, 700))) + 22; x.h = x.t.length * line + (x.bars ? 29 : 25); };
     /* side rows: a pill either side of the hub, as close as the circle allows */
     let hs = Array(rowsN).fill(line + 25), ys = [], half = 0; const gapY = big ? 10 : 8;
     for (let pass = 0; pass < 4; pass++) {
@@ -66,14 +71,13 @@ const Wheel = (() => {
       ties.append(el('path', { d: `M${cx} ${f1(cy)}L${f1(cx + ex)} ${f1(cy + ey)}`, stroke: c, 'stroke-width': [0, 1.5, 2.5, 4, 6][x.lvl || 1] }));
       const g = el('g', { class: 'pill', transform: `translate(${f1(cx + x.x)} ${f1(cy + x.y)})` }), q = el('g', { style: `animation-delay:${x.i * 22}ms` }, el('rect', { x: f1(-x.w / 2), y: f1(-x.h / 2), width: f1(x.w), height: f1(x.h), rx: 12, stroke: c }));
       x.t.forEach((t, k) => q.append(el('text', { x: 0, y: f1(-x.h / 2 + 7 + line * (k + .5)), dy: '.33em', 'text-anchor': 'middle', 'font-size': px }, t)));
-      const dw = x.dots ? x.dots.length * 9 + 5 : 0, sx = x.two ? -24 : -(48 + dw) / 2, sy = x.h / 2 - (x.two ? 29 : 17), dx = x.two ? -(x.dots.length - 1) * 4.5 : sx + 56, dy = x.two ? sy + 18.5 : sy + 6;
-      for (let k = 0; k < 4; k++) q.append(el('path', { class: k < x.lvl ? 'star' : 'star no', d: STAR, transform: `translate(${f1(sx + k * 12)} ${f1(sy)})` }));
-      (x.dots || []).forEach((d, j) => q.append(el('circle', { class: 'dot' + (d ? '' : ' no'), cx: f1(dx + j * 9), cy: f1(dy), r: 3.500, style: `--c:var(--p${j})` })));
-      g.append(q); tap(g, `${x.label}, ${x.lvl} of 4 stars`, () => o.onWord(x.id)); pills.append(g);
+      if (x.bars) { const b = el('g', { transform: `translate(${f1(-barSize(x.bars.length, room)[2] / 2)} ${f1(x.h / 2 - 22)})` }); b.innerHTML = barShapes(x.bars, x.bars.length > 8, room); q.append(b); }
+      else for (let k = 0; k < 4; k++) q.append(el('path', { class: k < x.lvl ? 'star' : 'star no', d: STAR, transform: `translate(${f1(-24 + k * 12)} ${f1(x.h / 2 - 17)})` }));
+      g.append(q); tap(g, x.bars ? `${x.label}, suits ${x.bars.filter(Boolean).length} of ${x.bars.length}` : `${x.label}, ${x.lvl} of 4 stars`, () => o.onWord(x.id)); pills.append(g);
     }
     const k = big ? 1.5 : 1.05, hub = el('g', { class: 'hub fam' }, el('circle', { cx, cy: f1(cy), r: R, style: `fill:${c}` }), el('path', { class: 'glyph', d: ICON[o.group], transform: `translate(${f1(cx - 12 * k)} ${f1(cy - R * .72)}) scale(${k})` }), el('text', { x: cx, y: f1(cy + R * .2), dy: '.34em', 'text-anchor': 'middle', 'font-size': f1(Math.min(big ? 21 : 15.5, R * 1.72 / measure(Fam.GROUPS[o.group][2], 10, 400, SERIF) * 10)) }, Fam.GROUPS[o.group][2]), el('text', { class: 'bk', x: cx, y: f1(cy + R * .58), dy: '.34em', 'text-anchor': 'middle', 'font-size': big ? 16 : 13.5 }, '‹ Back'));
     tap(hub, 'Back to all families', o.onBack); svg.append(ties, pills, hub); box.replaceChildren(svg);
   }
   const stars = l => `<svg class="stars" viewBox="0 0 48 12" role="img" aria-label="${l} of 4 stars">${[0, 1, 2, 3].map(k => `<path class="star${k < l ? '' : ' no'}" d="${STAR}" transform="translate(${k * 12})"/>`).join('')}</svg>`;
-  return { ring, open, icon, stars, ICON };
+  return { ring, open, icon, stars, bars, ICON };
 })();

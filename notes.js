@@ -30,9 +30,9 @@ const Notes = (() => {
   /* a file with everything in it, and the way back: the newer copy of each entry wins */
   const dump = () => JSON.stringify({ app: 'pairing-atlas', saved: new Date().toISOString(), pages: Object.fromEntries(live('pages').map(({ id, wait, ...v }) => [id, v])), marks: Object.fromEntries(live('marks').map(({ id, wait, ...v }) => [id, v])) }, null, 1);
   function load(text) {
-    const o = JSON.parse(text), str = v => typeof v === 'string' ? v : ''; if (o.app !== 'pairing-atlas') throw Error('not a backup'); let n = 0;
+    const o = JSON.parse(text), str = v => typeof v === 'string' ? v : '', ids = L => (Array.isArray(L) ? L : []).filter(x => /^[a-z]{2,12}$/.test(x)), picks = o => ({ yes: ids(o?.yes), no: ids(o?.no) }); if (o.app !== 'pairing-atlas') throw Error('not a backup'); let n = 0;
     const take = (kind, id, v, edited) => { const mine = all[kind][id]; if (mine && !mine.gone && mine.edited >= edited) return; all[kind][id] = { ...v, edited, wait: 1 }; n++; push(kind, id); };
-    for (const [id, v] of Object.entries(o.pages || {})) if (/^r\w{1,40}$/.test(id) && v) take('pages', id, { title: str(v.title), steps: str(v.steps), notes: str(v.notes), serves: str(v.serves), time: str(v.time), items: (Array.isArray(v.items) ? v.items : []).map(i => ({ s: /^[\w-]*$/.test(str(i?.s)) ? str(i.s) : '', t: str(i?.t), q: str(i?.q) })) }, +v.edited || 1);
+    for (const [id, v] of Object.entries(o.pages || {})) if (/^r\w{1,40}$/.test(id) && v) take('pages', id, { title: str(v.title), steps: str(v.steps), notes: str(v.notes), serves: str(v.serves), time: str(v.time), how: picks(v.how), tools: picks(v.tools), items: (Array.isArray(v.items) ? v.items : []).map(i => ({ s: /^[\w-]*$/.test(str(i?.s)) ? str(i.s) : '', t: str(i?.t), q: str(i?.q) })) }, +v.edited || 1);
     for (const [id, v] of Object.entries(o.marks || {})) if (/^[ct]-[\w-]{1,80}$/.test(id) && v) take('marks', id, { star: !!v.star, note: str(v.note) }, +v.edited || 1);
     keep(); tell('state'); return n;
   }
