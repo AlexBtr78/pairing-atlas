@@ -59,13 +59,13 @@ function addPick(e, quiet) {
 function dropPick(e) { picks = picks.filter(p => p !== e); must = null; tier = null; cst = {}; keepPicks(); if (here === 'combine') combineView(); }
 
 /* ---------- Find ---------- */
-const OPT = { Season: ['spring', 'summer', 'autumn', 'winter'], Taste: ['sweet', 'sour', 'salty', 'bitter', 'hot', 'pungent', 'astringent', 'umami'], Weight: Model.ORD.Weight, Volume: Model.ORD.Volume, Function: ['cooling', 'heating'] };
+const OPT = { Season: ['spring', 'summer', 'autumn', 'winter'], Taste: ['sweet', 'sour', 'salty', 'bitter', 'hot', 'pungent', 'astringent'], Weight: Model.ORD.Weight, Volume: Model.ORD.Volume, Function: ['cooling', 'heating'] };
 /* 24-unit drawings and a colour for each choice */
 const PIC = {
   spring: ['M12 14v7M12 21c-4 0-6-2-7-5 4 0 6 1 7 5zM12 21c4 0 6-2 7-5-4 0-6 1-7 5zM12 8.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5zM9.500 6a2.500 2.500 0 1 0 1 4.500M14.500 6a2.500 2.500 0 1 1-1 4.500M10.500 10.500a1.800 1.800 0 0 0 3 0', '#5f7a2c'], summer: ['M12 7.500a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9zM12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M5 5l1.700 1.700M17.300 17.300L19 19M19 5l-1.700 1.700M6.700 17.300L5 19', '#b07a1c'],
   autumn: ['M5 21c2-5 5-9 9-12M8 16C4 9 9 4 20 4c1 10-4 16-12 12z', '#b4491f'], winter: ['M12 2v20M3.300 7l17.400 10M20.700 7L3.300 17M9.500 3.500L12 6l2.500-2.500M9.500 20.500L12 18l2.500 2.500M4 10.500L7 9.500 6.200 6.500M20 13.500l-3 1 .800 3M20 10.500l-3-1 .800-3M4 13.500l3 1-.800 3', '#2f7288'],
   sweet: ['M12 7.500a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9zM8 10L3 7v10l5-3M16 10l5-3v10l-5-3M12 10c1.500 0 2 1 2 2', '#a84a70'], sour: ['M3 8h18a9 9 0 0 1-18 0zM12 8v9M12 8l-6 6M12 8l6 6', '#8d7a12'], salty: ['M8 8h8l1.500 13h-11zM8 8c0-6 8-6 8 0M10.500 5.500v.100M13.500 5.500v.100M12 4.500v.100', '#3f5a94'], bitter: ['M17 4c5 4 3 12-2 15S5 21 4 17 6 7 10 4s5-2 7 0zM17 4c-1 5-3 6-6 8s-6 4-6 7', '#6f4526'],
-  hot: [Wheel.ICON.heat, '#9c2b20'], pungent: ['M12 3c0 4-7 5-7 11 0 4 3 7 7 7s7-3 7-7c0-6-7-7-7-11zM12 9c-2 4-2 8 0 12M12 9c2 4 2 8 0 12', '#7a4a78'], astringent: ['M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 10h2a2 2 0 0 1 0 5h-2M8 3c-1 1 1 2 0 3.500M12.500 3c-1 1 1 2 0 3.500', '#2f6d49'], umami: ['M3 12c0-10 18-10 18 0zM9.500 12c0 3-1 5-1 7a2 2 0 0 0 2 2h3a2 2 0 0 0 2-2c0-2-1-4-1-7M9 8v.100M14 7v.100', '#6a6055'],
+  hot: [Wheel.ICON.heat, '#9c2b20'], pungent: ['M12 3c0 4-7 5-7 11 0 4 3 7 7 7s7-3 7-7c0-6-7-7-7-11zM12 9c-2 4-2 8 0 12M12 9c2 4 2 8 0 12', '#7a4a78'], astringent: ['M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 10h2a2 2 0 0 1 0 5h-2M8 3c-1 1 1 2 0 3.500M12.500 3c-1 1 1 2 0 3.500', '#2f6d49'],
   cooling: ['M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11zM9 14a3 3 0 0 0 3 3', '#2f7288'], heating: ['M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 2.500-5 .500 1.500 1 2 2 2.500C11 9 10.500 6 12 3z', '#b4491f']
 };
 const pic = v => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${PIC[v][0]}"/></svg>`, LEVEL = { light: 1, medium: 2, heavy: 3, quiet: 1, moderate: 2, loud: 3 };
@@ -293,9 +293,11 @@ function cookbookView() {
   <section class="mine"><h2>Backup</h2><p class="fine"><span class="savest">${saveText()}</span> A backup file holds your recipes, notes and favourites, and opens on any other device.</p><div class="act"><button id="bkup">Save a backup</button><label class="btn">Restore a backup<input id="rest" type="file" accept="application/json,.json"></label></div></section></div>`;
   $$('[data-new]').forEach(b => b.onclick = () => newRec());
   $('#bkup').onclick = async () => {
-    const f = new File([Notes.dump()], `pairing-atlas-${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' });
+    const name = `pairing-atlas-${new Date().toLocaleDateString('en-CA')}.json`, data = Notes.dump();
+    if (window.claude?.use) { try { const d = await claude.use('downloads'); if (!d) throw Error(); await d.save({ filename: name, data }); } catch { toast('The backup was not saved.'); } return; } // inside claude.ai the page cannot start a download itself
+    const f = new File([data], name, { type: 'application/json' });
     if (phone() && navigator.canShare?.({ files: [f] })) { try { await navigator.share({ files: [f] }); return; } catch (e) { if (e.name === 'AbortError') return; } }
-    const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   };
   $('#rest').onchange = async e => { const f = e.target.files[0]; if (!f) return; try { const n = Notes.load(await f.text()); cookbookView(); toast(n ? `${count(n, 'entry', 'entries')} restored.` : 'Everything in that backup is already here.'); } catch { toast('That file is not a Pairing atlas backup.'); } };
 }
