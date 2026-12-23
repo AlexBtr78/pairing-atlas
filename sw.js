@@ -1,0 +1,15 @@
+/* Keeps the app's own files so it opens without a connection. Newest copy first, saved copy when offline.
+   The PDF and the recipes are never handled here: they stay in the browser's own storage. */
+const NAME = 'pairing-atlas-app';
+const FILES = ['./', 'style.css', 'parser.js', 'families.js', 'model.js', 'read.js', 'wheel.js', 'notes.js', 'reader.js', 'app.js', 'lib/pdf.min.js', 'lib/pdf.worker.min.js', 'manifest.json', 'icons/icon-192.png'];
+self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
+self.addEventListener('fetch', e => {
+  const u = new URL(e.request.url); if (e.request.method !== 'GET') return;
+  const font = /(^|\.)(gstatic|googleapis)\.com$/.test(u.hostname); if (u.origin !== location.origin && !font) return;
+  e.respondWith((async () => {
+    const c = await caches.open(NAME), had = await c.match(e.request, { ignoreSearch: !font });
+    if (font && had) return had;
+    try { const r = await fetch(e.request); if (r.ok) c.put(e.request, r.clone()); return r; } catch (x) { if (had) return had; throw x; }
+  })());
+});
