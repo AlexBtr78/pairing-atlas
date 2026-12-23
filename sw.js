@@ -1,7 +1,7 @@
 /* Keeps the app's own files so it opens without a connection. Newest copy first, saved copy when offline.
    The PDF and the recipes are never handled here: they stay in the browser's own storage. */
 const NAME = 'pairing-atlas-app';
-const FILES = ['./', 'style.css', 'parser.js', 'families.js', 'kit.js', 'model.js', 'read.js', 'wheel.js', 'notes.js', 'reader.js', 'app.js', 'lib/pdf.min.js', 'lib/pdf.worker.min.js', 'manifest.json', 'icons/icon-192.png'];
+const FILES = ['./', 'style.css', 'parser.js', 'families.js', 'kit.js', 'model.js', 'read.js', 'wheel.js', 'amounts.js', 'french.js', 'notes.js', 'pics.js', 'hub.js', 'reader.js', 'core.js', 'find.js', 'combine.js', 'recipes.js', 'cooking.js', 'kitchen.js', 'home.js', 'app.js', 'lib/pdf.min.js', 'lib/pdf.worker.min.js', 'manifest.json', 'icons/icon-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Pairing atlas</title>
-<meta name="claude:search" content="A personal kitchen companion that reads the reader's own PDF of a flavor-pairing reference on their device. Look up an ingredient, see what goes with it on a wheel sorted by kind of food, combine several ingredients and get suggestions that suit all or most of them, and write your own recipes with ideas from the same pairings. Brown cookbook look with a phone-style tab bar. Also called a flavor wheel, ingredient matcher or food pairing app.">
+<meta name="claude:search" content="A personal kitchen companion that reads the reader's own PDF of a flavor-pairing reference on their device. Look up an ingredient, see what goes with it on a wheel sorted by kind of food, combine several ingredients and get suggestions that suit all or most of them, write or paste your own recipes with ideas from the same pairings, cook them step by step with timers, plan the week, and keep a shopping list and a history. Brown cookbook look with a phone-style tab bar. Also called a flavor wheel, ingredient matcher, recipe keeper or food pairing app.">
 <meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,700&family=Alegreya:ital,wght@0,500;0,700;1,500;1,700&family=Young+Serif&display=swap">
 <link rel="artifact-thumbnail" href="thumb.png">
@@ -27,10 +27,11 @@
 </main>
 <main id="app" hidden></main>
 <nav id="nav" hidden aria-label="Main">
+  <a href="#home" data-t="home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5.500v-6h-5v6H4z"/></svg>Home</a>
   <a href="#find" data-t="find"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/></svg>Find</a>
-  <a href="#combine" data-t="combine"><svg viewBox="0 0 24 24"><path d="M4 10h16v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM2 10h20M9 6.5C9 5 10.500 5 10.500 3.500M14 6.500C14 5 15.500 5 15.500 3.500"/></svg>Combine<em id="npot" hidden></em></a>
+  <a href="#combine" data-t="combine"><svg viewBox="0 0 24 24"><path d="M4 10h16v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM2 10h20M9 6.5C9 5 10.500 5 10.500 3.500M14 6.500C14 5 15.500 5 15.500 3.500"/></svg>Combine<em id="npot" class="nbadge" hidden></em></a>
   <a href="#cookbook" data-t="cookbook"><svg viewBox="0 0 24 24"><path d="M5 4.500A2.500 2.500 0 0 1 7.500 2H19v16H7.500A2.500 2.500 0 0 0 5 20.500zM5 20.500A1.500 1.500 0 0 0 6.500 22H19v-4M9.500 7h5.500"/></svg>Recipes</a>
-  <a href="#book" data-t="book"><svg viewBox="0 0 24 24"><path d="M12 6C10 4 6 4 3 5v14c3-1 7-1 9 1 2-2 6-2 9-1V5c-3-1-7-1-9 1zM12 6v14"/></svg>Read</a>
+  <a href="#list" data-t="list"><svg viewBox="0 0 24 24"><path d="M6 8h12l1.500 13h-15zM9 10V7a3 3 0 0 1 6 0v3"/></svg>List<em id="nshop" class="nbadge" hidden></em></a>
 </nav>
 <dialog id="sheet" aria-label="Details"></dialog>
 <dialog id="page" aria-label="Original page"><div class="dhead"><button id="pprev" aria-label="Previous page">←</button><b id="pno"></b><button id="pnext" aria-label="Next page">→</button><button id="pclose">Close</button></div><div id="pwrap"><canvas id="pcanvas"></canvas></div></dialog>
@@ -42,7 +43,18 @@
 <script src="model.js"></script>
 <script src="read.js"></script>
 <script src="wheel.js"></script>
+<script src="amounts.js"></script>
+<script src="french.js"></script>
 <script src="notes.js"></script>
+<script src="pics.js"></script>
+<script src="hub.js"></script>
 <script src="reader.js"></script>
+<script src="core.js"></script>
+<script src="find.js"></script>
+<script src="combine.js"></script>
+<script src="recipes.js"></script>
+<script src="cooking.js"></script>
+<script src="kitchen.js"></script>
+<script src="home.js"></script>
 <script src="app.js"></script>
 </body></html>

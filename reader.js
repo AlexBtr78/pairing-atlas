@@ -12,7 +12,12 @@ const U = (() => {
   function dishes(runs) { const out = []; let c = null; runs.forEach((r, i) => { if (!c || r.b && !runs[i - 1].b && /\)\s*$/.test(runs[i - 1].t)) out.push(c = []); c.push(r); }); return out; }
   const figure = ([p, g], cls = '') => `<figure${cls ? ` class="${cls}"` : ''}><canvas data-ph="${p}|${g.join()}" width="${Math.round(g[2] * 2)}" height="${Math.round(g[3] * 2)}" style="width:${Math.round(g[2] * 1.25)}px" role="img" aria-label="Picture from page ${p}"></canvas></figure>`;
   const paintPhotos = async root => { for (const c of $$('canvas[data-ph]', root)) { const [p, b] = c.dataset.ph.split('|'); try { await Src.paint(c, +p, 2, b.split(',').map(Number)); c.dataset.done = 1; } catch {} } };
-  let tt; const toast = (m, link) => { const t = $('#toast'); t.innerHTML = esc(m) + (link ? ` <a href="${link[0]}">${esc(link[1])}</a>` : ''); t.hidden = false; clearTimeout(tt); tt = setTimeout(() => t.hidden = true, 3200); };
+  let tt;
+  /* link: [address, words], or [words, function] for something to undo */
+  const toast = (m, link) => {
+    const t = $('#toast'), act = link && typeof link[1] === 'function'; t.innerHTML = `<span>${esc(m)}</span>` + (act ? `<button>${esc(link[0])}</button>` : link ? `<a href="${link[0]}">${esc(link[1])}</a>` : ''); t.hidden = false; if (act) $('button', t).onclick = () => { t.hidden = true; link[1](); };
+    clearTimeout(tt); tt = setTimeout(() => t.hidden = true, act ? 6000 : 3200);
+  };
   /* bottom sheet */
   const sheet = $('#sheet'); let onClose = null;
   function openSheet(html, bind, closed, cls = '') { onClose = null; sheet.className = cls; sheet.innerHTML = `<div class="grab"><button data-x aria-label="Close">${cls === 'type' ? 'Done' : 'Close'}</button></div><div class="sbody">${html}</div>`; if (!sheet.open) sheet.showModal(); sheet.scrollTop = 0; onClose = closed || null; bind?.(sheet); }
@@ -27,7 +32,7 @@ const U = (() => {
 
 const Reader = (() => {
   'use strict';
-  const { $, $$, esc, rich, store, fmt, figure, paintPhotos, openSheet } = U, STEP = 8; let toc = null;
+  const { $, $$, esc, rich, store, fmt, figure, paintPhotos, openSheet } = U, STEP = 8; let toc = null, eye = null;
   const slug = id => M().ofChartSlug[id], M = () => window.BOOK;
   function pageHTML(n, hl) {
     const K = M().K, L = K.blocks.filter(b => b.p === n), G = K.pages[n - 1].g.filter(g => g[2] > 20).map(g => [n, g]).sort((a, b) => b[1][1] - a[1][1]); let h = '', cells = [];
@@ -60,11 +65,13 @@ const Reader = (() => {
     let ci = -1; T.forEach((t, i) => { if (t[0] <= n) ci = i; }); const links = T.map(([p, t], i) => `<a href="#p-${p}"${i === ci ? ' aria-current="true"' : ''}>${esc(t)}</a>`).join('');
     const nav = `<div class="pn"><button data-go="${a - 1}"${a === 1 ? ' disabled' : ''} aria-label="Earlier pages">←</button><label>Page <input class="goto" type="number" inputmode="numeric" min="1" max="${N}" value="${n}" aria-label="Page number"> of ${N}</label><button data-go="${z + 1}"${z === N ? ' disabled' : ''} aria-label="Later pages">→</button></div>`;
     let html = ''; for (let p = a; p <= z; p++) html += pageHTML(p, hl);
-    root.innerHTML = `<div class="screen read"><div class="rbar"><button id="tocb">Contents</button>${nav}</div><div class="rcols"><nav id="toc" aria-label="Contents">${links}</nav><article id="leaf">${html}${nav}<p class="fine"><a href="#check">Check these pages against the PDF</a></p></article></div></div>`;
+    root.innerHTML = `<div class="screen read"><div class="rbar"><button class="round" data-back aria-label="Back"><svg viewBox="0 0 24 24" class="ico"><path d="M15 5l-7 7 7 7"/></svg></button><button id="tocb">Contents</button><span class="grow"></span>${nav}</div><div class="rcols"><nav id="toc" aria-label="Contents">${links}</nav><article id="leaf">${html}${nav}<p class="fine"><a href="#check">Check these pages against the PDF</a></p></article></div></div>`;
     $$('[data-go]', root).forEach(b => b.onclick = () => { location.hash = 'p-' + b.dataset.go; });
     $$('.goto', root).forEach(i => i.onchange = () => { location.hash = 'p-' + (parseInt(i.value) || 1); });
     $('#tocb').onclick = () => openSheet(`<h2>Contents</h2><nav class="tocs">${links}</nav>`, s => $('[aria-current]', s)?.scrollIntoView({ block: 'center' }));
     const t = $('#toc'), c = $('[aria-current]', t); if (c) t.scrollTop = c.offsetTop - t.offsetTop - 120;
+    /* the page on show is the one the book opens at next time */
+    eye?.disconnect(); eye = new IntersectionObserver(E => { for (const x of E) if (x.isIntersecting && x.target.isConnected) store.set('page', +x.target.dataset.p); }, { rootMargin: '-15% 0px -70% 0px' }); $$('.pg', root).forEach((x, i) => { x.dataset.p = a + i; eye.observe(x); });
     const to = hl != null ? document.getElementById('b-' + hl) : $$('.pg', root)[n - a]; if (n !== a || hl != null) to?.scrollIntoView({ block: hl != null ? 'center' : 'start' }); else scrollTo(0, 0);
     paintPhotos(root);
   }

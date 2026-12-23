@@ -31,6 +31,8 @@ const Model = (() => {
       if (p.length > 1) { const v = p.slice(1).reverse().join(' '), last = p[0].split(' ').pop().replace(/S$/, ''); p = [/ AND |GREENS/.test(v) || v.replace(/S$/, '').endsWith(last) ? v : v.replace(/([^S])S$/, '$1') + ' ' + p[0]]; }
       return p[0].toLowerCase().replace(/\s*\/\s*/, ' / ').replace(PROPER, m => m.replace(/(^| )\p{Ll}/gu, q => q.toUpperCase()));
     }
+    /* names the book joins, as a cook says them. The printed name stays under the title */
+    const SHORT = { 'miso and miso soup': 'miso', 'coconut and coconut milk': 'coconut', 'eggs and egg-based dishes': 'eggs', 'coffee and espresso': 'coffee', 'peanuts and peanut butter': 'peanuts', 'calf\u2019 liver': 'calf\u2019s liver', 'curry powder and sauces': 'curry powder', 'Kaffir limes and Kaffir lime leaf': 'Kaffir limes' };
     const slug = (p, s) => { s = p + s.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); if (taken[s]) return s + '-' + ++taken[s]; taken[s] = 1; return s; };
     const make = (o, s) => { const e = { id: ents.length, charts: [], out: new Map(), in: new Map(), bad: new Map(), words: [], ...o, slug: s }; e.group = Fam.SUBS[e.sub][0]; ents.push(e); bySlug.set(s, e); return e; };
     /* charts, with charts the PDF prints twice sharing one entry; old links keep working */
@@ -42,7 +44,7 @@ const Model = (() => {
       if (twin) { twin.charts.push(c); ofChart[c.id] = twin; bySlug.set(s, twin); continue; }
       const parts = base(c).replace(/\s*\([^)]*\)/, '').split(/\s*(?:,|—|:)\s*/), nat = K.norm(parts.slice().reverse().join(' ')), own = K.norm(base(c));
       const t = K.terms.get(nat) || K.terms.get(own);
-      const label = readable(c, t);
+      const full = readable(c, t), label = SHORT[full] || full;
       let sub = Fam.sub(nat); if (sub === 'other') sub = Fam.sub(own); if (sub === 'other') sub = Fam.sub(K.norm(parts[0]));
       ofChart[c.id] = make({ name: c.name, label, sub, charts: [c] }, s);
     }
@@ -94,7 +96,15 @@ const Model = (() => {
       return R.sort((a, b) => b.n - a.n || b.sum - a.sum || b.min - a.min || b.use - a.use);
     }
     const trios = picks => aff.map(a => { const on = picks.filter(p => a.parts.some(x => x.e === p) || a.e === p); return { ...a, on, miss: a.parts.filter(x => !picks.includes(x.e)) }; }).filter(a => a.on.length >= Math.min(2, picks.length) && a.parts.filter(x => picks.includes(x.e)).length >= Math.min(2, picks.length)).sort((a, b) => b.on.length - a.on.length || a.miss.length - b.miss.length);
-    return { K, ofChartSlug, ents, bySlug, ofChart, ofTerm, find, rate, combine, trios, aff, ORD, cap };
+    /* the dishes chefs put on their menus: "Title — Chef, Restaurant (City)", tied to the ingredients their title names */
+    const named = s => { const w = K.norm(s.toLowerCase().replace(/[^\p{L}\s’'-]/gu, ' ')).split(' ').filter(Boolean), L = []; for (let i = 0; i < w.length;) { let hit = 0; for (let n = Math.min(4, w.length - i); n; n--) { const e = find(w.slice(i, i + n).join(' ')); if (e && e.out && !['idea', 'dish', 'world'].includes(e.group)) { if (!L.includes(e)) L.push(e); hit = n; break; } } i += hit || 1; } return L; };
+    const menu = [], told = new Set();
+    for (const c of C) for (const i of c.dishes) for (const runs of U.dishes(B[i].runs)) {
+      const text = runs.map(r => r.t).join('').trim(), cut = text.indexOf('—'); if (cut < 4 || told.has(text)) continue; told.add(text);
+      const title = text.slice(0, cut).trim(), own = ofChart[c.id], L = named(title); if (own && !['idea', 'dish', 'world'].includes(own.group) && !L.includes(own)) L.unshift(own);
+      menu.push({ id: menu.length, title, by: text.slice(cut + 1).trim(), i, p: B[i].p, ents: L });
+    }
+    return { K, ofChartSlug, ents, bySlug, ofChart, ofTerm, find, rate, combine, trios, aff, ORD, cap, menu };
   }
   return { build, ORD, SEAS };
 })();
