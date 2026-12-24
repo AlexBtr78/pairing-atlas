@@ -1,9 +1,13 @@
 /* Keeps the app's own files so it opens without a connection. Newest copy first, saved copy when offline.
    The PDF and the recipes are never handled here: they stay in the browser's own storage. */
 const NAME = 'pairing-atlas-app';
-const FILES = ['./', 'style.css', 'parser.js', 'families.js', 'kit.js', 'model.js', 'read.js', 'wheel.js', 'amounts.js', 'french.js', 'notes.js', 'pics.js', 'hub.js', 'reader.js', 'core.js', 'find.js', 'combine.js', 'recipes.js', 'cooking.js', 'kitchen.js', 'home.js', 'app.js', 'lib/pdf.min.js', 'lib/pdf.worker.min.js', 'manifest.json', 'icons/icon-192.png'];
+const FILES = ['./', 'style.css', 'parser.js', 'families.js', 'kit.js', 'model.js', 'read.js', 'wheel.js', 'amounts.js', 'french.js', 'notes.js', 'pics.js', 'hub.js', 'reader.js', 'core.js', 'find.js', 'mix.js', 'sandbox.js', 'keep.js', 'app.js', 'lib/pdf.min.js', 'lib/pdf.worker.min.js', 'manifest.json', 'icons/icon-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
-self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
+/* files of earlier versions go, fonts stay */
+self.addEventListener('activate', e => e.waitUntil((async () => {
+  const c = await caches.open(NAME), keep = new Set(FILES.map(f => new URL(f, location.href).href)); for (const r of await c.keys()) if (new URL(r.url).origin === location.origin && !keep.has(r.url.split('?')[0])) await c.delete(r);
+  await self.clients.claim();
+})()));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url); if (e.request.method !== 'GET') return;
   const font = /(^|\.)(gstatic|googleapis)\.com$/.test(u.hostname); if (u.origin !== location.origin && !font) return;
