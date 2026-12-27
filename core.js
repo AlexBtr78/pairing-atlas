@@ -17,20 +17,19 @@ function hold(draw) {
 let pending = null; const sayThere = (...a) => { pending = a; };
 
 /* ---------- small parts ---------- */
-const stars = Wheel.stars, grade = l => `<p class="mark">${stars(l)} <b>${GRADE[l]}</b> <small>The book: ${LV[l]}, ${TYPE[l]}</small></p>`;
-const icon = Wheel.icon, gname = g => Fam.GROUPS[g][0];
+const { icon, ball, meter } = Flower, strong = l => `<span class="strong">${meter(l)}<b>${GRADE[l]}</b></span>`, grade = l => `<p class="mark">${strong(l)}<small>The book: ${LV[l]}, ${TYPE[l]}</small></p>`;
+const gname = g => Fam.GROUPS[g][0];
 const chev = '<svg viewBox="0 0 24 24" class="ico chev"><path d="M9 5l7 7-7 7"/></svg>';
 const smooth = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', count = (n, one, many = one + 's') => `${fmt(n)} ${n === 1 ? one : many}`;
 const pageLink = (n, i) => `<button class="lnk" data-page="${n}">page ${n}</button>${i != null ? ` · <a href="#b-${i}">read in place</a>` : ''}`;
 const line = i => `<p class="print">${rich(K.blocks[i])} <small><a href="#b-${i}">page ${K.blocks[i].p}</a></small></p>`;
-const tag = (e, x = '') => `<a class="tag" style="--c:var(--g-${e.group})" href="#${e.slug}">${icon(e.group)}${esc(e.label)}${x}</a>`;
-const bar = (html = '') => `<header class="top"><button class="back" data-back>${icon('dish', 'gone')}<svg viewBox="0 0 24 24" class="ico"><path d="M15 5l-7 7 7 7"/></svg>Back</button><span class="grow"></span>${html}</header>`;
-const seg = (name, opts, on) => `<div class="seg" role="group" aria-label="${name}">${opts.map(([v, t, n]) => `<button data-${name}="${v}" aria-pressed="${String(v) === String(on)}">${t}${n != null ? ` <small>${fmt(n)}</small>` : ''}</button>`).join('')}</div>`;
+const tag = e => `<a class="tag" href="#${e.slug}">${ball(e.group)}${esc(e.label)}</a>`;
+const arrow = '<svg viewBox="0 0 24 24" class="ico"><path d="M14 5l-7 7 7 7"/></svg>';
+const bar = (html = '') => `<header class="top"><button class="round" data-back aria-label="Back">${arrow}</button>${html}</header>`;
 const shelf = L => { const m = {}; for (const w of L) (m[w.e.sub] ||= []).push(w); return Fam.subOrder.filter(s => m[s]).map(s => [s, m[s]]); };
 const listNames = L => L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1], nameMany = (L, n = 3) => L.length > n + 1 ? listNames([...L.slice(0, n), `${L.length - n} more`]) : listNames(L);
-/* wheel or list, remembered for an ingredient (e) and for the mix (m) */
-const views = store.get('views', { e: 'wheel', m: 'list' }), viewSeg = k => seg('view', [['wheel', 'Wheel'], ['list', 'List']], views[k]);
-const bindViews = (k, draw) => $$('[data-view]').forEach(b => b.onclick = () => { views[k] = b.dataset.view; store.set('views', views); $$('[data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); });
+/* how many of each family are in a list of pairings, and the small flower that makes */
+const countsOf = W => { const c = {}; for (const w of W) c[w.e.group] = (c[w.e.group] || 0) + 1; return c; }, bloom = e => Flower.mini(e.slug, countsOf(wordsOf(e)));
 /* the round + that becomes a tick once the ingredient is in the mix */
 const plus = e => `<button data-add="${e.id}" class="plusb" aria-pressed="${picks.includes(e)}" aria-label="${esc(M.cap(e.label))} in the mix"></button>`, tickPlus = root => $$('[data-add]', root).forEach(b => b.setAttribute('aria-pressed', picks.includes(M.ents[+b.dataset.add])));
 /* ---------- finding an ingredient by the name a cook would use ---------- */

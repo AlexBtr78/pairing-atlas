@@ -68,7 +68,7 @@ const Model = (() => {
         const P = B[i].pieces, bad = kind === 'avoid'; if (!P.length) continue;
         for (const p of P) { const x = ofTerm.get(p.k); if (!x || x === e) continue; if (bad) { add(e.bad, x, 1, i); add(x.bad, e, 1, i); } else { add(e.out, x, p.lvl, i); add(x.in, e, p.lvl, i); } }
         if (bad) continue;
-        /* the word that stands for this line on the wheel */
+        /* the word that stands for this line under the flower */
         const colon = /^[^(,]*:/.test(B[i].text), kids = colon ? P.slice(1).filter(p => !P[0].label.includes(p.label)) : [], own = kids.filter(p => LOOSE.has(P[0].k) || ofTerm.get(p.k)?.charts.length);
         let use = own.length ? own.map(p => [ofTerm.get(p.k), K.terms.get(p.k).label, p.lvl]) : null;
         if (!use || own.length < kids.length) { const h = P.find(p => ofTerm.get(p.k)?.charts.length && !kids.includes(p)) || P[0]; (use ||= []).push([ofTerm.get(h.k), K.terms.get(P[0].k)?.label || P[0].label, own.length ? P[0].lvl : B[i].lvl]); }

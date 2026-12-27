@@ -42,7 +42,7 @@ const Kit = (() => {
     spatula: ['Spatula', 'Utensils', 'M12 13V22M8 2h8l1 11H7zM10 5v5M12 5v5M14 5v5', 'Turning and scraping what is stuck to the pan.', 'A wooden spoon.'],
     thermo: ['Thermometer', 'Utensils', 'M10 4a2 2 0 0 1 4 0v9.500a4.500 4.500 0 1 1-4 0zM12 8v9', 'Knowing when meat is done, or oil is hot enough.', 'For oil, a cube of bread that browns in about a minute.']
   };
-  const HEAT = { wet: ['Water and steam', '#2f7288'], dry: ['Dry heat', '#b4491f'], fat: ['In a pan or in fat', '#946714'], cold: ['Without heat', '#5f7a2c'] };
+  const HEAT = { wet: ['Water and steam', '#45b4ff'], dry: ['Dry heat', '#ff6f3c'], fat: ['In a pan or in fat', '#ffc53d'], cold: ['Without heat', '#7ed348'] };
   /* id: [name, kind of heat, tools, how it works, spelled in the PDF as, words that give it away in a method] */
   const TECH = {
     raw: ['Raw', 'cold', ['bowl'], 'Not cooked: sliced thin, dressed or left whole.', /^(raw|ceviche|carpaccio|tartare)$/, /\b(raw|ceviche|carpaccio|tartare)\b/],

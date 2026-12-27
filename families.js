@@ -1,12 +1,12 @@
 /* The app's own sorting of ingredients. It is general kitchen knowledge, not taken from any book.
-   Two levels: GROUPS are the slices of the wheel, SUBS the shelves inside them. */
+   Two levels: GROUPS are the petals of the flower, SUBS the shelves inside them. */
 const Fam = (() => {
   'use strict';
+  /* name, colour, short name. In this order the colours go once round the spectrum, clockwise from the top of the flower */
   const GROUPS = {
-    veg: ['Vegetables & mushrooms', '#5f7a2c', 'Vegetables'], root: ['Greens, roots & onions', '#66752c', 'Greens & roots'], fruit: ['Fruits', '#b05a12', 'Fruits'], meat: ['Meat & poultry', '#9c3528', 'Meat'], fish: ['Fish & shellfish', '#2f7288', 'Fish'],
-    dairy: ['Dairy & eggs', '#8d6a12', 'Dairy'], herb: ['Herbs', '#2f6d49', 'Herbs'], spice: ['Spices', '#b4491f', 'Spices'], heat: ['Salt, pepper & chiles', '#7d1f1f', 'Salt & chiles'], sauce: ['Condiments & sauces', '#7a4a78', 'Sauces'], oil: ['Oils & vinegars', '#7a6914', 'Oils'],
-    grain: ['Grains, bread & beans', '#94693a', 'Grains'], nut: ['Nuts & seeds', '#6f4526', 'Nuts'], sweet: ['Sweets & baking', '#a84a70', 'Sweets'], drink: ['Drinks', '#69304f', 'Drinks'],
-    world: ['Cuisines', '#3f5a94', 'Cuisines'], dish: ['Dishes', '#6a6055', 'Dishes'], idea: ['Seasons & ideas', '#46756f', 'Seasons']
+    herb: ['Herbs', '#35c77a', 'Herbs'], veg: ['Vegetables & mushrooms', '#7ed348', 'Vegetables'], root: ['Greens, roots & onions', '#b5db3c', 'Greens & roots'], oil: ['Oils & vinegars', '#dce047', 'Oils'], dairy: ['Dairy & eggs', '#ffe04a', 'Dairy'],
+    grain: ['Grains, bread & beans', '#ffc53d', 'Grains'], nut: ['Nuts & seeds', '#ffaa5c', 'Nuts'], fruit: ['Fruits', '#ff8f33', 'Fruits'], spice: ['Spices', '#ff6f3c', 'Spices'], heat: ['Salt, pepper & chiles', '#ff5247', 'Salt & chiles'], meat: ['Meat & poultry', '#ff6b81', 'Meat'],
+    sweet: ['Sweets & baking', '#ff8fc7', 'Sweets'], drink: ['Drinks', '#e66bd9', 'Drinks'], sauce: ['Condiments & sauces', '#b67bff', 'Sauces'], dish: ['Dishes', '#9c95f5', 'Dishes'], world: ['Cuisines', '#6e8bff', 'Cuisines'], fish: ['Fish & shellfish', '#45b4ff', 'Fish'], idea: ['Seasons & ideas', '#3dd3d0', 'Seasons']
   };
   /* sub: [group, name, words]. A word entry matches at the end of a name first, then anywhere in it. */
   const SUBS = {

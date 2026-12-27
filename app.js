@@ -35,10 +35,9 @@ document.addEventListener('click', e => { if (e.target.closest('[data-back]')) g
 /* ---------- slide the screen to the right to go back ---------- */
 const Slide = (() => {
   let s = null, busy = 0, under = null, wait = 0, ctl = null; const px = v => `translateX(${v}px)`;
-  /* what a slide closes first: the original page, a sheet, an opened family, then the screen itself */
+  /* what a slide closes first: the original page, a sheet, then the screen itself */
   function level() {
     if ($('#page').open) return { el: $('#page'), go: () => $('#page').close() }; if ($('#sheet').open) return { el: $('#sheet'), go: closeSheet };
-    const w = $('svg.open', app), r = w?.getBoundingClientRect(); if (w && r.bottom > 90 && r.top < innerHeight - 90) return { el: w.closest('#pane, #cp'), fade: 1, go: () => $('.hub', w).dispatchEvent(new MouseEvent('click')) };
     const i = behind(); if (i >= 0) return { el: app, last: trail[i], go: goBack }; return $('[data-back]', app) ? { el: app, last: { h: 'find', n: -1 }, go: goBack } : null;
   }
   function start(l) {
@@ -47,7 +46,7 @@ const Slide = (() => {
     let old = left.get(l.last.n); if (!old) { old = document.createElement('div'); old.className = 'screen'; } box.append(old); under.append(box, dim); document.body.append(under); under.scrollTop = scrolls[l.last.h] || 0;
   }
   function move(l, x, ease = '') {
-    const p = Math.min(1, x / innerWidth), t = ease && `transform ${ease}, opacity ${ease}`; l.el.style.transition = t; l.el.style.transform = px(x); if (l.fade) l.el.style.opacity = 1 - p * .9;
+    const p = Math.min(1, x / innerWidth), t = ease && `transform ${ease}, opacity ${ease}`; l.el.style.transition = t; l.el.style.transform = px(x);
     if (under && l.el === app) { const [b, d] = under.children; b.style.transition = d.style.transition = t; b.style.transform = px((p - 1) * innerWidth * .28); d.style.opacity = 1 - p; }
   }
   const clear = l => { l.el.style.transition = l.el.style.transform = l.el.style.opacity = ''; if (l.el === app) { app.classList.remove('sliding'); under?.remove(); under = null; } };
@@ -76,18 +75,16 @@ const Slide = (() => {
 })();
 
 /* ---------- opening the PDF ---------- */
-{ /* cover: a spoon-and-ring crest made of the family icons */
-  const G = Fam.order, p = ['<circle cx="150" cy="150" r="146" class="c1"/><circle cx="150" cy="150" r="138" class="c2"/>'];
-  G.forEach((g, i) => { const a = i / G.length * 6.2832 - 1.5708, x = 150 + Math.cos(a) * 112, y = 150 + Math.sin(a) * 112; p.push(`<g style="animation-delay:${i * 40}ms"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="18" fill="var(--g-${g})"/><path class="glyph" d="${Wheel.ICON[g]}" transform="translate(${(x - 10.2).toFixed(1)} ${(y - 10.2).toFixed(1)}) scale(.85)"/></g>`); });
-  p.push('<path class="pot" d="M104 142h92v26a24 24 0 0 1-24 24h-44a24 24 0 0 1-24-24zM94 142h112M128 128c-8-9 8-14 0-24M150 128c-8-9 8-14 0-24M172 128c-8-9 8-14 0-24"/>'); $('#crest').innerHTML = p.join('');
-}
-const fail = m => { $('#err').textContent = m; $('#err').hidden = false; $('#prog').hidden = true; $('#drop').hidden = false; };
+/* the cover: a flower that fills up, petal by petal, while the book is read */
+const coverAt = part => $$('#crest path').forEach((p, i, L) => p.classList.toggle('off', i / L.length >= part));
+$('#crest').innerHTML = Flower.mini('cover', Object.fromEntries(Fam.order.map((g, i) => [g, [9, 5, 7, 3, 8, 6, 4, 9, 5, 7, 4, 8, 3, 6, 9, 5, 7, 4][i]])));
+const fail = m => { $('#err').textContent = m; $('#err').hidden = false; $('#prog').hidden = true; $('#drop').hidden = false; coverAt(1); };
 async function open(bytes) {
-  $('#err').hidden = true; $('#prog').hidden = false; $('#drop').hidden = true; $('#ptext').textContent = 'Opening the PDF';
+  $('#err').hidden = true; $('#prog').hidden = false; $('#drop').hidden = true; $('#ptext').textContent = 'Opening the PDF'; coverAt(0);
   try {
-    const k = await Src.load(bytes, (i, n) => { $('#bar i').style.width = i / n * 100 + '%'; $('#ptext').textContent = `Reading page ${i} of ${n}`; });
+    const k = await Src.load(bytes, (i, n) => { coverAt(i / n); $('#ptext').textContent = `Reading page ${i} of ${n}`; });
     if (!k) return fail('This PDF does not have the chart layout the app knows how to read. Try the 962-page e-book PDF.');
-    try { await Promise.race([Promise.all(['500 16px "Alegreya Sans"', '700 16px "Alegreya Sans"', '400 16px "Young Serif"'].map(f => document.fonts.load(f))), new Promise(r => setTimeout(r, 1500))]); } catch {}
+    try { await Promise.race([Promise.all(['600 16px', '800 16px'].map(w => `${w} ${getComputedStyle(document.body).fontFamily}`).map(f => document.fonts.load(f))), new Promise(r => setTimeout(r, 1500))]); } catch {}
     K = k; M = window.BOOK = Model.build(k); $('#open').hidden = true; app.hidden = $('#nav').hidden = false; document.body.classList.remove('empty');
     picks = store.get('picks', []).map(s => M.bySlug.get(s)).filter(e => e && e.out); recent = store.get('recent', []).filter(s => M.bySlug.get(s)?.out); badge(); route(); if (k.kept === false) toast('This browser would not keep the PDF. You will need to open it again next time.'); Notes.start();
   } catch (e) { console.error(e); fail(/password/i.test(e.message) ? 'This PDF is password protected. Save a copy without the password, then open that.' : 'This file could not be read as a PDF. ' + (e.message || '')); }
