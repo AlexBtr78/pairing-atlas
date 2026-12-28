@@ -35,7 +35,7 @@ const plus = e => `<button data-add="${e.id}" class="plusb" aria-pressed="${pick
 /* ---------- finding an ingredient by the name a cook would use ---------- */
 /* British names for what the book calls otherwise */
 const BRIT = { aubergine: 'eggplant', courgette: 'zucchini', beetroot: 'beets', chilli: 'chile peppers', chillies: 'chile peppers', chili: 'chile peppers', yoghurt: 'yogurt', rocket: 'arugula', prawn: 'shrimp', prawns: 'shrimp', 'spring onion': 'scallions', swede: 'rutabagas', 'broad beans': 'fava beans', mangetout: 'snow peas', 'pak choi': 'bok choy', celeriac: 'celery root', 'haricot beans': 'white beans', gammon: 'ham', sultanas: 'raisins', treacle: 'molasses', 'double cream': 'cream', 'icing sugar': 'sugar', 'caster sugar': 'sugar', 'plain flour': 'flour', 'coriander leaves': 'cilantro', 'minced beef': 'beef', chicory: 'endive', 'runner beans': 'green beans' };
-const brit = w => { const b = BRIT[w.toLowerCase().trim()]; return b ? M.find(K.norm(b)) : null; };
+const brit = w => { w = w.toLowerCase().trim(); const b = BRIT[w === 'chilly' ? 'chilli' : w]; /* what the parser makes of "chillies" */ return b ? M.find(K.norm(b)) : null; };
 /* how many letters are wrong, missing, extra or swapped */
 function typos(a, b) {
   let p = [], q = Array.from({ length: b.length + 1 }, (_, j) => j); for (let i = 1; i <= a.length; i++) { const r = [i]; for (let j = 1; j <= b.length; j++) { r[j] = Math.min(q[j] + 1, r[j - 1] + 1, q[j - 1] + (a[i - 1] !== b[j - 1])); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) r[j] = Math.min(r[j], p[j - 2] + 1); } p = q; q = r; } return q[b.length];

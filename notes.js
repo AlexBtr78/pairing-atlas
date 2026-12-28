@@ -16,7 +16,9 @@ const Notes = (() => {
   const link = v => /^(javascript|data|vbscript|blob|file):/i.test(txt(v).replace(/[\s\0-\x1f]/g, '')) ? '' : txt(v, 2000);
   const SHAPE = {
     pages: v => ({ title: txt(v.title), items: list(v.items, 300).map(i => ({ s: slug(i?.s), t: txt(i?.t), q: txt(i?.q, 80), ...(txt(i?.g, 60) && { g: txt(i.g, 60) }) })), steps: txt(v.steps, 4e4), notes: txt(v.notes, 2e4), serves: few(v.serves), time: txt(v.time, 60),
-      how: picks(v.how), tools: picks(v.tools), tags: [...new Set(list(v.tags, 50).map(t => txt(t, 40).trim()).filter(Boolean))], fav: yes(v.fav), pic: key(v.pic), src: link(v.src), made: num(v.made, 1e5) }),
+      how: picks(v.how), tools: picks(v.tools), tags: [...new Set(list(v.tags, 50).map(t => txt(t, 40).trim()).filter(Boolean))], fav: yes(v.fav), pic: key(v.pic), src: link(v.src), made: num(v.made, 1e5),
+      /* since the app has recipes of its own: which one this is a version of, its shelf, country and diet, and its tools. Left out when empty, so that older entries stay as they were */
+      ...(key(v.of) && { of: key(v.of) }), ...(slug(v.kind) && { kind: slug(v.kind) }), ...(txt(v.from, 40) && { from: txt(v.from, 40) }), ...(/^veg(an|etarian)$/.test(v.diet) && { diet: v.diet }), ...(txt(v.about) && { about: txt(v.about) }), ...(Array.isArray(v.kit) && { kit: list(v.kit, 60).map(t => txt(t, 80).trim()).filter(Boolean) }) }),
     marks: v => ({ star: yes(v.star), note: txt(v.note, 2e4), no: yes(v.no) }),
     log: v => ({ r: key(v.r), t: txt(v.t), d: day(v.d), v: num(v.v, 3), n: txt(v.n, 5000), serves: few(v.serves), pic: key(v.pic) }),
     shop: v => ({ s: slug(v.s), t: txt(v.t), q: txt(v.q, 80), r: key(v.r), done: yes(v.done), at: num(v.at, FAR) }),

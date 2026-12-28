@@ -77,10 +77,11 @@ function entView(e, back) {
   ${C.map(c => c.note && !/^\(see also/i.test(c.note) ? `<p class="note">${esc(c.note)}</p>` : '').join('')}${mine ? `<p class="mynote"><b>Your note:</b> ${esc(mine)}</p>` : ''}
   ${avoid.length || bad.length ? `<button class="warn one" id="avoid"><b>${not.length ? `Not with ${esc(nameMany(not))}` : 'The book has a warning'}</b>${chev}</button>` : ''}
   ${also.length ? `<div class="strip">${also.map(x => tag(x)).join('')}</div>` : ''}</div>
-  <div id="pane"></div>
+  <div id="pane"></div><div id="dishes"></div>
   <details class="plain" id="more"><summary>More from the book</summary><div></div></details></article>`;
   flowerPane($('#pane'), W, state, { title: 'What goes with ' + e.label, name: 'Best first', what: W.length === 1 ? 'match' : 'matches', heads: 1, all: ranked, onWord: w => wordSheet(e, w), onAdd: x => { join(e, x); paintAdd(); } });
   paintAdd(); $('#addp').onclick = () => { flipPick(e); paintAdd(); }; $('#avoid')?.addEventListener('click', () => avoidSheet(e, avoid, bad));
+  setTimeout(() => { const n = here === e.slug && isFood(e) ? withEnt(e).length : 0, b = $('#dishes'); if (n && b) b.innerHTML = `<a class="card" href="#with-${e.slug}"><span><b>Recipes with ${esc(e.label)}</b><small>${count(n, 'recipe')}</small></span>${chev}</a>`; }, 60);
   $('#more').addEventListener('toggle', () => { const box = $('#more > div'); if (!box.firstChild) moreOf(e, box, fields, ph); });
 }
 /* the rest of what the book says: groups, dishes, chefs, facts. Built when it is opened */

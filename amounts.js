@@ -1,4 +1,4 @@
-/* Splits a typed line such as "200 g de farine" into its amount and its name, in English and French.
+/* Reads the amount in a typed line, changes it for more or fewer people, and finds the times and the ingredients in a step. In English and French.
    No DOM and no app state here, so the file can be tested on its own. */
 const Amt = (() => {
   'use strict';
@@ -179,5 +179,261 @@ const Amt = (() => {
     return { q: '', t: s };
   }
 
-  return { line };
+  /* ---------- Changing the servings ---------- */
+  const FRACTIONS = [[0, ''], [1 / 4, '¼'], [1 / 3, '⅓'], [1 / 2, '½'], [2 / 3, '⅔'], [3 / 4, '¾'], [1, '']];
+  const by = (v, n) => Math.max(Math.round(v / n + 1e-9) * n, n), METRIC = /^(g|ml|mg|kg|l|cl|dl|cm)$/;
+  /* the number a cook can use: [value, text] */
+  function round(v, key, dec, mark) {
+    if (METRIC.test(key)) {
+      const r = key === 'kg' || key === 'l' ? by(v, .05) : key === 'cl' || key === 'cm' ? by(v, v >= 20 ? 1 : v >= 5 ? .5 : v >= 1 ? .25 : .1) : key === 'dl' ? by(v, v >= 1 ? .25 : .05) : by(v, v >= 50 ? 5 : v >= 5 ? 1 : v >= 1 ? .5 : .1);
+      return [r, String(+r.toFixed(2)).replace('.', mark)];
+    }
+    if (TINY.has(key)) { const r = Math.max(1, Math.round(v)); return [r, String(r)]; }
+    if (v < .1875) return [.125, '⅛'];
+    if (v >= 10) v = v >= 20 ? Math.round(v) : Math.round(v * 2) / 2;
+    const n = Math.floor(v + 1e-6), f = v - n, [r, g] = FRACTIONS.reduce((a, b) => Math.abs(b[0] - f) < Math.abs(a[0] - f) - 1e-9 ? b : a), whole = r === 1 ? n + 1 : n;
+    if (dec && g && near(r * 4 % 1, 0)) return [n + r, String(n + r).replace('.', mark)];
+    if (dec && /oz|lb/.test(key) && !near(n + r, v)) return [v, String(+v.toFixed(1)).replace('.', mark)];
+    return [n + r, (g && !whole ? '' : whole) + g];
+  }
+  /* tbsp <-> tsp in the user's own style of writing */
+  const SWAP = { tsp: [[/tablespoon/i, 'teaspoon'], [/tb(?:ls?|sp|s)/i, 'tsp'], [/soupe/i, 'café'], [/table/i, 'thé'], [/([àa]\.? ?)s/i, '$1c'], [/^cs/, 'cc'], [/^CS/, 'CC'], [/^T/, 't']],
+    tbsp: [[/teaspoon/i, 'tablespoon'], [/tsp/i, 'tbsp'], [/caf[eé]/i, 'soupe'], [/th[eé]/i, 'table'], [/([àa]\.? ?)c/i, '$1s'], [/^cc/, 'cs'], [/^CC/, 'CS'], [/^t/, 'T']] };
+  const DEFAULT = { tsp: ['tsp', 'c. à café'], tbsp: ['tbsp', 'c. à soupe'], cup: ['cups', 'tasses'] };
+  function swap(raw, from, to, fr) {
+    if (from === 'tsp' && to === 'tbsp' || from === 'tbsp' && to === 'tsp') { const r = SWAP[to].find(([re]) => re.test(raw)); if (r) return raw.replace(r[0], r[1]); }
+    return DEFAULT[to]?.[fr ? 1 : 0] || to;
+  }
+  /* a better unit for the new amount, only when nothing is lost */
+  function better(key, lo, hi) {
+    const whole = v => near(v, Math.round(v)) && v > .9;
+    if (key === 'tsp' && whole(lo / 3) && whole(hi / 3)) return ['tbsp', 1 / 3];
+    if (key === 'tbsp' && hi < .99 && !near(hi, .5)) return ['tsp', 3];
+    if (key === 'cup' && hi < .249) return hi * 16 < .99 ? ['tsp', 48] : ['tbsp', 16];
+    if (key === 'lb' && hi < .249) return ['oz', 16];
+    if ((key === 'kg' || key === 'l') && hi < .999) return [key === 'kg' ? 'g' : 'ml', 1000];
+    return [key, 1];
+  }
+  /* "belle" with "gousses" -> "belles", and back */
+  const agree = (w, many) => /^(belle|petite?|grosse|bonne?|grande?|généreuse|épaisse|fine|rase|bombée|pleine|moyenne?)s?$/i.test(w) ? w.replace(/s$/, '') + (many ? 's' : '') : /^beaux?$/i.test(w) ? w.slice(0, 4) + (many ? 'x' : '') : w;
+  /* the edits that turn part p into the amounts lo..hi: [from, to, text] */
+  function rewrite(s, p, lo, hi) {
+    const u = p.u, dec = /\d[.,]\d/.test(p.num + ' ' + p.num2), mark = /\d,\d/.test(p.num + ' ' + p.num2) ? ',' : dec ? '.' : u && (u.fr || /^[cd]l$/.test(u.key)) ? ',' : '.';
+    const [key, f] = u ? better(u.key, lo, hi) : ['', 1], a = round(lo * f, key, dec, mark), b = round(hi * f, key, dec, mark), out = [];
+    /* no fraction is close to 1.125 cups: "1 cup + 2 tbsp" */
+    const base = Math.floor(lo * 4) / 4, spoons = Math.round((lo - base) * 32) / 2, both = key === 'cup' && lo === hi && base && spoons && Math.abs(a[0] - lo) > lo * .05;
+    const same = !p.half && !both && (!u || key === u.key) && near(a[0], p.lo) && near(b[0], p.hi); if (same) return out;
+    const text = a[1] === b[1] ? a[1] : a[1] + (p.sep || '-') + b[1];
+    let from = p.at, to = p.numEnd, put = text;
+    if (p.implied) put = b[0] === 1 && a[0] === 1 ? '' : text + ' x '; else if (p.none) return out;
+    const elided = /d['’] ?$/i.exec(s.slice(Math.max(0, from - 3), from)); if (elided && !/^1(?!\d)/.test(text)) { from -= elided[0].length; put = 'de ' + text; }     // le jus d'un -> le jus de 2
+    if (/demi/i.test(p.num) && s[to] === '-') { to++; put += ' '; }
+    if (both) put = `${round(base, key)[1]} ${inflect(p.unit, base > 1)} + ${round(spoons, 'tbsp')[1]}`;
+    out.push([from, to, put]);
+    if (p.half) out.push([p.half[0], p.half[1], '']);
+    if (u) {
+      const many = u.fr ? b[0] >= 2 : b[0] > 1, was = u.fr ? p.hi >= 2 : p.hi > 1, raw = p.unit;
+      let w = key === u.key ? raw : swap(raw, u.key, key, u.fr);
+      const agreed = inflect(raw, was) === raw || p.half; if (key !== u.key || agreed && was !== many || agreed && p.half) w = inflect(w, many);
+      if (both) w = DEFAULT.tbsp[u.fr ? 1 : 0];
+      if (w !== raw) out.push([p.unitAt, p.unitAt + raw.length, w]);
+      if (p.adj && u.fr && many !== was) out.push([p.adjAt, p.adjAt + p.adj.length, p.adj.replace(/\S+/g, x => agree(x, many))]);
+      if (p.heap && u.fr && many !== was) out.push([...p.heap, s.slice(...p.heap).replace(/\S+/g, x => agree(x, many))]);
+    }
+    return out;
+  }
+  const apply = (s, edits) => { let out = '', i = 0; for (const [a, b, t] of edits.sort((x, y) => x[0] - y[0])) { out += s.slice(i, a) + t; i = b; } return out + s.slice(i); };
+  function scale(q, k) {
+    if (!q || k === 1 || !(k > 0) || !isFinite(k)) return q;
+    const raw = String(q), s = flat(raw), edits = []; let i = 0;
+    const NEXT = /[\d½⅓⅔¼¾⅛⅜⅝⅞⅕⅖⅗⅘⅙⅚]/g;
+    for (let a = amount(s); i < s.length;) {
+      if (a?.parts.length) { for (const p of a.parts) edits.push(...rewrite(s, p, p.lo * k, p.hi * k)); i = Math.max(a.end, i + 1); }
+      NEXT.lastIndex = i; const m = free(NEXT, s, /[a-zà-öø-ÿœ\d.,/]$/i); if (!m) break;
+      a = amount(s, m.index); i = m.index + 1;
+    }
+    return edits.length ? apply(raw, edits) : q;
+  }
+
+  /* ---------- Times ---------- */
+  const T_WORD = `(?:(?:twenty|thirty|forty|fifty)[- ](?:one|two|three|four|five|six|seven|eight|nine)|(?:vingt|trente|quarante|cinquante)[- ](?:deux|trois|quatre|cinq|six|sept|huit|neuf)|une (?:dizaine|douzaine|quinzaine|vingtaine|trentaine|quarantaine|cinquantaine|soixantaine) de|a couple(?: of)?|${NAMES}|an?|une?)`;
+  const T_NUM = `(?:[123]\\/[234](?!\\d)|\\d{1,4}(?:[.,]\\d{1,2})?(?: ?${G}| [123]\\/[234](?!\\d))?|${G}|${T_WORD}(?= |-))`;
+  const T_UNIT = '(?:(h(?:ours?|rs?|eures?)?)|(m(?:in(?:ute)?s?|n))|(s(?:ec(?:onde?)?s?)?))(?![\\p{L}])';
+  const T = {
+    set: at(`(half an hour|(?:a |one )?half[- ]hour|(?:une )?demi[- ]heure|1\\/2 (?:an )?h(?:our|eure))(?![\\p{L}])|((?:un )?quart d['’] ?heure|1\\/4 d['’] ?heure|(?:a )?quarter (?:of an )?hour)(?![\\p{L}])|((?:trois[- ]quarts|3\\/4) d['’] ?heure|(?:three[- ]quarters|3\\/4) of an hour)(?![\\p{L}])`),
+    term: at(`(${T_NUM})(?: ?- ?| )?(?:(?:more|additional|extra|further|good|bonnes?|petites?|longues) )?${T_UNIT}`), prime: at("(\\d{1,3})(?: ?[-–à] ?(\\d{1,3}))?['’′](?![\\p{L}\\d'’′\"])"),
+    low: at(`(${T_NUM})(?: ?[-–—] ?|-? (?:to|à|a|or|ou|and|et) |\\/)(?=${T_NUM})`), then: at(' ?[-–—] ?| (?:to|à|or|ou) '), ortwo: at(' (?:or two|ou deux)(?![\\p{L}])'),
+    small: at(' ?([0-5]\\d)(?!\\d|[.,/]\\d| ?(?:[°%x]|(?:g|gr|kg|ml|cl|dl|l|cm|mm|oz|lbs?)(?![\\p{L}])))(?: ?(?:m(?:in(?:ute)?s?|n)?|s(?:ec(?:onde?)?s?)?)(?![\\p{L}]))?'), link: at('(?:,? and |,? et |, | )(?=[\\d½¼¾a-z])'), half: at(' (?:and a half|et demie?)(?![\\p{L}])'), quarter: at(' (?:and a quarter|et quart)(?![\\p{L}])'),
+  };
+  const TENS = { diz: 10, dou: 12, quinz: 15, vingt: 20, trent: 30, quarant: 40, cinquant: 50, soixant: 60 };
+  function timeVal(raw) {
+    const s = raw.toLowerCase(), m = /^une ([A-Za-zÀ-ÖØ-öø-ÿŒœ]+?)(?:ain|zain)e de$/.exec(s); if (m) return TENS[Object.keys(TENS).find(k => s.slice(4).startsWith(k))];
+    const two = /^([A-Za-zÀ-ÖØ-öø-ÿŒœ]{3,})[- ]([A-Za-zÀ-ÖØ-öø-ÿŒœ]+)$/.exec(s); if (two && WORDS[two[1]] && WORDS[two[2]]) return WORDS[two[1]] + WORDS[two[2]];
+    return /^\d+[.,]\d+$/.test(s) ? +s.replace(',', '.') : val(s);
+  }
+  /* the duration that starts exactly at i: { end, sec, max } or null */
+  function durationAt(s, from) {
+    let i = from, m; const eat = re => { re.lastIndex = i; const r = re.exec(s); if (r) i = re.lastIndex; return r; };
+    const one = () => {
+      if (m = eat(T.set)) return { sec: m[1] ? 1800 : m[2] ? 900 : 2700, by: 3600 };
+      const j = i; m = eat(T.term); if (!m) return null;
+      const by = m[2] ? 3600 : m[3] ? 60 : 1; let sec = timeVal(m[1]) * by;
+      if (!(sec > 0) || by === 1 && /^(an?|une?|one|\d{4})$/i.test(m[1]) || /^ ?steaks?/i.test(s.slice(i, i + 7))) { i = j; return null; }     // "a second bowl", "minute steak"
+      if (by > 1) {
+        const k = i, x = eat(T.small);
+        if (x) sec += x[1] * by / 60;
+        else if (eat(T.half)) sec += by / 2; else if (eat(T.quarter)) sec += by / 4;
+        else if (eat(T.link) && (m = eat(T.term)) && (m[3] ? 60 : m[4] ? 1 : by) < by) sec += timeVal(m[1]) * (m[3] ? 60 : 1); else i = k;
+      }
+      return { sec, by };
+    };
+    if ((m = eat(T.prime)) && !/["'’]/.test(s[from - 1] || '')) return { end: i, sec: m[1] * 60, max: (m[2] || m[1]) * 60 };
+    i = from; const low = eat(T.low);
+    if (low && !(/ (and|et) $/i.test(low[0]) && !/(?:between|entre) $/i.test(s.slice(Math.max(0, from - 8), from)))) { const lo = timeVal(low[1]), hi = one(); if (hi && !(low[0].endsWith('/') && (hi.by === 3600 || hi.sec === 120)) && lo * hi.by < hi.sec) return { end: i, sec: lo * hi.by, max: hi.sec }; }
+    i = from; const a = one(); if (!a) return null;
+    let end = i, max = a.sec;
+    if (a.sec === a.by && eat(T.ortwo)) { end = i; max = 2 * a.sec; }
+    else if (eat(T.then)) { const b = one(); if (b && b.sec > a.sec) { end = i; max = b.sec; } }
+    return { end, sec: a.sec, max };
+  }
+  const T_START = rx(`(?:\\d|${G}|(?:${NAMES}|an?|une?|half|demi|quart|quarter)(?=[- ]))`, 'gi');
+  function durations(text) {
+    const s = flat(text), out = []; T_START.lastIndex = 0;
+    for (let m; m = free(T_START, s, /[a-zà-öø-ÿœ\d]$|\d[.,/]$/i);) { const d = durationAt(s, m.index); if (d) { out.push({ at: m.index, len: d.end - m.index, sec: Math.round(d.sec), max: Math.round(d.max) }); T_START.lastIndex = d.end; } }
+    return out;
+  }
+  const times = text => durations(text).filter(d => d.sec > 0 && d.max <= 86400);
+  const iso = s => { const m = /^P(?:(\d+)D)?(?:T(?:(\d+(?:\.\d+)?)H)?(?:(\d+(?:\.\d+)?)M)?(?:(\d+)[\d.]*S)?)?$/i.exec(String(s).trim()); return m ? (+m[1] || 0) * 1440 + (+m[2] || 0) * 60 + (+m[3] || 0) + (+m[4] || 0) / 60 : 0; };
+  /* a time field in minutes; a range counts as its longer end, several times are added unless one is the total */
+  function minutes(text) {
+    const s = flat(text).slice(0, 200).trim(); let m;
+    if (!s) return null;
+    if (iso(s)) return Math.round(iso(s));
+    if (m = /^(\d{1,4})(?: ?m)?$/i.exec(s)) return +m[1] || null;
+    if (m = /^(\d{1,2}):([0-5]\d)(?: ?h(?:ours?|rs?|eures?)?)?$/i.exec(s) || /^(\d{1,2}) ?h(?:ours?|rs?|eures?)? ?(\d{1,2}) ?(?:m(?:in(?:ute)?s?|n)?)?\.?$/i.exec(s)) return m[1] * 60 + +m[2] || null;
+    const days = /(\d+) ?(?:days?|jours?)(?![a-zà-öø-ÿœ])/i.exec(s), D = durations(s), i = s.search(/total/i), T = i >= 0 && D.find(d => d.at > i), sec = T ? T.max : D.reduce((n, d) => n + d.max, 0) + (days ? days[1] * 86400 : 0);
+    return sec ? Math.max(1, Math.round(sec / 60)) : null;
+  }
+  const clock = sec => { const n = Math.max(0, Math.round(+sec || 0)), h = Math.floor(n / 3600), two = x => String(x).padStart(2, '0'); return h ? `${h}:${two(Math.floor(n / 60) % 60)}:${two(n % 60)}` : `${Math.floor(n / 60)}:${two(n % 60)}`; };
+
+  /* ---------- Which ingredients a step uses ---------- */
+  const set = s => new Set(s.split(/\s+/));
+  const plain = s => flat(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/[’‘]/g, "'");
+  /* one spelling for words that are the same thing */
+  const ALIAS = { yoghurt: 'yogurt', chilli: 'chili', chile: 'chili', courgette: 'zucchini', aubergine: 'eggplant', cilantro: 'coriander', prawn: 'shrimp', broth: 'stock', peppercorn: 'pepper', scallion: 'springonion', yaourt: 'yogourt',
+    salez: 'sel', saler: 'sel', poivrez: 'poivre', poivrer: 'poivre', beurrez: 'beurre', beurrer: 'beurre', farinez: 'farine', fariner: 'farine', huilez: 'huile', huiler: 'huile', sucrez: 'sucre', sucrer: 'sucre' };
+  function stem(w) {
+    if (ALIAS[w]) return ALIAS[w];
+    if (/(?:tomato|potato|mango|peach|radish|squash|relish|dish|box|bunch|sandwich)es$/.test(w)) w = w.slice(0, -2);
+    else if (/ves$/.test(w) && /^(?:lea|loa|hal|cal)ves$/.test(w)) w = w.slice(0, -3) + 'f';
+    else if (/(?:eau|ou|eu)x$/.test(w) || /[^su]s$/.test(w) && w.length > 3) w = w.slice(0, -1);
+    if (/[^aeiou]ie$/.test(w) && w.length > 4) w = w.slice(0, -2) + 'y';
+    return ALIAS[w] || w;
+  }
+  const SMALL = set("the of a an de d du des la le les l au aux some your");
+  /* text -> words: { w: stem, raw, link: the small words before it, cut: punctuation before it } */
+  function words(text) {
+    const s = plain(text).replace(/\b(?:pommes? de terre)\b/g, 'pommeterre').replace(/\bnoix de (\w+)\b/g, 'noix$1').replace(/\b(?:spring|green) onions?\b/g, 'springonion').replace(/\blemon ?grass\b/g, 'lemongrass')
+      .replace(/\bbread ?crumbs?\b/g, 'breadcrumb').replace(/\bcorn ?(starch|flour)\b/g, 'corn$1').replace(/\bbutter (beans?|lettuce|nut)\b/g, 'butter$1');
+    const out = []; let link = '', cut = true;
+    for (const [t] of s.matchAll(/[a-z]+|[^a-z\s'-]/g)) {
+      if (/[a-z]/.test(t)) { if (SMALL.has(t)) link += t + ' '; else { out.push({ w: stem(t), raw: t, link: link.trim(), cut }); link = ''; cut = false; } } else if (!/\d|[%°½¼¾⅓⅔]/.test(t)) { cut = true; link = ''; }
+    }
+    return out;
+  }
+  const JOINED = /^(?:|of|of the|de|d|du|des|au|aux|a la|de la|de l)$/, joined = t => !t.cut && JOINED.test(t.link);
+  /* words that describe and do not name */
+  const DESC = set('fresh dried dry ground chopped minced sliced diced crushed grated peeled large small medium big whole finely freshly roughly thinly coarsely boneless skinless ripe raw cooked frozen canned tinned unsalted salted plain organic good quality extra toasted roasted shredded melted softened cold warm hot cubed halved quartered pitted seeded deseeded rinsed drained packed optional trimmed beaten lean all purpose picked torn cracked fine coarse thick thin new free range more taste frais fraiche fraiches gros grosse petit petite beau belle bon bonne moyen hache hachee emince emincee rape rapee coupe coupee pele pelee seche sechee moulu moulue cuit cru surgele entier bio fin mur jeune demi').add('grosses');
+  /* the ingredient is the word next to these: chicken thighs, basil leaves, cuisses de poulet */
+  const PIECE = set('thigh breast leg wing drumstick fillet filet steak chop mince shoulder loin tenderloin belly shank cheek bone carcass meat leaf clove sprig floret stalk stick stem bulb head pod slice wedge ring cube chunk piece strip ball tail kernel cheese pasta rice lardon rasher cuisse blanc haut aile escalope pave epaule gigot cote roti feuille gousse brin branche botte tige morceau tranche carre queue de pilon');
+  const FAINT = set('extract essence flake powder seed zest rind peel juice yolk white crumb jus zeste poudre graine jaune extrait ecorce paste puree concentre');      // weaker: "lemon" may mean the lemon juice
+  /* never enough alone to name an ingredient */
+  const VAGUE = set('sauce powder paste juice mix extract piece slice cube stick strip poudre jus concentre morceau tranche head stem essence flake extrait feuille ball ring leaf mixture melange bunch');
+  /* after an English word, or before a French one, they make another thing of it: fish sauce, huile d'olive */
+  const TURNS = set('sauce stock oil paste powder vinegar milk cream butter sugar flour water mixture mix syrup noodle cheese starch flake seed bread bouillon'), TURNS_FR = set('sauce bouillon fond fumet huile concentre coulis puree poudre vinaigre lait creme beurre sucre farine eau sirop fromage graine nouille fecule pain confiture pate');
+  /* words that never stand for the item on their own: "white" for white fish, "egg" for egg noodles */
+  const HALF = set('egg rice glass red white black green yellow brown dark light sweet sour hot spicy spring baby double single heavy strong self sea wild half mixed ice blanc rouge noir vert jaune roux doux liquide sec plat rond pizza style kind'), MEATS = 'beef pork lamb veal chicken turkey duck goose rabbit venison mince sausage boeuf porc agneau veau poulet dinde canard lapin saucisse', FISH = 'salmon cod haddock tuna trout bass bream sole mackerel halibut monkfish snapper saumon cabillaud thon truite bar dorade lieu merlu lotte maquereau';
+  const SPICE = /(?:ground|dried) coriander|coriander (?:seed|powder)|graines? de coriandre|coriandre (?:en|moulue)/i;
+  /* names for a whole group -> what belongs to it */
+  const KINDS = [['meat viande', MEATS], ['fish poisson', FISH], ['cheese fromage', 'parmesan cheddar feta mozzarella gruyere ricotta pecorino halloumi comte emmental manchego gouda'],
+    ['pasta pates', 'spaghetti penne linguine rigatoni fusilli tagliatelle macaroni orzo lasagna orecchiette bucatini'],
+    ['herb herbe', 'parsley basil coriander mint dill chive thyme rosemary tarragon sage oregano chervil persil basilic menthe aneth ciboulette thym romarin estragon coriandre sauge laurier cerfeuil origan'],
+    ['spice epice', 'cumin paprika turmeric cinnamon cardamom coriander coriandre nutmeg allspice cayenne fennel fenugreek garam curry curcuma cannelle cardamome muscade piment badiane girofle ras'],
+    ['vegetable veg veggy legume', 'onion shallot carrot celery bell zucchini eggplant leek cabbage broccoli cauliflower okra fennel turnip parsnip bean pea mushroom potato tomato spinach cassava yam squash pumpkin asparagus oignon echalote carotte celeri poivron poireau chou brocoli navet panais fenouil gombo champignon haricot pommeterre tomate epinard manioc igname courge patate'],
+    ['seafood', 'shrimp mussel clam squid scallop crab moule crevette calamar palourde']].map(([names, list]) => ({ names: set(names), list: set(list) })), FLESH = set(MEATS + ' ' + FISH);
+  const isFrench = t => (t.match(/\b(?:de|le|la|les|du|et|dans|avec|au|puis|une|un|des|pendant|sur)\b|[dl]['’]/gi) || []).length > (t.match(/\b(?:the|and|with|in|to|of|add|for|until|then|into|over|an?)\b/gi) || []).length;
+  /* the ways a step can name an item: [{ words, faint, full }] */
+  function namesOf(name, french) {
+    const core = String(name || '').replace(/\([^)]*\)/g, ' ').split(/[,;:(]| [-–—] /)[0], extra = /,\s*(?:(?:freshly )?(?:ground )?(?:black )?pepper|poivre)/i.exec(name || ''), out = [];
+    const cut = / (?:for|pour|to|with|avec|plus|such|in|en|from|as|if|si|about|environ|without|sans|cut|at|from|per|each) .*$/i;
+    for (const side of [...core.split(/ (?:and|or|et|ou) |[&/+]/i), extra ? extra[0].slice(1) : '']) {
+      let W = words(side.trim().replace(cut, '')); if (!W.length) continue;
+      const fr = french || W.some((t, i) => i && /^(?:de|d|du|des|a la|au|aux|de la|de l)$/.test(t.link)), all = W, desc = t => DESC.has(t.raw) || DESC.has(t.w), named = W.filter(t => !desc(t)).length || 1;
+      while (W.length > 1 && desc(W[0]) && fr) W = W.slice(1);
+      while (W.length > 1 && desc(W[W.length - 1]) && !fr) W = W.slice(0, -1);
+      const push = (list, faint) => { if (list.length > 1 || !VAGUE.has(list[0].w)) out.push({ words: list.map(t => t.w), faint, full: list.filter(t => !desc(t)).length >= named }); };
+      let faint = 0;
+      for (let L = W; L.length;) {
+        for (let n = 1; n <= L.length; n++) push(fr ? L.slice(0, n) : L.slice(-n), faint);
+        const head = fr ? L[0] : L[L.length - 1]; if (L.length < 2 || !PIECE.has(head.w) && !FAINT.has(head.w) && !L.some(t => /^(soy|soja|worcestershire|hoisin|balsamic)$/.test(t.w))) break;
+        if (FAINT.has(head.w)) faint = 1; L = fr ? L.slice(1) : L.slice(0, -1); while (L.length > 1 && desc(fr ? L[0] : L[L.length - 1])) L = fr ? L.slice(1) : L.slice(0, -1);
+      }
+      if (all.length > W.length) push(all, 0);
+      /* "pecorino" for pecorino romano, "beef" for beef chuck, but not "olive" for olive oil */
+      const last = W[W.length - 1].w; if (W.length > 1 && !fr && !TURNS.has(last) || last === 'noodle' || fr && !TURNS_FR.has(W[0].w)) for (const t of W) if (FLESH.has(t.w)) push([t], 0); else if (!desc(t) && !HALF.has(t.w) && !/ing$/.test(t.raw)) push([t], 2);
+    }
+    return out;
+  }
+  const REST = /\b(?:the rest(?! of)|rest of (?:the |your )?ingredients|(?:remaining|other) ingredients|everything else|le reste(?! d)|reste des ingredients|autres ingredients|ingredients restants)\b/, ALL = /\b(?:everything|all (?:of )?(?:the |your )?ingredients|(?:tous|ensemble de) les ingredients|(?:melange|mixe)\w* (?:bien )?le tout)\b/, BUT = /\b(?:except|apart from|but not|sauf|hormis|excepte)\b/;
+  function uses(steps, items) {
+    const list = (items || []).map(i => (i && i.t) || ''), texts = (steps || []).map(s => String(s ?? '')), french = isFrench(texts.join(' ').slice(0, 5000) + ' ' + list.join(' ')), index = new Map(), used = new Set(), named = new Set();
+    list.forEach((t, item) => { for (const n of namesOf(t, french)) { const k = n.words[0]; if (!index.has(k)) index.set(k, []); index.get(k).push({ ...n, item }); } });
+    /* every mention, longest name first; when several items fit, the exact one */
+    const blend = list.some(t => /seasoning|assaisonnement/i.test(t)); // "Italian seasoning" is an ingredient, not a call for salt
+    const read = text => {
+      const s = text.replace(/\bsalted (?=(?:boiling |simmering )?water)/gi, 'salt, ').replace(/(\beau (?:bouillante )?)sal[ée]e/gi, '$1, sel, ').replace(blend ? /\b(?:season(?:ed)?|assaisonn(?:ez|er))\b(?! (?:[a-zà-öø-ÿœ]+ ){0,3}(?:with|de|avec)\b)(?! d['’])/gi : /\b(?:season(?:ing|ed)?|assaisonn(?:ez|er|ement))\b(?! (?:[a-zà-öø-ÿœ]+ ){0,3}(?:with|de|avec)\b)(?! d['’])/gi, ', salt, pepper, sel, poivre, '), W = words(s), found = [];
+      for (let i = 0; i < W.length;) {
+        const fits = (index.get(W[i].w) || []).filter(n => n.words.every((w, j) => W[i + j]?.w === w && (!j || joined(W[i + j])))), size = Math.max(0, ...fits.map(n => n.words.length));
+        const next = W[i + (size || 1)], prev = W[i - 1], alone = !size || TURNS.has(next?.w) && !next.cut && !next.link || french && TURNS_FR.has(prev?.w) && joined(W[i]) && !W[i].cut;
+        if (alone || W[i].w === 'cream' && !W[i].link && /^the( |$)/.test(next?.link || '') && W[i].cut || /^(clove|gousse)$/.test(W[i].w) && /^(garlic|ail)$/.test(W[i + 1]?.w)) {
+          const kind = !size && KINDS.find(k => k.names.has(W[i].w) || k.names.has(W[i].raw));
+          if (kind && !(TURNS.has(next?.w) && !next.cut)) found.push({ kind });
+          i++; continue;
+        }
+        let best = fits.filter(n => n.words.length === size);
+        if (W[i].w === 'pepper' && size === 1 && best.length > 1) { const spice = n => !/bell|red|green|yellow|orange|sweet/i.test(list[n.item]), wanted = best.filter(n => spice(n) === (W[i].raw === 'pepper')); if (wanted.length) best = wanted; }
+        for (const rule of [n => n.full, n => !n.faint, n => n.faint < 2]) if (best.some(rule)) best = best.filter(rule);
+        found.push({ items: [...new Set(best.map(n => n.item))], sure: best.some(n => n.full) || size > 1 });
+        i += size; if (W[i] && !W[i].cut && !W[i].link && PIECE.has(W[i].w) && !index.has(W[i].w)) i++;
+      }
+      return found;
+    };
+    /* in a recipe made of parts, "the butter" of the pastry step is the pastry's own */
+    const parts = (items || []).map(i => (i && i.g) || ''), KEYS = [...new Set(parts)].filter(Boolean).map(g => [g, words(g).map(x => x.w).filter(x => x.length > 2 && !/^(?:for|the|pour|les|des|and|your)$/.test(x))]); let where = '';
+    const partAt = (text, M1) => {
+      if (!KEYS.length) return ''; const W = words(text).map(x => x.w); let first = 1e9, hit = '';
+      for (const [g, k] of KEYS) for (const x of k) { const i = W.indexOf(x); if (i >= 0 && i < first) { first = i; hit = g; } }
+      if (hit) return where = hit; const votes = {}; for (const m of M1) if (m.items?.length === 1) { const g = parts[m.items[0]]; votes['.' + g] = (votes['.' + g] || 0) + 1; }
+      const top = Object.entries(votes).sort((a, b) => b[1] - a[1])[0]; return top ? where = top[0].slice(1) : where;
+    };
+    const mentions = texts.map(read); for (const m of mentions.flat()) if (m.sure && m.items.length === 1) named.add(m.items[0]);
+    /* what belongs to a group; once some of it is in the pan, the group means the others */
+    const kindOf = kind => {
+      const all = list.map((t, i) => i).filter(i => namesOf(list[i], french).some(n => !n.faint && n.words.some(w => kind.list.has(w) && (n.words.length < 2 || w === 'bell') && (!/^coriand/.test(w) || kind.names.has('spice') === SPICE.test(list[i])))));
+      const left = all.filter(i => !used.has(i)); return left.length ? left : all;
+    };
+    return texts.map((text, n) => {
+      const spot = partAt(text, mentions[n]), t = plain(text), got = new Set(), rest = REST.test(t), all = !rest && ALL.test(t), but = (rest || all) && BUT.exec(t);
+      if (!but) for (const m of mentions[n]) {
+        let L = m.kind ? kindOf(m.kind) : m.items;
+        if (!m.kind && !m.sure && L.length > 1) { const free = L.filter(i => !named.has(i)); if (free.length) L = free; }      // "the oil" is the one that is not called by its full name elsewhere
+        if (KEYS.length && L.length > 1) { const same = L.filter(i => parts[i] === spot); if (same.length) L = same; }
+        L.forEach(i => got.add(i));
+      }
+      if (rest || all) { const out = new Set(but ? read(text.slice(but.index)).flatMap(m => m.items || []) : []); list.forEach((_, i) => { if ((all || !used.has(i)) && !out.has(i)) got.add(i); }); }
+      got.forEach(i => used.add(i)); return [...got].sort((a, b) => a - b);
+    });
+  }
+
+  return { line, scale, times, uses, minutes, clock };
 })();

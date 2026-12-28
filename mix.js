@@ -56,12 +56,13 @@ function mixView() {
   const goes = n === 1 ? `Goes with ${picks[0].label}` : m === n ? `Goes with ${n === 2 ? 'both' : `all ${n}`}` : m > 1 ? `Goes with ${m} of your ${n}` : 'Goes with one of them';
   app.innerHTML = `<div class="screen mix"><header class="head"><h1>Mix</h1><button id="empty" class="quiet">Empty</button></header>
   <div class="picks${fresh ? ' fresh' : ''}">${picks.map((p, j) => pill(p, `data-rm="${j}"`, 1)).join('')}<button id="add" class="main">Add</button></div>
-  <button id="tobox" class="card"><span class="balls">${picks.slice(0, 4).map(p => ball(p.group)).join('')}</span><b>Put it all in the sandbox</b>${chev}</button>
+  <button id="tobox" class="card"><span class="balls">${picks.slice(0, 4).map(p => ball(p.group)).join('')}</span><b>Put it all in the sandbox</b>${chev}</button><div id="dishes"></div>
   ${clashes(G.bad)}${gapBox(G.gaps, n)}${say ? `<details class="pd"><summary><b>${say}</b></summary><ul class="pairs">${G.yes.map(([a, b, q]) => `<li><button data-pair="${a.id}|${b.id}"><span>${esc(M.cap(a.label))} and ${esc(b.label)}</span>${marks(a, b, q)}</button></li>`).join('')}</ul></details>` : ''}
   <div id="cp"></div>
   ${near.length ? `<details class="plain"><summary>Goes with all but one <small>${near.length}</small></summary><div id="near"></div></details>` : ''}
   ${aff.length ? `<details class="plain"><summary>Groups printed in the book <small>${aff.length}</small></summary><div id="affs"></div></details>` : ''}
   ${warn.length ? `<details class="plain warned"><summary>Better left out <small>${warn.length}</small></summary>${warn.map(r => `<p class="print"><button class="lnk" data-bad="${r.e.id}">${esc(M.cap(r.e.label))}</button> with ${esc(listNames(r.bad.map(p => p.label)))}</p>`).join('')}</details>` : ''}</div>`;
+  setTimeout(() => { const b = $('#dishes'), w = here === 'mix' && b && withMix(picks); if (w?.n) b.innerHTML = `<a class="card" href="#with-mix"><span><b>${w.of === 1 ? `Recipes with ${esc(picks.find(isFood).label)}` : w.n === w.of ? w.n === 2 ? 'Recipes with both' : `Recipes with all ${w.n}` : w.n > 1 ? `Recipes with ${w.n} of your ${w.of}` : 'Recipes with one of them'}</b><small>${count(w.L.length, 'recipe')}</small></span>${chev}</a>`; }, 60);
   $('#add').onclick = picker; bindPairs(app); $('#empty').onclick = () => setPicks([], 'The mix is empty.'); $('#tobox').onclick = toBox;
   $$('[data-rm]').forEach(b => b.onclick = () => dropPick(picks[+b.dataset.rm])); $$('[data-bad]').forEach(b => b.onclick = () => comboSheet(R.find(r => r.e.id === +b.dataset.bad)));
   const onWord = w => comboSheet(w.r), first = L => { const T = best(worth(L), 8, 2); return [...T, ...ranked(L).filter(w => !T.includes(w))]; };

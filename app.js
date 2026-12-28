@@ -8,28 +8,29 @@ function goBack() {
   const i = behind(), t = i < 0 ? { h: 'find', n: -1 } : trail[i]; if (solo && t.n >= 0) return history.go(t.n - cur);
   goingBack = true; trail = trail.slice(0, Math.max(0, i)); if (t.n >= 0) cur = t.n; if (location.hash === '#' + t.h) route(); else location.hash = t.h;
 }
-const ROUTES = /^(find|mix|box|keep|book|check|f-\w+|p-\d+|b-\d+)$/, TAB = { mix: 'mix', box: 'box', keep: 'box', check: 'box', book: 'box' };
+const ROUTES = /^(find|mix|box|recipes|keep|book|check|f-\w+|p-\d+|b-\d+|[dr]-[\w-]+|(?:cook|kind|from|with)-[\w-]+)$/, TAB = { mix: 'mix', box: 'box', keep: 'box', check: 'box', book: 'box' }, ofRecipes = h => /^(recipes|[dr]-|(cook|kind|from|with)-)/.test(h);
 /* addresses of earlier versions of the app */
-const OLD = { home: 'find', combine: 'mix', cookbook: 'box', settings: 'keep' };
+const OLD = { home: 'find', combine: 'mix', cookbook: 'recipes', settings: 'keep' };
 function route() {
   if (!K) return; let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch {} const swap = instead; instead = false; closeSheet(); if (here !== h) $('#toast').hidden = true; const x = M.bySlug.get(h); redraw = null;
-  if (!x && /^[rkei]-/.test(h) && Notes.get('pages', 'r' + h.slice(2))) { setBox('r' + h.slice(2)); h = 'box'; } if (!x && !ROUTES.test(h)) h = OLD[h] || 'find';
+  if (!x && /^[kei]-/.test(h) && Notes.get('pages', 'r' + h.slice(2))) h = 'r-' + h.slice(2); if (!x && !ROUTES.test(h)) h = OLD[h] || 'find';
   const st = solo ? history.state : null, was = cur; let back = goingBack; goingBack = false;
   if (st?.trail) { back = st.n < cur; cur = st.n; trail = st.trail.slice(); } // an entry the browser already knows: its own back or forward, or a reload
   else { if (!back && !swap && h !== here && here) trail.push({ h: here, n: cur }); cur = swap && cur >= 0 ? cur : solo ? cur + 1 : back && cur >= 0 ? cur : ++visits; if (solo) try { history.replaceState({ n: cur, trail }, ''); } catch {} }
   visits = Math.max(visits, cur); if (!back && !swap && here && h !== here && app.firstElementChild) { left.set(was, app.firstElementChild); if (left.size > 5) left.delete(left.keys().next().value); } here = h; const slid = Slide.done(); // drawn in one go, so the swap does not show
-  const tab = TAB[h] || 'find'; let own = false;
+  const tab = TAB[h] || (!x && ofRecipes(h) ? 'recipes' : 'find'); let own = false; document.body.classList.toggle('cooks', !x && h.startsWith('cook-')); awake();
   if (x) x.out ? entView(x, back) : refView(x); else if (h.startsWith('f-') && Fam.GROUPS[h.slice(2)]) familyView(h.slice(2)); else if (h === 'check') Reader.check(app);
   else if (h === 'book' || /^[pb]-/.test(h)) { own = true; const b = h[0] === 'b' && h !== 'book' ? K.blocks[+h.slice(2)] : null; Reader.book(app, h === 'book' ? store.get('page', 1) : b ? b.p : +h.slice(2) || 1, b ? b.id : null); }
-  else ({ find: findView, mix: mixView, box: boxView, keep: keepView }[h] || findView)();
+  else if (h.startsWith('cook-')) Cooking.view(idOf(h.slice(5))); else if (/^[dr]-/.test(h)) recipeView(idOf(h)); else if (/^(kind|from|with)-/.test(h)) shelfView(h);
+  else ({ find: findView, mix: mixView, box: boxView, recipes: recipesView, keep: keepView }[h] || findView)();
   $$('#nav a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); if (!own) scrollTo(0, back ? scrolls[h] || 0 : 0); if (slid) $$('.stage svg', app).forEach(x => x.classList.add('still')); if (pending) { toast(...pending); pending = null; } stale = false;
 }
 /* a tab always opens its first screen, fresh. The tab of the screen on show goes back to its top */
-$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; query = ''; if (here !== a.hash.slice(1)) return; e.preventDefault(); if (here === 'find') route(); scrollTo({ top: 0, behavior: smooth() }); });
+$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; query = rq = ''; if (here !== a.hash.slice(1)) return; e.preventDefault(); if (here === 'find' || here === 'recipes') route(); scrollTo({ top: 0, behavior: smooth() }); });
 /* something changed by a sync, or in another window. Nobody is interrupted while typing or in a sheet */
 Notes.on(why => { if (!K) return; $$('.savest').forEach(x => x.textContent = saveText()); if (why === 'list') { stale = true; refresh(); } });
 let stale = false; const later = () => setTimeout(refresh, 400); document.addEventListener('focusout', later); $('#sheet').addEventListener('close', later);
-function refresh() { if (!stale || !K || /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName) || $('#sheet').open) return; stale = false; const y = scrollY; ({ box: boxView, keep: keepView })[here]?.(); scrollTo(0, y); }
+function refresh() { if (!stale || !K || /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName) || $('#sheet').open) return; stale = false; const y = scrollY; ({ box: boxView, keep: keepView, recipes: recipesView })[here]?.(); scrollTo(0, y); }
 addEventListener('hashchange', route); addEventListener('scroll', () => { if (here) scrolls[here] = scrollY; }, { passive: true });
 document.addEventListener('click', e => { if (e.target.closest('[data-back]')) goBack(); });
 /* ---------- slide the screen to the right to go back ---------- */
@@ -37,7 +38,7 @@ const Slide = (() => {
   let s = null, busy = 0, under = null, wait = 0, ctl = null; const px = v => `translateX(${v}px)`;
   /* what a slide closes first: the original page, a sheet, then the screen itself */
   function level() {
-    if ($('#page').open) return { el: $('#page'), go: () => $('#page').close() }; if ($('#sheet').open) return { el: $('#sheet'), go: closeSheet };
+    if ($('#page').open) return { el: $('#page'), go: () => $('#page').close() }; if ($('#sheet').open) return { el: $('#sheet'), go: closeSheet }; const step = Cooking.back(); if (step) return { el: $('#cp1'), go: step };
     const i = behind(); if (i >= 0) return { el: app, last: trail[i], go: goBack }; return $('[data-back]', app) ? { el: app, last: { h: 'find', n: -1 }, go: goBack } : null;
   }
   function start(l) {
