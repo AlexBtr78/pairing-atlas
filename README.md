@@ -1,14 +1,14 @@
 # Pairing atlas
 
-A phone-first companion to *The Flavor Bible*. It reads your own PDF copy on your device, then follows one path in three steps:
+A phone-first companion to *The Flavor Bible*. It reads your own PDF copy on your device and has three places:
 
-1. **Search** an ingredient and see what goes with it, as a flower with one petal per family and as a list.
-2. **Mix** as many ingredients as you like, and see how they get on and what else suits them all.
-3. **Sandbox**: put everything together, add amounts and the steps, each with a plan B if you like. That is a kind of recipe.
+- **Pair**, in the middle and the main one: search ingredients, put as many together as you like, and see how they get on and what else suits them all. One tap turns them into a recipe.
+- **Recipes**: 377 recipes from open collections, and your own. Each says how it tastes, how well its ingredients match, what to get out, and where it comes from. Its steps mark the ingredients, tools and times, hold a plan B where they can go wrong, and can be cooked one at a time. Comments and changes stay on the recipe itself, and the original can always be brought back.
+- **Knowledge**: folders for ingredients, techniques, tools and the book, where you can also add and correct entries by hand. Backup and sync are here too.
 
-Next to that path, **Recipes** holds 377 recipes from open collections, sorted by kind, by kitchen and by diet. Each has its tools, times, signs to look for and a plan B for the steps that can go wrong, and can be cooked one step at a time. Changing one makes a copy of your own; the original stays as it is.
+Pairings beyond the book are marked as AI suggestions. They were written ahead by Claude and come with the app, so nothing is asked of any service.
 
-**None of the book is in this repository or on the site.** The app opens the PDF you choose, keeps it in that browser, and sends it nowhere. What you write stays in the same browser. *Backup and sync*, at the bottom of the sandbox, saves it to a file, or keeps your devices in step through a private GitHub repository of your own: the app talks to it directly, with a key that stays on the device.
+**None of the book is in this repository or on the site.** The app opens the PDF you choose, keeps it in that browser, and sends it nowhere. What you write stays in the same browser. *Backup and sync* saves it to a file, or keeps your devices in step through a private GitHub repository of your own: the app talks to it directly, with a key that stays on the device. That repository can also hold private recipes (`recipes/*.txt`, in the format of `dishes.js`) and your copy of the book.
 
 ## Run it
 
@@ -21,7 +21,10 @@ It is a static site with no build step: serve this folder with any web server, f
 | `read.js` | Opens the PDF and stores it on the device |
 | `parser.js` | Turns the PDF's text layer into charts, pairings and prose |
 | `families.js` | The app's own sorting of ingredients into 18 families |
-| `kit.js` | Cooking techniques (from the PDF) and the tools they need (the app's own list) |
+| `kit.js` | The book's cooking techniques, and the app's own list of tools in 12 kinds |
+| `larder.js` | Finds the ingredient a recipe line means, also when the book does not have it |
+| `pantry.js` | Ingredients the book does not have, and the AI suggestions |
+| `techs.js` | The library of techniques |
 | `model.js` | Links the charts together, and rates and combines ingredients |
 | `flower.js` | Draws the flower, its small versions and the icons |
 | `amounts.js` | Reads the amount and the name out of a line such as “200 g flour”, scales it, and finds times and ingredients in a step |
@@ -29,14 +32,18 @@ It is a static site with no build step: serve this folder with any web server, f
 | `notes.js` | Stores what you write, and what earlier versions of the app stored |
 | `pics.js` | Photos added in earlier versions |
 | `hub.js` | The free sync through a private GitHub repository |
+| `vault.js` | Private recipes, and the book, from that same repository or from a file |
 | `reader.js` | Sheets and messages, the page-by-page reader and the self-check |
 | `dishes.js` | The recipes, as plain text |
-| `cookbook.js` | Reads that text, sorts and searches it, and knows the tools that `kit.js` does not |
-| `core.js` | Pieces every screen shares: small parts, search by name, the mix |
-| `find.js` | Step 1: search, families and ingredient pages |
-| `mix.js` | Step 2: how the ingredients get on, and what else goes with them |
-| `sandbox.js` | Step 3: ingredients, amounts, steps and tools. Any recipe is changed here |
-| `recipes.js` | The shelves of recipes, and the page of one |
+| `cookbook.js` | Reads that text, sorts and searches it |
+| `marks.js` | Marks ingredients, tools, times and techniques in a step |
+| `core.js` | Pieces every screen shares: small parts, search by name, the chosen ingredients |
+| `pair.js` | Pair: search, how the ingredients get on, and what else goes with them |
+| `find.js` | Families and ingredient pages |
+| `recipes.js` | The Recipes screen, and the page of one |
+| `shelf.js` | A category: four ways to show it, and its filters |
+| `sandbox.js` | Writing or changing a recipe |
+| `know.js` | Knowledge: folders, techniques, tools, and adding or correcting by hand |
 | `cook.js` | One step at a time, and the timers |
 | `keep.js` | Backup, sync and what was deleted lately |
 | `app.js` | Which screen to show, and the slide to go back |

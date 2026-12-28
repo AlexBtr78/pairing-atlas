@@ -15,6 +15,9 @@ level: easy
 source: W | Ratatouille_I
 also: aubergine, courgette, tomatoes, Provence, stew
 about: Eggplant and zucchini browned first, then stewed gently with tomatoes, pepper and herbs.
+taste: Soft, jammy vegetables in sweet tomato juices, silky with olive oil and herbs
+feel: savoury, herby
+family: Braises and stews
 tools: chef; board; paring; bowl; dutch; slotted; spatula
 - 6 | ripe tomatoes | medium, about 700 g
 - 90 ml | olive oil
@@ -66,6 +69,9 @@ level: medium
 source: W | Eggplant_Parmesan_(Melanzane_alla_Parmigiana)_II
 also: aubergine, mozzarella, tomato, basil, baked, gratin
 about: Fried eggplant baked in layers with tomato sauce, basil, mozzarella and Parmesan.
+taste: Meltingly soft layers of oily eggplant, tangy tomato and stretchy, salty cheese
+feel: savoury, rich
+family: Gratins
 tools: chef; board; colander; saucepan; frying; tongs; thermo; grater; dish; Kitchen paper
 - 2 kg | eggplant | about 6, cut lengthwise into slices 7 mm thick
 - 3 tbsp | coarse salt
@@ -119,6 +125,9 @@ level: medium
 source: W | Matar_Paneer
 also: peas, curry, Indian cheese, mutter paneer, tomato
 about: Fried paneer cubes and green peas in a smooth tomato and onion gravy.
+taste: Tender mild cheese cubes and popping peas in a warm, gently sharp gravy
+feel: savoury, spicy
+family: Indian curries
 tools: chef; board; frying; slotted; blender; Small saucepan; Kitchen paper
 - 90 ml | vegetable oil
 - 200 g | paneer | in 2.5 cm cubes
@@ -179,6 +188,9 @@ level: easy
 source: W | Paneer_Butter_Masala
 also: paneer makhani, curry, yogurt, ghee, tomato
 about: Fried paneer in a mild, spiced yogurt sauce with onion, tomato and bell pepper.
+taste: Buttery, tangy yogurt sauce, gently warm, around soft, golden, milky cheese chunks
+feel: creamy, savoury, sour
+family: Indian curries
 tools: chef; board; frying; spatula; saucepan; bowl; whisk
 - 3 tbsp | ghee | or vegetable oil
 - 200 g | paneer | in 2 cm cubes
@@ -238,6 +250,9 @@ level: easy
 source: W | Potato_and_Cauliflower_Curry_(Aloo_Gobi)
 also: potato, cauliflower, curry, tomato, turmeric
 about: Potatoes and cauliflower cooked in a thick tomato masala, finished with mint and lemon.
+taste: Soft potato and tender cauliflower coated in earthy, hot, tangy tomato paste
+feel: spicy, savoury, fresh
+family: Indian curries
 tools: chef; board; peeler; dutch; spatula; juicer
 - 75 ml | vegetable oil
 - 1 tsp | cumin seeds
@@ -289,6 +304,9 @@ level: easy
 source: W | Chickpea_Curry_(Masaledaar_Chole)
 also: chickpeas, curry, chole, pulses, tomato
 about: Soaked chickpeas simmered in a brown onion, tomato and curry gravy.
+taste: Nutty, firm-soft chickpeas in a dark, oniony gravy with rounded warming heat
+feel: savoury, spicy
+family: Indian curries
 tools: chef; board; bowl; colander; Pressure cooker; dutch; spatula
 - 200 g | dried chickpeas
 - 2 tbsp | vegetable oil
@@ -342,6 +360,9 @@ level: medium
 source: W | Dal_Makhani_(Black_Lentils_with_Cream)
 also: black lentils, urad dal, kidney beans, cream, Punjab
 about: Black lentils and kidney beans simmered soft, then enriched with spiced tomato, ghee and cream.
+taste: Thick, velvety black lentils, buttery and faintly smoky-sweet with slow-cooked tomato
+feel: rich, creamy, savoury
+family: Lentils and dal
 tools: chef; board; grater; bowl; colander; dutch; frying; spatula
 - 200 g | whole black urad dal | dried, with the skin
 - 60 g | dried kidney beans
@@ -405,6 +426,9 @@ level: easy
 source: W | Tadka_Dhal_(Spiced_Lentil_Curry)_II
 also: lentils, dhal, moong, curry, curry leaves
 about: Soft moong dal with a hot spiced oil of mustard seeds, garlic and tomato.
+taste: Loose, mellow yellow lentils woken up by sizzling garlic and crackling seeds
+feel: savoury, spicy
+family: Lentils and dal
 tools: chef; board; sieve; saucepan; frying; spatula
 - 100 g | split yellow moong dal | rinsed
 - 2½ tbsp | vegetable oil
@@ -462,6 +486,9 @@ level: easy
 source: W | Rajma_(Sindhi_Kidney_Bean_Curry)
 also: kidney beans, curry, Sindhi, tomato, garam masala
 about: Kidney beans in a short, hot gravy of browned onion, tomato and chile.
+taste: Plump, floury beans in a punchy, brick-red gravy that warms the throat
+feel: spicy, savoury
+family: Beans
 tools: chef; board; bowl; pot; colander; frying; spatula
 - 250 g | dried kidney beans
 - 1 pinch | baking soda
@@ -505,6 +532,7 @@ keep: 4 days in the fridge, 3 months in the freezer.
 
 # Falafel
 kind: vegetables
+more: starter
 from: Egypt
 diet: vegan
 serves: 8
@@ -514,6 +542,9 @@ level: medium
 source: W | Falafel
 also: chickpeas, fritters, pita, parsley, street food
 about: Small fritters of raw soaked chickpeas, onion, garlic and parsley, fried until brown.
+taste: Crunchy brown shell, crumbly green-flecked inside, earthy with cumin and garlic
+feel: crisp, savoury, nutty
+family: Chaat and fritters
 tools: chef; board; bowl; colander; Food processor; frying; thermo; slotted; Kitchen paper; Clean tea towel
 - 400 g | dried chickpeas
 - 1 | onion | in chunks
@@ -562,6 +593,9 @@ level: easy
 source: W | Lentil_Burgers
 also: pulses, patties, bun, carrot, celery
 about: Patties of mashed lentils, carrot and celery, chilled firm and fried to a crust.
+taste: Earthy, soft-centred patty with a browned crust and a salty garlic tang
+feel: savoury, crisp
+family: Burgers
 tools: chef; board; saucepan; sieve; frying; spatula; masher; Large bowl; thermo; Baking paper
 - 300 g | brown lentils | dried, picked over
 - 15 g | butter
@@ -609,6 +643,7 @@ keep: 3 days in the fridge. Freeze them raw or cooked for 3 months, with paper i
 
 # Spanakopita
 kind: bread
+more: starter
 from: Greece
 diet: vegetarian
 serves: 8
@@ -618,6 +653,9 @@ level: medium
 source: W | Spanakopita
 also: spinach pie, feta, phyllo, filo, Greek pie
 about: Two layers of spinach, herbs and three cheeses between crisp buttered phyllo sheets.
+taste: Shattering buttery leaves around moist greens with a salty, lemony cheese bite
+feel: crisp, savoury, rich
+family: Pies
 tools: chef; board; steamer; pot; frying; grater; Large bowl; Pastry brush; dish; spatula; Clean tea towel
 - 900 g | fresh spinach | washed, thick stems removed
 - 60 ml | olive oil
@@ -678,6 +716,9 @@ level: easy
 source: W | Chili_(Vegan)
 also: chilli sin carne, kidney beans, black beans, corn, molasses, stew
 about: Three kinds of beans in tomato and chili, dark and slightly sweet from molasses.
+taste: Hearty and dark, a sticky molasses sweetness under steady chilli warmth
+feel: savoury, spicy, sweet
+family: Beans
 tools: chef; board; colander; dutch; spatula
 - 2 tsp | olive oil
 - 2 | onions | medium, chopped
@@ -734,6 +775,9 @@ level: easy
 source: W | Mesir_Wat_(Spicy_Ethiopian_Lentil_Stew)
 also: berbere, misir wot, pulses, injera, spicy
 about: Red lentils cooked down with onion, garlic and berbere into a thick stew.
+taste: Thick, spoon-coating red lentil mash with deep, slow-building chilli and spice
+feel: spicy, savoury
+family: African stews
 tools: chef; board; sieve; saucepan; dutch; spatula
 - 400 g | split red lentils | rinsed until the water is clear
 - 2 tbsp | olive oil
@@ -787,6 +831,9 @@ level: easy
 source: W | Atkilt_Wat_(Ethiopian_Cabbage_and_Potato_Stew)
 also: tikil gomen, carrots, turmeric, ginger, braised
 about: Cabbage, potatoes and carrots softened in their own steam with turmeric and ginger.
+taste: Sweet, yielding cabbage and potato, mild and golden with a ginger glow
+feel: light, savoury
+family: African stews
 tools: chef; board; peeler; grater; dutch; spatula
 - 2 tbsp | vegetable oil
 - 1 | onion | finely chopped
@@ -838,6 +885,8 @@ level: easy
 source: W | Sukuma_Wiki_(East_African_Greens)
 also: kale, collard greens, ugali, tomato, quick
 about: Ribbons of kale cooked fast with onion, tomato, smoked paprika and lemon.
+taste: Silky-chewy greens with smoky tomato, a little heat and a lemon lift
+feel: smoky, fresh, savoury
 tools: chef; board; dutch; spatula; juicer
 - 2 tbsp | vegetable oil
 - 1 | onion | chopped
@@ -884,6 +933,9 @@ level: easy
 source: W | Ifisashi_(Zambian_Peanut_and_Spinach_Stew)
 also: groundnut, greens, visashi, nshima, bell pepper
 about: Spinach and peppers in a thick, creamy sauce of ground raw peanuts.
+taste: Thick, peanutty sauce, mildly hot and earthy, clinging to soft greens
+feel: nutty, creamy, savoury
+family: African stews
 tools: chef; board; dutch; spatula; blender
 - 2 tbsp | vegetable oil
 - 1 | onion | medium, finely chopped
@@ -928,6 +980,7 @@ keep: 3 days in the fridge. Thin it with hot water when you reheat it.
 
 # Caponata
 kind: side
+more: starter
 from: Italy
 diet: vegan
 serves: 6
@@ -937,6 +990,8 @@ level: medium
 source: W | Caponata_(Sicilian_Eggplant_and_Vegetables)
 also: aubergine, Sicily, sweet and sour, capers, olives, antipasto
 about: Sicilian fried eggplant with celery, olives and capers in a sweet and sour sauce.
+taste: Sweet-sour eggplant with briny bursts of caper and olive, served cool
+feel: sour, sweet, savoury
 tools: chef; board; paring; colander; pot; dutch; frying; thermo; slotted; spatula; Kitchen paper
 - 1 kg | eggplant | in 2 cm dice
 - 2 tbsp | salt
@@ -999,6 +1054,9 @@ level: easy
 source: W | Stuffed_Peppers_(Vegetarian)
 also: bell peppers, baked, olives, tomato, filled peppers
 about: Green peppers filled with rice, cheese, olives and parsley, baked in tomato sauce.
+taste: Juicy, soft pepper shells holding herby, tangy rice with salty olive pockets
+feel: savoury, herby
+family: Stuffed vegetables
 tools: chef; board; saucepan; sieve; frying; grater; bowl; dish; Aluminium foil
 - 190 g | long-grain rice
 - 4 | green bell peppers | large, able to stand
@@ -1052,6 +1110,9 @@ level: easy
 source: W | Cauliflower_Cheese
 also: gratin, white sauce, béchamel, chou-fleur, Parmesan, baked
 about: Cauliflower florets under a thick cheese sauce, baked with a crumb crust.
+taste: Tender florets under a sharp, salty, velvety blanket with a crunchy lid
+feel: creamy, savoury
+family: Gratins
 tools: chef; board; Large bowl; pot; colander; saucepan; whisk; grater; dish
 - 1 | cauliflower | large, in small florets
 - 30 g | unsalted butter
@@ -1091,6 +1152,7 @@ tip: Let the cauliflower dry well. Water left in the florets thins the sauce.
 
 # Latkes
 kind: vegetables
+more: starter
 from: Poland
 diet: vegetarian
 serves: 4
@@ -1100,6 +1162,9 @@ level: easy
 source: W | Latkes
 also: potato pancakes, Hanukkah, Jewish cooking, rösti, applesauce
 about: Thin, crisp pancakes of grated potato and onion, with applesauce and sour cream.
+taste: Lacy, crackling potato edges, soft middle, cooled by sweet apple and tang
+feel: crisp, savoury, sweet
+family: Potatoes
 tools: peeler; Box grater; Clean tea towel; Large bowl; frying; spatula; Wire rack; sheet
 - 4 | potatoes | large and floury, about 1 kg, peeled
 - 1 | onion | medium, peeled
@@ -1133,6 +1198,7 @@ tip: Water is the enemy of a crisp latke. Squeeze, wait a minute, and squeeze ag
 
 # Aloo tikki (Twice-fried spiced potatoes)
 kind: side
+more: starter
 from: India
 diet: vegan
 serves: 4
@@ -1142,6 +1208,9 @@ level: medium
 source: W | Aloo_Tikki_(Spiced_Potato_Patties)
 also: aloo tuk, amchur, snack, street food, deep-fried
 about: Halved potatoes fried soft, pressed flat, fried again crisp and dusted with spices.
+taste: Glassy crisp outside, fluffy within, with a tart, hot, dusty spice coating
+feel: crisp, spicy, sour
+family: Potatoes
 tools: chef; board; peeler; deep; thermo; slotted; Kitchen paper
 - 8 | potatoes | small, about 800 g, peeled and halved
 - 1 tsp | salt
@@ -1182,6 +1251,9 @@ level: easy
 source: W | Tofu_in_Spiced_Coconut_Sauce
 also: curry, korma, cardamom, currants, almonds, yogurt
 about: Browned tofu with currants in a creamy sauce of yogurt, coconut and cardamom.
+taste: Cool-rich, mildly sweet sauce perfumed with cardamom around firm, browned bean curd
+feel: creamy, nutty, sweet
+family: Tofu
 tools: chef; board; mortar; frying; slotted; spatula; bowl; Kitchen paper
 - 400 g | extra-firm tofu | in 2 cm cubes
 - 8 | cardamom pods
@@ -1233,6 +1305,7 @@ tip: You can cook it a day ahead up to step 5 and chill it. Warm it up, then add
 
 # Dolma (Stuffed grape leaves and vegetables)
 kind: meat
+more: starter
 from: Iraq
 diet: none
 serves: 8
@@ -1242,6 +1315,9 @@ level: hard
 source: W | Dolma_(Stuffed_Grape_Leaves)
 also: vine leaves, beef, rice, stuffed onions, cabbage rolls, sarma
 about: Grape leaves, onions, cabbage and peppers filled with beef and rice, cooked sour.
+taste: Soft, tightly packed parcels, lip-puckering sour, meaty and warm with allspice
+feel: sour, savoury
+family: Stuffed vegetables
 tools: chef; paring; board; pot; slotted; Large bowl; Small plate; thermo; Large platter
 - 25 | grape leaves | fresh
 - 10 | onions | medium, about 1.1 kg, peeled
@@ -1308,6 +1384,9 @@ level: easy
 source: W | Mapo_Tofu
 also: Sichuan, minced beef, doubanjiang, spicy, bean curd
 about: Silken tofu and minced beef in a red, numbing chili bean sauce.
+taste: Wobbly soft tofu and crumbled meat in an oily, tingling, fiery sauce
+feel: spicy, savoury
+family: Tofu
 tools: chef; board; Small bowl; wok; spatula; mortar; saucepan
 - 3 | dried tree ear mushrooms | or shiitake
 - 150 g | jasmine rice | steamed, to serve
@@ -1362,6 +1441,9 @@ level: medium
 source: H | vegetable_dish/地三鲜/地三鲜
 also: aubergine, three earthly treasures, Dongbei, stir-fry, green peppers
 about: Potato, eggplant and green peppers fried one by one, then glazed with bean sauce.
+taste: Creamy eggplant, fluffy potato and snappy peppers under a glossy salty-sweet glaze
+feel: savoury, sweet
+family: Stir-fries
 tools: chef; board; peeler; Small bowl; wok; slotted; thermo; Kitchen paper
 - 150 g | potatoes | peeled, in uneven chunks of about 2.5 cm
 - 200 g | eggplant | in chunks like the potatoes
@@ -1420,6 +1502,9 @@ level: medium
 source: H | vegetable_dish/红烧茄子
 also: aubergine, tomato, battered, soy sauce, home-style
 about: Battered eggplant fried golden, then simmered in a tomato, garlic and soy sauce.
+taste: Puffy battered eggplant, custard-soft inside, soaked in mild garlicky tomato soy
+feel: savoury, rich
+family: Braises and stews
 tools: chef; board; bowl; whisk; wok; thermo; slotted
 - 105 g | flour
 - 25 g | cornstarch
@@ -1472,6 +1557,9 @@ level: easy
 source: H | vegetable_dish/脆皮豆腐
 also: pan-fried, bean curd, egg coating, oyster sauce, quick
 about: Tofu slices fried in cornstarch and egg, then boiled briefly in a sweet soy sauce.
+taste: Spongy golden slices with chewy edges, slick with a sweet, salty glaze
+feel: savoury, sweet
+family: Tofu
 tools: chef; board; Small bowl; bowl; frying; spatula; Large plate; Kitchen paper
 - 400 g | firm tofu | in 10 slices, 1.2 cm thick
 - 50 g | cornstarch
@@ -1516,6 +1604,9 @@ level: easy
 source: P | tofu-stir-fry
 also: wok, eggs, broccoli, cabbage, soy sauce, quick dinner
 about: Browned soy-soaked tofu with crisp vegetables and scrambled egg.
+taste: Chewy browned bean curd and crunchy greens, salty and clean, with soft egg
+feel: savoury, light, crisp
+family: Stir-fries
 tools: chef; board; peeler; bowl; wok; spatula; Kitchen paper
 - 400 g | extra-firm tofu
 - 80 ml | soy sauce | or teriyaki sauce
@@ -1567,6 +1658,9 @@ level: easy
 source: P | fall-vegetable-and-chickpea-curry
 also: autumn, sweet potato, zucchini, red curry paste, courgette, one pan
 about: Sweet potato, zucchini and chickpeas in a mild red curry sauce made with milk.
+taste: Sweet, soft vegetables in a mellow, milky red sauce brightened by lime
+feel: creamy, sweet, spicy
+family: Thai curries
 tools: chef; board; peeler; grater; juicer; colander; frying; spatula; bowl; whisk
 - 1 tbsp | butter
 - 1 | onion | chopped
@@ -1624,6 +1718,9 @@ level: medium
 source: W | Boeuf_Bourguignon
 also: beef, red wine, stew, Burgundy, braised
 about: Beef braised slowly in red wine with onions, carrots and mushrooms.
+taste: Fork-tender beef in a dark, winey, glossy gravy with earthy mushrooms
+feel: rich, savoury
+family: Braises and stews
 tools: chef; board; dutch; tongs; Kitchen string
 - 1 kg | stewing beef | chuck or blade, in 5 cm chunks
 - 1½ tsp | salt
@@ -1682,6 +1779,9 @@ level: medium
 source: W | Coq_au_Vin_II
 also: chicken, red wine, stew, bacon, pearl onions
 about: Chicken marinated overnight, then braised in red wine with bacon and small onions.
+taste: Deep purple wine sauce, smoky bacon and soft chicken slipping from the bone
+feel: rich, savoury
+family: Braises and stews
 tools: chef; board; Large bowl; dutch; tongs; slotted; colander
 - 8 | chicken thighs and drumsticks | 4 of each, about 1.2 kg, skin on
 - 1 | onion | quartered
@@ -1748,6 +1848,8 @@ level: medium
 source: W | Duck_Confit
 also: canard, legs, slow-cooked, preserved
 about: Salted duck legs baked very slowly under oil until the meat leaves the bone.
+taste: Crackly skin over silky, salty, intensely meaty shreds scented with garlic
+feel: rich, savoury, salty
 tools: chef; board; Glass dish with a lid; dutch; Kitchen paper; sieve; frying; spatula
 - 4 | duck legs | thigh and drumstick in one piece, about 900 g
 - 50 g | duck fat | the loose fat you trim off the legs
@@ -1798,6 +1900,9 @@ level: medium
 source: W | Pan-Seared_Duck_Breast_with_Cabernet_Reduction
 also: magret, pan-seared, Cabernet, shallot, bistro
 about: Crisp-skinned duck breast with a quick sauce of shallot, garlic and Cabernet.
+taste: Crisp fatty skin, rosy juicy meat and a sharp, fruity wine sauce
+feel: rich, savoury
+family: Steaks
 tools: chef; board; Ovenproof frying pan; tongs; thermo; Kitchen paper; Aluminium foil
 - 2 | duck breasts | boneless, skin on
 - | salt
@@ -1848,6 +1953,9 @@ level: easy
 source: P | stoofvlees
 also: carbonnade, brown beer, onions, braised, mustard
 about: Beef stewed in brown beer and onions, thickened with a slice of mustard bread.
+taste: Malty, bittersweet brown gravy with a mustardy sweet-sour edge around soft beef
+feel: rich, savoury, sweet
+family: Braises and stews
 tools: chef; board; dutch; frying; tongs; Kitchen string
 - 2 | onions | large, in 2 cm pieces
 - 30 g | butter
@@ -1905,6 +2013,9 @@ level: medium
 source: W | Ossobuco_Alla_Milanese
 also: veal shank, braised, marrow bone, gremolata, white wine
 about: Veal shanks braised in white wine and stock, finished with lemon, garlic and parsley.
+taste: Gelatinous, spoon-tender veal and marrow, sharpened by raw lemon and garlic
+feel: rich, savoury, fresh
+family: Braises and stews
 tools: chef; board; grater; peeler; Kitchen string; dutch; frying; tongs; whisk
 - 4 slices | veal shank | hind leg, about 3 cm thick
 - 45 g | butter
@@ -1972,6 +2083,9 @@ level: medium
 source: W | Chicken_Parmesan
 also: parmigiana, breaded, tomato sauce, mozzarella, Italian-American
 about: Breaded chicken breast baked in tomato sauce under Parmesan and mozzarella.
+taste: Crunchy-coated juicy chicken softened under tart tomato and stretchy melted cheese
+feel: savoury, crisp, rich
+family: Breaded cutlets
 tools: chef; board; pin; Baking paper; bowl; frying; tongs; dish; thermo
 - 6 | chicken breast fillets | about 150 g each
 - 60 g | flour
@@ -2025,6 +2139,9 @@ level: easy
 source: P | schnitzel
 also: veal, breaded cutlet, escalope, pan-fried
 about: Thin veal cutlets in egg and breadcrumbs, fried in clarified butter.
+taste: Wide, thin, rippled golden crust over tender veal, buttery with lemon squeeze
+feel: crisp, savoury
+family: Breaded cutlets
 tools: chef; board; pin; Baking paper; bowl; frying; tongs; Kitchen paper
 - 4 | veal cutlets | from the leg, about 150 g each
 - 100 g | flour
@@ -2067,6 +2184,9 @@ level: easy
 source: W | Goulash
 also: gulyás, pörkölt, beef stew, paprika, potatoes
 about: Beef cooked in layers with onions, peppers and sweet paprika, with potatoes at the end.
+taste: Thick, red, mellow-sweet paprika gravy around yielding beef and soft potatoes
+feel: savoury, rich
+family: Braises and stews
 tools: chef; board; peeler; dutch
 - 3 tbsp | olive oil
 - 3 | onions | chopped
@@ -2115,6 +2235,9 @@ level: easy
 source: W | Paprika_Chicken
 also: paprikash, sour cream, braised, stew
 about: Chicken braised with onions and a lot of sweet paprika, finished with sour cream.
+taste: Rust-orange, velvety sauce, sweet with paprika, soured with cream, over tender bird
+feel: creamy, savoury
+family: Braises and stews
 tools: chef; board; Wide heavy pan with a lid; bowl; thermo
 - 1 | whole chicken | about 1.3 kg
 - 75 ml | olive oil
@@ -2170,6 +2293,9 @@ level: medium
 source: W | Traditional_Beef_Stroganoff
 also: mushrooms, sour cream, beef strips, noodles
 about: Strips of beef simmered in stock with mushrooms, mustard and sour cream.
+taste: Tangy, mustardy cream sauce with soft mushrooms and tender beef ribbons
+feel: creamy, savoury, sour
+family: Braises and stews
 tools: chef; board; Wide heavy pan with a lid; tongs; whisk
 - 900 g | beef chuck
 - ½ tsp | salt
@@ -2224,6 +2350,9 @@ level: medium
 source: W | Swedish_Meatballs_II
 also: köttbullar, mince, cream sauce, beef, pork, veal
 about: Small, soft meatballs of three meats in a thin cream gravy.
+taste: Bouncy, mild little balls in smooth, pale gravy with a gingery whisper
+feel: creamy, savoury
+family: Meatballs
 tools: chef; board; Large bowl; Wide frying pan; spatula; whisk; thermo
 == Meatballs
 - 150 g | dry breadcrumbs
@@ -2282,6 +2411,9 @@ level: easy
 source: W | Shepherd%27s_Pie_I
 also: cottage pie, lamb mince, mashed potato, bake, hachis parmentier
 about: Lamb mince in gravy under a rough top of mashed potato, baked until brown.
+taste: Fluffy browned mash giving way to herby, juicy lamb and sweet carrot
+feel: savoury, rich
+family: Pies
 tools: chef; board; peeler; Wide pan; pot; colander; masher; dish; grater
 - 1 tbsp | vegetable oil | or 30 g lard
 - 450 g | lamb mince | or beef mince for cottage pie
@@ -2340,6 +2472,9 @@ level: medium
 source: W | Beef_and_Guinness_Casserole
 also: stout, Irish stew, champ, mashed potato, braised
 about: Beef, root vegetables and stout baked for three hours, on mash with spring onions.
+taste: Dark, roasted, slightly bitter gravy over falling-apart beef and creamy potato
+feel: rich, savoury, bitter
+family: Braises and stews
 tools: chef; board; peeler; mortar; Large bowl; frying; dutch; pot; masher; colander
 - 1 kg | braising beef | round or chuck
 - 4 | onions | medium, chopped
@@ -2403,6 +2538,9 @@ level: hard
 source: W | Roast_Beef
 also: Sunday roast, rib joint, sirloin, horseradish, red wine
 about: A seared rib joint with floured potatoes in goose fat and red wine gravy.
+taste: Pink, juicy slices, crunchy potatoes and sweet-salty gravy with a nose-clearing dab
+feel: savoury, rich
+family: Roasts
 tools: chef; board; carving; peeler; frying; roasting; Metal ovenproof pan; pot; colander; sieve; tongs; thermo; Aluminium foil
 - 1.5 kg | rib or sirloin beef joint | boned and rolled
 - 3 tbsp | flour
@@ -2469,6 +2607,9 @@ level: medium
 source: P | spatchcock-chicken
 also: roast chicken, butterflied, flattened, lemon, tarragon, crapaudine
 about: Two chickens cut open and flattened, roasted hot with lemon and tarragon under the skin.
+taste: Bronzed, snappy skin and moist meat with aniseed herb and sharp citrus
+feel: savoury, fresh, herby
+family: Roasts
 tools: chef; board; Poultry shears; Small bowl; sheet; Aluminium foil; thermo
 - 2 | whole chickens | about 1.6 kg each, wing tips removed
 - 2 tsp | salt
@@ -2513,6 +2654,8 @@ level: easy
 source: W | Toad_in_the_Hole
 also: sausages, Yorkshire pudding, batter, bake
 about: Pork sausages baked in a tall, crisp Yorkshire pudding batter.
+taste: Puffy, crisp-edged batter, chewy underneath, hugging salty, browned, juicy sausages
+feel: savoury, crisp
 tools: Large bowl; whisk; roasting; tongs
 - 140 g | flour
 - ½ tsp | salt
@@ -2556,6 +2699,9 @@ level: hard
 source: W | Greek_Moussaka
 also: aubergine, eggplant, lamb mince, bechamel, bake
 about: Layers of fried aubergine and cinnamon-scented mince under a baked cheese sauce.
+taste: Silky eggplant, spiced meat and a set, custardy white top, gently sweet
+feel: rich, savoury, creamy
+family: Gratins
 tools: chef; board; colander; saucepan; Wide pan; frying; whisk; grater; Kitchen paper; Deep baking dish of 30 x 20 cm
 - 2 | aubergines | large, about 800 g, in 5 mm slices
 - 1 tbsp | salt | for the aubergines
@@ -2627,6 +2773,9 @@ level: easy
 source: W | Cinnamon-braised_Chicken_(Kotopoulo_Kapama)
 also: stew, tomato, red wine, spaghetti, Kythera
 about: Chicken legs simmered for two hours in tomato and red wine with cinnamon and cloves.
+taste: Warm, sweet-spiced tomato sauce, almost wintry, soaked into soft meat and pasta
+feel: savoury, sweet
+family: Braises and stews
 tools: chef; board; dutch; tongs; pot; colander; grater
 - 3 tbsp | olive oil
 - 2 | onions | large, finely chopped
@@ -2686,6 +2835,9 @@ level: easy
 source: W | Choucroute_(Sauerkraut_with_Meat_and_Potatoes)
 also: Alsace, cabbage, smoked pork, white wine, juniper
 about: Sauerkraut stewed in white wine with smoked pork, bacon, sausages and potatoes.
+taste: Mouth-puckering winey cabbage against smoky, fatty, salty meats and mellow potato
+feel: sour, smoky, salty
+family: Braises and stews
 tools: chef; board; peeler; colander; dutch; saucepan; tongs; thermo
 - 1 tbsp | duck fat | or lard
 - 1 | onion | finely chopped
@@ -2739,6 +2891,9 @@ level: easy
 source: W | Meatloaf_III
 also: beef mince, baked, crackers, tomato
 about: Beef mince with crushed crackers, onion and tomato, baked as one loaf.
+taste: Dense, moist, plain-savoury slices with a browned crust and tomato tang
+feel: savoury, rich
+family: Meatballs
 tools: chef; board; pin; Freezer bag; Large bowl; dish; thermo
 - 1 tsp | vegetable oil | for the dish
 - 80 g | butter crackers | round and salted
@@ -2782,6 +2937,9 @@ level: medium
 source: P | baby-back-ribs
 also: barbecue, BBQ, pork, smoker, honey, spare ribs
 about: Pork ribs smoked, steamed in foil with honey and brown sugar, then glazed.
+taste: Sticky, lacquered, woodsmoke meat that pulls cleanly off the bone, very sweet
+feel: smoky, sweet, rich
+family: Barbecue
 tools: paring; board; Kitchen paper; smoker; Aluminium foil; Pastry brush; tongs; thermo
 - 2 racks | baby back ribs | about 1 kg each
 - 8 tbsp | barbecue rub
@@ -2830,6 +2988,9 @@ level: easy
 source: P | chili-con-carne
 also: Tex-Mex, beef mince, kidney beans, tomato, chocolate
 about: Browned beef simmered with tomatoes, peppers and spices, with beans and dark chocolate.
+taste: Thick, dark, hot and earthy, with a faint bitter cocoa depth
+feel: spicy, savoury, rich
+family: Beans
 tools: chef; board; dutch; slotted; colander
 - 500 g | beef mince
 - 2 tbsp | neutral oil
@@ -2894,6 +3055,9 @@ level: hard
 source: W | Buttermilk_Fried_Chicken_with_Pan_Gravy
 also: Southern, deep-fried, crispy, pan gravy
 about: Chicken soaked in spiced buttermilk, floured twice and fried, with a brown pan gravy.
+taste: Loud crunch, juicy tangy meat, warm spice and a thick peppery gravy
+feel: crisp, savoury, rich
+family: Fried chicken
 tools: chef; board; Large bowl; Freezer bag; Wire rack; deep; tongs; thermo; Heatproof bowl; whisk
 - 1 | whole chicken | about 1.5 kg, in 8 to 10 pieces
 == Marinade
@@ -2966,6 +3130,9 @@ level: easy
 source: P | hamburger-patties-all-beef
 also: burger, beef mince, ground beef, quick
 about: Plain beef patties, seared in their own fat in a dry pan.
+taste: Simple, juicy, browned meat with a salty crust and faint onion sweetness
+feel: savoury
+family: Burgers
 tools: Heavy frying pan; spatula; thermo
 - 450 g | beef mince | with 20 % fat
 - ¾ tsp | salt
@@ -2999,6 +3166,7 @@ tip: Salt the outside only, and late. Salt mixed into the mince makes the patty 
 
 # Buffalo wings
 kind: meat
+more: starter
 from: United States
 diet: none
 serves: 6
@@ -3008,6 +3176,9 @@ level: medium
 source: W | Buffalo_Wings
 also: chicken, hot sauce, deep-fried, spicy, party food
 about: Fried chicken wings tossed in butter, smoky chilli sauce and tomato.
+taste: Crisp, slippery, orange wings with buttery, smoky, vinegary burn
+feel: spicy, smoky, rich
+family: Fried chicken
 tools: Large bowl; deep; thermo; slotted; Wire rack; saucepan; whisk; Kitchen paper
 - 48 | chicken wing pieces | flats and drumettes, about 2 kg
 - 2 l | neutral oil | for deep frying
@@ -3059,6 +3230,9 @@ level: medium
 source: W | Bigos_(Polish_Cabbage_Meat_Stew)
 also: sauerkraut, cabbage, sausage, bacon, pork, mushrooms
 about: Cabbage and sauerkraut stewed for hours with pork, smoked sausage, bacon and mushrooms.
+taste: Sour, smoky and dense, long-stewed until meat and cabbage nearly merge
+feel: sour, smoky, savoury
+family: Braises and stews
 tools: chef; board; Pot of 8 to 10 l with a lid; frying; slotted; colander; sieve; bowl
 - 40 g | dried mushrooms | wild ones such as ceps, or 300 g fresh
 - 2.5 kg | white cabbage | shredded
@@ -3110,6 +3284,9 @@ level: easy
 source: W | Lancashire_Hotpot
 also: lamb, mutton, potatoes, casserole, bake
 about: Diced lamb and onion baked slowly between layers of sliced potato.
+taste: Sweet, gentle lamb juices soaking soft potatoes beneath browned, crisp edges
+feel: savoury, rich
+family: Braises and stews
 tools: chef; board; peeler; Deep casserole dish with a lid; Measuring jug; Pastry brush
 - 900 g | lamb neck | boned, in 3 cm cubes
 - 1 tsp | salt
@@ -3156,6 +3333,9 @@ level: medium
 source: W | Steak_au_Poivre_(Pepper_Steak)
 also: beef fillet, tenderloin, cognac, cream sauce, bistro
 about: Beef fillet in a crust of cracked pepper with a cognac cream sauce.
+taste: Fierce cracked-pepper crunch on tender beef, soothed by boozy, silky cream
+feel: spicy, rich, creamy
+family: Steaks
 tools: mortar; Heavy steel frying pan with a lid; tongs; whisk; thermo; Aluminium foil
 - 2 tbsp | black peppercorns
 - 4 | beef fillet steaks | 2.5 cm thick, about 200 g each
@@ -3205,6 +3385,9 @@ level: medium
 source: W | Chicken_Marsala_II
 also: Italian-American, chicken breast, wine sauce, rosemary, quick
 about: Thin chicken breast in herb flour with a sauce of reduced dry marsala.
+taste: Tender chicken in a nutty-sweet, amber wine reduction, smooth and herbal
+feel: savoury, sweet, herby
+family: Pan sauces and gravies
 tools: chef; board; pin; Baking paper; bowl; Steel frying pan; tongs; whisk; thermo
 - 2 | chicken breasts | boneless, without skin
 - 50 g | flour
@@ -3255,6 +3438,9 @@ level: medium
 source: W | Chicken_Tikka_Masala
 also: curry, Indian, tandoori, tomato cream sauce, poulet
 about: Oven-charred spiced chicken in a tomato and cream sauce, the British curry-house classic.
+taste: Charred chicken edges in a tangy, creamy orange sauce with moderate heat
+feel: creamy, spicy, smoky
+family: Indian curries
 tools: chef; board; Large bowl; sheet; Wire rack; wok; thermo
 == Chicken tikka
 - 900 g | boneless chicken thighs | in 4 cm pieces
@@ -3321,6 +3507,9 @@ level: medium
 source: W | Murghi_Korma_(Chicken_Korma)
 also: curry, mild, saffron, coconut, almonds, poulet
 about: Mild chicken curry with yogurt, coconut, saffron cream and sweet fried onions.
+taste: Fragrant, faintly sweet, pale golden gravy, soft and nutty without fire
+feel: creamy, sweet, nutty
+family: Indian curries
 tools: chef; board; Large bowl; dutch; slotted; Small frying pan; Small bowl; thermo
 - 1.2 kg | chicken pieces on the bone | skinned, in 6 to 8 pieces
 - 30 g | ghee | or butter
@@ -3387,6 +3576,9 @@ level: easy
 source: W | Indian_Butter_Chicken_I
 also: curry, tandoori, tomato, cream, poulet
 about: Yogurt-marinated chicken simmered in a thick sauce of tomato paste, butter and cream.
+taste: Buttery, tomato-red, mildly sweet and tangy sauce, velvety over juicy meat
+feel: creamy, rich, savoury
+family: Indian curries
 tools: chef; board; grater; Large bowl; Large frying pan with lid; thermo
 - 500 g | boneless chicken thighs | in 3 cm cubes
 - 50 g | tandoori masala powder | 30 g if yours contains salt
@@ -3441,6 +3633,9 @@ level: medium
 source: W | Chicken_Vindaloo
 also: Goa, curry, hot, vinegar, poulet
 about: Hot Goan curry built on dark fried onions, vinegar, garlic and crushed pepper.
+taste: Sharp, vinegary, garlic-heavy heat that bites hard and lingers long
+feel: spicy, sour
+family: Indian curries
 tools: chef; board; Large frying pan with lid; slotted; blender; mortar; Small bowl; thermo
 - 4 tbsp | vegetable oil
 - 3 | onions | large, thinly sliced
@@ -3501,6 +3696,9 @@ level: medium
 source: W | Rendang_(Indonesian_Beef_and_Coconut_Stew)
 also: coconut milk, lemongrass, galangal, slow-cooked, boeuf, curry
 about: Beef cooked for hours in coconut milk until the sauce is thick and dark.
+taste: Nearly dry, chewy-tender and coconut-dark, layered with slow, aromatic heat
+feel: rich, spicy, savoury
+family: Braises and stews
 tools: chef; board; blender; Large bowl; saucepan; wok; spatula
 - 1 kg | beef chuck | in 20 large cubes
 - 1.2 l | coconut milk | 3 cans, full fat
@@ -3556,6 +3754,9 @@ level: easy
 source: W | Thai_Green_Curry_with_Chicken
 also: gaeng keow wan, coconut milk, lime leaves, lemongrass, poulet
 about: Chicken simmered in green curry paste and coconut milk, finished with lime and coriander.
+taste: Sweet, soupy coconut liquid with sharp green heat and citrus perfume
+feel: spicy, creamy, fresh
+family: Thai curries
 tools: chef; board; pin; wok; thermo
 - 1 tbsp | vegetable oil
 - 2 tbsp | green curry paste | more for a hotter curry
@@ -3602,6 +3803,9 @@ level: easy
 source: W | Pad_Kra_Pao_Gai_(Thai_Basil_Chicken_Stir_Fry)
 also: stir-fry, minced chicken, chilli, fried egg, green beans
 about: Minced chicken fried fast with chillies, garlic, beans and basil, under a fried egg.
+taste: Salty, scorching crumbled chicken with aniseed leaves and a runny, rich yolk
+feel: spicy, savoury, herby
+family: Stir-fries
 tools: chef; board; saucepan; wok; spatula
 - 300 g | jasmine rice | rinsed
 - 3 tbsp | vegetable oil
@@ -3653,6 +3857,9 @@ level: medium
 source: H | meat_dish/宫保鸡丁/宫保鸡丁
 also: Sichuan, stir-fry, peanuts, dried chillies, poulet
 about: Diced chicken with peanuts, toasted chillies and Sichuan pepper in a light vinegar sauce.
+taste: Tingling, lip-numbing heat with tangy-sweet gloss and crunchy nuts between tender dice
+feel: spicy, nutty, savoury
+family: Stir-fries
 tools: chef; board; bowl; Small bowl; wok; spatula; thermo
 - 180 g | spring onions | white and green parts apart, whites in 1.5 cm lengths
 - 10 g | fresh ginger | sliced
@@ -3716,6 +3923,9 @@ level: medium
 source: W | Hongshao_Rou_(Red_Braised_Pork_Belly)
 also: soy sauce, star anise, caramel, braised, porc
 about: Pork belly cubes braised in caramel, soy sauce, rice wine and star anise.
+taste: Quivering fat and soft meat in sticky, mahogany, caramel-salty syrup
+feel: rich, sweet, savoury
+family: Braises and stews
 tools: chef; board; dutch; tongs; Kitchen paper
 - 700 g | pork belly | in 3 cm cubes
 - 3 tbsp | vegetable oil
@@ -3766,6 +3976,9 @@ level: medium
 source: H | meat_dish/糖醋里脊
 also: tenderloin, deep-fried, ketchup, crispy, porc
 about: Pork tenderloin strips, fried twice for a crisp coat, in a ketchup and vinegar glaze.
+taste: Glassy crunch outside, juicy within, coated in bright sweet-tart red syrup
+feel: sweet, sour, crisp
+family: Stir-fries
 tools: chef; board; Large bowl; Small bowl; deep; slotted; frying; thermo; Kitchen paper
 - 500 g | pork tenderloin
 - 80 g | potato starch | or cornflour
@@ -3812,6 +4025,7 @@ tip: The second frying drives the last water out of the coat. That is what keeps
 
 # Cola chicken wings
 kind: meat
+more: starter
 from: China
 diet: none
 serves: 3
@@ -3821,6 +4035,9 @@ level: easy
 source: H | meat_dish/可乐鸡翅
 also: kele ji chi, sweet, soy sauce, glazed, poulet
 about: Browned chicken wings simmered in cola and soy sauce until the liquid becomes a glaze.
+taste: Sticky, finger-licking brown wings, candy-sweet and salty with a ginger hint
+feel: sweet, savoury
+family: Braises and stews
 tools: paring; board; Large frying pan; slotted; tongs; colander
 - 12 | chicken wing middles | about 600 g
 - 2 slices | fresh ginger
@@ -3871,6 +4088,9 @@ level: medium
 source: H | meat_dish/回锅肉/回锅肉
 also: Sichuan, pork belly, chilli bean paste, stir-fry, porc
 about: Pork belly boiled, sliced thin, then fried with chilli bean paste and garlic shoots.
+taste: Curled, chewy-crisp pork slices in a salty, fermented, garlicky chilli oil
+feel: savoury, spicy, rich
+family: Stir-fries
 tools: chef; board; wok; pot; tongs; Small bowl; Kitchen paper
 - 400 g | pork belly with skin | in one piece
 - 20 g | fresh ginger | sliced
@@ -3925,6 +4145,9 @@ level: medium
 source: H | meat_dish/新疆大盘鸡/新疆大盘鸡
 also: Xinjiang, Uyghur, potatoes, stew, noodles, poulet
 about: Xinjiang stew of chicken and potatoes with chillies, Sichuan pepper and wide noodles.
+taste: Rustic and saucy, slow heat and tingle, soft potatoes and slippery ribbons
+feel: spicy, savoury
+family: Braises and stews
 tools: chef; board; peeler; wok; spatula; pot; Kitchen paper; thermo
 - 1 kg | chicken legs on the bone | chopped into 4 cm pieces
 - 4 tbsp | vegetable oil
@@ -3988,6 +4211,8 @@ level: medium
 source: H | meat_dish/口水鸡/口水鸡
 also: Sichuan, saliva chicken, cold dish, chilli oil, peanuts, poulet
 about: Cold poached chicken under homemade chilli oil with Sichuan pepper and crushed peanuts.
+taste: Chilled, silky meat drenched in fragrant red oil that numbs and stings
+feel: spicy, nutty, sour
 tools: chef; board; pot; Large bowl; frying; saucepan; sieve; Heatproof bowl; thermo
 - ½ | chicken | about 600 g, on the bone
 - 20 g | fresh ginger | sliced
@@ -4047,6 +4272,9 @@ level: easy
 source: W | Char_Siu_(Chinese_BBQ_pork)
 also: Cantonese, cha shao, roast pork, honey, hoisin, porc
 about: Strips of pork shoulder marinated overnight in soy, hoisin and honey, then roasted hot.
+taste: Charred, sticky edges and juicy slices, honeyed, salty, scented with anise
+feel: sweet, savoury, smoky
+family: Barbecue
 tools: chef; board; Fork; bowl; Freezer bag; roasting; Wire rack; saucepan; Pastry brush; thermo; Aluminium foil
 - 1 kg | pork shoulder | boneless, with some fat
 == Marinade
@@ -4094,6 +4322,9 @@ level: easy
 source: W | Tonkatsu
 also: pork cutlet, panko, breaded, fried, Japanese schnitzel, porc
 about: Thin pork loin in crisp panko crumbs with a sweet, dark sauce and cabbage.
+taste: Airy crunch around lean juicy meat, dipped in tangy, fruity brown sauce
+feel: crisp, savoury, sweet
+family: Breaded cutlets
 tools: chef; board; Meat mallet; Freezer bag; Small bowl; Three shallow bowls; frying; tongs; thermo; Kitchen paper
 - 2 | pork loin cutlets | boneless, 1 cm thick, about 130 g each
 - ½ tsp | salt
@@ -4145,6 +4376,9 @@ level: easy
 source: W | Meat_and_Potatoes_in_Broth_(Niku_Jaga)
 also: stew, simmered, soy sauce, mirin, shirataki, boeuf
 about: Thin beef, potatoes and onion simmered in a small amount of sweet soy broth.
+taste: Homely and soft, potatoes drinking up a gentle sweet-salty broth
+feel: sweet, savoury
+family: Braises and stews
 tools: chef; board; peeler; bowl; colander; Wide saucepan; slotted
 - 500 g | waxy potatoes | about 4 small ones, peeled
 - 100 g | shirataki noodles
@@ -4190,6 +4424,9 @@ level: easy
 source: W | Bulgogi
 also: Korean barbecue, grilled, soy sauce, sesame oil, boeuf
 about: Paper-thin beef in a sweet soy and sesame marinade, seared fast in small batches.
+taste: Caramelised, tender shavings, sweet and nutty-salty, with sesame warmth
+feel: sweet, savoury, smoky
+family: Barbecue
 tools: chef; board; Large bowl; frying; tongs
 - 450 g | beef sirloin | or ribeye, sliced as thin as possible
 - 3 | spring onions | sliced on the slant
@@ -4239,6 +4476,9 @@ level: easy
 source: W | Adobo_Chicken_(Philippine)
 also: Filipino, vinegar, soy sauce, garlic, bay leaf, poulet
 about: Chicken simmered in vinegar and soy sauce, browned, then glazed in the reduced sauce.
+taste: Tangy and salty, vinegar cutting through sticky skin and tender meat
+feel: sour, savoury, salty
+family: Braises and stews
 tools: chef; board; Wide pot with lid; colander; frying; tongs; Kitchen paper; thermo
 - 1.2 kg | chicken legs and wings | 8 pieces
 - 4 cloves | garlic | crushed
@@ -4283,6 +4523,9 @@ level: easy
 source: P | pork-carnitas
 also: pulled pork, chipotle, tacos, shredded, porc
 about: Pork shoulder studded with garlic, slow-cooked for 8 hours and shredded for tacos.
+taste: Juicy, stringy shreds with crisped tips, earthy cumin and mild smoky chilli
+feel: savoury, rich, smoky
+family: Tacos
 tools: paring; board; frying; tongs; Slow cooker; Two forks
 - 1.1 kg | pork shoulder | boneless, fully thawed
 - 1 tsp | salt
@@ -4334,6 +4577,9 @@ level: medium
 source: W | Cochinita_Pibil_(Mexican_Braised_Pork)
 also: Yucatan, achiote, annatto, puerco pibil, pulled pork, tacos
 about: Pork marinated in annatto, citrus and habanero, baked in banana leaves until it shreds.
+taste: Brick-orange, moist shreds, citrus-sour and earthy, with fruity habanero warmth
+feel: sour, savoury, spicy
+family: Tacos
 tools: chef; board; juicer; Spice grinder; blender; Freezer bag; Kitchen gloves; roasting; Aluminium foil; Two forks
 - 2.3 kg | pork shoulder | in 5 cm chunks, fat left on
 - 4 | banana leaves | large, thawed if frozen
@@ -4392,6 +4638,9 @@ level: easy
 source: W | Ropa_Vieja_(Caribbean_Shredded_Beef)
 also: shredded beef, flank steak, peppers, Caribbean, boeuf
 about: Boiled flank steak pulled into threads and simmered with peppers, tomato and wine.
+taste: Soft meat threads in a mellow, winey pepper-tomato sauce, gently sweet
+feel: savoury
+family: Braises and stews
 tools: chef; board; Pressure cooker; dutch; Two forks
 - 1 kg | beef flank steak | in 4 pieces
 - 2 tsp | salt
@@ -4443,6 +4692,9 @@ level: medium
 source: W | Lomo_Saltado_(Peruvian_Steak_Stir-fry)
 also: steak stir-fry, chips, fries, soy sauce, aji amarillo, boeuf
 about: Seared steak strips with onion, tomato, soy sauce and fried potatoes, over white rice.
+taste: Smoky seared beef, juicy tomato tang and fries softening in salty juices
+feel: savoury, smoky, fresh
+family: Stir-fries
 tools: chef; board; peeler; bowl; blender; deep; slotted; wok; thermo; Kitchen paper
 - 900 g | beef tenderloin | or sirloin, in strips 1 cm thick
 - 60 ml | red wine
@@ -4504,6 +4756,9 @@ level: medium
 source: W | Aj%C3%AD_de_Gallina_(Peruvian_Chili_Chicken)
 also: aji amarillo, shredded chicken, pecans, cheese, rice, poulet
 about: Shredded chicken in a thick yellow sauce of chilli, bread, pecans and cheese.
+taste: Spoonably thick, cheesy, nutty yellow sauce with mellow fruity chilli heat
+feel: creamy, savoury, nutty
+family: Braises and stews
 tools: chef; board; grater; pot; saucepan; dutch; blender; Two forks; thermo
 - 1.3 kg | chicken pieces on the bone
 - 1 | chicken stock cube
@@ -4569,6 +4824,9 @@ level: hard
 source: W | Brazilian_Feijoada
 also: black beans, pork stew, farofa, collard greens, cassava, porc
 about: Black bean stew with salted ribs, beef and sausage, with rice, farofa, greens and orange.
+taste: Heavy, smoky, inky beans and salty meats, lightened by juicy citrus
+feel: rich, smoky, savoury
+family: Beans
 tools: chef; board; Large dish with lid; dutch; saucepan; frying; Large frying pan with lid; Small bowl
 == Bean stew
 - 225 g | pork ribs | in single ribs
@@ -4655,6 +4913,9 @@ level: easy
 source: W | Jamaican_Jerk_Chicken
 also: barbecue, grilled, allspice, hot, rum, poulet
 about: Chicken breasts rubbed with rum, mustard, allspice and cayenne, grilled over charcoal.
+taste: Peppery, sweet-spiced crust with blistered smoky edges and a hot kick
+feel: spicy, smoky
+family: Barbecue
 tools: Large bowl; Small bowl; grill; tongs; thermo; Pastry brush
 - 3 tbsp | dark rum
 - 60 g | brown mustard
@@ -4703,6 +4964,9 @@ level: easy
 source: W | Yassa_Poulet_(Senegalese_Chicken)
 also: West African, onions, lemon, mustard, braised
 about: Chicken thighs in a sharp sauce of lemon, mustard and a mountain of soft onions.
+taste: Lemon-sharp and mustardy, with jammy, sweet onions smothering tender meat
+feel: sour, savoury, sweet
+family: African stews
 tools: chef; board; juicer; Large bowl; dutch; tongs; Kitchen paper; thermo
 - 6 | chicken thighs | on the bone, about 1 kg
 - 4 tbsp | olive oil
@@ -4754,6 +5018,9 @@ level: easy
 source: W | Sega_Wat_(Spicy_Ethiopian_Beef_Stew)
 also: berbere, siga wot, injera, spicy, onions, boeuf
 about: Beef simmered until tender in a red sauce of onions and berbere spice.
+taste: Fiery, brick-red, thick gravy with heady layered spice around soft beef
+feel: spicy, rich, savoury
+family: African stews
 tools: chef; board; dutch; spatula
 - 2 tbsp | olive oil
 - 2 | onions | large, finely chopped
@@ -4811,6 +5078,9 @@ level: easy
 source: W | Chicken_Tagine_with_Lemon_and_Olives
 also: Moroccan, cinnamon, ginger, green olives, poulet
 about: Lightly floured chicken simmered with ginger, cinnamon, lemon zest and green olives.
+taste: Bright, salty-bitter olives and citrus peel in a light, gingery, cinnamon sauce
+feel: savoury, sour, fresh
+family: Tagines
 tools: chef; board; grater; juicer; Shallow bowl; Large frying pan with lid; tongs; Kitchen paper; thermo
 - 450 g | chicken breast fillets | skinless, each cut in three
 - 2 tbsp | lemon juice
@@ -4866,6 +5136,9 @@ level: easy
 source: W | Egyptian_Meatballs_(Kofta)
 also: meatballs, kebab, skewers, grilled, minced lamb, boulettes
 about: Minced beef or lamb with onion, herbs and cumin, grilled on skewers.
+taste: Springy, juicy, charred fingers, herby and oniony with warm cumin
+feel: savoury, smoky, herby
+family: Skewers and kebabs
 tools: grater; chef; board; Large bowl; Skewers; grill; Pastry brush; tongs; thermo
 - 1 | onion | small
 - 500 g | minced beef | or minced lamb, about 20 % fat
@@ -4912,6 +5185,9 @@ level: easy
 source: P | chicken-shawarma
 also: sandwich, pita, kebab, cumin, wrap, poulet
 about: Chicken thighs in lemon, cumin and cinnamon, seared, sliced and packed into pita.
+taste: Lemony, cinnamon-warm browned meat with cool crunchy salad in soft bread
+feel: savoury, sour, fresh
+family: Sandwiches
 tools: chef; board; juicer; grater; Large bowl; Small bowl; frying; tongs; thermo
 - 800 g | boneless chicken thighs | skinless
 - 4 | pita breads
@@ -4962,6 +5238,9 @@ level: easy
 source: W | Chicken_Karahi_(Pakistani_Chicken_with_Tomato_and_Peppers)
 also: kadai, curry, tomato, green chillies, wok, poulet
 about: Chicken on the bone cooked down with garlic, tomatoes and whole red chillies.
+taste: Clinging, tart tomato masala with sharp garlic and a hot, green bite
+feel: spicy, savoury, sour
+family: Indian curries
 tools: chef; board; Large bowl; Wok with lid; spatula; thermo
 - 1 kg | chicken pieces on the bone | skinned, in 8 to 10 small pieces
 - 2 tbsp | garlic paste
@@ -5011,6 +5290,9 @@ level: easy
 source: W | Mussels_in_Onion_and_Butter_Sauce_(Moules_Mariniere)
 also: seafood, shellfish, sherry, onion, steamed
 about: Mussels steamed open in sherry with golden shallots, butter and parsley.
+taste: Plump, briny morsels in a buttery, faintly nutty broth for bread-dipping
+feel: savoury, light, rich
+family: Shellfish
 tools: pot; chef; board; bowl; colander; slotted
 - 2 kg | mussels | in the shell
 - 60 g | butter
@@ -5053,6 +5335,9 @@ level: medium
 source: W | Fish_and_Chips
 also: cod, haddock, batter, deep-fried, potatoes
 about: Battered white fish and thick chips, fried twice, with salt, lemon and malt vinegar.
+taste: Crunchy puffed batter, moist white flakes, fluffy chips and a vinegar sting
+feel: crisp, savoury, salty
+family: Fried fish
 tools: deep; thermo; slotted; peeler; chef; board; bowl; whisk; Clean tea towel; Wire rack; Kitchen paper
 - 800 g | floury potatoes | 4 large
 - 1 l | vegetable oil | for deep-frying
@@ -5105,6 +5390,9 @@ level: medium
 source: W | Fish_Pie
 also: salmon, haddock, prawns, mashed potato, gratin
 about: Salmon, smoked haddock and shellfish baked under nutmeg mash with a cheese crust.
+taste: Smoky, creamy seafood in white sauce under cheesy, browned, fluffy potato
+feel: creamy, savoury, smoky
+family: Pies
 tools: pot; saucepan; peeler; chef; board; colander; masher; slotted; grater; dish
 - 1 kg | floury potatoes
 - 200 g | salmon fillet
@@ -5152,6 +5440,7 @@ tip: Smoked haddock is salty. Taste the mash before you salt it.
 
 # Gravlax
 kind: fish
+more: starter
 from: Sweden
 diet: none
 serves: 6
@@ -5161,6 +5450,9 @@ level: easy
 source: W | Gravlax
 also: salmon, cured, dill, raw fish, gin, starter
 about: Raw salmon cured for four days with salt, sugar, juniper, dill and gin.
+taste: Cold, buttery-firm slices, sweet-salty with piney, aniseed, boozy notes
+feel: salty, fresh, herby
+family: Cured fish
 tools: chef; board; mortar; Tweezers; Freezer bag; dish; Kitchen paper
 - 800 g | salmon fillet | with skin, from the thick end, 3 to 5 cm thick
 - 35 g | fine salt
@@ -5201,6 +5493,8 @@ level: medium
 source: W | Teriyaki_Salmon
 also: grilled, barbecue, soy, ginger, marinade
 about: Salmon marinated in soy, ginger and chilli, then grilled over hot coals.
+taste: Sweet, salty, smoky glaze on moist, flaky pink fish with chilli prickle
+feel: savoury, sweet, smoky
 tools: blender; grater; grill; tongs; Freezer bag; Kitchen paper; Pastry brush; Aluminium foil; Charcoal, 2 kg
 - 4 | salmon fillets | with skin, about 170 g each, no bones
 - 1 tbsp | sesame oil
@@ -5241,6 +5535,7 @@ keep: 2 days in the fridge. Good cold, flaked over rice.
 
 # Gambas al ajillo (Garlic prawns)
 kind: fish
+more: starter
 from: Spain
 diet: none
 serves: 4
@@ -5250,6 +5545,9 @@ level: easy
 source: W | Gambas_al_Ajillo_(Garlic_Shrimp)
 also: shrimp, tapas, sherry, paprika, starter
 about: Prawns fried for three minutes in garlic oil with sherry, lemon and paprika.
+taste: Sizzling, snappy shellfish in garlicky, peppery-sweet oil with a lemon splash
+feel: savoury, rich
+family: Shellfish
 tools: frying; paring; chef; board; Kitchen paper
 - 450 g | large raw prawns | about 25
 - 60 ml | olive oil
@@ -5279,6 +5577,7 @@ tip: Bring it to the table in the hot pan, with bread for the oil.
 
 # Peruvian ceviche
 kind: fish
+more: starter
 from: Peru
 diet: none
 serves: 8
@@ -5288,6 +5587,9 @@ level: medium
 source: W | White_Fish_Ceviche_(Cebiche_de_Pescado)
 also: cebiche, raw fish, lime, corn, sweet potato
 about: Cubes of raw white fish firmed in lime juice, with chilli, onion, corn and sweet potato.
+taste: Icy, lip-smacking sour and hot, firm fish against sweet corn and root
+feel: sour, spicy, fresh
+family: Ceviche
 tools: pot; chef; board; juicer; Large bowl; colander; Kitchen gloves
 - 5 | sweet potatoes | about 1 kg
 - 4 | corn cobs | each cut into 4 pieces
@@ -5337,6 +5639,9 @@ level: easy
 source: W | Moqueca_de_Peixe_(Brazilian_Seafood_Stew)
 also: Bahia, coconut milk, palm oil, dendê, peppers
 about: White fish layered with peppers and tomatoes, cooked in coconut milk and red palm oil.
+taste: Orange, coconut-silky broth, nutty and mild, around soft flaking fish
+feel: creamy, savoury
+family: Fish in sauce
 tools: dutch; chef; board; juicer; bowl; Ladle
 - 1 kg | firm white fish | cod, hake or pollock, in strips two fingers wide
 - 1 | lemon | juiced
@@ -5381,6 +5686,8 @@ level: medium
 source: W | Salt_Cod_and_Potato_Casserole_(Bacalhau_%C3%A0_Gomes_de_S%C3%A1)
 also: bacalao, morue, Porto, olives, eggs, casserole
 about: Soaked salt cod baked with potatoes, soft onions and olive oil, topped with eggs and olives.
+taste: Salty flakes, soft potato and sweet onion, slick with fruity oil
+feel: salty, savoury, rich
 tools: Large bowl; pot; saucepan; frying; colander; paring; chef; board; dish
 - 900 g | salt cod
 - 900 g | waxy potatoes | about 6
@@ -5422,6 +5729,7 @@ keep: 2 days in the fridge. Reheat it covered, at 160 °C, for 25 minutes.
 
 # Thai fish cakes (Tod mun)
 kind: fish
+more: starter
 from: Thailand
 diet: none
 serves: makes 20
@@ -5431,6 +5739,9 @@ level: easy
 source: W | Tod_Mun_(Thai_Fish_Cakes)
 also: starter, snack, red curry, fried, lime leaf
 about: Small, springy fish cakes with red curry paste, green beans and lime leaf.
+taste: Bouncy, rubbery-in-a-good-way patties with curry heat and citrus-leaf perfume
+feel: spicy, savoury, herby
+family: Fried fish
 tools: chef; board; bowl; blender; frying; spatula; Kitchen paper
 - 3 | fresh makrut lime leaves | also called kaffir lime
 - 120 g | green beans
@@ -5468,6 +5779,7 @@ keep: 2 days in the fridge. Raw mix: 1 day. Reheat in a dry frying pan, 2 minute
 
 # Crab cakes
 kind: fish
+more: starter
 from: United States
 diet: none
 serves: 4
@@ -5477,6 +5789,9 @@ level: easy
 source: W | Crab_Cakes
 also: Maryland, shellfish, fried, caper sauce, starter
 about: Eight pan-fried crab patties with a lemon, caper and garlic mayonnaise.
+taste: Crisp crust, sweet moist shellfish inside, with a zesty, salty creamy dollop
+feel: savoury, crisp, creamy
+family: Shellfish
 tools: bowl; Small bowl; frying; spatula; grater; juicer; chef; board; Kitchen paper
 - 450 g | crab meat | drained, or crab sticks
 - 100 g | dry breadcrumbs with Italian herbs
@@ -5527,6 +5842,9 @@ level: medium
 source: W | Keralan_Prawns
 also: shrimp, curry, coconut, curry leaves, dry curry
 about: Prawns simmered with sour kudampuli and coconut, then fried almost dry with spices.
+taste: Dry, dark, sticky coating, smoky-sour and hot, with chewy coconut bits
+feel: spicy, sour, savoury
+family: Shellfish
 tools: paring; chef; board; saucepan; wok
 - 500 g | raw prawns | whole
 - 2 pieces | kudampuli (Malabar tamarind) | rinsed
@@ -5579,6 +5897,8 @@ level: easy
 source: H | aquatic/清蒸鲈鱼/清蒸鲈鱼
 also: whole fish, ginger, spring onion, soy, Guangdong
 about: Whole sea bass steamed for ten minutes with ginger, then dressed with soy and hot oil.
+taste: Delicate, silky white flakes, clean and gingery under warm salty oil
+feel: light, savoury, fresh
 tools: steamer; spatula; Heatproof plate; Chopsticks; chef; board; Small bowl; saucepan; Kitchen paper
 - 30 g | fresh ginger | peeled
 - 3 | spring onions
@@ -5622,6 +5942,9 @@ level: hard
 source: H | aquatic/油焖大虾/油焖大虾
 also: shrimp, sweet and salty, Sichuan pepper, spring onion oil
 about: Whole prawns fried in spring onion oil, then braised until the sauce turns to glaze.
+taste: Juicy, shell-on sweetness lacquered with salty-sweet, onion-fragrant red glaze
+feel: sweet, savoury
+family: Shellfish
 tools: Kitchen scissors; Cocktail stick; wok; sieve; Small bowl; tongs; chef; board; Kitchen paper
 - 20 | large raw prawns | whole, with heads and shells, about 500 g
 - 100 ml | vegetable oil
@@ -5671,6 +5994,9 @@ level: medium
 source: H | aquatic/红烧鱼
 also: whole fish, carp, soy, chilli, Chinese home cooking
 about: Whole fried fish simmered in a dark, sweet and salty sauce with ginger and chilli.
+taste: Crisp-edged soft fish in thick, glossy, sweet-salty sauce with gentle burn
+feel: savoury, sweet
+family: Fish in sauce
 tools: wok; spatula; chef; board; Kitchen paper
 - 1 | whole carp | 400 to 500 g, scaled and gutted; sea bream has fewer bones
 - 3 slices | fresh ginger | in thin strips
@@ -5727,6 +6053,9 @@ level: easy
 source: W | Chraime_(Sephardic_Fish_and_Vegetable_Casserole)
 also: Jewish, Israel, paprika, potatoes, one pot, peppers
 about: White fish steamed over potatoes and peppers with paprika, tomatoes and olive oil.
+taste: Moist fish and soft potatoes in red, fruity oil with a slow glow
+feel: savoury, spicy
+family: Fish in sauce
 tools: dutch; peeler; chef; board
 - 2 | large floury potatoes | about 600 g
 - 2 | red peppers | in wedges 1 cm thick
@@ -5771,6 +6100,8 @@ level: easy
 source: P | baked-trout
 also: whole fish, foil, garlic, oven, butter
 about: Whole trout with garlic butter inside, wrapped in thin bacon and baked in foil.
+taste: Smoky, crisp wrapping around delicate, garlicky-buttery flesh with a faint tingle
+feel: savoury, smoky, salty
 tools: chef; board; Aluminium foil; sheet; Kitchen paper
 - 2 | whole trout | gutted, about 300 g each
 - 2 cloves | garlic | finely chopped
@@ -5811,6 +6142,9 @@ level: hard
 source: W | Bouillabaisse
 also: Marseille, fish stew, saffron, rouille, soup
 about: Marseille fish stew with saffron and potatoes, its broth poured over toast with rouille.
+taste: Heady sea-and-saffron broth, garlicky paste melting into soaked toast
+feel: savoury, rich
+family: Fish in sauce
 tools: pot; saucepan; chef; board; peeler; colander; mortar; slotted; Ladle; Large serving platter; Kitchen scissors; Oven gloves
 - 660 g | conger eel | all fish weighed whole, scaled and gutted
 - 660 g | monkfish
@@ -5880,6 +6214,9 @@ level: easy
 source: W | Smoking_Shrimp_Creole
 also: prawns, Louisiana, chipotle, tomato, rice
 about: Shrimp in a thick tomato sauce with peppers, celery and smoky chipotle, over brown rice.
+taste: Plump shellfish in smoky, tangy red sauce over chewy, nutty grains
+feel: smoky, spicy, savoury
+family: Shellfish
 tools: chef; board; saucepan; sieve; frying; spatula
 - 150 g | long-grain brown rice
 - 1 tsp | rapeseed oil
@@ -5921,6 +6258,7 @@ keep: Sauce and shrimp: 2 days in the fridge. Cool the rice within 1 hour, chill
 
 # Tuna fish cakes
 kind: fish
+more: starter
 from: United Kingdom
 diet: none
 serves: 4
@@ -5930,6 +6268,9 @@ level: easy
 source: W | Tuna_Fish_Cakes
 also: canned fish, mashed potato, leftovers, patties, family
 about: Twelve crisp cakes of canned tuna, mashed potato, corn, peas and herbs.
+taste: Crunchy gold outside, soft and homely within, dotted with sweet kernels
+feel: crisp, savoury
+family: Fried fish
 tools: Large bowl; saucepan; Plate; frying; spatula; chef; board; colander; Kitchen paper
 - 700 g | mashed potatoes | cold and firm
 - 1 can (425 g) | tuna | well drained
@@ -5974,6 +6315,9 @@ level: easy
 source: W | Onion_Soup
 also: soupe à l'oignon, gratinée, Gruyère, beef stock, port
 about: Golden onions in beef stock with port, under toasted bread and browned Gruyère.
+taste: Sweet, jammy, brown broth with stringy molten cheese over sodden bread
+feel: savoury, sweet, rich
+family: Clear soups
 tools: chef; board; dutch; grater; Ladle; Ovenproof soup bowls; sheet
 - 25 g | butter
 - 500 g | onions | about 4, thinly sliced
@@ -6030,6 +6374,9 @@ level: easy
 source: W | Potato_and_Leek_Soup
 also: poireau, lettuce, blended, smooth, make ahead
 about: Smooth soup of potatoes, leek and lettuce, light and without cream.
+taste: Smooth, gentle and earthy, a thin velvet that tastes clean and green
+feel: light, savoury
+family: Vegetable soups
 tools: chef; board; peeler; colander; pot; blender; sieve; Kitchen string; Clean tea towel
 - 1 | leek
 - 1 tbsp | olive oil
@@ -6082,6 +6429,9 @@ level: easy
 source: W | Butternut_Squash_Soup
 also: pumpkin, courge, roasted, sherry, nutmeg, autumn
 about: Roasted squash and onions blended smooth, with sherry, garlic and nutmeg.
+taste: Thick orange velvet, naturally sweet and nutty from roasting, warmly spiced
+feel: sweet, creamy
+family: Vegetable soups
 tools: chef; board; sheet; blender; pot; grater
 - 1 | butternut squash | about 1.2 kg
 - 2 | onions | peeled, cut in half
@@ -6129,6 +6479,9 @@ level: easy
 source: W | Gazpacho
 also: cold soup, tomato, cucumber, summer, Andalusia, raw
 about: Cold, coarse soup of raw tomatoes, peppers and cucumber, with crisp toppings.
+taste: Chilled, tangy, garlicky liquid salad with crunchy bits on top
+feel: fresh, sour, light
+family: Cold soups
 tools: chef; board; peeler; pot; slotted; Large bowl; blender; frying; Small bowls
 - 50 g | stale white bread | 2 to 3 days old, no crust
 - 450 g | ripe tomatoes
@@ -6184,6 +6537,9 @@ level: medium
 source: W | Ukrainian_Borscht
 also: borshch, beetroot, cabbage, beef, beans, sour cream
 about: Beetroot and cabbage soup with beef and beans, finished with garlic, dill and bacon.
+taste: Ruby, earthy-sweet and hearty, rounded with cool sourness and smoky crumbs
+feel: savoury, sweet, sour
+family: Vegetable soups
 tools: Large bowl; colander; saucepan; pot; Ladle; slotted; peeler; chef; board; frying; blender
 - 90 g | dried white beans
 - 1 kg | beef shin | with the bone
@@ -6250,6 +6606,9 @@ level: easy
 source: P | minestrone-soup
 also: vegetable soup, beans, pasta, tomato, courgette
 about: Thick tomato soup with vegetables, white beans and small pasta.
+taste: Chunky, warming tomato broth with soft beans, pasta and salty cheese
+feel: savoury, herby
+family: Vegetable soups
 tools: chef; board; peeler; pot; colander; grater
 - 2 tbsp | olive oil
 - 1 | onion | in small cubes
@@ -6306,6 +6665,9 @@ level: medium
 source: W | New_England_Clam_Chowder
 also: shellfish, milk, potato, salt pork, Boston
 about: Milky clam soup with potato, onion and crisp cubes of salt pork.
+taste: Thick, briny, milky spoonfuls with soft potato and salty crunch
+feel: creamy, savoury, salty
+family: Chowders
 tools: chef; board; peeler; sieve; bowl; dutch; slotted; saucepan; whisk
 - 450 g | canned chopped clams | with their liquid
 - 85 g | salt pork | in 5 mm cubes
@@ -6359,6 +6721,9 @@ level: easy
 source: W | Cullen_Skink_(Haddock_and_Potato_Soup)
 also: Scotland, smoked fish, potato, milk, chowder
 about: Smoked haddock in a milk broth thickened with mashed potato and butter.
+taste: Smoky, salty fish in a soft, milky, buttery, comforting thickness
+feel: smoky, creamy, savoury
+family: Chowders
 tools: chef; board; frying; slotted; sieve; bowl; pot; whisk
 - 900 g | smoked haddock | on the bone, or 600 g of fillet
 - 1 | onion | finely chopped
@@ -6408,6 +6773,9 @@ level: easy
 source: W | Cream_of_Mushroom_Soup
 also: velouté, champignon, blended, starter, roux
 about: Mushrooms cooked pale in butter, simmered in milk and blended smooth with cream.
+taste: Pale, silky and woodsy, mellow with cream and a soft pepper
+feel: creamy, savoury
+family: Cream soups
 tools: chef; board; dutch; whisk; blender; Small bowl; Clean tea towel
 - 40 g | butter
 - 240 g | button mushrooms | sliced
@@ -6464,6 +6832,9 @@ level: easy
 source: W | Goulash_Soup
 also: Hungary, beef, paprika, caraway, potatoes, winter
 about: Beef and potato soup, red with sweet paprika, sharpened with vinegar and caraway.
+taste: Brick-red, peppery broth with a sour snap and aniseed-like seed warmth
+feel: savoury, spicy, sour
+family: Clear soups
 tools: chef; board; peeler; dutch; slotted; bowl
 - 2 tbsp | vegetable oil
 - 500 g | beef shin or chuck | in 1.5 cm cubes
@@ -6523,6 +6894,9 @@ level: easy
 source: P | finnish-salmon-soup
 also: fish soup, dill, cream, potatoes, leek
 about: Salmon, potatoes and leek in a buttery broth with cream and dill.
+taste: Mild, buttery broth with tender pink fish and grassy, aniseed dill
+feel: creamy, light, savoury
+family: Chowders
 tools: chef; board; peeler; colander; pot; fillet
 - 1 | leek | sliced and well rinsed
 - 900 g | waxy potatoes | about 6, in 2 cm cubes
@@ -6570,6 +6944,9 @@ level: easy
 source: W | Tom_Kha_Kai
 also: galangal, lemongrass, coconut milk, lime, mushrooms
 about: Chicken and mushrooms in coconut milk infused with galangal, lemongrass, chilli and lime.
+taste: Coconut-sweet, sour and hot at once, perfumed like ginger and lemon peel
+feel: creamy, sour, spicy
+family: Asian broths
 tools: pot; chef; board; Ladle
 - 775 ml | chicken stock
 - 600 ml | coconut milk
@@ -6617,6 +6994,9 @@ level: easy
 source: W | Tom_Yum_Gai
 also: lemongrass, lime leaves, chilli, fish sauce, straw mushrooms
 about: Clear, hot and sour chicken broth with lemongrass, lime leaves, mushrooms and whole chillies.
+taste: Thin, piercingly sour, searing broth with a citrusy, grassy scent
+feel: spicy, sour, light
+family: Clear soups
 tools: pot; saucepan; mortar; sieve; chef; board; Ladle
 - 250 g | jasmine rice
 - 700 ml | chicken stock
@@ -6665,6 +7045,9 @@ level: medium
 source: W | Ph%E1%BB%9F_G%C3%A0_(Vietnamese_Chicken_Noodle_Soup)
 also: star anise, rice noodles, broth, hoisin, lime
 about: Rice noodles and poached chicken in a clear broth scented with star anise and cinnamon.
+taste: Clear, fragrant broth, faintly sweet-spiced, with slippery noodles and crunchy herbs
+feel: light, fresh, savoury
+family: Vietnamese noodles
 tools: pot; Second large pot; sieve; colander; tongs; slotted; thermo; chef; board; Cheesecloth; Kitchen string
 == Spice bag
 - 1 tsp | fennel seeds
@@ -6734,6 +7117,9 @@ level: easy
 source: W | Miso_Soup
 also: tofu, mushrooms, wakame, seaweed, breakfast
 about: Light soup of miso with tofu, mushrooms, spring onions and seaweed.
+taste: Delicate, salty, fermented broth with silky curd and slick sea greens
+feel: savoury, salty, light
+family: Clear soups
 tools: saucepan; chef; board; Small bowl
 - ½ tsp | sesame oil
 - 2 | spring onions | finely chopped
@@ -6775,6 +7161,9 @@ level: easy
 source: W | Hot_and_Sour_Soup
 also: tofu, bamboo shoots, vinegar, mushrooms, egg drop
 about: Thickened chicken broth, sharp with vinegar and pepper, with tofu and ribbons of egg.
+taste: Slippery, gloopy-thick soup where vinegar tang meets peppery throat heat
+feel: sour, spicy, savoury
+family: Clear soups
 tools: Large saucepan; Small bowl; chef; board; Ladle
 - 1.4 l | chicken stock | low in salt
 - 65 ml | soy sauce
@@ -6826,6 +7215,9 @@ level: easy
 source: W | Tortilla_Soup
 also: chicken, tomato, jalapeño, tortilla chips, slow cooker, Tex-Mex
 about: Chicken and tomato soup with jalapeño, served over tortilla chips, cheese and black olives.
+taste: Tangy tomato broth where crunchy chips slowly soften under melting cheese
+feel: savoury, spicy
+family: Clear soups
 tools: dutch; chef; board; tongs; Box grater; Ladle
 - 3 tbsp | olive oil
 - 1 | onion | chopped
@@ -6873,6 +7265,9 @@ level: easy
 source: W | Egyptian_Lentil_Soup
 also: red lentils, cumin, lemon, turmeric, Ramadan
 about: Smooth red lentil soup with cumin, coriander, turmeric and a little lemon.
+taste: Earthy, silken golden puree, mellow with cumin and a lemony finish
+feel: savoury, creamy, light
+family: Cream soups
 tools: dutch; blender; chef; board; sieve
 - 200 g | red lentils
 - 2 tbsp | olive oil
@@ -6923,6 +7318,9 @@ level: easy
 source: W | Carrot_and_Coriander_Soup
 also: vegetable soup, cilantro, blended soup, carottes
 about: Blended carrot soup with ground coriander, and a bunch of fresh coriander at the end.
+taste: Sweet, smooth orange soup with a citrusy, leafy, green fragrance
+feel: sweet, fresh, light
+family: Vegetable soups
 tools: pot; blender; peeler; chef; board
 - 1 tbsp | olive oil
 - 1 | large onion | in small dice
@@ -6965,6 +7363,9 @@ level: medium
 source: W | Soto_Ayam_(Indonesian_Chicken_Noodle_Soup)
 also: turmeric, galangal, candlenut, glass noodles, bean sprouts
 about: Yellow turmeric chicken broth poured over noodles, cabbage, egg and fried potatoes.
+taste: Golden, gingery broth with layers of slippery, soft, crunchy and fried
+feel: savoury, fresh
+family: Noodle soups
 tools: pot; saucepan; frying; blender; sieve; slotted; tongs; thermo; chef; board
 == Spice paste
 - 5 g | fresh turmeric | peeled, or 1 tsp ground turmeric
@@ -7038,6 +7439,9 @@ level: medium
 source: W | Ghanaian_Peanut_Soup_(Nkatenkwan)
 also: groundnut soup, chicken, peanut butter, okra, arachide
 about: Chicken in a thick, hot soup of peanut butter, tomatoes, ginger and chilli, with okra.
+taste: Velvety, nutty and hot, coating the lips, with dough to scoop it
+feel: nutty, spicy, rich
+family: African stews
 tools: pot; saucepan; blender; slotted; whisk; chef; board; thermo
 - 1.4 kg | chicken pieces, bone in
 - 2 | onions | peeled, ends trimmed, left whole
@@ -7095,6 +7499,9 @@ level: easy
 source: H | soup/玉米排骨汤/玉米排骨汤
 also: spare ribs, sweetcorn, carrot, ginger, clay pot
 about: Pork ribs simmered for an hour with sweetcorn, carrot and ginger in a clear broth.
+taste: Clean, sweet-savoury liquor with gnawable tender meat and juicy kernels
+feel: light, sweet, savoury
+family: Clear soups
 tools: dutch; pot; frying; slotted; chef; board; Kettle
 - 650 g | pork spare ribs | chopped into 4 cm pieces by the butcher
 - ½ | leek | in 4 cm lengths, crushed with the flat of the knife
@@ -7146,6 +7553,9 @@ level: easy
 source: H | soup/西红柿鸡蛋汤
 also: egg ribbons, quick soup, ginger, spring onion
 about: Fried tomato simmered in water, with ribbons of egg and a few drops of sesame oil.
+taste: Thin, sweet-tart, homely broth with soft wisps like silk ribbons
+feel: light, savoury, sour
+family: Clear soups
 tools: wok; bowl; chef; board; Chopsticks
 - 1 | large ripe tomato | in 2 cm chunks
 - 1 | spring onion | finely chopped
@@ -7191,6 +7601,9 @@ level: easy
 source: W | Black_Bean_Soup
 also: Tex-Mex, beans, cumin, jalapeño, batch cooking, frijoles
 about: Big pot of black beans simmered with peppers, cumin and bay, served with sour cream.
+taste: Dense, dark, earthy and smoky-spiced, cooled by tangy white dollops
+feel: savoury, rich
+family: Vegetable soups
 tools: Very large pot (8 l); colander; chef; board; Ladle
 - 1.1 kg | dried black beans
 - 1½ | large onions | diced
@@ -7241,6 +7654,9 @@ level: hard
 source: W | Chicken_Soup_with_Dumplings
 also: homemade stock, choux dumplings, roux, leek, chives, Sunday lunch
 about: Homemade chicken stock thickened with roux, with chive dumplings, carrots, celery and chicken.
+taste: Fluffy, tender herbed puffs in a silky, deeply meaty, creamy broth
+feel: creamy, savoury, rich
+family: Clear soups
 tools: Very large pot (10 l); Second large pot; saucepan; sieve; slotted; whisk; bowl; Electric hand mixer; Ladle; Baking paper; chef; board; peeler
 == Stock
 - 2.3 kg | chicken bones, necks and backs
@@ -7328,6 +7744,9 @@ level: easy
 source: W | Caesar_Salad
 also: romaine, croutons, egg, Worcestershire, starter, laitue
 about: Romaine tossed with olive oil, Worcestershire sauce and soft-boiled egg, with garlic croutons.
+taste: Cold crunchy leaves slicked in soft yolk, salty-tangy, with garlicky toast
+feel: crisp, savoury, fresh
+family: Green salads
 tools: saucepan; frying; Large bowl; Salad spinner; tongs; chef; board; bread
 - 2 | eggs
 - 50 ml | extra-virgin olive oil
@@ -7370,6 +7789,9 @@ level: medium
 source: W | Ni%C3%A7oise_Salad
 also: anchovies, artichokes, olives, tomatoes, Nice, tuna
 about: Tomatoes, broad beans, raw artichokes, peppers, eggs, anchovies and olives, without potato or rice.
+taste: Raw, crunchy and juicy, punctuated by salty fish and briny olives
+feel: fresh, salty, light
+family: Green salads
 tools: saucepan; colander; Large salad bowl; Small bowl; chef; paring; board; peeler
 - 3 | eggs
 - 10 | medium tomatoes
@@ -7421,6 +7843,9 @@ level: easy
 source: P | greek-salad
 also: feta, cucumber, tomato, olives, oregano, horiatiki
 about: Tomato, cucumber, pepper, lettuce and olives with feta and a lemon and herb dressing.
+taste: Cool, crisp and juicy with sharp lemon and crumbly salty cheese
+feel: fresh, salty, sour
+family: Green salads
 tools: Large bowl; Small bowl; whisk; chef; board
 - 100 g | lettuce | torn
 - 4 | tomatoes | in wedges
@@ -7464,6 +7889,9 @@ level: easy
 source: W | Tabbouleh_I
 also: bulgur, parsley, lemon, mezze, taboulé
 about: Bulgur soaked in lemon juice and olive oil, mixed with parsley, tomatoes and peppers.
+taste: Very lemony, grassy and chewy, moist grains among heaps of green herb
+feel: fresh, herby, sour
+family: Grain and bean salads
 tools: sieve; Large bowl; saucepan; slotted; juicer; chef; board
 - 180 g | medium bulgur wheat
 - 120 ml | lemon juice | from 3 to 4 lemons
@@ -7508,6 +7936,9 @@ level: easy
 source: W | Fattoush
 also: sumac, pita, purslane, lemon, mezze, bread salad
 about: Lettuce, cucumber, tomato and herbs in a lemon and sumac dressing, with crisp pita.
+taste: Crackling bread shards among cool greens, tart like sour plum and mint
+feel: fresh, sour, crisp
+family: Green salads
 tools: Small saucepan; whisk; sheet; Large bowl; Salad spinner; chef; board
 == Dressing
 - 120 ml | water
@@ -7560,6 +7991,9 @@ level: easy
 source: W | Coleslaw_I
 also: cabbage, mayonnaise, barbecue, raw, chou
 about: Shredded white cabbage and red onion in mayonnaise and cider vinegar.
+taste: Squeaky-crisp shreds in a light, creamy, vinegary coat, mildly sweet
+feel: crisp, creamy, fresh
+family: Slaws
 tools: Large bowl; Small bowl; mandoline; chef; board
 - 1 | white cabbage | small, about 900 g
 - 1 | red onion | thinly sliced
@@ -7595,6 +8029,9 @@ level: easy
 source: W | German_Potato_Salad
 also: bacon, mustard, cider vinegar, warm salad, potatoes
 about: Warm sliced potatoes in a sweet and sour sauce with bacon, mustard and vinegar.
+taste: Warm, soft slices soaked in smoky, mustardy, sweet-sour dressing
+feel: sour, smoky, savoury
+family: Potatoes
 tools: pot; colander; frying; whisk; Large bowl; peeler; chef; board
 - 790 g | waxy red potatoes | peeled, in 5 mm slices
 - 115 g | bacon | in small pieces
@@ -7646,6 +8083,9 @@ level: easy
 source: W | Waldorf_Salad
 also: apple, walnuts, celery, raisins, mayonnaise
 about: Apples, celery, walnuts and raisins in a light mayonnaise, on lettuce leaves with cherries.
+taste: Sweet, juicy crunch with waxy-bitter nuts and a soft creamy coating
+feel: sweet, crisp, nutty
+family: Green salads
 tools: bowl; Small bowl; sieve; chef; board
 - 80 g | raisins
 - 1 | Granny Smith apple | large
@@ -7687,6 +8127,9 @@ level: easy
 source: W | Shopska_Salata_(Tomato,_Cucumber,_and_Bell_Pepper_Salad)
 also: tomato, cucumber, sirene, feta, roasted peppers
 about: Diced tomatoes, cucumbers and roasted peppers under a layer of grated white cheese.
+taste: Cool, sweet charred peppers and juicy chunks under snowy, tangy salt
+feel: fresh, salty, light
+family: Green salads
 tools: sheet; bowl; Box grater; chef; board
 - 2 | green or red peppers
 - 4 | tomatoes
@@ -7727,6 +8170,9 @@ level: easy
 source: W | Potato_Gratin
 also: dauphinois, cream, Gruyère, garlic, pommes de terre
 about: Thin potato slices baked in garlic cream with lemon zest under a Gruyère crust.
+taste: Molten, garlicky cream between tender slices, nutty brown cheese on top
+feel: creamy, rich
+family: Gratins
 tools: mandoline; Large bowl; dish; grater; Box grater; peeler; chef; board; Clean tea towel
 - 900 g | waxy potatoes | about 5 medium, peeled
 - 4 cloves | garlic | finely chopped
@@ -7772,6 +8218,9 @@ level: easy
 source: P | creamy-mashed-potatoes
 also: bacon, cheese, mayonnaise, spring onions, purée, creamy
 about: Potatoes mashed with warm milk and mayonnaise, then mixed with cheese and fried bacon.
+taste: Lumpy, fluffy and indulgent, with smoky crisp bits and sharp cheese
+feel: rich, creamy, salty
+family: Potatoes
 tools: pot; colander; frying; Small saucepan; masher; Box grater; peeler; chef; board
 - 1 kg | floury potatoes | peeled, in 4 cm pieces
 - 12 slices | smoked bacon | in small pieces
@@ -7821,6 +8270,9 @@ level: easy
 source: W | Crispy_Roast_Potatoes
 also: oven, garlic, Italian herbs, roasted, pommes de terre
 about: Parboiled potato cubes, floured, dried, then roasted very hot with garlic and herbs.
+taste: Shatteringly crunchy cubes with floury centres and a garlicky herb crust
+feel: crisp, savoury, herby
+family: Potatoes
 tools: pot; colander; Wire rack; sheet; Large bowl; spatula; chef; board
 - 1.2 kg | red-skinned potatoes | about 5 large, in 4 cm cubes, skin on
 - 180 ml | olive oil
@@ -7866,6 +8318,9 @@ level: easy
 source: W | Colcannon
 also: mashed potatoes, cabbage, leek, Gouda, St Patrick's Day
 about: Mashed potato with cabbage, leeks, cream and plenty of butter, baked under Gouda.
+taste: Buttery, soft mash with sweet greens beneath a chewy, nutty cheese lid
+feel: rich, creamy, savoury
+family: Potatoes
 tools: pot; colander; frying; dish; slotted; Box grater; Large bowl; peeler; chef; board
 - 450 g | floury potatoes | peeled or not, in large pieces
 - ½ tsp | salt | to taste
@@ -7916,6 +8371,8 @@ level: easy
 source: W | Danish_Braised_Cabbage_(R%C3%B8dk%C3%A5l)
 also: Christmas, sweet and sour, chou rouge, vinegar, make ahead
 about: Red cabbage cooked slowly with butter, vinegar and sugar until soft, sweet and sour.
+taste: Silky-soft purple shreds, tangy like pickle and sweet like jam
+feel: sweet, sour
 tools: dutch; Large bowl; chef; board
 - 2.25 kg | red cabbage | about 2 medium heads
 - 55 g | butter
@@ -7950,6 +8407,7 @@ tip: Make it the day before: it tastes better reheated. A cinnamon stick, 3 clov
 
 # Smacked cucumber salad (Pai huang gua)
 kind: side
+more: starter
 from: China
 diet: none
 serves: 2
@@ -7959,6 +8417,9 @@ level: easy
 source: H | vegetable_dish/凉拌黄瓜
 also: cold dish, garlic, vinegar, sesame oil, concombre
 about: Crushed cucumber with garlic, vinegar, soy sauce and sesame oil, served cold.
+taste: Cold, snappy, split chunks in a biting garlic and vinegar slick
+feel: fresh, crisp, sour
+family: Pickles
 tools: chef; board; bowl
 - 400 g | cucumber | 1 large or 2 to 3 small, peeled if the skin is thick
 - 1 tsp | sugar
@@ -7997,6 +8458,9 @@ level: medium
 source: H | vegetable_dish/酸辣土豆丝
 also: stir-fry, vinegar, dried chilli, julienne, potato
 about: Fine potato matchsticks stir-fried fast with peppers, dried chillies and black vinegar, still crunchy.
+taste: Crunchy threads, nothing like soft potato, tart and tingling with chilli
+feel: sour, crisp, spicy
+family: Stir-fries
 tools: wok; mandoline; bowl; colander; pot; peeler; chef; board; spatula
 - 240 g | potatoes | waxy, peeled
 - ½ | green pepper
@@ -8044,6 +8508,9 @@ level: easy
 source: H | vegetable_dish/蒜蓉西兰花
 also: oyster sauce, stir-fry, quick, greens, brocoli
 about: Blanched broccoli under a hot sauce of fried garlic, soy sauce and oyster sauce.
+taste: Juicy green bite under mellow fried garlic and a salty-sweet drizzle
+feel: light, savoury
+family: Stir-fries
 tools: pot; wok; slotted; chef; board
 - 200 g | broccoli | about half a head
 - 4 cloves | garlic | finely chopped
@@ -8084,6 +8551,9 @@ level: easy
 source: P | refried-beans
 also: pinto beans, tortilla chips, totopos, cumin, dip, tacos
 about: Canned beans mashed and fried in butter with onion, garlic, cumin and paprika.
+taste: Smooth, buttery, earthy paste with a warm cumin note, scooped on crunch
+feel: savoury, creamy
+family: Beans
 tools: frying; masher; spatula; sieve; Small bowl; chef; board
 - ¼ | onion | finely chopped
 - 3 cloves | garlic | finely chopped
@@ -8121,6 +8591,7 @@ tip: Stop while it still looks a little too wet. It thickens as it cools.
 
 # Tostones (Fried green plantains)
 kind: side
+more: starter
 from: Puerto Rico
 diet: vegan
 serves: 2
@@ -8130,6 +8601,9 @@ level: medium
 source: W | Tostones_(Fried_Plantains)
 also: patacones, banane plantain, Caribbean, twice fried, snack
 about: Green plantain slices fried, pressed flat, then fried again until crisp.
+taste: Starchy, barely sweet golden coins, crunchy and salted, dense inside
+feel: crisp, salty
+family: Fried fish
 tools: frying; tongs; spatula; paring; board; Kitchen paper; Baking paper
 - 1 | large green plantain
 - 150 ml | olive oil | or any frying oil, about 5 mm deep in a small pan
@@ -8160,6 +8634,7 @@ tip: Choose a plantain that is hard and fully green. As it ripens it turns sweet
 
 # Papas a la huancaína (Potatoes in spicy cheese sauce)
 kind: side
+more: starter
 from: Peru
 diet: vegetarian
 serves: 6
@@ -8169,6 +8644,9 @@ level: easy
 source: W | Huancayo_Potatoes_in_Cream_Sauce_(Papas_a_la_Huanca%C3%ADna)
 also: aji amarillo, yellow chilli, feta, cold starter, eggs, pommes de terre
 about: Cooled boiled potatoes under a blended sauce of cheese, yellow chilli and evaporated milk.
+taste: Cool, waxy slices under a tangy, yellow, gently hot cheese cream
+feel: creamy, spicy, savoury
+family: Potatoes
 tools: pot; saucepan; blender; colander; chef; paring; board
 - 10 | medium potatoes | new or red, about 1.5 kg
 - 3 | eggs
@@ -8215,6 +8693,9 @@ level: medium
 source: W | Spaghetti_alla_Carbonara
 also: pasta, pancetta, bacon, eggs, Rome
 about: Spaghetti in a glossy sauce of egg yolk, hard cheese and pepper, with cured pork.
+taste: Silky, eggy coating on chewy strands, salty pork crunch and black pepper
+feel: rich, savoury, salty
+family: Roman pasta
 tools: pot; frying; bowl; whisk; grater; tongs; colander; chef; board
 - 2 tbsp | salt | for the pasta water
 - 250 g | guanciale | or pancetta
@@ -8262,6 +8743,9 @@ level: medium
 source: P | cacio-e-pepe
 also: spaghetti, pecorino, black pepper, Rome, quick
 about: Spaghetti in a cream of pecorino, toasted black pepper and pasta water.
+taste: Sharp, salty sheep's cheese cream with a prickly pepper heat, very plain
+feel: salty, creamy, spicy
+family: Roman pasta
 tools: pot; frying; bowl; whisk; mortar; grater; tongs
 - 1 tsp | salt | for the pasta water
 - 2 tsp | black peppercorns
@@ -8304,6 +8788,9 @@ level: easy
 source: P | aglio-e-olio
 also: garlic, olive oil, chilli, parsley, quick
 about: Spaghetti with garlic slowly fried in olive oil, chilli flakes and parsley.
+taste: Slippery, firm strands with mellow golden garlic, fruity oil and a nip
+feel: savoury, light, spicy
+family: Roman pasta
 tools: pot; frying; tongs; chef; board; colander
 - 2 tbsp | salt | for the pasta water
 - 6 cloves | garlic
@@ -8348,6 +8835,9 @@ level: easy
 source: P | spaghetti-all-amatriciana
 also: tomato, bacon, pecorino, chilli, Rome
 about: Spaghetti in a tomato sauce with cured pork, chilli, white wine and pecorino.
+taste: Bright, porky tomato with a salty cheese edge and lively heat
+feel: savoury, spicy, salty
+family: Roman pasta
 tools: pot; frying; grater; colander; chef; board
 - | salt
 - 40 g | pecorino romano | or parmesan
@@ -8396,6 +8886,9 @@ level: easy
 source: W | Spaghetti_alla_Puttanesca
 also: tomato, olives, capers, anchovy, chilli
 about: Spaghetti in a sharp tomato sauce with anchovies, black olives and capers.
+taste: Briny, punchy and tart, with salty fish melted into red sauce
+feel: salty, savoury, sour
+family: Tomato pasta
 tools: pot; frying; Large bowl; blender; colander; slotted; paring; chef; board
 - 900 g | plum tomatoes
 - 5 cloves | garlic
@@ -8444,6 +8937,9 @@ level: easy
 source: P | pasta-alla-norma
 also: aubergine, eggplant, tomato, basil, Sicily, spaghetti
 about: Spaghetti with dark roasted aubergine in a garlic and chilli tomato sauce.
+taste: Creamy roasted eggplant, sweet-tart tomato and a peppery-leaf, chilli lift
+feel: savoury, herby
+family: Tomato pasta
 tools: sheet; pot; frying; bowl; peeler; colander; chef; board; Baking paper
 - 3 | aubergines | about 900 g
 - 100 ml | olive oil
@@ -8494,6 +8990,9 @@ level: medium
 source: W | Traditional_Lasagne
 also: beef, bechamel, tomato, pasta bake, lasagna
 about: Pasta sheets layered with beef and red wine sauce, bechamel and parmesan, then baked.
+taste: Thick, soft layers of meaty tomato and white sauce with browned corners
+feel: rich, savoury, creamy
+family: Baked pasta
 tools: dutch; saucepan; dish; whisk; chef; board; grater; spatula
 - 2 tbsp | olive oil
 - 1 | large onion | finely chopped
@@ -8559,6 +9058,9 @@ level: medium
 source: P | gnocchi
 also: potatoes, dumplings, parmesan, homemade pasta
 about: Soft potato dumplings, boiled, then browned in butter with sage and parmesan.
+taste: Pillowy, tender morsels with crisp browned sides in nutty, herbal butter
+feel: rich, savoury, herby
+family: Fresh pasta
 tools: pot; frying; masher; slotted; chef; board; grater; Large bowl
 - 1 kg | floury potatoes | all about the same size
 - 1 tsp | salt | plus more for the water
@@ -8609,6 +9111,9 @@ level: easy
 source: W | Macaroni_and_Cheese_(Baked)
 also: mac and cheese, cheddar, pasta bake, comfort food
 about: Macaroni in a cheddar sauce with mustard and paprika, baked under buttered crumbs.
+taste: Gooey, sharp, cheesy tubes under a toasty, crackling crumb
+feel: creamy, rich, crisp
+family: Baked pasta
 tools: pot; saucepan; frying; dish; whisk; colander; grater; chef; board
 - 225 g | elbow macaroni
 - 45 g | butter
@@ -8667,6 +9172,9 @@ level: easy
 source: W | Pasta_and_Bean_Soup_(Pasta_e_Fagioli)
 also: white beans, macaroni, stew, chilli, olive oil
 about: White beans simmered soft in olive oil and bay, thickened with small pasta and chilli.
+taste: Stodgy, soothing and porridge-thick, mild beans with a chilli prickle
+feel: savoury, light
+family: Noodle soups
 tools: dutch; saucepan; slotted; colander; chef; board
 - 450 g | dried white beans | cannellini or navy beans
 - 2 tsp | salt
@@ -8713,6 +9221,9 @@ level: medium
 source: W | Spaghetti_with_Clams_in_White_Wine_Sauce
 also: seafood, white wine, garlic, Naples, linguine
 about: Clams steamed open in white wine, tossed with spaghetti, garlic, chilli, lemon and butter.
+taste: Sea-sweet, garlicky juices on firm strands, zippy with lemon and wine
+feel: savoury, fresh
+family: Seafood pasta
 tools: pot; saucepan; frying; sieve; colander; grater; chef; board; Large bowl
 - 1 kg | live clams | in their shells, or 225 g of shelled clams
 - | salt
@@ -8766,6 +9277,9 @@ level: medium
 source: W | Fresh_Egg_Pasta_(Pasta_Fresca_All%27uovo)
 also: tagliatelle, fettuccine, homemade, dough, lasagne sheets
 about: Flour and egg dough, rolled thin and cut into tagliatelle or lasagne sheets.
+taste: Golden, springy ribbons with an eggy taste and a slightly rough chew
+feel: savoury, rich
+family: Fresh pasta
 tools: Food processor; pin; chef; board; pot; colander; bowl; whisk; Cling film; Clean tea towel
 - 300 g | plain flour | or fine durum semolina; plus a little for dusting
 - 1 tsp | salt | plus more for the water
@@ -8809,6 +9323,9 @@ level: medium
 source: W | Risotto_alla_Milanese
 also: saffron, arborio, parmesan, Milan, rice
 about: Creamy yellow rice with saffron, white wine, butter and parmesan.
+taste: Loose, buttery, saffron-scented grains, honeyed aroma with a firm centre
+feel: creamy, rich, savoury
+family: Risotto
 tools: saucepan; dutch; mortar; chef; board; grater; Ladle
 - ¼ tsp | saffron threads
 - 1 l | chicken stock
@@ -8863,6 +9380,9 @@ level: medium
 source: W | Risotto_ai_Funghi
 also: porcini, arborio, parmesan, rice, white wine
 about: Creamy rice cooked in white wine, stock and the soaking water of dried porcini.
+taste: Woodsy, deep, oozing rice with chewy mushroom pieces and salty cheese
+feel: creamy, savoury, rich
+family: Risotto
 tools: saucepan; dutch; sieve; bowl; chef; board; grater; Ladle
 - 50 g | dried porcini mushrooms
 - 500 ml | chicken stock
@@ -8905,6 +9425,7 @@ keep: 1 day in the fridge, cooled within an hour.
 
 # Arancini (Fried rice balls)
 kind: pasta-rice
+more: starter
 from: Italy
 diet: none
 serves: makes 20
@@ -8914,6 +9435,9 @@ level: hard
 source: W | Arancini_(Italian_Fried_Rice_Balls)
 also: Sicily, mozzarella, ham, tomato sauce, deep-fried, snack
 about: Crisp breaded rice balls with cheese in the rice and buttery ham in the middle.
+taste: Crackly shell, sticky rice, then a stringy, salty, molten heart
+feel: crisp, savoury, rich
+family: Chaat and fritters
 tools: pot; colander; sheet; deep; slotted; thermo; saucepan; chef; board; Three shallow plates; Kitchen paper
 - 450 g | arborio rice
 - 115 g | mozzarella | chopped small and patted dry
@@ -8970,6 +9494,9 @@ level: hard
 source: W | Paella_Valenciana
 also: rice, chicken, rabbit, saffron, beans, Valencia
 about: Rice cooked thin and dry in a wide pan with chicken, rabbit, beans and saffron.
+taste: Dry, separate, smoky grains with a toasted bottom and meaty depth
+feel: savoury, smoky
+family: Pilaf and biryani
 tools: Paella pan, 38 cm; chef; board; grater; spatula; Clean tea towel
 - 500 g | chicken pieces | on the bone, thighs are best
 - 500 g | rabbit pieces | on the bone
@@ -9034,6 +9561,9 @@ level: easy
 source: W | Jambalaya_I
 also: rice, tomato, New Orleans, Louisiana, one-pot, turkey
 about: Rice cooked in one pan with tomatoes, stock, cooked chicken, thyme and cumin.
+taste: Tomatoey, herby rice, moist and loose-knit, with tender bits throughout
+feel: savoury, herby
+family: Pilaf and biryani
 tools: frying; Lid for the pan; mortar; chef; board
 - ½ tsp | dried savory
 - 1 tsp | dried basil
@@ -9084,6 +9614,9 @@ level: medium
 source: W | Nigerian_Jollof_Rice
 also: tomato, red pepper, Scotch bonnet, one-pot, West Africa, party
 about: Rice cooked in a fried-down purée of tomato, red pepper and chilli, with fried chicken.
+taste: Red-orange, smoky-sweet grains with fierce fruity chilli and crisp-skinned bird
+feel: spicy, savoury
+family: Pilaf and biryani
 tools: pot; dutch; blender; sieve; tongs; spatula; thermo; chef; board; Aluminium foil
 - 1.2 kg | chicken pieces | 10 drumsticks and thighs, or beef in large cubes
 - 2 tsp | salt
@@ -9150,6 +9683,9 @@ level: medium
 source: W | Chicken_Biryani
 also: basmati, saffron, yoghurt, layered rice, spices, Pakistan
 about: Chicken in spiced yoghurt and fried onions, baked under a layer of basmati and saffron.
+taste: Fragrant, separate long grains over juicy, tangy, spiced meat
+feel: spicy, savoury, rich
+family: Pilaf and biryani
 tools: Large bowl; frying; pot; colander; dutch; thermo; chef; board; grater; Aluminium foil
 - 500 g | boneless chicken thighs | in 4 cm pieces
 - 300 ml | plain yoghurt
@@ -9212,6 +9748,9 @@ level: easy
 source: W | Khichdi_(South_Asian_Rice_and_Lentils)
 also: rice, lentils, moong dal, turmeric, pressure cooker, Gujarat
 about: Rice and split lentils cooked to a soft, golden porridge with turmeric.
+taste: Soft, plain, buttery mush that is mild, warm and easy to swallow
+feel: savoury, light, creamy
+family: Lentils and dal
 tools: Pressure cooker; sieve; bowl
 - 100 g | white rice | short-grain or basmati
 - 100 g | split moong dal | or red lentils, or a mixture
@@ -9249,6 +9788,9 @@ level: easy
 source: W | Nasi_Goreng_(Indonesian_Fried_Rice)
 also: fried rice, prawns, chicken, sweet soy sauce, wok, kecap manis
 about: Cold rice fried with chicken, prawns, egg, shallot and chilli in sweet soy sauce.
+taste: Sticky-sweet, smoky fried grains with chewy morsels and a chilli kick
+feel: savoury, sweet, spicy
+family: Fried rice
 tools: wok; spatula; chef; board; Small bowl
 - 400 g | cooked rice | cold, best from the day before
 - 100 g | chicken breast | in 1 cm pieces
@@ -9303,6 +9845,9 @@ level: easy
 source: W | Yeung_Chow_Fried_Rice
 also: egg fried rice, prawns, char siu, bacon, peas, wok
 about: Fried rice with egg, prawns, bacon, roast pork, peas and spring onion.
+taste: Fluffy, lightly salty grains studded with sweet, smoky, juicy little pieces
+feel: savoury, light
+family: Fried rice
 tools: wok; spatula; bowl; chef; board
 - 600 g | cooked jasmine rice | cold, best from the day before
 - 100 g | bacon | in 1 cm cubes
@@ -9354,6 +9899,9 @@ level: easy
 source: H | staple/葱油拌面
 also: spring onions, soy sauce, wheat noodles, quick
 about: Wheat noodles tossed with soy sauce and oil in which spring onions slowly browned.
+taste: Slick, chewy strands tasting of sweet charred onion and salty soy
+feel: savoury, sweet
+family: Chinese noodles
 tools: wok; pot; slotted; colander; chef; board; Small bowl
 - 100 g | spring onions
 - 100 ml | neutral oil | rapeseed or sunflower
@@ -9400,6 +9948,9 @@ level: easy
 source: H | staple/炸酱面
 also: minced pork, bean paste, wheat noodles, cucumber
 about: Thick wheat noodles with a dark sauce of pork and bean paste, and raw vegetables.
+taste: Salty, funky, thick brown sauce on bouncy strands, cut by raw crunch
+feel: savoury, salty, fresh
+family: Chinese noodles
 tools: wok; pot; bowl; colander; chef; board
 - 40 g | cucumber
 - 30 g | radishes
@@ -9449,6 +10000,9 @@ level: medium
 source: H | staple/炒河粉
 also: ho fun, wide rice noodles, beef, stir-fry, Canton, bean sprouts
 about: Wide rice noodles fried hot with pork strips, egg, bean sprouts, soy sauce and cumin.
+taste: Seared, slippery, broad ribbons with smoky edges and a cumin whiff
+feel: savoury, smoky
+family: Chinese noodles
 tools: wok; saucepan; colander; bowl; spatula; chef; board
 - 2 | spring onions
 - 4 cloves | garlic
@@ -9506,6 +10060,9 @@ level: medium
 source: W | Pad_Thai
 also: rice noodles, prawns, peanuts, tamarind, stir-fry, tofu
 about: Rice noodles fried with prawns, egg and bean sprouts in a sour, sweet tamarind sauce.
+taste: Tangy, sweet, salty strands with nut crunch and a squeeze of sourness
+feel: sour, sweet, nutty
+family: Stir-fries
 tools: wok; bowl; colander; spatula; chef; board; Small bowl
 - 225 g | dried flat rice noodles | about 5 mm wide
 - 1 | carrot | in thin matchsticks
@@ -9573,6 +10130,9 @@ level: easy
 source: W | Gyudon_(Japanese_Beef_and_Rice_Bowl)
 also: donburi, rice bowl, soy sauce, mirin, onion, soft egg
 about: Thin beef and onion simmered in soy sauce, mirin and dashi, over rice.
+taste: Sweet, soupy meat and onion soaking into sticky grains, gently gingery
+feel: sweet, savoury
+family: Rice bowls
 tools: saucepan; frying; Lid for the pan; colander; grater; chef; board; Bowl with a lid
 - 2 | eggs | at room temperature
 - 200 g | beef | sliced paper-thin, from the rib or chuck
@@ -9628,6 +10188,9 @@ level: medium
 source: W | Bibimbap
 also: rice bowl, gochujang, beef, spinach, kimchi, fried egg
 about: Rice bowls with sesame vegetables, fried beef, egg, kimchi and Korean chilli paste.
+taste: Crisp-bottomed rice, sesame greens and sour ferment, mixed with sweet-hot paste
+feel: spicy, savoury, fresh
+family: Rice bowls
 tools: Pan with a lid; saucepan; frying; colander; mortar; grater; chef; board; bowl
 - 300 g | short-grain white rice
 - 4 tbsp | sesame seeds | toasted
@@ -9687,6 +10250,9 @@ level: medium
 source: W | Tahdiq_(Crisped_Persian_Rice)
 also: basmati, potatoes, crispy rice, tahdiq, side dish
 about: Steamed basmati with a golden crust of potato slices at the bottom of the pot.
+taste: Buttery-crunchy golden slab with steamy, plain, feather-light grains beneath
+feel: crisp, light, savoury
+family: Pilaf and biryani
 tools: dutch; colander; peeler; chef; board; spatula; Clean tea towel
 - 400 g | basmati rice
 - 2 | potatoes | medium, about 300 g
@@ -9730,6 +10296,9 @@ level: easy
 source: W | Koshari_(Egyptian_Rice_with_Pasta_and_Lentils)
 also: lentils, rice, macaroni, fried onions, tomato sauce, street food
 about: Rice, lentils and macaroni in layers, with a cumin tomato sauce and fried onions.
+taste: Hearty, soft and starchy, with sharp tomato and sweet brown crisps
+feel: savoury, sour
+family: Lentils and dal
 tools: saucepan; pot; frying; colander; slotted; chef; board; Kitchen paper
 - 200 g | brown lentils
 - 200 g | white rice
@@ -9785,6 +10354,9 @@ level: easy
 source: W | Moroccan_Couscous
 also: preserved lemon, side dish, quick, grain, coriander
 about: Toasted couscous steeped in stock with lemon juice, harissa and preserved lemon.
+taste: Tiny fluffy grains, zingy with sour, salty citrus rind and red heat
+feel: sour, spicy, fresh
+family: Polenta and grains
 tools: Pan with a lid; bowl; whisk; chef; board; juicer
 - 450 ml | chicken stock
 - 60 ml | lemon juice | from about 2 lemons
@@ -9829,6 +10401,9 @@ level: hard
 source: H | staple/手工水饺
 also: potstickers, shuijiao, gyoza, boiled dumplings, homemade dough
 about: Handmade wheat wrappers filled with pork, garlic chives and ginger, then boiled.
+taste: Slippery, chewy skins around juicy, gingery, garlicky-green meat, dipped sharp
+feel: savoury, fresh
+family: Dumplings
 tools: Large bowl; pin; pot; slotted; thermo; chef; board; Kitchen scale; Cling film
 == Dough
 - 400 g | plain flour | plus more for dusting
@@ -9891,6 +10466,9 @@ level: medium
 source: W | Pierogi_I
 also: dumplings, sauerkraut, ruskie, Polish, curd cheese
 about: Half-moon dumplings filled with mashed potato, curd cheese and onion, boiled or fried in butter.
+taste: Tender chewy dough around soft, tangy potato and curd, with sweet onion.
+feel: savoury,creamy
+family: Dumplings
 tools: Large bowl; pot; frying; masher; pin; slotted; colander; chef; board; Glass or cutter, 7 cm; Cling film
 == Dough
 - 440 g | plain flour | plus more for rolling
@@ -9947,6 +10525,9 @@ level: easy
 source: W | Spaetzle
 also: Spätzle, egg noodles, Swabia, side dish, dumplings
 about: Small, soft egg noodles, pressed from a thick batter straight into boiling water.
+taste: Plain, eggy little noodles, soft with a slight springy chew.
+feel: savoury
+family: Fresh pasta
 tools: Large bowl; Spaetzle maker or coarse grater; pot; slotted; Dough scraper
 - 500 g | plain flour
 - 1.5 tsp | salt | plus more for the water
@@ -9985,6 +10566,9 @@ level: easy
 source: W | Shakshuka_I
 also: tomato, red pepper, paprika, poached eggs, one pan
 about: Eggs set in a thick pan sauce of tomatoes, red pepper, garlic and paprika.
+taste: Sweet-tangy, garlicky red sauce with gentle heat around soft yolks.
+feel: savoury,spicy,sweet
+family: Baked eggs
 tools: chef; board; frying; Lid for the pan
 - 6 cloves | garlic | finely chopped
 - 1 | large red pepper | diced
@@ -10033,6 +10617,9 @@ level: medium
 source: W | Tortilla_Espa%C3%B1ola
 also: omelette, potatoes, onion, tapas
 about: A thick, round omelette of fried potatoes and onion, eaten hot or cold.
+taste: Dense and moist, with soft oily potato, sweet onion and mellow egg.
+feel: savoury,rich
+family: Omelettes
 tools: chef; board; peeler; bowl; colander; spatula; 25 cm non-stick frying pan; Large flat plate
 - 6 | medium potatoes | about 900 g, peeled
 - 1 | white onion
@@ -10080,6 +10667,8 @@ level: medium
 source: P | eggs-benedict
 also: brunch, hollandaise, poached eggs, ham, English muffin
 about: Poached eggs and ham on toasted muffins, under a lemon and butter sauce.
+taste: Runny yolk and lemony butter sauce over salty ham and crunchy muffin.
+feel: rich,creamy,savoury
 tools: blender; saucepan; frying; slotted; Small bowl; Small saucepan; Toaster; Kitchen paper
 - 4 slices | Canadian bacon | or thick cooked ham
 - 2 | English muffins | split
@@ -10131,6 +10720,9 @@ level: easy
 source: W | Cheese_Omelette
 also: omelet, Monterey Jack, cheddar, mozzarella, quick breakfast
 about: Two eggs browned underneath and folded over four melting cheeses.
+taste: Browned egg outside, stretchy molten cheese inside, salty with a faint chile tingle.
+feel: rich,savoury,creamy
+family: Omelettes
 tools: grater; Small bowl; spatula; 20 cm non-stick frying pan
 - 2 | eggs | at room temperature
 - 1 pinch | salt
@@ -10173,6 +10765,8 @@ level: easy
 source: W | Basic_Scrambled_Eggs
 also: œufs brouillés, butter, quick breakfast, toast
 about: Three eggs stirred in butter and taken off the heat while still shiny.
+taste: Loose, glossy, buttery curds that are mild and barely set.
+feel: creamy,rich
 tools: bowl; whisk; spatula; Non-stick frying pan
 - 3 | eggs
 - 2 tbsp | milk | optional
@@ -10209,6 +10803,8 @@ level: easy
 source: W | Huevos_Rancheros
 also: fried eggs, tortillas, tomato sauce, chile, Mexican breakfast
 about: Fried eggs on crisp corn tortillas under a warm tomato and chile sauce.
+taste: Runny yolk and a bright, mildly hot tomato sauce on crunchy corn.
+feel: spicy,savoury,fresh
 tools: chef; board; saucepan; frying; spatula; Kitchen paper
 - 4 | plum tomatoes | about 400 g, peeled, seeded and chopped
 - 1 | onion | medium, chopped
@@ -10261,6 +10857,8 @@ level: easy
 source: W | Cilbir_(Turkish_Eggs_with_Yogurt)
 also: poached eggs, garlic yogurt, paprika butter
 about: Poached eggs with garlic yogurt and hot paprika butter, one egg each as a starter.
+taste: Cool sharp garlic yogurt against warm yolk and peppery red butter.
+feel: creamy,sour,spicy
 tools: Wide saucepan; slotted; grater; Small bowl; Small saucepan; Kitchen paper
 - 240 g | plain yogurt | full fat, at room temperature
 - 1 clove | garlic | finely grated
@@ -10302,6 +10900,9 @@ level: easy
 source: W | Croque_Monsieur
 also: ham and cheese toast, béchamel, Gruyère, croque-madame, sandwich
 about: Two open toasts with ham, Gruyère and mustard béchamel, browned under the grill.
+taste: Crunchy toast under bubbling nutty cheese, salty ham and a mustard tang.
+feel: rich,savoury,creamy
+family: Sandwiches
 tools: Small saucepan; whisk; sheet
 - 12 g | butter
 - 12 g | plain flour
@@ -10341,6 +10942,7 @@ tip: For a croque-madame, put a fried egg on top.
 
 # Welsh rarebit
 kind: bread
+more: starter
 from: United Kingdom
 diet: none
 serves: 2
@@ -10350,6 +10952,8 @@ level: easy
 source: W | Welsh_Rarebit
 also: cheese on toast, cheddar, beer, Welsh rabbit, quick supper
 about: Hot sauce of cheddar, dark beer, cream and mustard poured over toast.
+taste: Thick, sharp cheese sauce with malty bitterness and mustard bite on toast.
+feel: rich,savoury,bitter
 tools: saucepan; whisk; grater; Toaster
 - 30 g | unsalted butter
 - 15 g | plain flour
@@ -10394,6 +10998,9 @@ level: easy
 source: W | Cr%C3%AApes_II
 also: pancakes, batter, galettes, Chandeleur, sweet or savoury
 about: Thin, soft pancakes for sweet or savoury fillings, made from a rested milk batter.
+taste: Paper-thin and pliant, mildly milky and buttery, with lacy browned edges.
+feel: rich,light
+family: Pancakes
 tools: Large bowl; whisk; Ladle; Crêpe pan or 24 cm non-stick frying pan; Long thin spatula; Kitchen paper
 - 500 g | plain flour | sifted
 - 1 pinch | salt
@@ -10438,6 +11045,9 @@ level: easy
 source: W | Light_Fluffy_Pancakes
 also: buttermilk, breakfast, American pancakes, griddle
 about: Thick, soft buttermilk pancakes, golden on both sides.
+taste: Pillowy and moist with a slight buttermilk tang and browned butter edges.
+feel: sweet,light
+family: Pancakes
 tools: bowl; whisk; Ladle; spatula; Large non-stick frying pan; Measuring jug
 - 125 g | plain flour
 - 2 tsp | sugar
@@ -10489,6 +11099,8 @@ level: easy
 source: W | Waffles
 also: gaufres, breakfast, waffle iron, egg whites
 about: Crisp waffles kept light by beaten egg whites, cooked in a waffle iron.
+taste: Shattering crisp outside, airy within, mild and a little salty.
+feel: crisp,light
 tools: Waffle iron; whisk; bowl; Large bowl; Ladle; spatula; Pastry brush
 - 2 | eggs | separated into yolks and whites
 - 360 ml | milk
@@ -10532,6 +11144,8 @@ level: easy
 source: P | french-toast
 also: stale bread, eggs, breakfast, maple syrup
 about: Slices of bread dipped in egg and milk, then fried in butter.
+taste: Custardy soft centre, buttery browned crust, drenched in sticky maple sweetness.
+feel: sweet,rich
 tools: Wide shallow bowl; whisk; frying; spatula
 - 2 | eggs
 - 120 ml | milk | 60 ml for a firmer result
@@ -10571,6 +11185,8 @@ level: easy
 source: W | Granola
 also: muesli, oats, nuts, honey, breakfast cereal
 about: Oats and nuts baked slowly with honey and olive oil, mixed with dried fruit.
+taste: Crunchy toasted clusters, honey-sweet with a little salt and chewy fruit.
+feel: sweet,nutty,crisp
 tools: Large bowl; saucepan; sheet; Baking paper; chef; board; Airtight jar
 - 360 g | rolled oats
 - 60 g | walnuts | chopped
@@ -10617,6 +11233,9 @@ level: hard
 source: W | Masala_Dosa
 also: South Indian pancake, fermented batter, potato filling, rice, urad dal
 about: Crisp pancakes of fermented rice and lentil batter around spiced potatoes with mustard seeds.
+taste: Tangy, lacy shell snapping around soft turmeric potatoes with green chile warmth.
+feel: savoury,crisp,spicy
+family: Dosa and idli
 tools: Large bowl; blender; Very large bowl; pot; masher; chef; board; grater; frying; Ladle; Large flat frying pan or tava; spatula
 == Batter
 - 200 g | raw rice | ponni, sona masuri or another medium-grain white rice
@@ -10687,6 +11306,9 @@ level: easy
 source: W | Quiche
 also: savoury tart, custard, Swiss cheese, tarragon, pie crust
 about: Savoury custard of eggs and cream with tarragon, baked with layers of Swiss cheese.
+taste: Wobbly, creamy egg with mild nutty cheese and aniseed hint in crumbly pastry.
+feel: creamy,rich,savoury
+family: Quiches and savoury tarts
 tools: blender; grater; sheet; 23 cm tart tin
 - 80 g | Emmental cheese | grated, or a rennet-free hard cheese to keep it vegetarian
 - 5 | eggs
@@ -10730,6 +11352,9 @@ level: easy
 source: H | vegetable_dish/西红柿炒鸡蛋
 also: scrambled eggs with tomatoes, fanqie chao dan, wok, home cooking, rice dish
 about: Soft scrambled eggs in the juice of fried tomatoes, a Chinese everyday dish for rice.
+taste: Fluffy egg in sweet-sour tomato juice, gentle and homely over rice.
+feel: savoury,sour,sweet
+family: Stir-fries
 tools: wok; bowl; spatula; chef; board
 - 2 | ripe tomatoes | about 360 g
 - 3 | eggs
@@ -10774,6 +11399,9 @@ level: easy
 source: H | breakfast/蒸水蛋
 also: Chinese steamed eggs, savoury custard, jidan geng, soft food
 about: Savoury, silky custard of eggs and water, steamed gently and eaten with a spoon.
+taste: Trembling and very delicate, almost liquid, with salty soy and sesame on top.
+feel: light,savoury
+family: Custards
 tools: bowl; sieve; Heatproof bowl; Aluminium foil; Pot with a lid
 - 2 | eggs
 - 160 ml | warm water | 20 to 30 °C, or 1.5 times the volume of the eggs
@@ -10806,6 +11434,7 @@ tip: Warm water matters. Cold water sets unevenly, and hot water cooks the egg i
 
 # Tea eggs (Cha ye dan)
 kind: eggs
+more: starter
 from: China
 diet: vegetarian
 serves: 3
@@ -10815,6 +11444,8 @@ level: easy
 source: W | Tea_Eggs
 also: marbled eggs, boiled eggs, soy sauce, jasmine tea, street food
 about: Hard-boiled eggs with cracked shells, simmered in tea and soy sauce until marbled.
+taste: Firm egg seasoned salty-savoury right through, with a faint tannic tea aroma.
+feel: savoury,salty
 tools: saucepan; slotted; chef; board
 - 1 l | water
 - 3 tbsp | jasmine tea leaves | green or black tea works too
@@ -10854,6 +11485,9 @@ level: easy
 source: W | Okonomiyaki_(Japanese_Savory_Pancake)
 also: savoury pancake, bacon, bonito flakes, nori, Osaka
 about: Small savoury pancakes with cabbage, spring onions and bacon, under a dark sweet sauce.
+taste: Soft cabbagey centre, crisp bacon, sticky sweet-tart glaze and smoky fish flakes.
+feel: savoury,sweet,smoky
+family: Pancakes
 tools: chef; board; bowl; whisk; Ladle; spatula; Large non-stick frying pan
 - 75 g | cabbage | cut into fine strips 5 cm long
 - 3 | spring onions | in thin rings
@@ -10908,6 +11542,9 @@ level: easy
 source: P | no-knead-bread
 also: overnight bread, crusty loaf, Dutch oven bread, pain sans pétrissage
 about: Crusty round loaf that rises overnight by itself and bakes in a hot covered pot.
+taste: Thick crackling crust around a moist, chewy, holey, mildly yeasty crumb.
+feel: crisp,light
+family: Loaves
 tools: Kitchen scale; Large bowl; dutch; Baking paper; Wire rack
 - 430 g | bread flour | or strong plain flour, plus some for the board
 - 8 g | salt | 1½ tsp
@@ -10953,6 +11590,9 @@ level: hard
 source: W | Baguette
 also: French bread, French stick, crusty white bread, pain
 about: Three long loaves with a crisp crust and open crumb, from a dough that rises slowly.
+taste: Loud, brittle crust and an airy, springy inside with a clean wheaty taste.
+feel: crisp,light
+family: Loaves
 tools: Kitchen scale; Large bowl; sheet; Baking paper; Razor blade or lame; Metal tin for water; Clean tea towel; Wire rack
 - 4 g | active dry yeast | 1¼ tsp
 - 60 ml | warm water | about 40 °C
@@ -11006,6 +11646,9 @@ level: easy
 source: W | Pizza_Dough
 also: thin crust, homemade pizza, tray pizza, yeast dough, pâte à pizza
 about: Thin yeast base for one tray pizza, on the table in about an hour.
+taste: Thin, plain base, crunchy underneath from cornmeal, with a soft chewy middle.
+feel: crisp,light
+family: Pizza
 tools: Kitchen scale; Large bowl; sheet; spatula
 - 250 g | plain flour | plus some for your hands
 - 4 g | instant dry yeast | 1¼ tsp
@@ -11051,6 +11694,9 @@ level: medium
 source: W | Focaccia_(Genovese)
 also: olive oil bread, flatbread, Ligurian, fougasse
 about: Soft, dimpled olive oil bread from a wet dough that rises overnight in the fridge.
+taste: Spongy and oily, with golden crunchy edges and grains of salt on top.
+feel: rich,salty
+family: Flatbreads
 tools: Kitchen scale; Large bowl; Baking tray 30 by 43 cm with a rim; Baking paper; Dough scraper; Cling film
 - 640 g | bread flour
 - 12 g | salt | 2 tsp
@@ -11102,6 +11748,9 @@ level: medium
 source: W | New_York_City%E2%80%93Style_Pizza
 also: cheese pizza, mozzarella, thin crust, tomato, pizza stone
 about: One large, thin, foldable pizza with tomato sauce, mozzarella, pecorino and oregano.
+taste: Floppy yet crisp slices with salty stretchy cheese, tangy tomato and a chile prickle.
+feel: savoury,salty,crisp
+family: Pizza
 tools: Kitchen scale; Large bowl; pin; sheet; Baking paper; grater
 == Dough
 - 3 g | active dry yeast | 1 tsp
@@ -11156,6 +11805,9 @@ level: medium
 source: W | Pita
 also: pitta, flatbread, pocket bread, Arabic bread, khubz
 about: Round flatbreads of durum wheat that puff up in a very hot oven.
+taste: Soft, chewy, hollow pockets tasting plainly of toasted wheat.
+feel: light
+family: Flatbreads
 tools: Kitchen scale; Large bowl; pin; sheet; Baking paper; Clean tea towel
 - 250 ml | warm water | about 35 °C
 - 7 g | instant dry yeast | 2¼ tsp
@@ -11200,6 +11852,9 @@ level: easy
 source: W | Naan_(Yeasted)
 also: Indian flatbread, yogurt, nigella, tandoori bread
 about: Soft, blistered yeast flatbreads with yogurt and nigella seeds, for curry and dal.
+taste: Puffy and tender with charred blisters, buttery, with oniony little black seeds.
+feel: rich,light
+family: Flatbreads
 tools: Kitchen scale; Large bowl; Small bowl; pin; sheet; Pastry brush
 - 3 g | active dry yeast | 1 tsp
 - 1 tsp | sugar
@@ -11250,6 +11905,9 @@ level: easy
 source: W | Chapati
 also: flatbread, whole wheat, atta, unleavened, phulka
 about: Thin whole wheat flatbreads without yeast, puffed in a dry hot pan.
+taste: Supple and earthy, a nutty wholewheat round with brown freckles.
+feel: nutty,light
+family: Flatbreads
 tools: Kitchen scale; bowl; pin; board; frying; spatula; Clean tea towel
 - 360 g | fine whole wheat flour | sold as atta or chapati flour, plus some for rolling
 - 1 tsp | salt
@@ -11292,6 +11950,9 @@ level: easy
 source: W | Homemade_Corn_Tortillas
 also: masa harina, tacos, flatbread, gluten-free, maize
 about: Small soft flatbreads of masa harina and water, cooked in a dry pan.
+taste: Earthy sweet-corn taste, soft and a little grainy, with toasted spots.
+feel: nutty
+family: Flatbreads
 tools: Kitchen scale; bowl; Tortilla press or rolling pin; Freezer bag; Heavy frying pan; spatula; Clean tea towel
 - 240 g | masa harina | nixtamalised corn flour, made for tortillas
 - 1 tsp | salt
@@ -11331,6 +11992,9 @@ level: easy
 source: W | Irish_Soda_Bread
 also: buttermilk, quick bread, no yeast, loaf
 about: A soft loaf without yeast, raised by buttermilk and baking soda.
+taste: Tender, cakey crumb with a gentle tang and faint sweetness, no yeastiness.
+feel: sweet,light
+family: Quick breads
 tools: Kitchen scale; Large bowl; whisk; Loaf tin 23 by 13 cm; Wire rack
 - 375 g | plain flour | plus some for the tin
 - 1 tbsp | baking powder
@@ -11374,6 +12038,9 @@ level: medium
 source: P | challah-bread
 also: Jewish bread, braided bread, Shabbat, honey, plaited loaf, brioche
 about: Two braided loaves, lightly sweet with honey, rich in egg and shiny on top.
+taste: Feathery, stretchy strands, honeyed and eggy under a thin glossy crust.
+feel: sweet,rich,light
+family: Enriched dough
 tools: Kitchen scale; Very large bowl; whisk; board; sheet; Baking paper; Pastry brush; Clean tea towel; Wire rack
 - 600 ml | warm water | about 38 °C
 - 10 g | active dry yeast | 1 tbsp
@@ -11426,6 +12093,9 @@ level: easy
 source: P | sourdough-starter
 also: levain, wild yeast, rye, natural leaven, fermentation
 about: Flour and water, fed daily until wild yeast makes it rise: the base of sourdough bread.
+taste: Bubbly, sticky paste that smells vinegary and fruity; not eaten on its own.
+feel: sour
+family: Homemade basics
 tools: Kitchen scale; Glass jar of 1 l with a loose lid; Clean spoon
 - 200 g | whole wheat or rye flour | 50 g a day, organic if possible
 - 320 ml | lukewarm water | 80 ml a day
@@ -11459,6 +12129,9 @@ level: easy
 source: W | Plain_Scones
 also: afternoon tea, cream, jam, breakfast
 about: Small, tall, crumbly tea breads with cream in the dough, eaten warm with jam.
+taste: Crumbly and barely sweet, soft inside, made for thick jam.
+feel: rich,sweet
+family: Quick breads
 tools: Kitchen scale; Food processor; sheet; 5 cm round cutter; Pastry brush
 - 250 g | cake flour | low in protein, such as French T45, plus some for the board
 - ½ tsp | salt
@@ -11507,6 +12180,9 @@ level: easy
 source: W | Shortcrust_Pastry
 also: pâte sablée, tart dough, pie crust, eggless, lemon zest
 about: Crumbly, buttery tart dough without egg, scented with lemon zest.
+taste: Sandy, melting crumbs tasting of butter with a whisper of lemon.
+feel: sweet,rich,crisp
+family: Pastry doughs
 tools: Kitchen scale; bowl; sieve; grater; Cling film; pin; Baking paper; 25 cm tart tin
 - 150 g | unsalted butter | soft
 - 100 g | caster sugar
@@ -11539,6 +12215,7 @@ keep: The raw dough keeps 3 days in the fridge or 2 months in the freezer. The b
 
 # Steamed barbecue pork buns (Char siu bao)
 kind: bread
+more: starter
 from: China
 diet: none
 serves: makes 12
@@ -11548,6 +12225,9 @@ level: medium
 source: W | Steamed_Buns_with_BBQ_Pork
 also: bao, dim sum, steamed dumplings, yeast dough, baozi
 about: Fluffy steamed yeast buns filled with chopped pork in a sweet and salty sauce.
+taste: Cottony white dough hiding sticky, sweet-salty chopped pork.
+feel: sweet,savoury,light
+family: Steamed buns
 tools: Kitchen scale; Food processor; Large bowl; pin; board; Baking paper; steamer; pot; Clean tea towel
 == Filling
 - 225 g | cooked pork | roast or char siu, shredded, or cooked chicken
@@ -11601,6 +12281,7 @@ keep: 3 days in the fridge or 2 months in the freezer. Steam them again for 5 mi
 
 # Potato samosas (Aloo pies)
 kind: bread
+more: starter
 from: Trinidad and Tobago
 diet: vegan
 serves: makes 9
@@ -11610,6 +12291,9 @@ level: medium
 source: W | Potato_Samosas_(Aloo_Pies)
 also: fried turnovers, spiced potato, cumin, street food, Caribbean
 about: Half-moon pies of soft dough with spiced potato inside, fried until golden.
+taste: Chewy golden fried dough, filled with fluffy, cumin-warm potato and mild chile.
+feel: savoury,spicy
+family: Empanadas and pasties
 tools: bowl; pot; colander; masher; pin; board; deep; slotted; thermo; Kitchen paper
 == Dough
 - 250 g | plain flour | plus some for the board
@@ -11655,6 +12339,7 @@ keep: 2 days in the fridge. Crisp them in the oven at 190 °C for 10 minutes.
 
 # Arepas
 kind: bread
+more: starter
 from: Venezuela
 diet: vegetarian
 serves: 4
@@ -11664,6 +12349,9 @@ level: easy
 source: P | venezuelan-arepa
 also: corn cakes, masarepa, maize, gluten-free, stuffed bread
 about: Thick corn cakes, crisp outside and soft inside, split and filled.
+taste: Crunchy corn shell, steaming soft middle and salty melting cheese.
+feel: savoury,crisp,creamy
+family: Flatbreads
 tools: Kitchen scale; bowl; frying; spatula
 - 600 ml | lukewarm water
 - 1½ tsp | salt
@@ -11707,6 +12395,9 @@ level: medium
 source: P | creme-brulee
 also: custard, cream, vanilla, burnt sugar, egg yolks
 about: Baked vanilla custard, served cold under a thin sheet of burnt sugar.
+taste: Glassy burnt-sugar lid cracking into cold, silky vanilla custard.
+feel: creamy,sweet,rich
+family: Custards
 tools: bowl; whisk; sieve; grater; paring; roasting; 4 ramekins of 200 ml; Kettle; Kitchen blowtorch
 - 5 | egg yolks
 - 85 g | light brown sugar | or white sugar
@@ -11749,6 +12440,9 @@ level: medium
 source: W | Chocolate_Mousse
 also: mousse au chocolat, dark chocolate, cream, eggs
 about: Dark chocolate folded with beaten egg yolks, whipped whites and whipped cream.
+taste: Airy yet intense, dark bittersweet chocolate that melts to nothing.
+feel: rich,creamy,bitter
+family: Mousses
 tools: saucepan; bowl; Two more bowls; whisk; Electric hand mixer; spatula; 4 glasses
 - 200 g | dark chocolate | 60 to 70% cocoa, chopped
 - 3 | eggs | very fresh, separated
@@ -11790,6 +12484,8 @@ level: easy
 source: W | Tiramis%C3%B9
 also: mascarpone, coffee, ladyfingers, savoiardi, cocoa, no-bake
 about: Coffee-soaked sponge fingers layered with mascarpone and egg cream, dusted with cocoa.
+taste: Moist coffee-bitter sponge in soft, sweet, milky cream with dusty cocoa.
+feel: creamy,sweet,bitter
 tools: Coffee maker; bowl; Second large bowl; Electric hand mixer; spatula; dish; sieve
 - 300 ml | espresso | or other very strong coffee
 - 4 | egg whites | very fresh
@@ -11832,6 +12528,9 @@ level: easy
 source: W | Panna_Cotta_(Basic)
 also: cream, vanilla, gelatin, no-bake, agar
 about: Sweet vanilla cream, set just firm enough to tremble, with fresh berries.
+taste: Cool, smooth, quivering cream, mildly sweet against tart berries.
+feel: creamy,sweet,fresh
+family: Puddings
 tools: saucepan; Small bowl; whisk; 4 ramekins of 150 ml; Kitchen scale
 - 480 ml | whipping cream | at least 35% fat
 - 2.5 g | powdered gelatin | ¾ tsp
@@ -11870,6 +12569,9 @@ level: medium
 source: W | Tarte_Tatin
 also: apple, caramel, upside-down tart, pastry, golden delicious
 about: Apples baked in caramel under pastry, then turned upside down.
+taste: Jammy, dark-caramel apples with a bitter edge on flaky pastry.
+feel: sweet,rich,sour
+family: Fruit tarts and pies
 tools: peeler; paring; board; pin; 24 cm ovenproof frying pan; Large serving plate; Oven gloves
 - 5 | apples | Golden Delicious, about 900 g
 - 200 g | sugar
@@ -11912,6 +12614,9 @@ level: hard
 source: W | Classic_American_Apple_Pie
 also: apples, cinnamon, double crust, pastry, applejack
 about: Double-crust pie with drained apples, cinnamon and a glaze of their own juice.
+taste: Flaky crust packed with firm, spiced, sweet-tart apple slices.
+feel: sweet,sour,crisp
+family: Fruit tarts and pies
 tools: Large bowl; peeler; paring; board; colander; saucepan; pin; 24 cm pie dish, 4 cm deep; sheet; Pastry brush
 == Dough
 - 340 g | plain flour
@@ -11970,6 +12675,9 @@ level: easy
 source: W | Apple_Crisp_II
 also: crumble, oats, cinnamon, baked fruit, brown sugar
 about: Sliced apples baked under a crumbly topping of oats, brown sugar and butter.
+taste: Soft tangy apples under crunchy, cinnamon-warm, buttery oat rubble.
+feel: sweet,crisp,sour
+family: Fruit desserts
 tools: peeler; paring; board; bowl; saucepan; 23 cm round baking dish
 - 4 | apples | medium, about 600 g
 - 1 tbsp | lemon juice
@@ -12010,6 +12718,9 @@ level: medium
 source: W | Lemon_Meringue_Pie_(British)
 also: condensed milk, digestive biscuits, citrus tart, tarte au citron
 about: Sticky lemon and condensed milk filling on a biscuit base, under baked meringue.
+taste: Puckering gooey lemon under chewy sweet foam, on a crumbly base.
+feel: sour,sweet,creamy
+family: Fruit tarts and pies
 tools: pin; Freezer bag; saucepan; bowl; Second large bowl; grater; juicer; Electric hand mixer; spatula; 25 cm pie dish, 3 cm deep
 - 8 | digestive biscuits | about 120 g
 - 50 g | butter
@@ -12055,6 +12766,9 @@ level: medium
 source: W | Spanish_Flan
 also: caramel custard, crème caramel, eggs, condensed milk
 about: Baked egg and milk custard, turned out so that its caramel runs over it.
+taste: Dense, milky custard, very sweet, pooled in bittersweet amber syrup.
+feel: sweet,creamy,rich
+family: Custards
 tools: blender; 23 cm round solid tin, 5 cm deep; roasting; Kettle; Large plate with a rim; paring
 - 100 ml | caramel sauce
 - 5 | eggs
@@ -12094,6 +12808,8 @@ level: easy
 source: P | lavacake
 also: moelleux au chocolat, fondant, coulant, quick
 about: Small warm chocolate cakes, baked for 7 minutes so that the centre stays liquid.
+taste: Thin cake crust breaking into warm, runny dark chocolate, with cold ice cream.
+feel: rich,sweet,bitter
 tools: 6 or 12 hole muffin tin; saucepan; bowl; whisk; Pastry brush; paring; Kitchen scale
 - 25 g | butter | plus a little for the tin
 - 75 g | dark chocolate | 50 to 60% cocoa, because no sugar is added
@@ -12135,6 +12851,8 @@ level: easy
 source: W | Fudge_Brownies
 also: chocolate, cocoa, tray bake, squares
 about: Dense, dark cocoa brownies, chilled in the tin so that the centre stays fudgy.
+taste: Squidgy, heavy squares, deeply cocoa-dark, with a thin papery top.
+feel: rich,sweet,bitter
 tools: saucepan; bowl; whisk; 20 x 20 cm tin; Aluminium foil; Wooden spoon; Kitchen scale
 - 110 g | unsalted butter
 - 250 g | sugar
@@ -12179,6 +12897,9 @@ level: easy
 source: W | Chocolate_Chip_Cookies_I
 also: biscuits, brown sugar, butter, nuts
 about: Butter cookies with two sugars, crisp at the edge, with chocolate and nuts.
+taste: Chewy middle, crunchy rim, caramel-like dough with melty chocolate and nuts.
+feel: sweet,rich,nutty
+family: Cookies
 tools: Large bowl; Electric hand mixer; sieve; bowl; spatula; sheet; Baking paper; Wire rack; Kitchen scale
 - 225 g | butter | soft
 - 150 g | white sugar
@@ -12226,6 +12947,9 @@ level: easy
 source: W | Shortbread
 also: Scottish biscuits, butter cookies, tea, sablés
 about: Thick, crumbly butter biscuits, baked slowly until just coloured.
+taste: Plain, buttery and sandy, crumbling then melting, with a gentle sweetness.
+feel: rich,sweet,crisp
+family: Cookies
 tools: Large bowl; Wooden spoon; sieve; pin; chef; board; sheet; Baking paper; Wire rack; Kitchen scale
 - 220 g | butter | soft
 - 110 g | sugar | caster sugar is best
@@ -12264,6 +12988,9 @@ level: easy
 source: W | Victoria_Sandwich
 also: layer cake, jam, whipped cream, tea cake, birthday
 about: Two light butter sponges with jam and whipped cream between them.
+taste: Tender buttery sponge with fruity, tangy jam and soft cool cream.
+feel: sweet,rich,light
+family: Layer cakes
 tools: Large bowl; Wooden spoon; Two 18 cm round cake tins; Baking paper; Wire rack; whisk; spatula; Kitchen scale
 - 170 g | butter | soft, plus a little for the tins
 - 170 g | caster sugar
@@ -12307,6 +13034,9 @@ level: easy
 source: W | Carrot_Cake_I
 also: cream cheese frosting, cinnamon, brown sugar, raisins, nuts
 about: Moist spiced cake with grated carrot and a thin cream cheese icing.
+taste: Damp, cinnamon-warm crumb with chewy raisins, walnuts and tangy icing.
+feel: sweet,rich,nutty
+family: Simple cakes
 tools: grater; peeler; saucepan; Large bowl; Second bowl; Wooden spoon; 20 cm round cake tin, 7 cm deep; Baking paper; Wire rack; Kitchen scale
 == Cake
 - 225 g | carrots | peeled weight
@@ -12359,6 +13089,9 @@ level: easy
 source: W | Banana_Bread_with_Walnuts
 also: ripe bananas, loaf cake, quick bread, leftovers
 about: Two dense, moist loaves with plenty of banana and coarse walnuts.
+taste: Heavy, moist slices tasting of ripe banana and toffee, with nutty crunch.
+feel: sweet,nutty,rich
+family: Quick breads
 tools: Two 900 g loaf tins (23 x 13 cm); Baking paper; bowl; Large bowl; masher; Electric hand mixer; spatula; Kitchen scale
 - 490 g | plain flour
 - 5½ tsp | baking powder | about 25 g
@@ -12402,6 +13135,9 @@ level: easy
 source: W | Madeleines
 also: small cakes, lemon, butter, shell mould, goûter
 about: Small shell-shaped butter cakes with lemon zest, best on the day they are baked.
+taste: Golden, lightly crisp edges and a fine, lemony, buttery sponge.
+feel: sweet,light,rich
+family: Simple cakes
 tools: saucepan; bowl; Electric hand mixer; grater; spatula; Madeleine tin; Pastry brush; Wire rack; Kitchen scale
 - 75 g | butter | plus a little for the tin
 - 4 | eggs | at room temperature
@@ -12443,6 +13179,9 @@ level: medium
 source: W | New_York_Cheesecake
 also: baked cheesecake, cream cheese, digestive biscuits, lemon
 about: Tall, firm baked cream cheese cake with lemon zest on a biscuit base.
+taste: Thick, velvety, tangy and sweet, clinging to the palate.
+feel: rich,creamy,sweet
+family: Cheesecakes
 tools: 25 cm springform tin; pin; Freezer bag; Large bowl; Second bowl; saucepan; Wooden spoon; grater; sheet; paring; Clean tea towel; Kitchen scale
 == Base
 - 140 g | digestive biscuits | or other plain sweet biscuits
@@ -12497,6 +13236,9 @@ level: medium
 source: W | Pavlova
 also: meringue, egg whites, whipped cream, summer fruit, berries
 about: Meringue with a crisp shell and a soft centre, under cream and fresh fruit.
+taste: Brittle sugar shell, marshmallow heart, billowy cream and sharp fruit.
+feel: sweet,light,fresh
+family: Fruit desserts
 tools: Large bowl; Electric hand mixer; spatula; sheet; Baking paper; Second bowl; Kitchen scale
 - 3 | egg whites | at room temperature
 - 1 pinch | salt
@@ -12542,6 +13284,9 @@ level: medium
 source: W | Baklava
 also: filo, phyllo, walnuts, syrup, nuts, cinnamon
 about: Thin buttered pastry sheets with spiced walnuts, soaked in lemon syrup.
+taste: Syrup-drenched, shattering layers, sticky and intensely sweet around spiced walnuts.
+feel: sweet,nutty,crisp
+family: Syrup pastries
 tools: bowl; 36 x 27 cm baking tin; Two saucepans; Pastry brush; chef; board; Clean tea towel; Kitchen scale
 - 500 g | walnuts | coarsely chopped
 - 100 g | sugar | for the nuts
@@ -12591,6 +13336,9 @@ level: medium
 source: W | Churros_I
 also: fried dough, doughnuts, sugar, street food, hot chocolate
 about: Fried sticks of plain flour and water dough, crisp outside, rolled in sugar.
+taste: Crunchy ridged fingers, chewy and hot inside, gritty with cinnamon sugar.
+feel: crisp,sweet
+family: Doughnuts and fritters
 tools: Large bowl; sieve; Wooden spoon; Kettle; Strong piping bag with a 1 cm star nozzle; deep; thermo; Kitchen scissors; slotted; Wire rack
 - 400 g | plain flour
 - 1 tsp | bicarbonate of soda | baking soda
@@ -12635,6 +13383,9 @@ level: hard
 source: W | Gulab_Jamun_(Fried_Milk_Balls_in_Syrup)
 also: Pakistani sweets, milk powder, cardamom syrup, fried dough balls
 about: Fried milk powder balls, soaked overnight in warm cardamom syrup.
+taste: Spongy milky balls that squirt warm, perfumed syrup; extremely sweet.
+feel: sweet,rich
+family: Milk sweets
 tools: Wide saucepan; mortar; bowl; Wooden spoon; Small deep pan; thermo; slotted; Clean tea towel; Kitchen scale
 == Syrup
 - 4 | cardamom pods
@@ -12687,6 +13438,9 @@ level: easy
 source: W | Kheer_(Rice_Pudding)
 also: payasam, milk, cardamom, rosewater, almonds, sultanas
 about: Thick rice pudding with cardamom, sultanas, almonds and rosewater.
+taste: Loose, milky rice scented with cardamom and rose, with chewy fruit.
+feel: sweet,creamy
+family: Puddings
 tools: Large heavy saucepan; Wooden spoon; mortar; sieve
 - 1 l | whole milk
 - 200 g | long-grain white rice
@@ -12728,6 +13482,9 @@ level: easy
 source: W | Mango_Coconut_Sticky_Rice
 also: glutinous rice, pandan, coconut water, rice pudding
 about: Soupy sticky rice pudding with pandan, ripe mango and young coconut.
+taste: Warm chewy grains in salty-sweet coconut soup with cool, juicy mango.
+feel: sweet,creamy,fresh
+family: Puddings
 tools: pot; sieve; Wooden spoon; paring; board
 - 400 g | sticky rice | glutinous rice
 - 210 ml | coconut milk
@@ -12772,6 +13529,9 @@ level: medium
 source: W | Daifuku_(Sweet_Filled_Mochi)
 also: anko, red bean paste, glutinous rice flour, microwave
 about: Soft, stretchy rice dough wrapped around balls of sweet red bean paste.
+taste: Stretchy, powdery skin around dense, earthy, sweet bean paste.
+feel: sweet
+family: Rice cakes and mochi
 tools: Large microwave-safe bowl; spatula; board; chef; Pastry brush; Kitchen scale
 - 240 g | red bean paste | anko, thick and sweet
 - 80 g | potato starch | for dusting
@@ -12812,6 +13572,9 @@ level: easy
 source: W | Sticky_Toffee_Pudding_(with_dates)
 also: dates, toffee sauce, caramel, warm cake, cream
 about: Warm date sponge, pierced and soaked with brown sugar and cream sauce.
+taste: Soaked dark sponge, gooey and warm, tasting of toffee and dates.
+feel: sweet,rich
+family: Puddings
 tools: Large bowl; Wooden spoon; spatula; chef; board; Two saucepans; 30 x 20 cm cake tin, 5 cm deep; Skewers; Kitchen scale
 == Pudding
 - 100 g | butter | soft, plus a little for the tin
@@ -12863,6 +13626,9 @@ level: medium
 source: W | Tres_Leches_Cake_I
 also: three milks, condensed milk, evaporated milk, meringue, pastel
 about: Airy egg sponge soaked in three kinds of milk, under toasted meringue.
+taste: Dripping milky sponge, cold and very sweet, under toasted soft foam.
+feel: sweet,creamy
+family: Layer cakes
 tools: 33 x 23 cm cake tin, 5 cm deep; Large bowl; Electric hand mixer; spatula; sieve; saucepan; Skewers; Kitchen blowtorch; Kitchen scale
 == Cake
 - 5 | eggs | separated
@@ -12920,6 +13686,9 @@ level: easy
 source: P | brigadeiro
 also: condensed milk, cocoa, chocolate truffles, no-bake, party sweets
 about: Chewy balls of condensed milk, cocoa and butter, rolled in chocolate sprinkles.
+taste: Dense fudgy chew, milky chocolate that sticks to the teeth.
+feel: sweet,rich
+family: Candy
 tools: saucepan; Wooden spoon; sieve; Shallow plate; 20 small paper cases
 - 1 can (397 g) | sweetened condensed milk
 - 3 tbsp | cocoa powder | about 20 g, unsweetened
@@ -12955,6 +13724,9 @@ level: hard
 source: W | Cream_Puff
 also: choux pastry, custard, vanilla cream, profiteroles
 about: Hollow choux buns, baked until crisp and filled with thick vanilla custard.
+taste: Crisp airy shell that gives way to cool, thick vanilla cream.
+feel: sweet,creamy,light
+family: Choux pastry
 tools: Two saucepans; Wooden spoon; bowl; Second bowl; whisk; sieve; sheet; Baking paper; Wire rack; bread; Kitchen scale
 == Choux
 - 120 g | plain flour
@@ -13015,6 +13787,9 @@ level: easy
 source: H | dessert/烤蛋挞/烤蛋挞
 also: dan tat, custard tarts, puff pastry, egg yolks, cream
 about: Small puff pastry cases filled with egg yolk and cream custard, baked until browned.
+taste: Flaky pastry holding a warm, wobbly, eggy custard with browned spots.
+feel: sweet,creamy,crisp
+family: Custards
 tools: Large bowl; whisk; sieve; Jug with a spout; sheet; Oven gloves; Kitchen scale
 - 450 ml | whipping cream
 - 80 g | sugar | 60 to 100 g, to taste
@@ -13052,6 +13827,9 @@ level: easy
 source: H | drink/杨枝甘露
 also: yeung ji gam lou, yangzhi ganlu, coconut milk, grapefruit, chia pudding
 about: Cold mango and coconut cream with grapefruit, and chia seeds in place of sago.
+taste: Cold, fruity coconut soup with slippery seeds and a bitter citrus pop.
+feel: fresh,sweet,creamy
+family: Fruit desserts
 tools: Large glass; Small bowl; blender; paring; board
 - 24 g | chia seeds | about 2 tbsp
 - 50 ml | milk | or plant milk, which makes it vegan
@@ -13089,6 +13867,9 @@ level: medium
 source: W | Vanilla_Ice_Cream_(Custard-Based)
 also: glace vanille, custard, crème anglaise, frozen dessert, egg yolks
 about: Egg yolk custard with softly whipped cream, churned and frozen.
+taste: Smooth, dense, cold custard with a round, warm vanilla taste.
+feel: sweet,creamy,rich
+family: Ice cream and sorbet
 tools: saucepan; bowl; Second bowl; whisk; spatula; thermo; sieve; Ice cream machine; Freezer tub with a lid
 - 500 ml | whole milk
 - 1 tsp | vanilla extract | or 1 split vanilla pod
@@ -13131,6 +13912,9 @@ level: easy
 source: P | granita
 also: Sicilian ice, sorbet, citrus, frozen dessert, no machine
 about: Loose lemon ice from Sicily, stirred with a fork while it freezes.
+taste: Crunchy icy flakes, sharply sour and sweet, gone in seconds.
+feel: sour,fresh,sweet
+family: Ice cream and sorbet
 tools: juicer; saucepan; Kitchen scale; Flat plastic freezer box of 2 litres; Fork
 - 3 | lemons | large, for 175 g juice and pulp
 - 125 g | sugar
@@ -13167,6 +13951,9 @@ level: easy
 source: W | Egyptian_Milk_Pudding_(Mahalabiya)
 also: muhallebi, malabi, rosewater, orange blossom, pistachio, cornflour
 about: Smooth chilled milk pudding with rosewater, orange blossom and pistachios.
+taste: Soft, spoonable chilled milk, floral as perfume, with crunchy green nuts.
+feel: sweet,creamy,light
+family: Puddings
 tools: saucepan; whisk; 6 small bowls; chef; board
 - 1 l | whole milk | cold
 - 100 g | sugar
@@ -13207,6 +13994,9 @@ level: easy
 source: W | B%C3%A9chamel_Sauce_(Basic)
 also: white sauce, mother sauce, lasagne, gratin, roux
 about: Milk scented with onion and bay, thickened with a pale butter and flour roux.
+taste: Thick, smooth, mild milky coating with a hint of onion and bay.
+feel: creamy
+family: Mother sauces
 tools: saucepan; Second saucepan; whisk
 - 1 l | whole milk
 - 1 | small onion | peeled, left whole
@@ -13253,6 +14043,9 @@ level: easy
 source: W | Velout%C3%A9_Sauce
 also: mother sauce, white stock, roux, chicken, fish
 about: Light stock thickened with a pale roux, smooth enough to coat poultry or fish.
+taste: Satiny, pale and gently chickeny, lighter in taste than a milk sauce.
+feel: savoury,creamy
+family: Mother sauces
 tools: Small saucepan; saucepan; whisk
 - 480 ml | chicken stock | unsalted or lightly salted; fish or veal stock also works
 - 55 g | butter
@@ -13295,6 +14088,9 @@ level: medium
 source: W | Espagnole_Sauce_(Escoffier)
 also: brown sauce, demi-glace, mother sauce, Escoffier, beef stock, roux
 about: Brown stock, brown roux, tomato and vegetables, simmered slowly into a base for meat sauces.
+taste: Dark, glossy and meaty, with roasted depth and a little tomato tartness.
+feel: savoury,rich
+family: Mother sauces
 tools: chef; board; saucepan; pot; bowl; whisk; Ladle; sieve
 - 60 g | onion | in 1 cm dice
 - 30 g | carrot | in 1 cm dice
@@ -13349,6 +14145,9 @@ level: hard
 source: W | Hollandaise_Sauce
 also: butter sauce, eggs benedict, asparagus, emulsion, lemon
 about: Warm egg yolks and melted butter whisked thick, sharpened with lemon and cayenne.
+taste: Warm, thick, buttery foam with lemon sharpness and a tiny cayenne glow.
+feel: rich,creamy,sour
+family: Butter and egg sauces
 tools: Small saucepan; saucepan; Heatproof bowl; whisk; thermo
 - 170 g | unsalted butter | in pieces
 - 3 | egg yolks | very fresh, or pasteurised
@@ -13393,6 +14192,9 @@ level: hard
 source: W | B%C3%A9arnaise_Sauce
 also: steak sauce, tarragon, emulsion, egg yolk, shallot
 about: Egg yolk and butter sauce on a tarragon, shallot and vinegar reduction, for grilled meat.
+taste: Lush buttery sauce, vinegar-sharp and smelling of aniseed-like tarragon.
+feel: rich,herby,sour
+family: Butter and egg sauces
 tools: chef; board; Two small saucepans; sieve; Heatproof bowl; whisk
 - 100 g | butter
 - 1 | shallot | finely chopped
@@ -13437,6 +14239,9 @@ level: medium
 source: W | Beurre_Blanc
 also: white butter sauce, white wine, shallot, emulsion, Loire
 about: Cold butter whisked into boiled-down white wine, lemon and shallot, for fish.
+taste: Pourable, winey melted butter with a bright acidic edge.
+feel: rich,sour,creamy
+family: Butter and egg sauces
 tools: chef; board; Stainless steel saucepan; whisk
 - 160 g | unsalted butter | very cold, in 2 cm cubes
 - 2 | small shallots | very finely chopped
@@ -13477,6 +14282,9 @@ level: medium
 source: W | Basic_Mayonnaise
 also: mayo, emulsion, egg yolk, mustard, dip
 about: Raw egg yolks whisked with oil, lemon and a little mustard until thick.
+taste: Stiff, glossy, cool and oily, with a mild lemony tang.
+feel: creamy,rich
+family: Butter and egg sauces
 tools: Large bowl; whisk; Kitchen paper
 - 2 | egg yolks | very fresh, or pasteurised
 - ½ tsp | Dijon mustard
@@ -13513,6 +14321,9 @@ level: easy
 source: W | Marinara_Sauce
 also: tomato sauce, pasta sauce, pizza sauce, basil, salsa al pomodoro
 about: Plum tomatoes simmered with onion, garlic, red pepper, thyme and basil.
+taste: Bright, garlicky tomato, sweet-tart and loose, with fresh herbs.
+feel: savoury,sweet,herby
+family: Tomato sauces
 tools: chef; board; Large bowl; dutch
 - 225 g | onion | in small dice
 - 4 cloves | garlic | thinly sliced
@@ -13558,6 +14369,9 @@ level: easy
 source: W | Bolognese_Sauce
 also: spaghetti, meat sauce, ground beef, minced beef, ragù, lasagne
 about: Minced beef in very fine crumbs, simmered for an hour with tomato and whole garlic.
+taste: Thick, fine-grained meat sauce, concentrated tomato and mellow garlic.
+feel: savoury,rich
+family: Tomato sauces
 tools: bowl; dutch; spatula
 - 675 g | lean minced beef
 - 2 | egg whites
@@ -13609,6 +14423,9 @@ level: medium
 source: W | Pesto_I
 also: pesto alla genovese, pine nuts, pecorino, pasta sauce, garlic
 about: Basil crushed with softened garlic, toasted pine nuts, pecorino and olive oil.
+taste: Pungent green paste, peppery-sweet basil, salty cheese and resinous nuts, oily.
+feel: herby,nutty,salty
+family: Herb sauces
 tools: frying; mortar; grater; Kitchen paper
 - 35 g | pine nuts
 - 200 ml | extra virgin olive oil
@@ -13650,6 +14467,9 @@ level: easy
 source: W | Chimichurri
 also: parsley, steak sauce, grilled meat, marinade, oregano, vinegar
 about: Chopped parsley, onion and garlic in oil and vinegar, rested overnight, for grilled meat.
+taste: Loose, sharp, garlicky parsley oil that cuts through fatty meat.
+feel: herby,sour,spicy
+family: Herb sauces
 tools: chef; board; Large bowl; Small saucepan; Clean jar with a lid
 - 1 bunch (60 g) | flat-leaf parsley | finely chopped
 - 1 | medium onion | very finely chopped
@@ -13693,6 +14513,9 @@ level: easy
 source: P | salsa-verde
 also: green salsa, tomatillos, tacos, enchiladas, jalapeño
 about: Boiled tomatillos and green chillies, blended with coriander, then fried until thick.
+taste: Tart and green with a lively chile burn, thickened by frying.
+feel: sour,spicy,fresh
+family: Salsas
 tools: saucepan; slotted; chef; board; blender
 - 450 g | tomatillos | papery husks removed, rinsed
 - 1 clove | garlic | peeled
@@ -13734,6 +14557,9 @@ level: easy
 source: W | Pico_de_Gallo
 also: fresh tomato salsa, salsa fresca, tacos, jalapeño, lime
 about: Raw tomato, onion, chilli and coriander, chopped small and dressed with lime.
+taste: Juicy crunch of raw tomato and onion, limey with a chile nip.
+feel: fresh,sour,spicy
+family: Salsas
 tools: chef; board; bowl
 - 360 g | tomatoes | weighed without seeds, about 500 g whole
 - 75 g | white onion | finely chopped
@@ -13763,6 +14589,7 @@ keep: 2 days in the fridge, covered. It gets wetter each day, so drain it before
 
 # Guacamole
 kind: sauce
+more: starter
 from: Mexico
 diet: vegan
 serves: 6
@@ -13772,6 +14599,9 @@ level: easy
 source: W | Guacamole_I
 also: avocado dip, tortilla chips, tacos, jalapeño, lime
 about: Avocado, half mashed and half in chunks, with lime, chilli and garlic.
+taste: Buttery, lumpy and cool, with lime zing and green chile heat.
+feel: creamy,fresh,spicy
+family: Dips
 tools: chef; board; bowl; masher
 - 4 | ripe avocados
 - 1 tbsp | lime juice | from ½ lime
@@ -13810,6 +14640,9 @@ level: easy
 source: W | Barbecue_Sauce_(Kansas_City-style)
 also: bbq sauce, ribs, pulled pork, ketchup, smoky, sweet
 about: Ketchup, brown sugar, Worcestershire sauce and smoke, simmered into a thick, sweet glaze.
+taste: Clingy, molasses-like sweetness with vinegar tang and a campfire note.
+feel: sweet,smoky,sour
+family: Barbecue sauces
 tools: chef; board; saucepan; whisk
 - 3 tbsp | onion | very finely chopped
 - 60 g | butter
@@ -13852,6 +14685,9 @@ level: easy
 source: W | Basic_Vinaigrette
 also: salad dressing, French dressing, mustard, red wine vinegar, olive oil
 about: One part vinegar to three parts oil, held together with mustard.
+taste: Sharp, mustardy and oily, thin enough to gloss every leaf.
+feel: sour,rich
+family: Dressings
 tools: bowl; whisk
 - 2 tbsp | red wine vinegar
 - 2 tsp | Dijon mustard
@@ -13875,6 +14711,7 @@ keep: 1 week in the fridge in a closed jar. Let it warm up for 10 minutes and sh
 
 # Tzatziki
 kind: sauce
+more: starter
 from: Greece
 diet: vegetarian
 serves: 6
@@ -13884,6 +14721,9 @@ level: easy
 source: W | Tzatziki
 also: yogurt sauce, cucumber, garlic, dill, gyros, meze
 about: Thick drained yogurt with garlic, olive oil, dill and salted cucumber.
+taste: Cold, thick and tangy, with raw garlic bite, cucumber crunch and dill.
+feel: fresh,creamy,sour
+family: Dips
 tools: sieve; Clean tea towel; bowl; chef; board; colander
 - 360 g | plain yogurt | full fat
 - 4 cloves | garlic | very finely chopped
@@ -13913,6 +14753,7 @@ keep: 2 days in the fridge. Pour off the liquid on top and stir. It has raw garl
 
 # Hummus
 kind: sauce
+more: starter
 from: Lebanon
 diet: vegan
 serves: 6
@@ -13922,6 +14763,9 @@ level: easy
 source: P | hummus
 also: chickpea dip, garbanzo beans, tahini, meze, spread
 about: Soft-boiled chickpeas blended with whipped tahini, lemon, garlic and cumin.
+taste: Silky, earthy chickpea with toasted sesame, lemon and a little garlic.
+feel: creamy,nutty,savoury
+family: Dips
 tools: saucepan; sieve; blender; spatula; Shallow bowl
 - 1 can (400 g) | chickpeas | drained, about 240 g
 - ½ tsp | bicarbonate of soda
@@ -13959,6 +14803,7 @@ tip: The chickpeas must be softer than you would want them in a salad. That make
 
 # Baba ganoush
 kind: sauce
+more: starter
 from: Lebanon
 diet: vegan
 serves: 4
@@ -13968,6 +14813,9 @@ level: easy
 source: W | Baba_Ganoush
 also: aubergine dip, eggplant, tahini, smoky, meze
 about: Aubergine charred until the flesh collapses, mixed with tahini, lemon and garlic.
+taste: Soft, smoky aubergine pulp, lemony with a faintly bitter sesame finish.
+feel: smoky,creamy,sour
+family: Dips
 tools: sheet; tongs; colander; chef; board; bowl
 - 1 large (600 g) | aubergine
 - 2 tbsp | tahini
@@ -14009,6 +14857,9 @@ level: easy
 source: W | Raita
 also: yogurt sauce, cucumber, mint, curry side, cooling
 about: Cold yogurt with grated cucumber, mint and cumin, to cool a hot curry.
+taste: Cooling, runny yogurt with watery crunch, mint and a dusting of spice.
+feel: fresh,creamy,sour
+family: Chutneys and raita
 tools: grater; chef; board; bowl
 - 30 g | cucumber | a piece about 2.5 cm long
 - 120 g | plain yogurt | full fat
@@ -14045,6 +14896,9 @@ level: easy
 source: W | Vietnamese_Fish_Dipping_Sauce_(N%C6%B0%E1%BB%9Bc_m%E1%BA%AFm_pha)
 also: nuoc mam pha, fish sauce, spring rolls, summer rolls, garlic, chilli
 about: Thin, salty and sour table sauce of fish sauce, lemon, garlic and chilli.
+taste: Watery, funky-salty and lemon-sour, a little sweet, with chile and raw garlic.
+feel: salty,sour,sweet
+family: Asian sauces
 tools: bowl; whisk; chef; board
 - 1 tbsp | sugar
 - 360 ml | water
@@ -14079,6 +14933,9 @@ level: medium
 source: W | Thai_Red_Curry_Paste
 also: prik gaeng phet, red chilli, lemongrass, shrimp paste, coconut curry
 about: Red chillies, lemongrass, garlic and shrimp paste, ground for coconut curries.
+taste: Fierce, concentrated paste, salty from shrimp and fragrant with lemongrass.
+feel: spicy,savoury
+family: Curry pastes
 tools: chef; board; grater; mortar; Clean jar with a lid
 - 12 | small red chillies | stalks removed, chopped
 - 1 stalk | lemongrass
@@ -14121,6 +14978,9 @@ level: medium
 source: W | Thai_Green_Curry_Paste
 also: kaeng khiao wan, green chilli, lemongrass, shrimp paste, coconut curry
 about: Green chillies, lemongrass, spring onion and toasted spices, ground for coconut curries.
+taste: Searing fresh-chile heat, citrusy and aromatic, with toasted seed warmth.
+feel: spicy,herby,fresh
+family: Curry pastes
 tools: chef; board; grater; frying; mortar; Clean jar with a lid
 - 1 tbsp | coriander seeds
 - 1 tbsp | cumin seeds | or caraway seeds, for an aniseed note
@@ -14169,6 +15029,9 @@ level: easy
 source: W | Mushroom_Sauce
 also: button mushrooms, crème fraîche, white wine, steak sauce, pasta sauce
 about: Sliced mushrooms in white wine and crème fraîche, for steak, chicken or pasta.
+taste: Earthy sliced mushrooms in a velvety, winey cream with slight tartness.
+feel: creamy,savoury
+family: Creamy sauces
 tools: chef; board; frying
 - 225 g | button mushrooms | wiped, in 5 mm slices
 - 1 | onion | finely chopped
@@ -14216,6 +15079,9 @@ level: easy
 source: W | Brown_Gravy
 also: onion gravy, roast dinner, mashed potatoes, vegetable stock, yeast extract
 about: Browned onion and flour with stock and yeast extract, for a gravy without a roast.
+taste: Smooth, salty and oniony, with a meaty taste despite having no meat.
+feel: savoury,salty
+family: Pan sauces and gravies
 tools: chef; board; saucepan; whisk; sieve
 - 2 tbsp | onion | very finely chopped
 - 2 tbsp | vegetable oil
@@ -14258,6 +15124,9 @@ level: medium
 source: W | Cr%C3%A8me_Anglaise
 also: custard, vanilla sauce, dessert sauce, egg yolk, milk
 about: Thin vanilla custard of milk, egg yolks and sugar, for cakes, fruit and puddings.
+taste: Pourable cold or warm custard, silky, sweet and speckled with vanilla.
+feel: sweet,creamy
+family: Custards
 tools: saucepan; paring; bowl; Second bowl; Large bowl; whisk; spatula; sieve; thermo
 - 315 ml | whole milk
 - 1 | vanilla pod | or 1 tsp vanilla extract
@@ -14296,6 +15165,8 @@ level: medium
 source: W | Caramel_Sauce_I
 also: burnt sugar, liquid caramel, dessert sauce, ice cream, flan
 about: Dark melted sugar loosened with boiling water, for ice cream, flan and pancakes.
+taste: Runny amber syrup, sweet first, then toasty and pleasantly bitter.
+feel: sweet,bitter
 tools: Kettle; Heavy pan with high sides; Long-handled spoon; Clean jar
 - 240 g | sugar
 - 150 ml | water | boiling
@@ -14335,6 +15206,8 @@ level: easy
 source: W | Hot_Fudge
 also: chocolate sauce, ice cream, sundae, cocoa, dessert sauce
 about: Cocoa, sugar and milk boiled for a minute, then beaten with butter, for ice cream.
+taste: Thick, hot, gritty-smooth chocolate that turns chewy on cold ice cream.
+feel: sweet,rich
 tools: saucepan; whisk
 - 1½ tbsp | cocoa powder | unsweetened
 - 300 g | sugar
@@ -14373,6 +15246,9 @@ level: medium
 source: W | Chili_Oil
 also: chili oil, Sichuan, dumplings, noodles, dim sum, hot oil
 about: Chilli flakes and Sichuan pepper steeped in hot oil until it turns deep red.
+taste: Red, slick and burning, with crunchy flakes and lip-numbing pepper.
+feel: spicy,smoky
+family: Hot sauces
 tools: frying; chef; board; deep; thermo; Long-handled spoon; Clean jar
 - 3 | whole dried chillies
 - 1 tsp | Sichuan peppercorns
@@ -14406,6 +15282,7 @@ keep: 3 months in the fridge. Use a dry spoon. Never put fresh garlic, ginger or
 
 # Tapenade
 kind: sauce
+more: starter
 from: France
 diet: none
 serves: 6
@@ -14415,6 +15292,9 @@ level: easy
 source: W | Tapenade
 also: olive paste, Provence, capers, anchovies, aperitif, spread
 about: Black olives, capers and anchovies blended with olive oil into a salty spread.
+taste: Intensely briny, dark olive paste with a fishy depth and sour capers.
+feel: salty,savoury,bitter
+family: Dips
 tools: blender; spatula
 - 6 | anchovy fillets | in oil, drained
 - 1 tbsp | capers | rinsed and drained
@@ -14448,6 +15328,9 @@ level: easy
 source: W | Coriander_Chutney
 also: green chutney, cilantro, hari chutney, mint, papadum, dip
 about: Raw coriander, green chilli and onion blended with lemon and cumin.
+taste: Raw, grassy and zingy, with green chile heat and lemon.
+feel: herby,spicy,fresh
+family: Chutneys and raita
 tools: chef; board; colander; blender
 - 1 bunch (100 g) | fresh coriander | leaves and thin stems
 - 1 | small onion | roughly chopped
@@ -14481,6 +15364,9 @@ level: easy
 source: W | Mango_Chutney_(Chunky)
 also: relish, papadum, curry side, raisins, ginger, sweet and sour
 about: Firm mango cubes cooked in spiced vinegar and brown sugar with raisins and ginger.
+taste: Sticky chunks, sweet and vinegary, warm with ginger and a little chile.
+feel: sweet,sour,spicy
+family: Chutneys and raita
 tools: peeler; chef; board; Stainless steel pot; spatula; Clean jar with a lid
 - 6 | firm, under-ripe mangoes | about 2 kg
 - 1 | medium onion | finely chopped
@@ -14528,6 +15414,9 @@ level: easy
 source: W | Zhug_II
 also: skhug, schug, green hot sauce, cilantro, garlic, falafel
 about: Fiery raw paste of red and green chillies, coriander and a lot of garlic.
+taste: Blazing green paste, raw with garlic, salty, herbal and cumin-scented.
+feel: spicy,herby,salty
+family: Hot sauces
 tools: chef; board; blender; Kitchen gloves; Clean jar with a lid
 - 2 heads | garlic | about 20 cloves
 - 3 | red chillies | stalks removed
@@ -14568,6 +15457,9 @@ level: easy
 source: W | Chicken_Stock
 also: bouillon, fond de volaille, bones, carcass, soup base
 about: Clear golden stock from chicken carcasses, with vegetables and herbs in for the last hour.
+taste: Light golden liquid, gently meaty and herbal, with a soft body.
+feel: savoury,light
+family: Meat stocks
 tools: pot; chef; board; slotted; sieve; Large bowl
 - 1 kg | chicken carcasses | raw, or left from roast chickens
 - 3.5 l | cold water
@@ -14621,6 +15513,9 @@ level: medium
 source: W | Beef_Stock
 also: bouillon, marrow bones, fond, shin, soup base
 about: Pale, full-bodied stock from beef bones and short ribs, simmered very gently for seven hours.
+taste: Round, deeply meaty liquid that coats the lips, only lightly salted.
+feel: savoury,rich
+family: Meat stocks
 tools: pot; chef; board; slotted; tongs; sieve; Cheesecloth; Large bowl
 - 700 g | beef shin bones | sawn into 5 cm pieces by the butcher
 - 700 g | beef marrow bones | sawn into 5 cm pieces
@@ -14673,6 +15568,9 @@ level: medium
 source: W | Veal_Stock
 also: fond brun de veau, brown stock, demi-glace, bones, sauce base
 about: Brown stock from roasted veal bones and tomato that sets to jelly, for sauces and braises.
+taste: Brown, sticky-bodied and mellow, with roasted sweetness; wobbles when cold.
+feel: savoury,rich
+family: Meat stocks
 tools: roasting; pot; chef; board; slotted; tongs; sieve; Cheesecloth; Large bowl
 - 1.1 kg | veal shank | sawn into 5 cm pieces by the butcher
 - 450 g | veal shin bones | sawn into 5 cm pieces
@@ -14733,6 +15631,9 @@ level: easy
 source: W | Fish_Stock_(Fumet_de_poisson)
 also: white fish, bones, white wine, bouillon, soup base
 about: Light stock from white fish bones, white wine and celery, simmered for half an hour.
+taste: Thin and clean, faintly briny, with a winey sharpness.
+feel: light,savoury
+family: Seafood stocks
 tools: pot; chef; board; slotted; sieve; Cheesecloth; Large bowl
 - 1.4 kg | fish trimmings | bones and heads of white fish such as sole, cod or hake. Not salmon or mackerel, which turn it oily
 - 1.9 l | cold water
@@ -14775,6 +15676,9 @@ level: easy
 source: W | Simple_Soup_Dashi_(Japanese_Soup_Stock)
 also: ichiban dashi, kombu, katsuobushi, miso soup, bonito, seaweed
 about: Clear smoky stock from kelp and shaved bonito, the base of miso soup.
+taste: Watery-clear yet deeply savoury, tasting of sea and wood smoke.
+feel: savoury,smoky,light
+family: Asian broths
 tools: saucepan; sieve; slotted; Kitchen scissors; Cheesecloth; Large bowl
 - 20 g | kombu | dried kelp, 4 to 5 pieces about 10 cm long
 - 1.5 l | cold water
@@ -14813,6 +15717,9 @@ level: hard
 source: W | Consomm%C3%A9
 also: clear soup, clarified stock, egg white, bouillon, madeira
 about: Stock made clear as tea with egg white, finished with a little Madeira.
+taste: Crystal-clear, concentrated chicken taste with a sweet note of fortified wine.
+feel: savoury,light
+family: Clear soups
 tools: saucepan; whisk; colander; Large bowl; Ladle; Cheesecloth; Kitchen paper
 - 950 ml | chicken stock | cold and without fat. Veal or beef stock works too
 - 2 | egg whites
@@ -14858,6 +15765,9 @@ level: easy
 source: W | Mutton_Broth
 also: lamb, sheep, turnip, neck, stock, bouillon
 about: Plain old-fashioned broth of mutton neck, turnips and thyme.
+taste: Thin, homely and sheepy, with peppery turnip sweetness and a fatty sheen.
+feel: savoury,light
+family: Clear soups
 tools: pot; chef; board; slotted; Ladle; sieve; Large bowl
 - 1.4 kg | mutton neck | on the bone, in pieces
 - 1.9 l | cold water
@@ -14898,6 +15808,9 @@ level: hard
 source: W | Tonkotsu_Ramen
 also: noodles, pork broth, chashu, marinated eggs, noodle soup
 about: White pork-bone broth with homemade noodles, braised pork belly and marinated eggs.
+taste: Milky, lip-sticking pork broth, springy noodles, melting belly and jammy egg.
+feel: rich,savoury,salty
+family: Ramen
 tools: pot; saucepan; frying; slotted; colander; sieve; chef; board; bowl; pin; Pasta machine; Freezer bag; Kitchen scale; Tray
 == Broth
 - 6 | pork hock bones | about 2 kg, sawn lengthways by the butcher
@@ -14983,6 +15896,9 @@ level: easy
 source: P | garam-masala
 also: spice mix, curry, cardamom, cumin, coriander
 about: Warm North Indian spice mix, roasted whole and ground, stirred in near the end of cooking.
+taste: Toasty, fragrant powder, warming rather than hot, with sweet and bitter notes.
+feel: savoury
+family: Spice mixes
 tools: sieve; frying; Spice grinder; Airtight jar
 == Whole spices
 - 4 | green cardamom pods
@@ -15026,6 +15942,9 @@ level: easy
 source: W | Five_Spice_Powder
 also: wu xiang fen, star anise, sichuan pepper, cinnamon, fennel, spice mix
 about: Star anise, Sichuan pepper, cinnamon, cloves and fennel for roast duck and braised beef.
+taste: Strong liquorice sweetness with cinnamon warmth and a tingling pepper edge.
+feel: sweet,bitter
+family: Spice mixes
 tools: frying; Spice grinder; sieve; Airtight jar
 - 2 tsp | Sichuan peppercorns | pick out the shiny black seeds
 - 8 | star anise
@@ -15059,6 +15978,9 @@ level: easy
 source: P | zaatar
 also: zaatar, thyme, sumac, sesame, spice mix, lebanese
 about: Dried wild thyme, toasted sesame and sour sumac, eaten with bread and olive oil.
+taste: Mouth-puckering, lemony, resinous thyme with crunchy toasted seeds.
+feel: herby,sour,nutty
+family: Spice mixes
 tools: frying; bowl; Airtight jar
 - 8 tbsp | sesame seeds | 70 g
 - 8 tbsp | dried za'atar leaves | 20 g, no stalks, crumbled
@@ -15094,6 +16016,9 @@ level: easy
 source: P | fajita-seasoning
 also: tex-mex, taco, chili powder, cumin, spice mix, mexican
 about: Mild Tex-Mex spice mix, enough for 500 g of meat or vegetables.
+taste: Salty, smoky-sweet chile dust with cumin and only mild heat.
+feel: savoury,smoky,spicy
+family: Spice mixes
 tools: Small bowl; Airtight jar
 - 1.5 tsp | chili powder | the mild American blend
 - 1 tsp | salt
@@ -15127,6 +16052,9 @@ level: easy
 source: W | Tandoori_Masala
 also: tikka, yogurt, tandoor, spice paste, punjabi, barbecue
 about: Spiced yogurt paste for about 1 kg of chicken, fish, paneer or vegetables.
+taste: Tangy red yogurt paste, garlicky, earthy and hot, for coating before cooking.
+feel: spicy,sour,savoury
+family: Spice mixes
 tools: frying; mortar; blender; Large bowl; chef; board
 - 1 tbsp | fenugreek seeds
 - ½ tsp | nigella seeds | often sold as onion seeds
@@ -15176,6 +16104,9 @@ level: easy
 source: W | Spice_Rub_for_Chicken
 also: barbecue, dry rub, paprika, roast chicken, spice mix, cayenne
 about: Hot red rub of paprika, celery seed and thyme, enough for three whole chickens.
+taste: Salty paprika coating with a peppery burn and celery-like bitterness.
+feel: spicy,salty,smoky
+family: Spice mixes
 tools: bowl; whisk; Airtight jar
 - 8 tbsp | paprika | 55 g
 - 2 tbsp | coarse salt | 30 g
@@ -15205,6 +16136,9 @@ level: easy
 source: P | pickled-onions
 also: quick pickle, vinegar, cebolla encurtida, tacos, topping
 about: Red onions in hot vinegar brine, bright pink and ready the same day.
+taste: Crunchy pink rings, sharply vinegared and salty, their raw bite tamed.
+feel: sour,crisp,salty
+family: Pickles
 tools: chef; board; saucepan; 700 ml glass jar with lid
 - 300 g | red onions | 2 large
 - 200 ml | vinegar | white wine or cider vinegar with at least 5 % acid
@@ -15240,6 +16174,9 @@ level: medium
 source: W | Sauerkraut_I
 also: fermented cabbage, choucroute, lacto-fermentation, pickle, probiotic
 about: Raw white cabbage and salt, left to turn sour in a jar for a week.
+taste: Crunchy shreds with a clean, salty, cellar-like sourness.
+feel: sour,salty,crisp
+family: Pickles
 tools: chef; board; mandoline; Kitchen scale; Large bowl; 3 l glass jar; Fermenting weight; Clean tea towel
 - 2.5 kg | white cabbage | 1 large, fresh and firm
 - 45 g | fine salt | without iodine. Exactly 20 g per kg of sliced cabbage, which is 2 %
@@ -15279,6 +16216,9 @@ level: medium
 source: W | Cabbage_Kimchi
 also: baechu kimchi, fermented, gochugaru, chinese cabbage, pickle, banchan
 about: Salted cabbage quarters filled with chilli, garlic and fish sauce, then fermented for four days.
+taste: Crunchy, fizzy-sour leaves with chile burn, garlic and fishy funk.
+feel: spicy,sour,savoury
+family: Kimchi
 tools: chef; board; colander; Kitchen scale; Large bowl; Airtight 2 l box; Kitchen gloves
 - 1 | napa cabbage | large, about 1.5 kg
 - 130 g | coarse sea salt | without iodine, about 9 % of the cabbage's weight
@@ -15332,6 +16272,9 @@ level: medium
 source: W | Jam_(recipe)
 also: confiture, strawberry, berries, plum, peach, preserve
 about: Strawberries or any other soft fruit, boiled hard with sugar and lemon until it sets.
+taste: Set, spoonable fruit, very sweet with a bright tart lift.
+feel: sweet,sour,fresh
+family: Jams and preserves
 tools: pot; saucepan; masher; thermo; chef; board; Ladle; 4 glass jars with lids; Wooden spoon
 - 1 kg | soft fruit | strawberries, cherries, plums, peaches or berries, weighed without stones
 - 60 ml | lemon juice | all of it for peaches and sweet cherries, half for sour fruit
@@ -15379,6 +16322,9 @@ level: medium
 source: W | Lemon_Pickle_I
 also: indian pickle, achaar, fermented, chilli, salted lemons, condiment
 about: Lemon pieces in salt, chilli and roasted spices, ripened in the sun without oil.
+taste: Chewy rind, fiercely sour, salty and hot, with a bitter kick.
+feel: sour,salty,spicy
+family: Pickles
 tools: chef; board; frying; mortar; juicer; Kitchen scale; bowl; 2 l glass jar with lid
 - 900 g | lemons | 6 large or 12 small, with thin unwaxed skins
 - 60 ml | lemon juice | from 1 large lemon
@@ -15424,6 +16370,9 @@ level: easy
 source: W | Onion_Confit
 also: slow-cooked onions, butter, quiche filling, thyme, confit d'oignons
 about: Onion wedges cooked for two hours in butter and thyme, soft and still pale.
+taste: Jammy, buttery strands, mild and sweet with a touch of thyme.
+feel: sweet,rich,savoury
+family: Jams and preserves
 tools: dutch; chef; board; Baking paper; Cheesecloth; Kitchen string
 == Bouquet garni
 - 8 sprigs | thyme
@@ -15468,6 +16417,9 @@ level: easy
 source: W | Homemade_Paneer
 also: fresh cheese, indian cheese, curd, milk, no rennet
 about: Firm fresh cheese from milk and lemon juice, for curries, skewers and frying.
+taste: Squeaky-firm, milky and bland, holding its shape and soaking up sauces.
+feel: light,creamy
+family: Homemade basics
 tools: pot; Wooden spoon; Cheesecloth; colander; Large bowl; Weight of 2 to 3 kg
 - 3 l | whole milk | fresh pasteurised milk, not UHT, which gives soft crumbs
 - 6 tbsp | lemon juice | 90 ml, or white vinegar
@@ -15503,6 +16455,9 @@ level: medium
 source: W | Ghee_III
 also: clarified butter, smoked ghee, samneh, semolina, cooking fat
 about: Butter boiled until only clear fat is left, with toasted fenugreek and optional smoke.
+taste: Golden fat smelling of toasted nuts and browned butter, sometimes smoky.
+feel: rich,nutty
+family: Homemade basics
 tools: saucepan; frying; mortar; sieve; Cheesecloth; Clean jar with a lid
 - 1.5 tsp | fenugreek seeds | optional
 - 600 g | unsalted butter | in pieces. The cheaper way is half butter, half milk-flavoured margarine
@@ -15543,6 +16498,9 @@ level: easy
 source: W | Preserved_Lemon
 also: citrons confits, salted lemons, tagine, pickle, fermented
 about: Whole lemons packed in salt until the rind is soft, for tagines, salads and fish.
+taste: Silky soft rind, intensely salty and perfumed, with mellow sourness.
+feel: salty,sour
+family: Pickles
 tools: paring; juicer; Kitchen scale; 1.5 l glass jar with lid
 - 8 | unwaxed lemons | 6 to pack, about 750 g, and 2 for their juice
 - 150 g | coarse salt | without iodine, 20 % of the weight of the 6 lemons
@@ -15580,6 +16538,9 @@ level: easy
 source: W | Jamaican_Jerk_Spice_I
 also: jerk chicken, allspice, cayenne, dry rub, barbecue, caribbean
 about: Very hot dry rub of cayenne, allspice and thyme, enough for 2 kg of meat.
+taste: Fiery dry powder with sweet baking-spice warmth, thyme and salt.
+feel: spicy,salty,herby
+family: Spice mixes
 tools: bowl; Airtight jar
 - 2 tbsp | cayenne pepper | 1 tbsp makes it hot instead of very hot
 - 1 tbsp | sugar
@@ -15611,6 +16572,9 @@ level: easy
 source: W | Lemonade
 also: lemon, citronnade, summer drink, cold drink, juice
 about: Fresh lemon juice, sugar and cold water, stirred together in a jug.
+taste: Cold, thin and clear-tasting, a simple tug between sour and sweet.
+feel: sour,sweet,fresh
+family: Fruit drinks
 tools: chef; board; juicer; sieve; Jug
 - 240 ml | lemon juice | from 5 to 6 lemons
 - 180 g | sugar | or raw cane sugar for a light caramel taste
@@ -15640,6 +16604,9 @@ level: easy
 source: W | Sweet_Mango_Lassi
 also: yogurt drink, milk, mango pulp, smoothie, sweet lassi
 about: Sweet mango purée thinned with yogurt and cold milk.
+taste: Thick, chilled, sweet tropical fruit with a soft yogurt tang.
+feel: sweet,creamy
+family: Smoothies
 tools: Large bowl; whisk; Large jug
 - 1 l | mango purée | strained, fresh or canned
 - 220 g | sugar | start with 80 g if the purée is already sweetened
@@ -15670,6 +16637,9 @@ level: easy
 source: W | Masala_Chai_I
 also: spiced tea, milk tea, cardamom, ginger, cinnamon, assam
 about: Strong black tea boiled with milk and ground ginger, pepper and cardamom.
+taste: Milky, sweet strong tea with ginger and black pepper heat.
+feel: sweet,spicy,creamy
+family: Tea
 tools: Spice grinder; Kitchen scale; Airtight jar; saucepan; sieve
 == Chai spice mix (about 60 g, for many mugs of tea)
 - 20 g | ground ginger
@@ -15712,6 +16682,9 @@ level: easy
 source: W | Algerian_Mint_Tea
 also: the a la menthe, atay, green tea, maghreb, hot drink
 about: Green tea with fresh mint and sugar, poured from high up for a light foam.
+taste: Hot, very sweet and minty, with a slight green-tea astringency.
+feel: sweet,fresh,bitter
+family: Tea
 tools: saucepan; Metal teapot; sieve; 4 small glasses
 - 800 ml | water
 - 2 tsp | dried green tea | gunpowder tea
@@ -15748,6 +16721,9 @@ level: easy
 source: W | Horchata
 also: rice drink, almond, cinnamon, agua fresca, rice milk
 about: Cold drink of soaked rice and almonds, blended with cinnamon and lime peel.
+taste: Chalky-smooth, sweet almond-rice milk with cinnamon and a lime-peel hint.
+feel: sweet,nutty,creamy
+family: Fruit drinks
 tools: blender; Large bowl; peeler; sieve; Cheesecloth; Large jug
 - 115 g | uncooked white rice
 - 115 g | blanched almonds | without skins
@@ -15791,6 +16767,9 @@ level: easy
 source: W | Hot_Chocolate
 also: cocoa, chocolat chaud, milk, hot drink, winter
 about: A light mug of cocoa, sugar and hot milk, without lumps.
+taste: Thin, mildly sweet warm milk with a gentle cocoa taste.
+feel: sweet,creamy
+family: Hot drinks
 tools: saucepan; Small whisk
 - 240 ml | milk | or water
 - 1 tsp | cocoa powder | unsweetened
@@ -15819,6 +16798,9 @@ level: easy
 source: W | Iced_Tea
 also: black tea, concentrate, lemon, cold drink, thé glacé, stevia
 about: Sour-sweet tea concentrate for the fridge, stretched with cold water, glass by glass.
+taste: Brisk, cold black tea, tart like citrus and lightly sweetened.
+feel: sour,sweet,fresh
+family: Tea
 tools: Drip coffee maker; Glass bottle or jug
 - 1.5 l | cold water
 - 3 | black tea bags
@@ -15852,6 +16834,9 @@ level: medium
 source: W | Ginger_Beer
 also: fermented, yeast, fizzy, homemade soda, lemon
 about: Fizzy ginger and lemon drink, fermented for two days with a little yeast.
+taste: Prickly bubbles, throat-warming ginger and lemon over gentle sweetness.
+feel: spicy,fresh,sweet
+family: Fruit drinks
 tools: pot; grater; peeler; juicer; sieve; thermo; 6 l food-safe bucket or pot; Funnel; Plastic (PET) fizzy drink bottles, 5 l in all
 - 100 g | fresh ginger | peeled and grated, up to 150 g for a hot one
 - 1 | small lemon | zest grated, juice squeezed
@@ -15896,6 +16881,9 @@ level: easy
 source: W | Wonjo_Bissap_(Gambian_Hibiscus_Beverage)
 also: karkade, sorrel, agua de jamaica, red drink, iced tea
 about: Deep red, sour drink of dried hibiscus flowers, sugar and lemon, served ice cold.
+taste: Icy crimson liquid, cranberry-like tartness softened with plenty of sugar.
+feel: sour,sweet,fresh
+family: Fruit drinks
 tools: pot; sieve; juicer; Large jug
 - 1.9 l | water
 - 80 g | dried hibiscus flowers | 2 large handfuls
@@ -15934,6 +16922,9 @@ level: easy
 source: W | Shikanjvi_(Punjabi_Spiced_Lemonade)
 also: nimbu pani, shikanji, lemon, ginger, black pepper, summer drink
 about: Lemonade with ginger, salt and black pepper, for hot days.
+taste: Sour-salty-sweet lemon with peppery ginger tingle, very thirst-quenching.
+feel: sour,salty,fresh
+family: Fruit drinks
 tools: juicer; grater; sieve; Clean jar with a lid
 - 2 | lemons | juiced
 - 1 piece | ginger | 2 cm, peeled
@@ -15965,6 +16956,9 @@ level: easy
 source: H | drink/酸梅汤/酸梅汤
 also: suan mei tang, smoked plum, hawthorn, osmanthus, cold drink, summer
 about: Dark sour-sweet cold drink of smoked plums, hawthorn, rock sugar and osmanthus.
+taste: Smoky, tangy-sweet dark infusion with a fruit-leather and floral aftertaste.
+feel: sour,sweet,smoky
+family: Fruit drinks
 tools: pot; sieve; Large bowl; thermo; Kitchen scale
 == Dried fruit and spices
 - 25 g | smoked plums | wu mei
@@ -16012,6 +17006,9 @@ level: easy
 source: H | drink/泰国手标红茶/泰国手标红茶
 also: thai milk tea, condensed milk, cha tra mue, orange tea, cold drink
 about: Strong orange-red Thai tea with condensed milk and sugar, drunk very cold.
+taste: Creamy, syrupy and tannic, with a vanilla-like scent over ice.
+feel: sweet,creamy,bitter
+family: Tea
 tools: saucepan; Cloth tea filter bag; Kitchen scale; Two heatproof jugs, 1 l
 - 600 ml | water
 - 20 g | Thai tea mix | ground black tea with spices and colour
@@ -16052,6 +17049,9 @@ level: easy
 source: W | Coffee_Concentrate
 also: iced coffee, chicory, new orleans, café glacé, no heat
 about: Coarse coffee steeped overnight in cold water, to thin with water, milk or ice.
+taste: Syrupy-strong, smooth coffee with chocolatey bitterness and little acidity.
+feel: bitter,rich
+family: Coffee
 tools: 3 l glass jar with lid; sieve; Cheesecloth; Large jug; Kitchen scale
 - 225 g | ground coffee | coarse, or a coffee and chicory blend
 - 1.65 l | cold water | still mineral or filtered water
@@ -16085,6 +17085,8 @@ level: easy
 source: P | ayran
 also: doogh, yogurt drink, salty, savoury, buttermilk, mint
 about: Yogurt and ice-cold water beaten with salt, drunk with grilled meat or at breakfast.
+taste: Frothy, salty, sour thinned yogurt, cold and cleansing with herbs.
+feel: salty,sour,fresh
 tools: whisk; Jug
 - 300 g | plain yogurt | full-fat, not sweetened
 - 300 ml | ice-cold water | half of it for a creamier drink
@@ -16115,6 +17117,9 @@ level: easy
 source: A | own
 also: bouillon, broth, leek, carrot, mushroom, vegetarian stock
 about: Clear stock from leek, carrot, celery and mushrooms, cooked in under an hour.
+taste: Clean amber liquid, gently sweet from vegetables with mushroom earthiness.
+feel: light,savoury
+family: Vegetable stocks
 tools: pot; chef; board; sieve; Large bowl
 - 1 tbsp | olive oil
 - 2 | onions | about 250 g, with one brown skin for colour
@@ -16165,6 +17170,9 @@ level: easy
 source: A | own
 also: vegan dashi, kelp, seaweed, shojin, miso soup, umami
 about: Clear vegan stock from kelp, soaked overnight and warmed without boiling.
+taste: Nearly colourless water with a quiet, marine, mouth-filling savouriness.
+feel: light,savoury
+family: Asian broths
 tools: saucepan; thermo; Large jar or jug; sieve
 - 15 g | kombu | dried kelp, 2 pieces about 10 cm long
 - 1 l | cold water | soft water with little lime is best
@@ -16199,6 +17207,9 @@ level: easy
 source: I | Negroni
 also: gin, red vermouth, bitter, aperitif, stirred
 about: Equal parts gin, Campari and red vermouth over ice: bitter, strong and slightly sweet.
+taste: Boozy and syrupy, bitter orange peel first, herbal sweetness after.
+feel: bitter,sweet,herby
+family: Stirred and strong
 tools: Old-fashioned glass; Jigger; Bar spoon; paring; board
 - 30 ml | gin
 - 30 ml | Campari | or another red bitter
@@ -16227,6 +17238,9 @@ level: easy
 source: I | Old Fashioned
 also: bourbon, rye whiskey, bitters, stirred, aperitif
 about: Whiskey over ice, rounded with one sugar cube and two dashes of bitters.
+taste: Strong, slow-sipping whiskey, caramel-like and faintly spiced, barely sweetened.
+feel: sweet,bitter
+family: Stirred and strong
 tools: Old-fashioned glass; Jigger; Muddler; Bar spoon; paring; board
 - 1 | sugar cube
 - 2 dashes | aromatic bitters | one dash is one short shake of the bottle
@@ -16261,6 +17275,9 @@ level: easy
 source: I | Manhattan
 also: rye whiskey, red vermouth, bitters, stirred, aperitif
 about: Rye whiskey and red vermouth with a dash of bitters, stirred cold and served without ice.
+taste: Silky and potent, peppery rye smoothed by raisin-sweet vermouth.
+feel: sweet,bitter
+family: Stirred and strong
 tools: Coupe glass; Mixing glass; Jigger; Bar spoon; Cocktail strainer
 - 50 ml | rye whiskey | or bourbon, which is softer and sweeter
 - 20 ml | sweet red vermouth
@@ -16291,6 +17308,9 @@ level: easy
 source: I | Dry Martini
 also: gin, dry vermouth, stirred, aperitif, olive
 about: Ice-cold gin with a little dry vermouth and the oil of a lemon peel.
+taste: Bracingly cold, dry and stiff, with piney botanicals and lemon scent.
+feel: bitter,fresh
+family: Stirred and strong
 tools: Coupe glass; Mixing glass; Jigger; Bar spoon; Cocktail strainer; peeler
 - 60 ml | gin
 - 10 ml | dry vermouth | the pale one
@@ -16321,6 +17341,9 @@ level: easy
 source: I | Daiquiri
 also: white rum, lime, sour, shaken
 about: White rum, fresh lime and a little sugar syrup, shaken and served without ice.
+taste: Small, icy and sharp: lime and rum with just enough sweetness.
+feel: sour,sweet,fresh
+family: Sours
 tools: Coupe glass; Cocktail shaker; Cocktail strainer; Jigger; juicer
 - 45 ml | white rum
 - 25 ml | lime juice | fresh, from about 1 lime
@@ -16350,6 +17373,9 @@ level: easy
 source: I | Margarita
 also: tequila, triple sec, lime, sour, shaken
 about: Tequila, orange liqueur and lime, shaken cold and served in a glass with a salted rim.
+taste: Salt on the lip, then biting lime, orange and earthy agave spirit.
+feel: sour,salty,fresh
+family: Sours
 tools: Coupe glass; Cocktail shaker; Cocktail strainer; Jigger; juicer; Small plate
 - 15 ml | lime juice | fresh, from about ½ lime. Keep the squeezed half
 - | fine salt | for the rim
@@ -16382,6 +17408,9 @@ level: easy
 source: I | Mojito
 also: white rum, mint, lime, long, soda
 about: White rum, lime, mint and sugar over ice, made long with soda water.
+taste: Fizzy and minty, limey and sweet, with crushed leaves and ice.
+feel: fresh,sweet,sour
+family: Highballs
 tools: Highball glass; Muddler; Jigger; Bar spoon; juicer; Drinking straw
 - 6 sprigs | mint | plus a few leaves to garnish
 - 2 tsp | white sugar
@@ -16415,6 +17444,9 @@ level: easy
 source: I | Whiskey Sour
 also: bourbon, lemon, shaken, on the rocks
 about: Bourbon and fresh lemon, balanced with sugar syrup and served over ice.
+taste: Tart lemon against mellow, woody bourbon, rounded and cold.
+feel: sour,sweet
+family: Sours
 tools: Old-fashioned glass; Cocktail shaker; Cocktail strainer; Jigger; juicer; paring; board
 - 45 ml | bourbon whiskey
 - 30 ml | lemon juice | fresh, from about 1 lemon
@@ -16445,6 +17477,9 @@ level: easy
 source: I | Moscow Mule
 also: vodka, ginger beer, lime, long, copper mug
 about: Vodka with spicy ginger beer and a little lime, over plenty of ice.
+taste: Fizzy ginger burn with lime, the spirit hardly noticeable.
+feel: spicy,fresh,sweet
+family: Highballs
 tools: Highball glass; Jigger; Bar spoon; juicer; paring; board
 - 45 ml | vodka
 - 5 ml | lime juice | fresh
@@ -16473,6 +17508,9 @@ level: easy
 source: I | Cosmopolitan
 also: lemon vodka, triple sec, cranberry, lime, sour, shaken
 about: Lemon vodka, orange liqueur, lime and cranberry: pink, tart and served without ice.
+taste: Crisp pink sip, sour cranberry and citrus with a boozy snap.
+feel: sour,sweet,fresh
+family: Sours
 tools: Coupe glass; Cocktail shaker; Cocktail strainer; Jigger; juicer; paring; board
 - 40 ml | lemon vodka | or plain vodka and a strip of lemon peel
 - 15 ml | Cointreau | or another triple sec
@@ -16504,6 +17542,9 @@ level: easy
 source: I | Espresso Martini
 also: vodka, coffee liqueur, shaken, after dinner
 about: Vodka, coffee liqueur and fresh espresso, shaken hard until a thick foam forms.
+taste: Cold roasted-coffee bitterness under dense tan froth, sweet and strong.
+feel: bitter,sweet,creamy
+family: Creamy drinks
 tools: Coupe glass; Espresso maker; Cocktail shaker; Cocktail strainer; Jigger
 - 30 ml | espresso | 1 short, strong shot, freshly made
 - 50 ml | vodka
@@ -16534,6 +17575,9 @@ level: easy
 source: I | French 75
 also: gin, champagne, lemon, sparkling
 about: Gin and lemon, shaken cold and topped with champagne. Dry and sharp.
+taste: Sparkling, lemon-sharp and dry, deceptively strong.
+feel: sour,fresh,light
+family: Sours
 tools: Champagne flute; Cocktail shaker; Cocktail strainer; Jigger; Bar spoon; juicer
 - 30 ml | gin
 - 15 ml | lemon juice | fresh, from about ½ lemon
@@ -16564,6 +17608,9 @@ level: easy
 source: I | Mai-tai
 also: white rum, dark rum, almond, tiki, shaken, long
 about: Two rums with orange liqueur, almond syrup and lime, over ice with mint.
+taste: Heady rum with almond sweetness, orange and lime, very tropical.
+feel: sweet,sour,nutty
+family: Tropical
 tools: Highball glass; Cocktail shaker; Cocktail strainer; Jigger; juicer; chef; board; Drinking straw
 - 40 ml | white rum
 - 20 ml | dark rum
@@ -16600,6 +17647,9 @@ level: easy
 source: I | Pina Colada
 also: white rum, pineapple, coconut, frozen, long
 about: White rum, pineapple juice and coconut, blended with ice until thick and white.
+taste: Frosty, thick pineapple-coconut slush, sweet and soft on the alcohol.
+feel: sweet,creamy,fresh
+family: Tropical
 tools: Hurricane glass; blender; Jigger; chef; board; Drinking straw
 - 30 ml | white rum
 - 90 ml | pineapple juice | cold
@@ -16632,6 +17682,9 @@ level: easy
 source: I | Sidecar
 also: cognac, triple sec, lemon, sour, shaken
 about: Cognac, orange liqueur and lemon, shaken and served without ice: dry and sharp.
+taste: Warm grapey brandy cut by mouth-tightening lemon and orange zest.
+feel: sour,sweet
+family: Sours
 tools: Coupe glass; Cocktail shaker; Cocktail strainer; Jigger; juicer
 - 50 ml | cognac | or another grape brandy
 - 20 ml | triple sec
@@ -16661,6 +17714,9 @@ level: medium
 source: I | Sazerac
 also: cognac, rye whiskey, absinthe, stirred, New Orleans
 about: Cognac with sugar and bitters, served without ice in a glass rinsed with absinthe.
+taste: Aromatic and austere, aniseed scent over spiced, lightly sweetened brandy.
+feel: bitter,sweet,herby
+family: Stirred and strong
 tools: Old-fashioned glass; Mixing glass; Jigger; Muddler; Bar spoon; Cocktail strainer; peeler
 - 10 ml | absinthe
 - 1 | sugar cube
@@ -16695,6 +17751,9 @@ level: easy
 source: I | Caipirinha
 also: cachaça, lime, sour, muddled, sugar cane
 about: Lime pieces crushed with sugar, then covered with ice and cachaça.
+taste: Rough, grassy cane spirit with squashed lime, sugary grit and crunching ice.
+feel: sour,sweet,fresh
+family: Sours
 tools: Old-fashioned glass; Muddler; Jigger; Bar spoon; paring; board
 - ½ | lime | untreated, washed
 - 2 tsp | sugar | white or cane sugar
@@ -16726,6 +17785,9 @@ level: medium
 source: I | Pisco Sour
 also: grape brandy, lemon, egg white, shaken, foam
 about: Pisco and lemon under a thick white foam of egg, with drops of bitters.
+taste: Frothy, creamy cap over a puckering, grapey, floral drink.
+feel: sour,sweet,creamy
+family: Sours
 tools: Old-fashioned glass; Cocktail shaker; Cocktail strainer; Jigger; juicer; Small bowl
 - 45 ml | pisco
 - 30 ml | lemon juice | fresh, or lime juice as in Peru
@@ -16759,6 +17821,9 @@ level: easy
 source: I | Bloody Mary
 also: vodka, tomato juice, celery, brunch, long, spicy
 about: Vodka and tomato juice, seasoned like a cold soup with lemon, celery salt and chilli.
+taste: Thick, salty, peppery tomato with vodka, sour and hot at the back.
+feel: savoury,spicy,sour
+family: Highballs
 tools: Highball glass; Jigger; Bar spoon; juicer; chef; board
 - 45 ml | vodka
 - 90 ml | tomato juice | cold
@@ -16794,6 +17859,9 @@ level: easy
 source: I | Spritz Veneziano
 also: prosecco, bitter orange, sparkling, aperitif, Venice
 about: Prosecco with bitter-sweet orange Aperol and a splash of soda water, over ice.
+taste: Light orange fizz, gently bitter and sweet, easy before dinner.
+feel: bitter,sweet,light
+family: Bitter and spritz
 tools: Old-fashioned glass; Jigger; Bar spoon; paring; board
 - 60 ml | prosecco | cold
 - 40 ml | Aperol | or another orange bitter aperitif
@@ -16824,6 +17892,9 @@ level: easy
 source: I | Americano
 also: Campari, red vermouth, soda, bitter, aperitif, light
 about: Campari and red vermouth with a splash of soda: a lighter relative of the Negroni.
+taste: Long, bubbly and red, bittersweet with herbs, milder than it looks.
+feel: bitter,sweet,light
+family: Bitter and spritz
 tools: Old-fashioned glass; Jigger; Bar spoon; paring; board
 - 30 ml | Campari | or another red bitter
 - 30 ml | sweet red vermouth
@@ -16851,6 +17922,9 @@ level: easy
 source: I | Gin Fizz
 also: lemon, soda, shaken, long, sour
 about: Gin and lemon, shaken ice cold, then topped with soda water and served without ice.
+taste: Foamy-fizzy lemon drink, tart and brisk with juniper underneath.
+feel: sour,fresh,light
+family: Highballs
 tools: Highball glass; Cocktail shaker; Cocktail strainer; Jigger; juicer; paring; board
 - 45 ml | gin
 - 30 ml | lemon juice | fresh, from about 1 lemon
@@ -16884,6 +17958,9 @@ level: easy
 source: I | John Collins
 also: gin, lemon, soda, long, Tom Collins
 about: Gin, lemon and sugar syrup, mixed in the glass over ice and lengthened with soda.
+taste: Tall, lazy, sparkling lemonade with a gin backbone and spiced edge.
+feel: sour,sweet,fresh
+family: Highballs
 tools: Highball glass; Jigger; Bar spoon; juicer; paring; board
 - 45 ml | gin
 - 30 ml | lemon juice | fresh, from about 1 lemon
@@ -16915,6 +17992,9 @@ level: easy
 source: I | Dark 'n' Stormy
 also: dark rum, ginger beer, lime, long
 about: Dark rum and spicy ginger beer over ice, with a wedge of lime.
+taste: Molasses-rich rum meeting fiery, fizzy ginger and a squeeze of lime.
+feel: spicy,sweet
+family: Highballs
 tools: Highball glass; Jigger; paring; board
 - 60 ml | dark rum | full-flavoured, almost black
 - 100 ml | ginger beer | cold
@@ -16941,6 +18021,9 @@ level: easy
 source: I | Cuba Libre
 also: white rum, cola, lime, long, highball
 about: White rum and cola over ice, with enough fresh lime to cut the sweetness.
+taste: Familiar sweet cola brightened by lime, with a rum warmth.
+feel: sweet,fresh
+family: Highballs
 tools: Highball glass; Jigger; Bar spoon; juicer; paring; board
 - 50 ml | white rum
 - 10 ml | lime juice | fresh
@@ -16968,6 +18051,9 @@ level: easy
 source: I | Aviation
 also: gin, maraschino, cherry liqueur, lemon, sour, shaken
 about: Gin and lemon with clear cherry liqueur, shaken and served without ice.
+taste: Sharp, floral and faintly almond-like, with gin's herbal dryness.
+feel: sour,herby
+family: Sours
 tools: Coupe glass; Cocktail shaker; Cocktail strainer; Jigger; juicer
 - 45 ml | gin
 - 15 ml | maraschino liqueur | the clear, dry cherry liqueur, not the syrup from the cherry jar
@@ -16997,6 +18083,8 @@ level: easy
 source: I | Bellini
 also: prosecco, white peach, sparkling, brunch, Venice
 about: One part white peach puree to two parts cold prosecco.
+taste: Soft, fruity peach nectar lifted by dry bubbles.
+feel: sweet,light,fresh
 tools: Champagne flute; Jigger; Bar spoon
 - 50 ml | peach puree | from white peaches, cold and smooth
 - 100 ml | prosecco | very cold
@@ -17024,6 +18112,8 @@ level: easy
 source: I | Mimosa
 also: champagne, orange juice, sparkling, brunch, Buck's Fizz
 about: Equal parts cold orange juice and champagne, for breakfast or brunch.
+taste: Bright, juicy orange with a gentle winey fizz.
+feel: fresh,sweet,light
 tools: Champagne flute; Jigger; juicer; Bar spoon; peeler
 - 75 ml | orange juice | fresh, from about 1 orange, cold
 - 75 ml | champagne | cold, or another dry sparkling wine
@@ -17051,6 +18141,9 @@ level: medium
 source: I | Irish Coffee
 also: Irish whiskey, cream, hot drink, after dinner
 about: Hot sweet coffee with Irish whiskey, drunk through a layer of cold cream.
+taste: Hot, sweet, whiskey-laced coffee sipped through cool silky cream.
+feel: bitter,sweet,creamy
+family: Hot drinks
 tools: Heatproof glass; Coffee maker; Jigger; Small bowl; whisk; Bar spoon
 - 30 ml | cream | whipping cream, at least 30% fat, cold
 - 1 tsp | brown sugar
@@ -17083,6 +18176,9 @@ level: medium
 source: I | Clover Club
 also: gin, raspberry, lemon, egg white, sour, shaken
 about: Gin, lemon and raspberry syrup, shaken with a little egg white to a pink foam.
+taste: Velvety pink froth, raspberry-tart and dry, smooth going down.
+feel: sour,sweet,creamy
+family: Sours
 tools: Coupe glass; Cocktail shaker; Cocktail strainer; Jigger; juicer; Small bowl
 - 45 ml | gin
 - 15 ml | raspberry syrup
@@ -17115,6 +18211,9 @@ level: easy
 source: I | Bramble
 also: gin, blackberry liqueur, crème de mûre, lemon, sour, crushed ice
 about: Gin and lemon on crushed ice, with blackberry liqueur running down through it.
+taste: Icy, lemony gin streaked with jammy dark-berry sweetness.
+feel: sour,sweet,fresh
+family: Sours
 tools: Old-fashioned glass; Jigger; Bar spoon; juicer; paring; board; Clean tea towel; pin
 - 40 ml | gin
 - 15 ml | lemon juice | fresh, from about ½ lemon
@@ -17147,6 +18246,9 @@ level: easy
 source: I | Vesper
 also: gin, vodka, martini, James Bond, shaken, aperitif
 about: Gin and vodka with a little wine aperitif: the strong martini from Casino Royale.
+taste: Very strong, cold and dry, with a faint orange-honey bitterness.
+feel: bitter
+family: Stirred and strong
 tools: Coupe glass; Cocktail shaker; Cocktail strainer; Jigger; peeler
 - 60 ml | gin
 - 15 ml | vodka
@@ -17178,6 +18280,8 @@ level: easy
 source: I | Mint Julep
 also: bourbon, whiskey, crushed ice, long, Kentucky
 about: Bourbon with lightly crushed mint and sugar, stirred with cracked ice until the glass frosts.
+taste: Frosty, sweet bourbon wrapped in a cloud of mint aroma.
+feel: sweet,fresh,herby
 tools: Highball glass; Muddler; Jigger; Bar spoon; Clean tea towel; pin
 - 5 sprigs | mint | 4 for the drink, 1 to garnish
 - 1 tsp | icing sugar | or fine white sugar
@@ -17210,6 +18314,9 @@ level: easy
 source: I | White Lady
 also: gin, triple sec, lemon, sour, shaken
 about: Gin, orange liqueur and lemon, shaken hard and served without ice: a Sidecar with gin.
+taste: Pale, lean and zesty, orange and lemon over a juniper kick.
+feel: sour,fresh
+family: Sours
 tools: Coupe glass; Cocktail shaker; Cocktail strainer; Jigger; juicer
 - 40 ml | gin
 - 30 ml | triple sec
@@ -17239,6 +18346,9 @@ level: easy
 source: I | Black Russian
 also: vodka, coffee liqueur, stirred, after dinner
 about: Vodka and coffee liqueur over ice: two ingredients, sweet and strong.
+taste: Dense, syrupy coffee sweetness with a hard vodka burn.
+feel: sweet,bitter
+family: Stirred and strong
 tools: Old-fashioned glass; Jigger; Bar spoon
 - 50 ml | vodka
 - 20 ml | coffee liqueur
@@ -17264,6 +18374,8 @@ level: easy
 source: I | Kir
 also: white wine, crème de cassis, blackcurrant, aperitif, Burgundy
 about: Dry white wine with a small measure of blackcurrant liqueur, served before a meal.
+taste: Cool dry wine tinted with sweet, tangy blackcurrant.
+feel: sweet,sour,light
 tools: Wine glass; Jigger
 - 10 ml | crème de cassis | blackcurrant liqueur
 - 90 ml | dry white wine | cold, crisp and without oak
@@ -17290,6 +18402,9 @@ level: easy
 source: I | Long Island Iced Tea
 also: vodka, gin, rum, tequila, long, cola
 about: Four clear spirits and orange liqueur with lemon, sugar and a dash of cola. No tea.
+taste: Looks and tastes like sweet-sour cola tea, hits very hard.
+feel: sweet,sour
+family: Highballs
 tools: Highball glass; Jigger; Bar spoon; juicer; peeler; Drinking straw
 - 15 ml | tequila | white
 - 15 ml | vodka
@@ -17326,6 +18441,8 @@ level: easy
 source: I | Champagne Cocktail
 also: cognac, bitters, sparkling, aperitif, sugar cube
 about: Champagne with a little cognac, poured over a sugar cube soaked in bitters.
+taste: Dry bubbles with a slow stream of spiced sweetness from the bottom.
+feel: light,bitter,sweet
 tools: Champagne flute; Jigger; paring; board
 - 1 | sugar cube
 - 2 dashes | aromatic bitters
@@ -17355,6 +18472,9 @@ level: easy
 source: W | White_Russian_Cocktail
 also: vodka, coffee liqueur, cream, stirred, after dinner
 about: Vodka and coffee liqueur over ice, softened with cream or milk.
+taste: Like boozy melted coffee ice cream, cold, smooth and sweet.
+feel: creamy,sweet,rich
+family: Creamy drinks
 tools: Old-fashioned glass; Jigger; Bar spoon
 - 60 ml | vodka
 - 30 ml | coffee liqueur
@@ -17382,6 +18502,9 @@ level: easy
 source: W | Sangr%C3%ADa
 also: red wine, brandy, fruit, punch, party, long
 about: Red wine with brandy, lemon and fresh fruit, left in the fridge for an hour.
+taste: Chilled, fruity red wine, sweetened, with cinnamon and soaked fruit pieces.
+feel: sweet,fresh,sour
+family: Punches
 tools: Large jug or bowl (3 l); Wooden spoon; juicer; chef; board; Highball glass
 - 3 | lemons | 2 squeezed, 1 in thin slices
 - 1 | orange | untreated, in thin quarter slices
@@ -17425,6 +18548,9 @@ level: easy
 source: P | gluehwein
 also: red wine, blackcurrant, cinnamon, star anise, hot drink, Christmas
 about: Red wine and blackcurrant juice, warmed slowly with orange, cinnamon, cloves and star anise.
+taste: Steaming, sweet berry-dark wine smelling of cloves, orange and cinnamon.
+feel: sweet,sour
+family: Hot drinks
 tools: pot; Ladle; sieve; Heatproof mugs; chef; board; thermo
 - 1 | orange | untreated, washed
 - 700 ml | red wine | dry and fruity, one you would also drink cold
@@ -17467,6 +18593,9 @@ level: medium
 source: W | Eggnog
 also: brandy, dark rum, cream, milk, punch, Christmas
 about: A cold, creamy punch of beaten eggs, milk and cream with brandy, rum and nutmeg.
+taste: Thick as melted ice cream, sweet, nutmeg-scented and warming with liquor.
+feel: creamy,rich,sweet
+family: Punches
 tools: Large bowl (3 l); Electric hand mixer; Ladle; Small glasses; grater
 - 6 | eggs | cold, pasteurised or very fresh
 - 210 g | sugar

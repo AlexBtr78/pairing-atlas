@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Pairing atlas</title>
-<meta name="claude:search" content="A personal flavor-pairing companion that reads the reader's own PDF of a pairing reference on their device. Each ingredient opens as a flower whose colored petals are families of matches, longer when there are more. Search an ingredient, mix several to see what suits them all, then put everything in a sandbox and turn it into a rough recipe. Also a shelf of recipes by kind and by kitchen, each with tools, times, steps to follow one at a time and a plan B, which can be changed or commented on. White or black pages with bright spectrum colors.">
+<meta name="claude:search" content="A personal flavor-pairing companion that reads the reader's own PDF of a pairing reference on their device. Each ingredient opens as a flower whose colored petals are families of matches, longer when there are more. Search an ingredient, put several together to see what suits them all, and turn them into a recipe. Also recipes by kind and by kitchen, each with its taste, tools, times, steps to follow one at a time and a plan B, which can be changed or commented on in place, and a knowledge base of ingredients, techniques and tools that can be edited. White or black pages with bright spectrum colors.">
 <meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700;1,800&family=Gabarito:wght@600;700;800&display=swap">
 <link rel="artifact-thumbnail" href="thumb.png">
@@ -20,6 +20,7 @@
     <h1>Pairing atlas</h1>
     <p>What goes with what, read from your own copy of <i>The Flavor Bible</i>.</p>
     <label id="drop" for="file"><b>Open your PDF</b></label>
+    <button id="haskey" hidden>I have a key</button>
     <input id="file" type="file" accept="application/pdf,.pdf">
     <div id="prog" hidden><p id="ptext" role="status"></p></div>
     <p id="err" role="alert" hidden></p>
@@ -28,10 +29,9 @@
 </main>
 <main id="app" hidden></main>
 <nav id="nav" hidden aria-label="Main">
-  <a href="#find" data-t="find"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.500 5.500"/></svg>Search</a>
-  <a href="#mix" data-t="mix"><svg viewBox="0 0 24 24"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg>Mix<em id="npot" class="nbadge" hidden></em></a>
-  <a href="#box" data-t="box"><svg viewBox="0 0 24 24"><path d="M5 19h14M7 15L16.500 5.500l3 3L10 18H7z"/></svg>Sandbox</a>
   <a href="#recipes" data-t="recipes"><svg viewBox="0 0 24 24"><path d="M12 7c-2-1.700-4.500-2-8-2v13c3.500 0 6 .300 8 2 2-1.700 4.500-2 8-2V5c-3.500 0-6 .300-8 2zM12 7v13"/></svg>Recipes</a>
+  <a href="#pair" data-t="pair"><svg viewBox="0 0 24 24"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg>Pair<em id="npot" class="nbadge" hidden></em></a>
+  <a href="#know" data-t="know"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 11h18"/></svg>Knowledge</a>
 </nav>
 <dialog id="sheet" aria-label="Details"></dialog>
 <dialog id="page" aria-label="Original page"><div class="dhead"><button id="pprev" aria-label="Previous page">←</button><b id="pno"></b><button id="pnext" aria-label="Next page">→</button><button id="pclose">Close</button></div><div id="pwrap"><canvas id="pcanvas"></canvas></div></dialog>
@@ -40,6 +40,8 @@
 <script src="parser.js"></script>
 <script src="families.js"></script>
 <script src="kit.js"></script>
+<script src="pantry.js"></script>
+<script src="techs.js"></script>
 <script src="model.js"></script>
 <script src="read.js"></script>
 <script src="flower.js"></script>
@@ -49,12 +51,17 @@
 <script src="pics.js"></script>
 <script src="dishes.js"></script>
 <script src="cookbook.js"></script>
+<script src="larder.js"></script>
 <script src="hub.js"></script>
+<script src="vault.js"></script>
 <script src="reader.js"></script>
 <script src="core.js"></script>
 <script src="find.js"></script>
-<script src="mix.js"></script>
+<script src="pair.js"></script>
+<script src="marks.js"></script>
+<script src="know.js"></script>
 <script src="sandbox.js"></script>
+<script src="shelf.js"></script>
 <script src="recipes.js"></script>
 <script src="cook.js"></script>
 <script src="keep.js"></script>

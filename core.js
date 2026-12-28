@@ -6,7 +6,7 @@ let M = null, K = null, picks = [], recent = [], here = '', trail = [], goingBac
 for (const g in Fam.GROUPS) document.documentElement.style.setProperty('--g-' + g, Fam.GROUPS[g][1]);
 /* solo: the app has the window to itself, as on github.io. Inside claude.ai it runs in a frame */
 const solo = window.top === window, phone = () => innerWidth < 720;
-/* go('find') opens a screen. With 1, it takes the place of this one, so that sliding back skips it */
+/* go('pair') opens a screen. With 1, it takes the place of this one, so that sliding back skips it */
 function go(h, swap) { instead = !!swap; if (location.hash === '#' + h) route(); else if (swap && solo) location.replace('#' + h); else location.hash = h; }
 /* redraw a screen without losing the control in use, for those who move with a keyboard */
 function hold(draw) {
@@ -19,6 +19,8 @@ let pending = null; const sayThere = (...a) => { pending = a; };
 /* ---------- small parts ---------- */
 const { icon, ball, meter } = Flower, strong = l => `<span class="strong">${meter(l)}<b>${GRADE[l]}</b></span>`, grade = l => `<p class="mark">${strong(l)}<small>The book: ${LV[l]}, ${TYPE[l]}</small></p>`;
 const gname = g => Fam.GROUPS[g][0];
+/* what did not come from the book says so wherever it is shown. by: 'claude' or 'you' */
+const aiTag = by => by ? `<span class="ai">${by === 'you' ? 'Yours' : 'AI'}</span>` : '', BY = { claude: 'An AI suggestion by Claude. The book does not mention them together.', you: 'You added this pairing. The book does not mention them together.', cooks: 'Cooks often use them together: it comes up again and again in two million recipes from the internet. The book does not mention it.' };
 const chev = '<svg viewBox="0 0 24 24" class="ico chev"><path d="M9 5l7 7-7 7"/></svg>';
 const smooth = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', count = (n, one, many = one + 's') => `${fmt(n)} ${n === 1 ? one : many}`;
 const pageLink = (n, i) => `<button class="lnk" data-page="${n}">page ${n}</button>${i != null ? ` · <a href="#b-${i}">read in place</a>` : ''}`;
@@ -44,7 +46,7 @@ function typos(a, b) {
 function findHits(q, n = 12, ok = () => true) {
   const k = K.norm(q), raw = q.trim().toLowerCase(); if (!raw) return []; const W = k.split(' ').filter(Boolean);
   const sc = s => { const t = K.norm(s); return t === k ? 0 : t.startsWith(k + ' ') ? 1 : t.startsWith(k) ? 2 : (' ' + t).includes(' ' + k) ? 3 : t.includes(k) ? 5 : W.length > 1 && W.every(w => (' ' + t).includes(' ' + w)) ? 4 : 9; };
-  const L = M.ents.map(e => [Math.min(sc(e.label), e.name ? sc(e.name) + .5 : 9) + (e.charts.length ? 0 : 1.2), { e }]).filter(x => x[0] < 9), have = new Map(L.map(x => [x[1].e, x]));
+  const L = M.ents.map(e => [Math.min(sc(e.label), e.name ? sc(e.name) + .5 : 9, ...(e.info?.words ? Larder.names(e.info.words).map(w => sc(w) + .3) : [])) + (e.charts.length ? 0 : e.x ? .4 : 1.2), { e }]).filter(x => x[0] < 9), have = new Map(L.map(x => [x[1].e, x]));
   const also = (e, as, s) => { if (!e?.out) return; const h = have.get(e); if (h) { if (h[0] > s) { h[0] = s; h[1].as = as; } return; } const x = [s, { e, as }]; have.set(e, x); L.push(x); };
   for (const b in BRIT) if (b.startsWith(raw) && raw.length > 2) also(brit(b), b, b === raw ? .2 : 2.2);
   if (raw.length > 2) French.find(q, 8).forEach((f, i) => also(M.bySlug.get(f.slug), f.name, French.norm(f.name) === French.norm(q) ? .3 : 2.4 + i * .05));
@@ -68,7 +70,7 @@ const badge = () => { $('#npot').textContent = picks.length; $('#npot').hidden =
 let fused = false;
 /* every change of the mix goes through here, so each one can be undone */
 function setPicks(next, say, undo = true) {
-  const was = picks; picks = next; fused = next.length > was.length; store.set('picks', picks.map(p => p.slug)); badge(); if (here === 'mix') { const y = scrollY; hold(mixView); scrollTo(0, y); }
-  if (say) toast(say, undo ? ['Undo', () => setPicks(was, '')] : here === 'mix' ? null : ['#mix', 'See the mix']);
+  const was = picks; picks = next; fused = next.length > was.length; store.set('picks', picks.map(p => p.slug)); badge(); if (here === 'pair') { const y = scrollY; hold(pairView); scrollTo(0, y); }
+  if (say) toast(say, undo ? ['Undo', () => setPicks(was, '')] : here === 'pair' ? null : ['#pair', 'See what goes']);
 }
-const addPick = e => { if (!picks.includes(e)) setPicks([...picks, e], `Added ${e.label} to the mix.`, here === 'mix'); }, dropPick = e => setPicks(picks.filter(p => p !== e), `Took ${e.label} out of the mix.`), flipPick = e => picks.includes(e) ? dropPick(e) : addPick(e);
+const addPick = e => { if (!picks.includes(e)) setPicks([...picks, e], `Added ${e.label}.`, here === 'pair'); }, dropPick = e => setPicks(picks.filter(p => p !== e), `Took ${e.label} out.`), flipPick = e => picks.includes(e) ? dropPick(e) : addPick(e);

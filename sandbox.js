@@ -1,4 +1,4 @@
-/* Sandbox: every ingredient chosen, an amount if you like, and how you would cook it, step by step. This is also where any recipe is changed. */
+/* The recipe editor: every ingredient chosen, an amount if you like, and how you would cook it, step by step. New recipes start here, and any recipe is changed here. */
 'use strict';
 /* ---------- an ingredient typed by the cook, tied to the book ---------- */
 const VAGUE = new Set('water,juice,leaf,leave,powder,dish,ice,fresh,white,red,green,black,food,seed,piece,sauce,flavor,ground,sweet,hot,good,other'.split(','));
@@ -7,7 +7,7 @@ const ADJ = /^(?:(?:\w+less|\w+ed|\w+ly|large|small|medium|ripe|fresh|thick|thin
 function coreOf(t) { const P = t.replace(/\([^)]*\)/g, ' ').split(/,| [-–] /).map(x => x.trim()).filter(Boolean); let i = 0; while (i < P.length - 1 && ADJ.test(P[i])) i++; return P[i] || t.trim(); }
 const BROTH = [[/\b(?:(chicken|beef|vegetable|fish|veal|mushroom|duck|shellfish|turkey|pork|lamb) )?(?:broth|stock|bouillon)s?(?: (?:cubes?|powder))?$/, m => m[1]], [/^(?:bouillon|fond|fumet)(?: de | d['’]|$)(.*)/, m => ({ vo: 'chicken', po: /poiss/.test(m[1]) ? 'fish' : 'chicken', bo: 'beef', bœ: 'beef', le: 'vegetable', lé: 'vegetable', ve: 'veal', ch: 'mushroom' })[m[1].slice(0, 2)]]];
 function linkTo(name, fr = French.is(name)) {
-  const core = coreOf(name.toLowerCase()); for (const [re, of] of BROTH) { const m = re.exec(core); if (m) return M.bySlug.get(`t-${of(m)}-stock`) || M.bySlug.get('t-stock') || null; }
+  const core = coreOf(name.toLowerCase()); if (!fr) { const e = Larder.match(name.replace(/,.*/, '')); if (e !== undefined) return e; const f = Larder.match(core); if (f !== undefined) return f; } for (const [re, of] of BROTH) { const m = re.exec(core); if (m) return M.bySlug.get(`t-${of(m)}-stock`) || M.bySlug.get('t-stock') || null; }
   if (/^(?:(?:red|green|yellow|orange|sweet|mixed|large|small|medium|ripe|and|or) )*(?:peppers|(?:red|green|yellow|orange|sweet) pepper)$/.test(core)) return M.find('bell pepper'); if (/^hot peppers?$/.test(core)) return M.find('chile pepper'); // vegetables, not the spice
   const lead = core.split(/ (?:in|with|for|from|avec|pour|dans|piquée?s?) /)[0]; const e = (lead !== core && !M.find(K.norm(core)) && linkName(lead, fr)) || linkName(core, fr);
   return /^pâte( |$)/.test(core) && /^(pasta|pâté)$/.test(e?.label) ? null : e; // dough is neither pasta nor pâté
@@ -27,11 +27,10 @@ const saveText = () => Notes.state === 'full' ? 'This device is full: the last c
 const boxNow = () => { const id = store.get('box', ''); return id && Notes.get('pages', id) ? id : ''; }, setBox = id => store.set('box', id);
 /* nothing is stored until there is something to keep */
 function newBox(items = []) { const id = Notes.newId('r'); Notes.save('pages', id, { title: '', items, steps: '', notes: '', made: Date.now() }); setBox(id); return id; }
-/* the whole mix goes in with what is already there */
+/* what was chosen under Pair starts a new recipe. The one that was open last can take it instead */
 function toBox() {
-  const E = picks.filter(isFood); if (!E.length) return toast('Add an ingredient to the mix first.'); const id = boxNow(), had = id ? getRec(id).items : [], news = E.filter(e => !had.some(i => i.s === e.slug)).map(asItem);
-  if (!id) newBox(news); else if (news.length) { putRec(id, o => o.items.push(...news)); if (had.length) sayThere(`Added to ${titleOf({ ...getRec(id), items: had })}.`, ['Make a new one', () => { putRec(id, o => { o.items = o.items.filter(i => !news.some(x => x.s === i.s)); }); newBox(E.map(asItem)); boxView(); }]); }
-  go('box');
+  const E = picks.filter(isFood); if (!E.length) return toast('Add an ingredient first.'); const last = boxNow(), was = last && getRec(last), same = p => p && !p.title && !p.steps && p.items.length === E.length && E.every(e => p.items.some(i => i.s === e.slug)); if (same(was)) return go('box');
+  const id = newBox(E.map(asItem)); if (was && !isBlank(was) && !was.of) sayThere('A new recipe with these.', [`Add to ${titleOf(was).slice(0, 24)}`, () => { Notes.drop('pages', id); putRec(last, o => o.items.push(...E.filter(e => !o.items.some(i => i.s === e.slug)).map(asItem))); setBox(last); if (here === 'box') boxView(); }]); go('box');
 }
 
 /* ---------- what the book would add, and how it cooks these ---------- */
@@ -87,7 +86,7 @@ function stepsEditor(box, text, put) {
 }
 /* which tools to get out: a tap on or off, and a line for what is not in the list */
 function toolsSheet(now, put) {
-  const on = new Set(now), others = now.filter(t => !Kit.TOOLS[t]), shelves = [...new Set(Kit.O.map(o => Kit.TOOLS[o][1]))];
+  const on = new Set(now), others = now.filter(t => !Kit.TOOLS[t]), shelves = Kit.SHELVES;
   const html = () => `<h2>To get out</h2>${others.length ? `<div class="chips">${others.map(t => `<button class="tag" data-t="${esc(t)}" aria-pressed="${on.has(t)}"><i class="ball">${toolPic(t)}</i>${esc(t)}</button>`).join('')}</div>` : ''}<form class="sadd" id="tform"><input id="tadd" type="text" maxlength="80" placeholder="Something else" aria-label="Another tool" autocomplete="off" enterkeyhint="done"><button class="plusb" aria-label="Add"></button></form>
     ${shelves.map(h => `<h3>${h}</h3><div class="chips">${Kit.O.filter(o => Kit.TOOLS[o][1] === h).map(o => `<button class="tag" data-t="${o}" aria-pressed="${on.has(o)}"><i class="ball">${Kit.toolIcon(o)}</i>${Kit.TOOLS[o][0]}</button>`).join('')}</div>`).join('')}`;
   openSheet('', s => {
@@ -102,22 +101,21 @@ const aboutBox = p => { const pick = (id, L, v, none) => `<select id="${id}"><op
 /* a dish as a row of petals, one for each ingredient, in the colours of their families */
 const flag = (p, n = 24) => { const E = (p.items || []).map(itemEnt); return E.length ? `<span class="flag${n < 24 ? ' small' : ''}" aria-hidden="true">${E.slice(0, n).map(e => e ? `<i style="--c:var(--g-${e.group})">${n < 24 || E.length > 9 ? '' : icon(e.group)}</i>` : '<i></i>').join('')}</span>` : ''; };
 function boxView() {
-  const id = boxNow(), p = id ? getRec(id) : { items: [], steps: '' }, items = p.items, E = recEnts(p), G = E.length > 1 ? getOn(E) : { bad: [] }, add = E.length ? wouldAdd(p, E) : [], mixed = picks.filter(isFood), first = Cookbook.get(p.of || ''), others = yours().filter(x => x !== id).length, full = id && !isBlank(p);
-  const facts = [first && `Your version of <a href="#${first.id}">${esc(twoNames(first.name)[0])}</a>`, /^https?:/.test(p.src || '') && `<a href="${esc(p.src)}" target="_blank" rel="noopener">Where it comes from</a>`].filter(Boolean);
+  const id = boxNow(), p = id ? getRec(id) : { items: [], steps: '' }, items = p.items, E = recEnts(p), G = E.length > 1 ? getOn(E) : { bad: [] }, add = E.length ? wouldAdd(p, E) : [], mixed = picks.filter(isFood), first = Cookbook.get(p.of || ''), full = id && !isBlank(p);
+  const facts = [first && 'Your changes show on the recipe itself. The original is kept', /^https?:/.test(p.src || '') && `<a href="${esc(p.src)}" target="_blank" rel="noopener">Where it comes from</a>`].filter(Boolean);
   const again = () => { const y = scrollY; hold(boxView); scrollTo(0, y); }, put = f => { putRec(boxNow() || newBox(), f); };
-  app.innerHTML = `<div class="screen box"><header class="head"><h1>Sandbox</h1>${full ? '<button id="bnew">New</button>' : ''}</header>
-  ${flag(p) || (p.pic ? '' : '<p class="lead">Everything you chose, an amount if you like, and how you would cook it.</p>')}${p.pic ? `<span class="photo" data-pic="${esc(p.pic)}"></span>` : ''}
+  app.innerHTML = `<div class="screen box">${bar(full ? `<a class="btn main" href="#${first ? first.id : toR(id)}">Done</a>` : '')}<h1>${first ? 'Change it' : full ? 'Your recipe' : 'New recipe'}</h1>
+  ${p.pic ? `<span class="photo" data-pic="${esc(p.pic)}"></span>` : ''}
   <input id="btitle" maxlength="160" autocomplete="off" aria-label="Name" placeholder="${esc(namesOf(p, 2) || 'Give it a name')}" value="${esc(p.title || '')}">
   ${facts.length ? `<p class="facts1">${facts.join(' · ')}</p>` : ''}
   ${items.length ? `<ul class="ing">${items.map((i, k) => { const e = itemEnt(i), g = i.g || ''; return `${g !== (items[k - 1]?.g || '') ? `<li class="part">${esc(g || 'And')}</li>` : ''}<li><${e ? `a href="#${e.slug}"` : 'span'} class="it">${e ? ball(e.group) : '<i class="ball un"></i>'}<span>${esc(nameAndHow(i.t)[0])}${nameAndHow(i.t)[1] ? `<small>${esc(nameAndHow(i.t)[1])}</small>` : ''}</span></${e ? 'a' : 'span'}><input class="amt" data-a="${k}" value="${esc(i.q || '')}" placeholder="amount" aria-label="How much ${esc(i.t)}" autocomplete="off" autocapitalize="off" enterkeyhint="done"><button data-k="${k}" aria-label="Remove ${esc(i.t)}">${cross}</button></li>`; }).join('')}</ul>` : ''}
   ${!items.length && mixed.length ? `<button id="frommix" class="card"><span class="balls">${mixed.slice(0, 4).map(e => ball(e.group)).join('')}</span><span><b>Put the mix in</b><small>${esc(M.cap(nameMany(mixed.map(e => e.label))))}</small></span>${chev}</button>` : ''}
   <form class="sadd" id="bform"><input id="badd" type="text" placeholder="Add anything: 200 g flour" aria-label="Add an ingredient" autocomplete="off" autocapitalize="off" enterkeyhint="done"><button class="plusb" aria-label="Add"></button></form>
   ${clashes(G.bad)}
-  ${add.length ? `<h3>The book would add</h3><div class="strip">${add.map(e => `<button class="tag" data-more="${e.id}">${ball(e.group)}${esc(e.label)}</button>`).join('')}</div>` : ''}
+  ${add.length ? `<h3>What would go well</h3><div class="strip">${add.map(e => `<button class="tag" data-more="${e.id}">${ball(e.group)}${esc(e.label)}</button>`).join('')}</div>` : ''}
   <h2>How I make it</h2><div id="bhow"></div><div id="bways"></div>
   ${p.notes ? `<h2>Notes</h2><textarea id="bnotes" rows="2" aria-label="Notes">${esc(p.notes)}</textarea>` : ''}
-  ${full ? `${aboutBox(p)}<div class="act"><a class="btn main" id="bsee" href="#${toR(id)}">See it as a recipe</a><button id="bshare">Share</button><button id="bdel" class="quiet">Delete</button></div>` : ''}
-  ${others ? `<a class="card mine" href="#recipes"><span><b>Your other recipes</b><small>${count(others, 'recipe')}, kept under Recipes</small></span>${chev}</a>` : ''}
+  ${full ? `${aboutBox(p)}<div class="act"><button id="bshare">Share</button><button id="bdel">${first ? 'Take my changes back' : 'Delete'}</button></div>` : ''}
   <p class="fine foot"><span class="savest">${saveText()}</span> <a href="#keep">Backup and sync</a></p></div>`;
   const grow = t => { t.style.height = 'auto'; t.style.height = t.scrollHeight + 4 + 'px'; }; let tm;
   /* the techniques the book gives for these ingredients. A tap writes a step, to be changed at will */
@@ -133,8 +131,8 @@ function boxView() {
   $$('.amt').forEach(x => { x.oninput = () => putRec(id, o => { const k = spotOf(o.items, items[+x.dataset.a], +x.dataset.a); if (k >= 0) o.items[k].q = x.value.trim(); }); x.onkeydown = e => { if (e.key === 'Enter') x.blur(); }; });
   $$('.ing [data-k]').forEach(b => b.onclick = () => { const k = +b.dataset.k, was = getRec(id).items[k]; putRec(id, o => { const at = spotOf(o.items, items[k], k); if (at >= 0) o.items.splice(at, 1); }); again(); toast(`Took ${was.t} out.`, ['Undo', () => { putRec(id, o => o.items.splice(k, 0, was)); if (here === 'box') again(); }]); });
   $$('[data-more]').forEach(b => b.onclick = () => { putRec(id, o => o.items.push(asItem(M.ents[+b.dataset.more]))); again(); }); bindPairs(app); showPics(app);
-  $('#frommix')?.addEventListener('click', toBox); $('#bnew')?.addEventListener('click', () => { setBox(''); boxView(); scrollTo(0, 0); toast('Kept under Recipes. Here is an empty one.', ['#recipes', 'See it']); });
-  $('#bshare')?.addEventListener('click', () => shareBox(id)); $('#bdel')?.addEventListener('click', () => dropBox(id));
+  $('#frommix')?.addEventListener('click', () => { put(o => o.items.push(...mixed.map(asItem))); again(); });
+  $('#bshare')?.addEventListener('click', () => shareBox(id)); $('#bdel')?.addEventListener('click', () => dropBox(id, () => go(first ? first.id : 'recipes', 1)));
 }
 async function shareBox(id) {
   const p = getRec(id), text = [titleOf(p), '', ...p.items.map(i => '- ' + [i.q, i.t].filter(Boolean).join(' ')), '', p.steps || '', p.of && `\nAdapted from ${Cookbook.credit(p.of)}`].filter(x => typeof x === 'string').join('\n').trim();
@@ -144,7 +142,8 @@ async function shareBox(id) {
 const showPics = root => $$('[data-pic]', root).forEach(x => Pics.url(x.dataset.pic).then(u => { if (!u) return x.remove(); const im = new Image(); im.alt = ''; im.src = u; x.append(im); }));
 /* a deleted one waits 30 days on this device, under Backup and sync */
 const bin = () => store.get('bin', []).filter(x => x?.v && Date.now() - x.at < 30 * 864e5), freePic = id => { if (id && ![...Notes.live('pages'), ...Notes.live('log'), ...bin().map(x => x.v)].some(o => o.pic === id)) Pics.drop(id); };
-function dropBox(id) {
-  const was = Notes.drop('pages', id), old = store.get('bin', []); store.set('bin', [{ id, v: was, at: Date.now() }, ...bin().filter(x => x.id !== id)].slice(0, 40)); old.forEach(x => freePic(x?.v?.pic)); setBox(''); boxView(); scrollTo(0, 0); toast(`${titleOf(was)} is deleted.`, ['Undo', () => { unbin(id); setBox(id); if (here === 'box') boxView(); }]);
+function dropBox(id, after) {
+  const was = Notes.drop('pages', id), old = store.get('bin', []); if (!was) return; store.set('bin', [{ id, v: was, at: Date.now() }, ...bin().filter(x => x.id !== id)].slice(0, 40)); old.forEach(x => freePic(x?.v?.pic)); if (boxNow() === id || store.get('box', '') === id) setBox('');
+  const say = [was.of ? 'It is as it was.' : `${titleOf(was)} is deleted.`, ['Undo', () => { unbin(id); if (/^(recipes|box|all|kind-|r-|d-)/.test(here)) route(); }]]; sayThere(...say); after?.(); if (pending) { toast(...pending); pending = null; }
 }
 function unbin(id) { const x = bin().find(x => x.id === id); if (x) { Notes.restore('pages', id, x.v); store.set('bin', bin().filter(x => x.id !== id)); } }

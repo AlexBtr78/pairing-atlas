@@ -86,13 +86,14 @@ const Model = (() => {
 
     /* how two ingredients sit together: s is the average of the marks their two charts give, never the better one alone; lvl is s rounded, halves down */
     const mean = (x, y) => x && y ? (x + y) / 2 : x || y || 0;
-    function rate(a, b) { const x = a.out.get(b.id), y = a.in.get(b.id), z = a.bad.get(b.id), s = mean(x?.lvl, y?.lvl); return { s, lvl: Math.ceil(s - .5), a: x, b: y, bad: z ? z.lines : null }; }
-    const links = e => { const m = new Map(); for (const id of new Set([...e.out.keys(), ...e.in.keys()])) m.set(id, mean(e.out.get(id)?.lvl, e.in.get(id)?.lvl)); return m; };
+    /* ai: the pair is not in the book, but larder.js has it. The book always comes first */
+    function rate(a, b) { const x = a.out.get(b.id), y = a.in.get(b.id), z = a.bad.get(b.id), t = x || y || z ? null : a.ai?.get(b.id), s = t ? t.lvl : mean(x?.lvl, y?.lvl); return { s, lvl: Math.ceil(s - .5), a: x, b: y, bad: z ? z.lines : null, ai: t?.by || '' }; }
+    const links = e => { const m = new Map(); for (const id of new Set([...e.out.keys(), ...e.in.keys()])) m.set(id, mean(e.out.get(id)?.lvl, e.in.get(id)?.lvl)); if (e.ai) for (const [id, t] of e.ai) if (!m.has(id) && !e.bad.has(id)) m.set(id, t.lvl); return m; };
     /* everything that goes with at least one pick, best first */
     function combine(picks) {
       const L = picks.map(links), all = new Map();
       L.forEach((m, j) => m.forEach((lvl, id) => { if (picks.some(p => p.id === id)) return; if (!all.has(id)) all.set(id, { e: ents[id], lv: picks.map(() => 0) }); all.get(id).lv[j] = lvl; }));
-      const R = [...all.values()]; for (const r of R) { r.n = r.lv.filter(Boolean).length; r.sum = r.lv.reduce((a, b) => a + b, 0); r.min = Math.min(...r.lv.filter(Boolean)); r.bad = picks.filter(p => p.bad.has(r.e.id)); r.use = r.e.in.size; }
+      const R = [...all.values()]; for (const r of R) { r.n = r.lv.filter(Boolean).length; r.sum = r.lv.reduce((a, b) => a + b, 0); r.min = Math.min(...r.lv.filter(Boolean)); r.bad = picks.filter(p => p.bad.has(r.e.id)); r.ai = picks.filter(p => p.ai?.has(r.e.id) && !p.out.has(r.e.id) && !p.in.has(r.e.id)); r.use = r.e.in.size; }
       return R.sort((a, b) => b.n - a.n || b.sum - a.sum || b.min - a.min || b.use - a.use);
     }
     const trios = picks => aff.map(a => { const on = picks.filter(p => a.parts.some(x => x.e === p) || a.e === p); return { ...a, on, miss: a.parts.filter(x => !picks.includes(x.e)) }; }).filter(a => a.on.length >= Math.min(2, picks.length) && a.parts.filter(x => picks.includes(x.e)).length >= Math.min(2, picks.length)).sort((a, b) => b.on.length - a.on.length || a.miss.length - b.miss.length);

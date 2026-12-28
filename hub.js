@@ -141,5 +141,7 @@ const Hub = (() => {
     use(o); checked = null; if (o) { done = -1; soon('edit', 1000); } else set('off');
   });
   if (usable()) { const o = stored(); if (o) { use(o); sync(); } }
-  return { connect, disconnect, sync, on: f => subs.push(f), get state() { return state; }, get message() { return message; }, get at() { return cfg?.at || 0; }, get repo() { return cfg?.repo || ''; }, get available() { return usable(); } };
+  /* for vault.js: read something else in the same repository, once it is known to be private */
+  async function read(path, o) { const who = cfg; if (!who) throw Error('Not connected.'); if (checked !== who) { who.repo = await check(who); checked = who; checkedAt = Date.now(); } return api(who, path, o); }
+  return { connect, disconnect, sync, read, on: f => subs.push(f), get state() { return state; }, get message() { return message; }, get at() { return cfg?.at || 0; }, get repo() { return cfg?.repo || ''; }, get available() { return usable(); } };
 })();

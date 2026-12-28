@@ -435,5 +435,17 @@ const Amt = (() => {
     });
   }
 
-  return { line, scale, times, uses, minutes, clock };
+  /* where a text names the items it uses: [{at, len, item}]. mine: the numbers of the items to look for */
+  function spots(text, items, mine) {
+    const N = mine.map(i => [i, new Set(namesOf(items[i].t, false).flatMap(n => n.words))]), T = [...text.matchAll(/[a-zà-öø-ÿœ]+/gi)].map(m => ({ at: m.index, end: m.index + m[0].length, w: stem(plain(m[0])), raw: plain(m[0]) })), out = [], fits = (w, W) => W.has(w);
+    for (let i = 0; i < T.length - 1; i++) { const two = words(text.slice(T[i].at, T[i + 1].end)); if (two.length === 1 && /^(springonion|lemongrass|breadcrumb|corn\w+|butter\w+)$/.test(two[0].w)) { T.splice(i, 2, { at: T[i].at, end: T[i + 1].end, w: two[0].w, raw: two[0].w }); } }
+    const weak = t => DESC.has(t.raw) || DESC.has(t.w) || HALF.has(t.w) && t.w !== 'egg' && t.w !== 'rice' && t.w !== 'ice' || VAGUE.has(t.w) || FAINT.has(t.w) || PIECE.has(t.w) && !/^(cheese|pasta|rice|lardon|bean)$/.test(t.w);
+    for (let i = 0; i < T.length;) {
+      let best = 0, item = -1; for (const [k, W] of N) { let n = 0; while (T[i + n] && fits(T[i + n].w, W) && (!n || /^[ -]$/.test(text.slice(T[i + n - 1].end, T[i + n].at)))) n++; if (n > best && T.slice(i, i + n).some(t => !weak(t))) { best = n; item = k; } }
+      if (best && !(TURNS.has(T[i + best]?.w) && text[T[i + best - 1].end] === ' ' && !N.find(x => x[0] === item)[1].has(T[i + best].w))) { while (best > 1 && weak(T[i]) && DESC.has(T[i].raw)) { i++; best--; } out.push({ at: T[i].at, len: T[i + best - 1].end - T[i].at, item }); i += best; } else i++;
+    }
+    return out;
+  }
+
+  return { line, scale, times, uses, spots, minutes, clock };
 })();

@@ -9,81 +9,80 @@ const twoNames = n => { const m = /^(.+?) \(([^()]+)\)$/.exec(n); return m ? [m[
 const tie = r => { if (!r.tied) { r.tied = true; r.items.forEach(i => { i.s = linkTo(i.t, false)?.slug || ''; }); } return r; };
 /* "eggplant, in cubes": the name, and how it is cut */
 const nameAndHow = t => { const k = t.indexOf(', '); return k > 0 ? [t.slice(0, k), t.slice(k + 2)] : [t, '']; };
-function dish(id) {
-  if (id.startsWith('d-')) { const r = Cookbook.get(id); return r && tie(r); } const p = Notes.get('pages', id); if (!p) return null;
-  const items = p.items.map(i => { const [t, how] = nameAndHow(i.t); return { ...i, t, how }; });
-  return { id, own: true, of: Cookbook.get(p.of || '') ? p.of : '', name: titleOf(p), about: p.about || '', kind: p.kind || '', from: p.from || '', place: Cookbook.placeOf(p.from), diet: p.diet || '', serves: p.serves || '', total: Amt.minutes(p.time || ''), items, steps: Cookbook.readSteps(p.steps), tools: p.kit || toolsFor(p), guess: !p.kit, notes: p.notes || '', pic: p.pic, link: /^https?:/.test(p.src || '') ? p.src : '', edited: p.edited };
+const ownItems = p => p.items.map(i => { const [t, how] = nameAndHow(i.t); return { ...i, t, how }; });
+/* A recipe by its address. One that the cook changed keeps its address and shows the changes: they are kept apart, as a page with "of". plain: the way it came */
+function dish(id, plain) {
+  if (id.startsWith('d-')) {
+    const r = Cookbook.get(id); if (!r) return null; tie(r); const v = !plain && versionOf(id), p = v && Notes.get('pages', v); if (!p) return r;
+    return { ...r, page: v, changed: true, orig: r, name: p.title || r.name, about: p.about || '', kind: p.kind || r.kind, kinds: [...new Set([p.kind || r.kind, ...r.kinds.slice(1)])], from: p.from || r.from, place: Cookbook.placeOf(p.from || r.from), diet: p.diet || r.diet, serves: p.serves || '', total: Amt.minutes(p.time || ''), active: 0, items: ownItems(p), tied: true, steps: Cookbook.readSteps(p.steps), tools: p.kit || r.tools, notes: p.notes || '', veggie: '', tip: '', keep: '', pic: p.pic, edited: p.edited, mains: null, fit: null };
+  }
+  const p = Notes.get('pages', id); if (!p) return null; if (p.of && Cookbook.get(p.of)) return dish(p.of);
+  return { id, own: true, page: id, name: titleOf(p), about: p.about || '', taste: '', feel: [], kind: p.kind || '', kinds: p.kind ? [p.kind] : [], from: p.from || '', place: Cookbook.placeOf(p.from), diet: p.diet || '', serves: p.serves || '', total: Amt.minutes(p.time || ''), items: ownItems(p), tied: true, steps: Cookbook.readSteps(p.steps), tools: p.kit || toolsFor(p), guess: !p.kit, notes: p.notes || '', pic: p.pic, link: /^https?:/.test(p.src || '') ? p.src : '', edited: p.edited };
 }
-const yours = () => Notes.live('pages').filter(p => !isBlank(p)).map(p => p.id), versionOf = id => Notes.live('pages').find(p => p.of === id)?.id || '';
-const said = id => Notes.live('log').filter(l => l.r === id && l.n).sort((a, b) => b.d.localeCompare(a.d) || b.edited - a.edited), kept = id => !!Notes.get('marks', id)?.star;
-/* the cook's own first, then the ones with a heart or a comment */
-function shelfOfYours() { const L = yours().map(id => [Notes.get('pages', id).edited, id]), seen = new Set(); Notes.live('marks').forEach(m => { if (m.star && Cookbook.get(m.id)) { seen.add(m.id); L.push([m.edited, m.id]); } }); Notes.live('log').forEach(l => { if (l.n && Cookbook.get(l.r) && !seen.has(l.r)) { seen.add(l.r); L.push([l.edited, l.r]); } }); return L.sort((a, b) => b[0] - a[0]).map(x => dish(x[1])).filter(Boolean); }
+/* yours: written by the cook. A changed recipe of the app is not one of these */
+const isYours = p => !isBlank(p) && !(p.of && Cookbook.get(p.of)), yours = () => Notes.live('pages').filter(isYours).map(p => p.id), versionOf = id => Notes.live('pages').find(p => p.of === id && !isBlank(p))?.id || '';
+/* comments, newest first. on: the step one belongs to. Those written on a changed copy in an earlier version of the app are here too */
+const said = id => { const v = id.startsWith('d-') ? versionOf(id) : ''; return Notes.live('log').filter(l => (l.r === id || v && l.r === v) && l.n).sort((a, b) => b.d.localeCompare(a.d) || b.edited - a.edited); }, kept = id => !!Notes.get('marks', id)?.star, stepKey = t => Cookbook.flat(t).slice(0, 60);
+/* the cook's own, and the ones changed, commented on or given a heart. Newest first */
+function shelfOfYours() {
+  const at = new Map(), put = (id, t) => { if (id && (at.get(id) || 0) < t) at.set(id, t); }; for (const p of Notes.live('pages')) if (!isBlank(p)) put(p.of && Cookbook.get(p.of) ? p.of : p.id, p.edited);
+  Notes.live('marks').forEach(m => { if (m.star && Cookbook.get(m.id)) put(m.id, m.edited); }); Notes.live('log').forEach(l => { if (l.n && Cookbook.get(l.r)) put(l.r, l.edited); }); return [...at].sort((a, b) => b[1] - a[1]).map(x => dish(x[0])).filter(Boolean);
+}
 
 /* ---------- which recipes have this in them ---------- */
 /* "tomatoes" is also in a recipe with "tomatoes, cherry" */
 const holds = (r, e) => tie(r).items.some(i => { const x = i.s && M.bySlug.get(i.s); return x && (x === e || x.label.startsWith(e.label + ',')); });
-const withEnt = e => Cookbook.all().filter(r => holds(r, e));
+const withEnt = e => Shelf.all().filter(r => holds(r, e));
 /* the recipes that use the most of a mix: {n, L} */
-function withMix(E) { let n = 0, L = []; E = E.filter(isFood); for (const r of Cookbook.all()) { const c = E.filter(e => holds(r, e)).length; if (c > n) { n = c; L = [r]; } else if (c && c === n) L.push(r); } return { n, of: E.length, L }; }
+function withMix(E) { let n = 0, L = []; E = E.filter(isFood); for (const r of Shelf.all()) { const c = E.filter(e => holds(r, e)).length; if (c > n) { n = c; L = [r]; } else if (c && c === n) L.push(r); } return { n, of: E.length, L }; }
 
 /* ---------- small parts ---------- */
-const sift = { diet: '', fast: false }, sifted = L => L.filter(r => (!sift.diet || r.diet === 'vegan' || r.diet === sift.diet) && (!sift.fast || r.total && r.total <= 30));
-const siftBar = L => `<div class="strip sift">${[['vegetarian', 'Vegetarian'], ['vegan', 'Vegan'], ['fast', 'In 30 min']].filter(([k]) => !L || k === 'fast' ? (L || [0]).some(r => !r || r.total <= 30) : L.some(r => r.diet === 'vegan' || r.diet === k) && !L.every(r => r.diet === k)).map(([k, n]) => `<button class="tag" data-sift="${k}" aria-pressed="${k === 'fast' ? sift.fast : sift.diet === k}">${n}</button>`).join('')}</div>`;
-const bindSift = draw => $$('[data-sift]').forEach(b => b.onclick = () => { const k = b.dataset.sift; if (k === 'fast') sift.fast = !sift.fast; else sift.diet = sift.diet === k ? '' : k; $$('[data-sift]').forEach(x => x.setAttribute('aria-pressed', x.dataset.sift === 'fast' ? sift.fast : sift.diet === x.dataset.sift)); draw(); });
-const LEVEL = { easy: 'easy', medium: 'some practice', hard: 'takes practice' }, kindHue = r => `--c:var(--g-${Cookbook.KINDS[r.kind]?.[1] || 'dish'})`;
-const recRow = (r, more) => { const [a, b] = twoNames(r.name), f = more || [r.total && Cookbook.clock(r.total), r.own ? (r.of ? 'your version' : 'yours') : LEVEL[r.level], Cookbook.veg(r) ? r.diet : ''].filter(Boolean).join(' · '); return `<li><a href="#${toR(r.id)}">${flag(r.own ? r : tie(r), 6) || '<span class="flag small"><i></i></span>'}<span><b>${esc(a)}</b><small>${b ? esc(b) + '<br>' : ''}${esc(f)}</small></span></a></li>`; };
+const LEVEL = { easy: 'easy', medium: 'some practice', hard: 'takes practice' }, hueOf = r => { const e = mainsOf(r)[0]; return e ? e.group : Cookbook.KINDS[r.kind]?.[1] || 'dish'; }, kindHue = r => `--c:var(--g-${hueOf(r)})`;
+/* what a dish is about, the telling ingredients first: the one in its name, then meat and fish, then what fills, then what flavours */
+const PLAIN = new Set(['flour', 'helper', 'stock']), isMain = e => isFood(e) && !isStaple(e) && !isVague(e) && !PLAIN.has(e.sub) && !/^(oils?|sugar|eggs?|milk|water)$/i.test(e.label);
+function mainsOf(r) {
+  if (r.mains) return r.mains; const n = ' ' + Cookbook.flat(r.name), E = recEnts(tie(r)), first = e => { const w = Cookbook.flat(e.label).split(' ')[0].replace(/(?:es|s)$/, ''); return w.length > 2 && n.includes(' ' + w); };
+  const W = { meat: 6, fish: 6, grain: 4, veg: 4, fruit: 4, root: 3, dairy: 3, nut: 3, sweet: 3, drink: 3, sauce: 2, herb: 1.5, spice: 1, heat: 1, oil: 0 }, s = e => (first(e) ? 8 : 0) + (W[e.group] ?? 1) - (e.sub === 'allium' ? 2 : 0) - (isMain(e) ? 0 : 6); return r.mains = E.map((e, i) => [s(e) - i * .05, e]).filter(x => x[0] > -2).sort((a, b) => b[0] - a[0]).map(x => x[1]);
+}
+/* "plum tomatoes" has no chart of its own in the book, so it counts as tomatoes */
+const kinOf = e => { if (e.charts.length || e.x) return e; const w = K.norm(e.label.split(',')[0]).split(' '); for (let i = 1; i < w.length; i++) { const k = M.find(w.slice(i).join(' ')); if (k?.charts.length && isFood(k)) return k; } const k = M.find(w[0]); return w.length > 1 && k?.charts.length && k.group === e.group ? k : e; };
+/* how the main ingredients of a recipe get on. The eight most telling ones: more would say little about more */
+const fitOf = r => { if (r.fit) return r.fit; const E = [...new Set(mainsOf(r).filter(isMain).map(kinOf))].slice(0, 8); return r.fit = { E, ...getOn(E) }; };
+const tasteOf = r => r.taste || r.about || '', timeOf = r => r.total ? Cookbook.clock(r.total) : '';
+const recRow = (r, more) => { const [a, b] = twoNames(r.name), t = tasteOf(r); return `<li${r.own ? ` data-own="${r.id}"` : ''}><a href="#${toR(r.id)}"><i class="ball" style="${kindHue(r)}">${kindIcon(r.kind)}</i><span><b>${esc(a)}</b>${t ? `<span class="tl">${esc(t)}</span>` : b ? `<span class="tl">${esc(b)}</span>` : ''}<small>${esc([timeOf(r), r.own ? 'yours' : r.changed ? 'changed by you' : '', ...(more ? [more] : [nameMany(mainsOf(r).slice(0, 3).map(e => e.label), 3)])].filter(Boolean).join(' · '))}</small></span></a></li>`; };
 /* a few rows and a way to see the rest */
 function recRows(box, L, n = 6, more) { box.innerHTML = `<ul class="res recs">${L.slice(0, n).map(r => recRow(r, more?.(r))).join('')}</ul>${L.length > n ? `<button class="more">Show ${L.length - n > 30 ? '30 more' : `all ${L.length}`}</button>` : ''}`; $('.more', box)?.addEventListener('click', () => recRows(box, L, L.length - n > 30 ? n + 30 : L.length, more)); }
 const writeOwn = () => { setBox(''); go('box'); };
 
 /* drawings for the shelves that no family of ingredients stands for */
 const DRAWN = { bread: 'M4 10.500A4.500 4.500 0 0 1 8 6h8a4.500 4.500 0 0 1 4 4.500c0 1.500-1 2-1 3V19H5v-5.500c0-1-1-1.500-1-3zM10 10v3M14 10v3', eggs: 'M12 3c4 0 7 6 7 10.500a7 7 0 0 1-14 0C5 9 8 3 12 3z', soup: 'M3 11h18c0 5-4 8-9 8s-9-3-9-8zM9 8c-1-1.500 1-2 0-4M14 8c-1-1.500 1-2 0-4', soft: 'M6 8h12l-1.500 13h-9zM12 8l2-6h3.500M6.800 13h10.400' };
-const kindIcon = k => k === 'broth' ? Kit.toolIcon('pot') : DRAWN[k] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${DRAWN[k]}"/></svg>` : icon(Cookbook.KINDS[k][1]);
+const kindIcon = k => !Cookbook.KINDS[k] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${UT}"/></svg>` : k === 'broth' ? Kit.toolIcon('pot') : DRAWN[k] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${DRAWN[k]}"/></svg>` : icon(Cookbook.KINDS[k][1]);
 
 /* ---------- the first screen ---------- */
 let rq = '';
 function recipesView() {
-  tidy(); app.innerHTML = `<div class="screen recipes"><h1>Recipes</h1><label class="ask1"><input id="rq" type="search" placeholder="curry, broth, eggplant" aria-label="Search the recipes" autocomplete="off" autocapitalize="off" enterkeyhint="search" value="${esc(rq)}"><svg viewBox="0 0 24 24" class="ico"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.500 5.500"/></svg></label>${siftBar()}<div id="rout"></div></div>`;
-  const q = $('#rq'); let tm; q.addEventListener('input', () => { rq = q.value; clearTimeout(tm); tm = setTimeout(recipesOut, 120); }); q.addEventListener('keydown', e => { if (e.key === 'Enter') { clearTimeout(tm); recipesOut(); q.blur(); } }); bindSift(recipesOut); recipesOut();
+  tidy(); app.innerHTML = `<div class="screen recipes"><header class="head"><h1>Recipes</h1><button id="rnew" class="main">New</button></header><label class="ask1"><input id="rq" type="search" placeholder="curry, smoky, tofu" aria-label="Search the recipes" autocomplete="off" autocapitalize="off" enterkeyhint="search" value="${esc(rq)}"><svg viewBox="0 0 24 24" class="ico"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.500 5.500"/></svg></label><div id="rout"></div></div>`;
+  const q = $('#rq'); let tm; q.addEventListener('input', () => { rq = q.value; clearTimeout(tm); tm = setTimeout(recipesOut, 120); }); q.addEventListener('keydown', e => { if (e.key === 'Enter') { clearTimeout(tm); recipesOut(); q.blur(); } }); $('#rnew').onclick = writeOwn; recipesOut();
 }
 function recipesOut() {
   const out = $('#rout'); if (!out) return; const s = rq.trim();
-  if (s.length > 1) {
-    const w = Cookbook.flat(s).split(' '), mine = yours().map(dish).filter(r => { const t = ' ' + Cookbook.flat([r.name, r.from, ...r.items.map(i => i.t)].join(' ')); return w.every(x => t.includes(' ' + x)); }), L = Cookbook.search(s), hit = s.length > 2 && findHits(s, 1, e => isFood(e))[0], also = hit && (hit.as || Cookbook.flat(hit.e.label).includes(w[0])) ? withEnt(hit.e).filter(r => !L.includes(r)) : [];
-    const R = sifted([...mine, ...L, ...also]); out.innerHTML = '<div></div>'; if (R.length) recRows(out.firstChild, R, 12); else out.innerHTML = `<p class="none">${sift.diet || sift.fast ? 'Nothing with these limits. Tap one above to lift it.' : 'No recipe by that name yet. Try one ingredient, or write your own.'}</p><button class="main" id="rnew">Write your own</button>`; $('#rnew')?.addEventListener('click', writeOwn); return;
-  }
-  const L = sifted(Cookbook.all()), mine = shelfOfYours(), n = {}, p = {}; for (const r of L) { n[r.kind] = (n[r.kind] || 0) + 1; p[r.place] = (p[r.place] || 0) + 1; }
+  if (s.length > 1) { const L = Shelf.search(s); out.innerHTML = '<div></div>'; if (L.length) recRows(out.firstChild, L, 12); else { out.innerHTML = '<p class="none">No recipe by that name yet. Try one ingredient, a country or a taste, or write your own.</p><button class="main" id="rown">Write your own</button>'; $('#rown').onclick = writeOwn; } return; }
+  const L = Shelf.all(), mine = shelfOfYours(), n = {}, p = {}; for (const r of L) { for (const k of r.kinds) n[k] = (n[k] || 0) + 1; p[r.place] = (p[r.place] || 0) + 1; }
   const tiles = shelf => Object.entries(Cookbook.KINDS).filter(([, k]) => k[2] === shelf).map(([id, [name, g]]) => `<a class="tile${n[id] ? '' : ' none'}" style="--c:var(--g-${g})" ${n[id] ? `href="#kind-${id}"` : 'aria-disabled="true"'}>${kindIcon(id)}<b>${name}</b><small>${n[id] || 'none'}</small></a>`).join('');
-  out.innerHTML = `<div class="lh"><h2>Yours</h2><button class="lnk" id="rnew">Write one</button></div><div id="mine">${mine.length ? '' : '<p class="fine">Recipes you write, change, comment on or give a heart are kept here.</p>'}</div>
+  out.innerHTML = `<div class="strip">${[['', 'All'], ['diet:vegetarian', 'Vegetarian'], ['diet:vegan', 'Vegan'], ['time:30', 'In 30 min'], ['feel:spicy', 'Spicy'], ['feel:fresh', 'Fresh'], ['feel:creamy', 'Creamy']].map(([k, t]) => `<button class="tag plaintag" data-all="${k}">${t}</button>`).join('')}</div>
+  ${mine.length ? `<div class="lh gap"><h2>Yours</h2>${yours().length ? '<button class="lnk" id="redit">Erase some</button>' : ''}</div><div id="mine"></div>` : ''}
   ${['Meals', 'Basics', 'Drinks'].map(s => `<h2>${s}</h2><div class="tiles">${tiles(s)}</div>`).join('')}
   <h2>By kitchen</h2><ul class="names kitchens">${Object.entries(Cookbook.PLACES).filter(([k]) => p[k] > 2).map(([k, [name]]) => `<li><a href="#from-${k}"><span>${name}</span><small>${p[k]}</small></a></li>`).join('')}</ul>
-  <p class="fine foot">${fmt(Cookbook.all().length)} recipes from open collections, put into one clear form. <button class="lnk" id="rsrc">Where they come from</button></p>`;
-  if (mine.length) recRows($('#mine'), mine, 3); $('#rnew').onclick = writeOwn; $('#rsrc').onclick = sourceSheet;
+  <p class="fine foot">${count(L.length, 'recipe')}. <button class="lnk" id="rsrc">Where they come from</button></p>`;
+  $$('[data-all]').forEach(b => b.onclick = () => { Shelf.set('all', b.dataset.all ? [b.dataset.all] : []); go('all'); }); $('#rsrc').onclick = sourceSheet;
+  const draw = () => { recRows($('#mine'), mine, 3); if (wipe) wipes($('#mine')); }; let wipe = false; if (mine.length) draw();
+  /* with "Erase some" on, each recipe the cook wrote has a bin next to it */
+  $('#redit')?.addEventListener('click', e => { wipe = !wipe; e.target.textContent = wipe ? 'Done' : 'Erase some'; if (wipe) { recRows($('#mine'), mine.filter(r => r.own), 99); wipes($('#mine')); } else draw(); });
 }
-const sourceSheet = () => { const n = {}; Cookbook.all().forEach(r => { n[r.src[0]] = (n[r.src[0]] || 0) + 1; }); openSheet(`<h2>Where they come from</h2><ul class="menu">${[['W', 'Written by many cooks. Shared under CC BY-SA 4.0, which also covers the changed versions here.', 'https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents'], ['P', 'Given away by their authors, free of any rights.', 'https://github.com/ronaldl29/public-domain-recipes'], ['H', 'Home cooking from China, translated from Chinese. Free of any rights.', 'https://github.com/Anduin2017/HowToCook'], ['I', 'The official measures of the classic cocktails. The steps are written for this app.', 'https://iba-world.com/cocktails/all-cocktails/'], ['A', 'Two broths for which no free source was good enough.', '']].filter(x => n[x[0]]).map(([k, t, u]) => `<li><${u ? `a href="${u}" target="_blank" rel="noopener"` : 'div'}><b>${Cookbook.SOURCES[k][0]}, ${n[k]}</b><small>${t}</small></${u ? 'a' : 'div'}></li>`).join('')}</ul>
+const wipes = box => $$('[data-own]', box).forEach(li => { const b = document.createElement('button'); b.className = 'round flat'; b.innerHTML = binIcon; b.setAttribute('aria-label', 'Delete this recipe'); b.onclick = () => dropBox(li.dataset.own, () => { if (here === 'recipes') recipesOut(); }); li.append(b); });
+const binIcon = '<svg viewBox="0 0 24 24" class="ico"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13M10.500 11v5M13.500 11v5"/></svg>';
+const sourceSheet = () => { const n = {}; Cookbook.all().forEach(r => { n[r.src[0]] = (n[r.src[0]] || 0) + 1; }); openSheet(`<h2>Where they come from</h2><ul class="menu">${[['W', 'Written by many cooks. Shared under CC BY-SA 4.0, which also covers the changed versions here.', 'https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents'], ['P', 'Given away by their authors, free of any rights.', 'https://github.com/ronaldl29/public-domain-recipes'], ['H', 'Home cooking from China, translated from Chinese. Free of any rights.', 'https://github.com/Anduin2017/HowToCook'], ['I', 'The official measures of the classic cocktails. The steps are written for this app.', 'https://iba-world.com/cocktails/all-cocktails/'], ['A', 'Written by Claude and compared with other recipes for the same dish. Each one says with which.', '']].filter(x => n[x[0]]).map(([k, t, u]) => `<li><${u ? `a href="${u}" target="_blank" rel="noopener"` : 'div'}><b>${Cookbook.SOURCES[k][0]}, ${n[k]}</b><small>${t}</small></${u ? 'a' : 'div'}></li>`).join('')}</ul>
   <p>They were put into metric and into one form, and mistakes in the originals were corrected. Where a source gave no tools, times, signs or plan B, they were added for this app. None of it was cooked again to check it, so trust your eyes and your thermometer.</p><p><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">The CC BY-SA 4.0 licence</a></p>`); };
-
-/* ---------- one shelf ---------- */
-const has = (r, re) => r.items.some(i => re.test(i.t));
-const BASE = [['Gin', /\bgin\b/i], ['Vodka', /\bvodka\b/i], ['Rum and cachaça', /\brum\b|cacha/i], ['Tequila and mezcal', /tequila|mezcal/i], ['Whiskey', /whisk|bourbon|\brye\b/i], ['Brandy and cognac', /brandy|cognac|calvados|pisco/i], ['Wine and bubbles', /wine|champagne|prosecco|vermouth/i]];
-const MEATY = [['Chicken and other birds', /chicken|duck|turkey|goose/i], ['Beef', /beef|veal|steak|brisket|oxtail/i], ['Pork', /pork|bacon|ham\b|sausage/i], ['Lamb', /lamb|mutton/i]], STARCH = [['Rice and grains', /\brice\b(?! (vinegar|wine|noodle|flour))|polenta|cornmeal|couscous|bulgur|quinoa/i], ['Noodles', /noodle|udon|soba|ramen|vermicelli/i], ['Pasta', /pasta|spaghetti|penne|lasagn|macaroni|tagliatelle|gnocchi|bucatini|rigatoni|linguine|fettuccine|orzo/i]];
-/* in which part of its page a recipe goes: by what it is made of, by country, or by kind */
-function partOf(h) {
-  const by = (T, or) => r => (T.find(([, re]) => re.test(r.name)) || T.find(([, re]) => has(r, re)) || [or])[0], place = r => Cookbook.PLACES[r.place]?.[0] || 'Elsewhere';
-  if (h === 'kind-cocktail') return by(BASE, 'Others'); if (h === 'kind-meat') return by(MEATY, 'Others'); if (h === 'kind-pasta-rice') return by(STARCH, 'Others'); if (h.startsWith('kind-')) return place;
-  return h === 'from-france' || h === 'from-italy' || h === 'from-north' || !h.startsWith('from-') ? r => Cookbook.KINDS[r.kind][0] : r => r.from;
-}
-function shelfView(h) {
-  const k = h.slice(5), kind = h.startsWith('kind-') && Cookbook.KINDS[k], place = h.startsWith('from-') && Cookbook.PLACES[k], e = h.startsWith('with-') && h !== 'with-mix' ? M.bySlug.get(k) : null, mix = h === 'with-mix' && picks.length ? withMix(picks) : null; if (!kind && !place && !e?.out && !mix) return go('recipes', 1);
-  const all = mix ? mix.L : e ? withEnt(e) : Cookbook.all().filter(r => kind ? r.kind === k : r.place === k), g = kind ? kind[1] : e ? e.group : '';
-  app.innerHTML = `<div class="screen recipes${g ? ' tint' : ''}"${g ? ` style="--c:var(--g-${g})"` : ''}>${bar()}<h1>${mix ? 'With your mix' : e ? 'With ' + esc(e.label) : (kind || place)[0]}</h1>${mix ? `<p class="lead">${mix.n < 2 && mix.of > 1 ? 'No recipe here uses two of them, so these use one.' : mix.n === mix.of ? mix.of > 1 ? `These use all ${mix.of}.` : '' : `These use ${mix.n} of your ${mix.of}.`}</p>` : ''}${siftBar(all)}<div class="under" id="rl"></div></div>`;
-  const draw = () => {
-    const L = sifted(all), box = $('#rl'), part = partOf(h), m = new Map(); L.forEach(r => { const p = part(r); if (!m.has(p)) m.set(p, []); m.get(p).push(r); });
-    const G = [...m].sort((a, b) => (a[0] === 'Others') - (b[0] === 'Others') || b[1].length - a[1].length || a[0].localeCompare(b[0])), small = L.length < 9 || G.length < 2, byName = (a, b) => a.name.localeCompare(b.name);
-    if (!L.length) { box.innerHTML = '<p class="none">Nothing with these limits. Tap one above to lift it.</p>'; return; }
-    if (small) return recRows(box, L.sort(byName), 30); box.innerHTML = G.map(([n, R]) => `<section><h2>${esc(n)}</h2><div></div></section>`).join(''); G.forEach(([, R], i) => recRows(box.children[i].lastChild, R.sort(byName), R.length < 9 ? 8 : 6));
-  }; bindSift(draw); draw();
-}
 
 /* ---------- one recipe ---------- */
 const portions = new Map(), FR = [[/(^|\D)1\/2(?!\d)/g, '$1½'], [/(^|\D)1\/4(?!\d)/g, '$1¼'], [/(^|\D)3\/4(?!\d)/g, '$1¾'], [/(^|\D)1\/3(?!\d)/g, '$1⅓'], [/(^|\D)2\/3(?!\d)/g, '$1⅔'], [/(^|\D)1\/8(?!\d)/g, '$1⅛'], [/(\d) (?=[½¼¾⅓⅔⅛])/g, '$1']];
@@ -94,42 +93,81 @@ const howOf = (i, k) => { const one = k > 1 && /^1(?! ?(?:tsp|tbsp|g|kg|ml|l)\b)
 const batch = r => /^makes /i.test(r.serves), baseOf = r => batch(r) ? 1 : parseInt(r.serves, 10) || 0, nowFor = r => portions.get(r.id) || baseOf(r), factor = r => baseOf(r) ? nowFor(r) / baseOf(r) : 1;
 const forWhom = r => batch(r) ? 'makes ' + neat(Amt.scale(r.serves.slice(6), factor(r))) : 'for ' + nowFor(r), nextFor = (r, d) => { const n = nowFor(r); return batch(r) ? Math.min(6, Math.max(.5, d < 0 && n <= 1 ? .5 : d > 0 && n < 1 ? 1 : n + d)) : Math.min(60, Math.max(1, n + d)); };
 const writtenFor = r => batch(r) ? 'for one batch' : 'for ' + baseOf(r), heatText = h => /^oven/i.test(h) ? M.cap(h) : /heat/i.test(h) ? h : h + ' heat', timeText = s => Cookbook.clock(s.min) + (s.wait ? ', hands free' : '');
-const toolName = t => Kit.TOOLS[t] ? Kit.TOOLS[t][0] : t, UT = 'M7 3v5a3 3 0 0 0 6 0V3M10 3v18M18 21V3c-3 2-3 9 0 11', toolPic = t => { const g = Kit.TOOLS[t] ? t : Cookbook.gear(t)[0]; return Kit.TOOLS[g] ? Kit.toolIcon(g) : g ? icon(g) : `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${UT}"/></svg>`; };
-const toolTag = (t, i) => `<button class="tag" data-tool="${i}"><i class="ball">${toolPic(t)}</i>${esc(toolName(t))}</button>`;
-function toolSheet(t) { const g = Cookbook.gear(t), k = Kit.TOOLS[Kit.TOOLS[t] ? t : g[0]], what = Kit.TOOLS[t] ? k[3] : g[1] || k?.[3], or = Kit.TOOLS[t] ? k[4] : g[1] ? g[2] : k?.[4]; openSheet(`<span class="balls"><i class="ball">${toolPic(t)}</i></span><h2>${esc(toolName(t))}</h2>${what ? `<p>${esc(what)}</p>` : ''}${or ? `<h3>If you do not have one</h3><p>${esc(or)}</p>` : ''}`); }
+const UT = 'M7 3v5a3 3 0 0 0 6 0V3M10 3v18M18 21V3c-3 2-3 9 0 11', toolName = t => Kit.TOOLS[t] ? Kit.TOOLS[t][0] : t, toolPic = t => { const g = Kit.toolOf(t); return g ? Kit.toolIcon(g) : `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${UT}"/></svg>`; };
+/* what to get out, by kind of tool: knives with knives, pans with pans */
+const toolShelves = L => { const m = new Map(Kit.SHELVES.map(s => [s, []])); m.set('Also', []); L.forEach((t, i) => m.get(Kit.TOOLS[Kit.toolOf(t)]?.[1] || 'Also').push([t, i])); return [...m].filter(x => x[1].length); };
+const toolBox = r => `<dl class="gear">${toolShelves(r.tools).map(([s, L]) => `<div><dt>${s}</dt><dd class="chips">${L.map(([t, i]) => `<button class="tag" data-tool="${i}"><i class="ball">${toolPic(t)}</i>${esc(toolName(t))}</button>`).join('')}</dd></div>`).join('')}</dl>`;
 const planB = s => s.b.map(([a, b]) => `<details class="pb"><summary><b>Plan B</b><span>${esc(a || 'If that does not work')}</span></summary><p>${esc(b)}</p></details>`).join('');
 const signs = s => `${s.min || s.heat ? `<p class="sig">${s.min ? `<span>${timeText(s)}</span>` : ''}${s.heat ? `<span>${esc(heatText(s.heat))}</span>` : ''}</p>` : ''}${s.done ? `<p class="done"><b>Ready when</b> ${esc(s.done.charAt(0).toLowerCase() + s.done.slice(1))}</p>` : ''}`;
 const itemRow = (i, q, still) => { const e = itemEnt(i), a = e && !still; return `<li><${a ? `a href="#${e.slug}"` : 'span'} class="it">${e ? ball(e.group) : '<i class="ball un"></i>'}<span>${esc(i.t)}${i.how ? `<small>${esc(i.how)}</small>` : ''}</span></${a ? 'a' : 'span'}>${q ? `<b class="q">${esc(q)}</b>` : ''}</li>`; };
 const inParts = (L, k) => L.map((i, n) => (i.g || '') !== (L[n - 1]?.g || '') ? `<li class="part">${esc(i.g || 'And')}</li>` + itemRow({ ...i, how: howOf(i, k) }, amountOf(i, k)) : itemRow({ ...i, how: howOf(i, k) }, amountOf(i, k))).join('');
 const heart = '<svg viewBox="0 0 24 24" class="ico"><path d="M12 20C5 15 3 11.500 3 8.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 9 1.500C21 11.500 19 15 12 20z"/></svg>';
-function recipeView(id) {
-  tidy(id); const r = dish(id); if (!r) return go('recipes', 1); const [name, second] = twoNames(r.name), mine = r.own ? '' : versionOf(id), on = Cooking.at(id), [sn, su, sl] = r.src ? Cookbook.SOURCES[r.src[0]] : [];
-  const nums = [r.total && [Cookbook.clock(r.total), 'in all'], r.active && r.active < r.total && [Cookbook.clock(r.active), 'of work'], r.level && [M.cap(r.level), 'level']].filter(Boolean);
-  app.innerHTML = `<article class="screen rec tint" style="${kindHue(r)}">${bar(r.own ? '' : `<button class="round" id="rheart" aria-pressed="${kept(id)}" aria-label="Keep it under Yours">${heart}</button>`)}
-  <h1${name.length > 26 ? ' class="long"' : ''}>${esc(name)}</h1>${second ? `<p class="second">${esc(second)}</p>` : ''}${r.about ? `<p class="lead">${esc(r.about)}</p>` : ''}
-  ${r.pic ? `<span class="photo" data-pic="${esc(r.pic)}"></span>` : flag(r)}
-  ${nums.length ? `<dl class="nums">${nums.map(([a, b]) => `<div><dd>${a}</dd><dt>${b}</dt></div>`).join('')}</dl>` : ''}
-  <p class="facts1">${[r.own ? (r.of ? `Your version of <a href="#${r.of}">${esc(twoNames(Cookbook.get(r.of).name)[0])}</a>` : 'Yours') : '', Cookbook.veg(r) ? M.cap(r.diet) : '', r.place ? `<a href="#from-${r.place}">${esc(r.from)}</a>` : esc(r.from), Cookbook.KINDS[r.kind] ? `<a href="#kind-${r.kind}">${Cookbook.KINDS[r.kind][0]}</a>` : ''].filter(Boolean).join(' · ')}</p>
-  <div class="act">${r.steps.length ? `<button class="main" id="rcook">${on ? `Carry on at step ${on + 1}` : 'Start cooking'}</button>` : ''}<button id="rchange">Change it</button></div>
-  ${mine ? `<a class="card" href="#${toR(mine)}">${flag(dish(mine), 6)}<span><b>You have your own version</b><small>${esc(titleOf(Notes.get('pages', mine)))}</small></span>${chev}</a>` : ''}
-  <div class="under"><section id="rin"></section>
-  ${r.tools.length ? `<h2>To get out</h2><div class="strip">${r.tools.map(toolTag).join('')}</div>${r.guess ? '<p class="fine">A guess from the steps. You can set them yourself with “Change it”.</p>' : ''}` : ''}
-  ${r.steps.length ? `<h2>Steps</h2><ol class="steps">${r.steps.map(s => `<li><p>${esc(s.text)}</p>${signs(s)}${planB(s)}</li>`).join('')}</ol>` : `<p class="fine">No steps yet.</p>`}
-  ${[['To make it vegetarian', r.veggie], ['Tip', r.tip], ['Keeps', r.keep]].filter(x => x[1]).map(([a, b]) => `<p class="bnote"><b>${a}.</b> ${esc(b)}</p>`).join('')}${r.notes ? `<p class="bnote plainnote">${esc(r.notes)}</p>` : ''}
-  <h2>Your comments</h2><form id="rsay"><textarea rows="1" aria-label="Your comment" placeholder="Less salt, five minutes more"></textarea><button class="main" hidden>Keep it</button></form><ul class="says" id="says"></ul>
-  ${r.src ? `<p class="fine foot">${r.src[0] === 'A' ? 'Written for this app.' : r.src[0] === 'I' ? `Measures of the <a href="${su()}" target="_blank" rel="noopener">${sn}</a>. Steps written for this app.` : `Adapted from <a href="${esc(su(r.src[1]))}" target="_blank" rel="noopener">${sn}</a>, ${sl === 'CC BY-SA 4.0' ? '<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>' : sl}. Rewritten, with what was missing added.`}</p>` : r.link ? `<p class="fine foot"><a href="${esc(r.link)}" target="_blank" rel="noopener">Where it comes from</a></p>` : ''}</div></article>`;
-  const list = () => { const k = factor(r); $('#rin').innerHTML = r.items.length ? `<div class="lh"><h2>Ingredients</h2>${baseOf(r) ? `<div class="step1"><button data-n="-1" aria-label="Less">−</button><b aria-live="polite">${esc(forWhom(r))}</b><button data-n="1" aria-label="More">+</button></div>` : ''}</div><ul class="ing">${inParts(r.items, k)}</ul>${k !== 1 ? `<p class="bnote">The list is adapted. Amounts and times inside the steps are still written ${writtenFor(r)}.</p>` : ''}` : ''; $$('[data-n]').forEach(b => b.onclick = () => { portions.set(id, nextFor(r, +b.dataset.n)); hold(list); }); };
-  const says = () => { $('#says').innerHTML = said(id).map(l => `<li><p>${esc(l.n)}</p><small>${esc(dayText(l.d))}</small><button data-unsay="${l.id}" aria-label="Delete this comment">${cross}</button></li>`).join(''); $$('[data-unsay]').forEach(b => b.onclick = () => { const x = b.dataset.unsay, was = Notes.get('log', x); if (was?.pic || was?.v) Notes.patch('log', x, { n: '' }); else Notes.drop('log', x); if (here === toR(id)) says(); toast('Comment deleted.', ['Undo', () => { Notes.restore('log', x, was); if (here === toR(id)) says(); }]); }); };
-  list(); says(); showPics(app); $$('[data-tool]').forEach(b => b.onclick = () => toolSheet(r.tools[+b.dataset.tool]));
-  $('#rcook')?.addEventListener('click', () => go('cook-' + toR(id))); $('#rchange').onclick = () => changeIt(id); $('#rheart')?.addEventListener('click', e => { const v = !kept(id); Notes.patch('marks', id, { star: v }); e.currentTarget.setAttribute('aria-pressed', v); toast(v ? 'Kept under Yours.' : 'No longer under Yours.'); });
-  const say = $('#rsay textarea'), ok = $('#rsay button'); say.oninput = () => { ok.hidden = !say.value.trim(); say.style.height = 'auto'; say.style.height = say.scrollHeight + 4 + 'px'; }; $('#rsay').onsubmit = e => { e.preventDefault(); comment(id, say.value); say.value = ''; say.oninput(); say.blur(); says(); };
+/* ---------- how well its ingredients go together ---------- */
+/* a line for each main ingredient, with a bar for each of the others: taller for a stronger match, hollow for a suggestion, a dot for nothing known */
+const fitBars = (e, E) => E.filter(x => x !== e).map(x => { const q = M.rate(e, x); return `<i class="${q.bad ? 'no' : !q.lvl ? 'nil' : q.ai ? 'hol' : ''}" style="--c:var(--g-${x.group});--h:${q.bad ? 4 : q.lvl}"></i>`; }).join('');
+function fitBox(r) {
+  const F = fitOf(r), E = F.E; if (E.length < 2) return ''; const top = F.yes[0], lone = E.filter(e => !F.yes.some(p => p[0] === e || p[1] === e));
+  return `<h2>How they match</h2><p class="fitsay"><b>${sayPairs(F) || 'The book says nothing about these together'}.</b>${top && F.all > 1 ? ` Best of all: ${esc(top[0].label)} and ${esc(top[1].label)}.` : ''}${lone.length && F.yes.length ? ` Nothing is known about ${esc(nameMany(lone.map(e => e.label)))} here.` : ''}</p>${clashes(F.bad)}
+  <ul class="fits">${E.map(e => `<li><button data-fit="${e.id}">${ball(e.group)}<b>${esc(M.cap(e.label))}</b><span class="bars" aria-hidden="true">${fitBars(e, E)}</span></button></li>`).join('')}</ul><p class="fine">One bar for each of the others, in its colour. Taller is a better match, hollow is an AI suggestion, a dot means nothing is known. Tap one for the names.</p>`;
 }
-const comment = (id, n) => { if (n.trim()) Notes.save('log', Notes.newId('l'), { r: id, t: dish(id)?.name || '', d: today(), n: n.trim() }); };
+function fitSheet(e, E) {
+  const Q = E.filter(x => x !== e).map(x => [x, M.rate(e, x)]).sort((a, b) => (b[1].bad ? 9 : b[1].s) - (a[1].bad ? 9 : a[1].s));
+  openSheet(`<span class="balls">${ball(e.group)}</span><h2>${esc(M.cap(e.label))}</h2><ul class="pairs">${Q.map(([x, q]) => `<li><button data-pair="${e.id}|${x.id}"><span>with ${esc(x.label)}</span>${q.bad ? '<b class="bad">Advised against</b>' : q.lvl ? marks(e, x, q) : '<small>nothing known</small>'}</button></li>`).join('')}</ul><div class="act"><a class="btn" href="#${e.slug}">About ${esc(e.label)}</a></div>`, bindPairs);
+}
+/* ---------- where it comes from ---------- */
+function originBox(r) {
+  const o = r.orig || r; if (o.own) return r.link ? `<h2>Where it comes from</h2><p><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(new URL(r.link).hostname.replace(/^www\./, ''))}</a></p>` : ''; const [k, ref] = o.src || [], S = Cookbook.SOURCES[k]; if (!S) return '';
+  const link = (u, t) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t), base = k === 'A' ? (o.refs ? 'Written by Claude for this app, after comparing other recipes for the same dish.' : 'Written by Claude for this app, from general cooking knowledge.') : k === 'I' ? `The measures are those of the ${link(S[1](), S[0])}. The steps were written by Claude.` : `Adapted from ${link(S[1](ref), S[0])}${S[2] === 'CC BY-SA 4.0' ? ', shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>' : ', ' + S[2]}. Rewritten by Claude into one form and into metric.`;
+  return `<h2>Where it comes from</h2><p>${base}</p>${o.refs ? `<h3>${k === 'A' ? 'Compared with' : 'Also compared with'}</h3><ul class="refs">${o.refs.map(x => `<li>${link(x.u, x.t)}</li>`).join('')}</ul>` : ''}${o.made ? `<h3>How it was made</h3><ul class="refs">${o.made.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}<p class="fine">Nobody cooked this version again to check it, so trust your eyes and your thermometer.</p>`;
+}
+/* what the cook changed, in a few words */
+function changesOf(r) {
+  const o = r.orig; if (!o) return ''; const key = i => Cookbook.flat(i.t), A = new Map(tie(o).items.map(i => [key(i), i])), B = new Map(r.items.map(i => [key(i), i])), news = r.items.filter(i => !A.has(key(i))).map(i => i.t), gone = o.items.filter(i => !B.has(key(i))).map(i => i.t), other = r.items.filter(i => A.has(key(i)) && neat(A.get(key(i)).q) !== (i.q || '')).length;
+  const T = new Set(o.steps.map(s => s.text)), U1 = new Set(r.steps.map(s => s.text)), st = Math.max(r.steps.filter(s => !T.has(s.text)).length, o.steps.filter(s => !U1.has(s.text)).length); return [news.length && 'with ' + nameMany(news, 2), gone.length && 'without ' + nameMany(gone, 2), other && count(other, 'other amount'), st && count(st, 'step') + ' changed'].filter(Boolean).join(', ');
+}
+/* ---------- the page ---------- */
+let plainOne = ''; // the changed recipe whose original is on show
+function recipeView(id) {
+  tidy(id); const own0 = Notes.get('pages', id); if (own0?.of && Cookbook.get(own0.of)) return go(own0.of, 1); if (plainOne !== id) plainOne = ''; const r = dish(id, plainOne === id); if (!r) return go('recipes', 1); const [name, second] = twoNames(r.name), on = Cooking.at(id), mine = r.changed || plainOne === id;
+  const nums = [r.total && [Cookbook.clock(r.total), 'in all'], r.active && r.active < r.total && [Cookbook.clock(r.active), 'of work'], r.level && [M.cap(r.level), 'level']].filter(Boolean), use = Cooking.usesOf(r), seen = new Set(), text = r.steps.map((s, n) => Marks.html(r, n, use[n], seen));
+  app.innerHTML = `<article class="screen rec tint" style="${kindHue(r)}">${bar(r.own ? '' : `<button class="round" id="rheart" aria-pressed="${kept(id)}" aria-label="Keep it under Yours">${heart}</button>`)}
+  <h1${name.length > 26 ? ' class="long"' : ''}>${esc(name)}</h1>${second ? `<p class="second">${esc(second)}</p>` : ''}${r.taste ? `<p class="taste">${esc(r.taste)}</p>` : ''}${r.about ? `<p class="lead">${esc(r.about)}</p>` : ''}
+  ${r.pic ? `<span class="photo" data-pic="${esc(r.pic)}"></span>` : ''}
+  ${nums.length ? `<dl class="nums">${nums.map(([a, b]) => `<div><dd>${a}</dd><dt>${b}</dt></div>`).join('')}</dl>` : ''}
+  <p class="facts1">${[r.own ? 'Yours' : '', Cookbook.veg(r) ? M.cap(r.diet) : '', r.place ? `<a href="#from-${r.place}">${esc(r.from)}</a>` : esc(r.from), ...r.kinds.filter(k => Cookbook.KINDS[k]).map(k => `<a href="#kind-${k}">${Cookbook.KINDS[k][0]}</a>`), ...(r.feel || []).map(esc)].filter(Boolean).join(' · ')}</p>
+  <div class="act">${r.steps.length ? `<button class="main" id="rcook">${on ? `Carry on at step ${on + 1}` : 'Start cooking'}</button>` : ''}<button id="rchange">Change it</button><button id="rsay">Comment</button>${r.own ? '<button id="rdel">Delete</button>' : ''}</div>
+  ${mine ? `<div class="card chg"><span><b>${plainOne === id ? 'This is the original' : 'Changed by you'}</b><small>${plainOne === id ? 'Your changes are kept.' : esc(M.cap(changesOf(r)) || 'In small things')}</small></span><button id="rorig">${plainOne === id ? 'Back to yours' : 'See the original'}</button></div>` : ''}
+  <section id="says"></section>
+  <div class="under"><section id="rin"></section>
+  <section class="fit">${fitBox(r)}</section>
+  ${r.tools.length ? `<h2>To get out</h2>${toolBox(r)}${r.guess ? '<p class="fine">A guess from the steps. You can set them yourself with “Change it”.</p>' : ''}` : ''}
+  ${r.steps.length ? `<h2>Steps</h2><p class="fine">Tap a marked word: an ingredient for its amount, a tool, or an underlined technique.</p><ol class="steps">${r.steps.map((s, n) => `<li><p class="mk">${text[n]}</p>${signs(s)}${planB(s)}<div class="sn" data-sn="${n}"></div></li>`).join('')}</ol>` : `<p class="fine">No steps yet.</p>`}
+  ${[['To make it vegetarian', r.veggie], ['Tip', r.tip], ['Keeps', r.keep]].filter(x => x[1]).map(([a, b]) => `<p class="bnote"><b>${a}.</b> ${esc(b)}</p>`).join('')}${r.notes ? `<p class="bnote plainnote">${esc(r.notes)}</p>` : ''}
+  ${originBox(r)}${r.changed ? '<button class="quiet" id="rundo">Take all my changes back</button>' : ''}</div></article>`;
+  const list = () => { const k = factor(r); $('#rin').innerHTML = r.items.length ? `<div class="lh"><h2>Ingredients</h2>${baseOf(r) ? `<div class="step1"><button data-n="-1" aria-label="Less">−</button><b aria-live="polite">${esc(forWhom(r))}</b><button data-n="1" aria-label="More">+</button></div>` : ''}</div><ul class="ing">${inParts(r.items, k)}</ul>${k !== 1 ? `<p class="bnote">The list is adapted. Amounts and times inside the steps are still written ${writtenFor(r)}.</p>` : ''}` : ''; $$('[data-n]').forEach(b => b.onclick = () => { portions.set(id, nextFor(r, +b.dataset.n)); hold(list); }); };
+  /* comments: on the whole dish at the top, on a step right under it */
+  const note = l => `<li><p>${esc(l.n)}</p><small>${esc(dayText(l.d))}</small><button data-unsay="${l.id}" aria-label="Delete this comment">${cross}</button></li>`;
+  const says = () => {
+    if (here !== toR(id)) return; const L = said(id), keys = r.steps.map(s => stepKey(s.text)), at = l => l.on ? keys.indexOf(l.on) : -1, top = L.filter(l => at(l) < 0); $('#says').innerHTML = top.length ? `<ul class="says">${top.map(note).join('')}</ul>` : '';
+    $$('[data-sn]').forEach(x => { const n = +x.dataset.sn, S = L.filter(l => at(l) === n); x.innerHTML = `${S.length ? `<ul class="says">${S.map(note).join('')}</ul>` : ''}<button class="cm" data-say="${n}" aria-label="Comment on step ${n + 1}">${bubble}</button>`; });
+    $$('[data-say]').forEach(b => b.onclick = () => saySheet(id, r, +b.dataset.say, says)); $$('[data-unsay]').forEach(b => b.onclick = () => { const x = b.dataset.unsay, was = Notes.get('log', x); if (was?.pic || was?.v) Notes.patch('log', x, { n: '' }); else Notes.drop('log', x); says(); toast('Comment deleted.', ['Undo', () => { Notes.restore('log', x, was); says(); }]); });
+  };
+  list(); says(); showPics(app); bindPairs(app); if ($('.mk')) Marks.bind($('.steps'), r, () => factor(r)); $$('[data-tool]').forEach(b => b.onclick = () => { const t = r.tools[+b.dataset.tool]; Know.toolSheet(t, toolName(t)); }); $$('[data-fit]').forEach(b => b.onclick = () => fitSheet(M.ents[+b.dataset.fit], fitOf(r).E));
+  $('#rcook')?.addEventListener('click', () => go('cook-' + toR(id))); $('#rchange').onclick = () => { plainOne = ''; changeIt(id); }; $('#rsay').onclick = () => saySheet(id, r, -1, says); $('#rdel')?.addEventListener('click', () => dropBox(id, () => go('recipes', 1)));
+  $('#rheart')?.addEventListener('click', e => { const v = !kept(id); Notes.patch('marks', id, { star: v }); e.currentTarget.setAttribute('aria-pressed', v); toast(v ? 'Kept under Yours.' : 'No longer under Yours.'); });
+  $('#rorig')?.addEventListener('click', () => { plainOne = plainOne === id ? '' : id; recipeView(id); scrollTo(0, 0); }); $('#rundo')?.addEventListener('click', () => { const v = r.page, was = Notes.drop('pages', v); Shelf.forget(); recipeView(id); scrollTo(0, 0); toast('It is as it was.', ['Undo', () => { Notes.restore('pages', v, was); if (here === toR(id)) recipeView(id); }]); });
+}
+const bubble = '<svg viewBox="0 0 24 24" class="ico"><path d="M4 5h16v11H11l-4 4v-4H4z"/></svg>';
+/* the box for a comment, on the dish or on one step */
+function saySheet(id, r, n, after) {
+  openSheet(`<div class="ask"><h2>${n < 0 ? 'Your comment' : `On step ${n + 1}`}</h2></div>${n < 0 ? '' : `<p class="fine">${esc(r.steps[n].text)}</p>`}<form id="cform"><textarea id="ctext" rows="4" aria-label="Your comment" placeholder="Less salt, five minutes more"></textarea><div class="act"><button class="main">Keep it</button></div></form>`, s => { const t = $('#ctext', s); $('#cform', s).onsubmit = e => { e.preventDefault(); if (!t.value.trim()) return t.focus(); comment(id, t.value, n < 0 ? '' : stepKey(r.steps[n].text)); closeSheet(); after(); }; t.focus(); }, null, 'type');
+}
+const comment = (id, n, on = '') => { if (n.trim()) Notes.save('log', Notes.newId('l'), { r: id, t: dish(id)?.name || '', d: today(), n: n.trim(), on }); };
 const dayText = d => { const x = new Date(d + 'T12:00'); return isNaN(x) ? '' : x.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); };
 
 /* ---------- making it your own ---------- */
-/* a recipe of the app as one of the cook's, ready to be changed. The original stays as it is */
+/* The changes to a recipe of the app start as a copy of it, which then shows in its place. The original can always be seen and brought back */
 const copyOf = r => ({ title: twoNames(r.name)[0], items: r.items.map(i => ({ s: i.s, t: i.how ? `${i.t}, ${i.how}` : i.t, q: neat(i.q), g: i.g })), steps: Cookbook.writeSteps(r.steps), notes: [r.veggie && 'To make it vegetarian: ' + r.veggie, r.tip && 'Tip: ' + r.tip, r.keep && 'Keeps: ' + r.keep].filter(Boolean).join('\n'), serves: r.serves, time: Cookbook.clock(r.total), about: r.about, of: r.id, kind: r.kind, from: r.from, diet: r.diet, kit: r.tools });
-function changeIt(id) { let v = id; if (id.startsWith('d-')) { v = versionOf(id); if (!v) { v = Notes.newId('r'); Notes.save('pages', v, copyOf(dish(id))); sayThere('This copy is yours. The original stays as it was.'); } } setBox(v); go('box'); }
+function changeIt(id) { let v = id; if (id.startsWith('d-')) { v = versionOf(id); if (!v) { v = Notes.newId('r'); Notes.save('pages', v, copyOf(dish(id, 1))); } } setBox(v); go('box'); }
 /* a copy that was opened and left as it was is taken away again */
 function tidy(but) { for (const p of Notes.live('pages')) { const r = p.of && p.id !== but && Cookbook.get(p.of); if (!r) continue; const c = copyOf(tie(r)); if (['title', 'steps', 'notes', 'serves', 'time', 'kind', 'from'].every(k => p[k] === c[k]) && (p.diet || 'none') === c.diet && p.items.length === c.items.length && p.items.every((i, n) => i.t === c.items[n].t && i.q === c.items[n].q) && String(p.kit) === String(c.kit)) { if (boxNow() === p.id) setBox(''); Notes.drop('pages', p.id); } } }

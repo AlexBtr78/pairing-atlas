@@ -20,7 +20,10 @@ const Notes = (() => {
       /* since the app has recipes of its own: which one this is a version of, its shelf, country and diet, and its tools. Left out when empty, so that older entries stay as they were */
       ...(key(v.of) && { of: key(v.of) }), ...(slug(v.kind) && { kind: slug(v.kind) }), ...(txt(v.from, 40) && { from: txt(v.from, 40) }), ...(/^veg(an|etarian)$/.test(v.diet) && { diet: v.diet }), ...(txt(v.about) && { about: txt(v.about) }), ...(Array.isArray(v.kit) && { kit: list(v.kit, 60).map(t => txt(t, 80).trim()).filter(Boolean) }) }),
     marks: v => ({ star: yes(v.star), note: txt(v.note, 2e4), no: yes(v.no) }),
-    log: v => ({ r: key(v.r), t: txt(v.t), d: day(v.d), v: num(v.v, 3), n: txt(v.n, 5000), serves: few(v.serves), pic: key(v.pic) }),
+    /* on: the step a comment belongs to, as the first words of that step */
+    log: v => ({ r: key(v.r), t: txt(v.t), d: day(v.d), v: num(v.v, 3), n: txt(v.n, 5000), serves: few(v.serves), pic: key(v.pic), ...(txt(v.on, 80) && { on: txt(v.on, 80) }) }),
+    /* the knowledge base: an entry of the cook's own, or the fields they changed in one of the app's. k: food, how, tool or sift */
+    kb: v => ({ k: /^(food|how|tool|sift)$/.test(v.k) ? v.k : 'food', ...(yes(v.own) && { own: true }), f: Object.fromEntries((plain(v.f) ? Object.entries(v.f) : []).filter(([k, x]) => /^[a-z]{1,12}$/.test(k) && typeof x === 'string').slice(0, 24).map(([k, x]) => [k, txt(x, 4000)])) }),
     shop: v => ({ s: slug(v.s), t: txt(v.t), q: txt(v.q, 80), r: key(v.r), done: yes(v.done), at: num(v.at, FAR) }),
     plan: v => ({ d: day(v.d), r: key(v.r), t: txt(v.t), serves: few(v.serves) }),
     pics: v => ({ asset: slug(v.asset) }),

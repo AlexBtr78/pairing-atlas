@@ -5,32 +5,36 @@
 const left = new Map(); let cur = -1, visits = -1; if (solo) try { history.scrollRestoration = 'manual'; } catch {}
 const behind = () => { for (let i = trail.length - 1; i >= 0; i--) if (trail[i].h !== here) return i; return -1; };
 function goBack() {
-  const i = behind(), t = i < 0 ? { h: 'find', n: -1 } : trail[i]; if (solo && t.n >= 0) return history.go(t.n - cur);
+  const i = behind(), t = i < 0 ? { h: homeOf(), n: -1 } : trail[i]; if (solo && t.n >= 0) return history.go(t.n - cur);
   goingBack = true; trail = trail.slice(0, Math.max(0, i)); if (t.n >= 0) cur = t.n; if (location.hash === '#' + t.h) route(); else location.hash = t.h;
 }
-const ROUTES = /^(find|mix|box|recipes|keep|book|check|f-\w+|p-\d+|b-\d+|[dr]-[\w-]+|(?:cook|kind|from|with)-[\w-]+)$/, TAB = { mix: 'mix', box: 'box', keep: 'box', check: 'box', book: 'box' }, ofRecipes = h => /^(recipes|[dr]-|(cook|kind|from|with)-)/.test(h);
+const ROUTES = /^(pair|box|recipes|all|keep|book|check|know(-[\w-]+)?|f-\w+|p-\d+|b-\d+|[dr]-[\w-]+|(?:cook|kind|from|with|how|tool)-[\w-]+)$/;
+/* the tab an address belongs to. An ingredient, a family and a page of the book are in two of them, so they stay in the one the cook came from */
+let tabNow = 'pair'; const tabOf = (h, x) => h === 'pair' ? 'pair' : /^(recipes|box|all|[dr]-|(cook|kind|from|with)-)/.test(h) && !x ? 'recipes' : /^(know|keep|check|(how|tool)-)/.test(h) && !x ? 'know' : tabNow === 'recipes' ? 'pair' : tabNow, homeOf = () => tabNow;
 /* addresses of earlier versions of the app */
-const OLD = { home: 'find', combine: 'mix', cookbook: 'recipes', settings: 'keep' };
+const OLD = { home: 'pair', find: 'pair', mix: 'pair', combine: 'pair', cookbook: 'recipes', settings: 'keep', notes: 'recipes' };
 function route() {
   if (!K) return; let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch {} const swap = instead; instead = false; closeSheet(); if (here !== h) $('#toast').hidden = true; const x = M.bySlug.get(h); redraw = null;
-  if (!x && /^[kei]-/.test(h) && Notes.get('pages', 'r' + h.slice(2))) h = 'r-' + h.slice(2); if (!x && !ROUTES.test(h)) h = OLD[h] || 'find';
+  if (!x && /^[kei]-/.test(h) && Notes.get('pages', 'r' + h.slice(2))) h = 'r-' + h.slice(2); if (!x && !ROUTES.test(h)) h = OLD[h] || 'pair';
   const st = solo ? history.state : null, was = cur; let back = goingBack; goingBack = false;
   if (st?.trail) { back = st.n < cur; cur = st.n; trail = st.trail.slice(); } // an entry the browser already knows: its own back or forward, or a reload
   else { if (!back && !swap && h !== here && here) trail.push({ h: here, n: cur }); cur = swap && cur >= 0 ? cur : solo ? cur + 1 : back && cur >= 0 ? cur : ++visits; if (solo) try { history.replaceState({ n: cur, trail }, ''); } catch {} }
   visits = Math.max(visits, cur); if (!back && !swap && here && h !== here && app.firstElementChild) { left.set(was, app.firstElementChild); if (left.size > 5) left.delete(left.keys().next().value); } here = h; const slid = Slide.done(); // drawn in one go, so the swap does not show
-  const tab = TAB[h] || (!x && ofRecipes(h) ? 'recipes' : 'find'); let own = false; document.body.classList.toggle('cooks', !x && h.startsWith('cook-')); awake();
+  const tab = tabNow = tabOf(h, x); let own = false; document.body.classList.toggle('cooks', !x && h.startsWith('cook-')); awake();
   if (x) x.out ? entView(x, back) : refView(x); else if (h.startsWith('f-') && Fam.GROUPS[h.slice(2)]) familyView(h.slice(2)); else if (h === 'check') Reader.check(app);
   else if (h === 'book' || /^[pb]-/.test(h)) { own = true; const b = h[0] === 'b' && h !== 'book' ? K.blocks[+h.slice(2)] : null; Reader.book(app, h === 'book' ? store.get('page', 1) : b ? b.p : +h.slice(2) || 1, b ? b.id : null); }
-  else if (h.startsWith('cook-')) Cooking.view(idOf(h.slice(5))); else if (/^[dr]-/.test(h)) recipeView(idOf(h)); else if (/^(kind|from|with)-/.test(h)) shelfView(h);
-  else ({ find: findView, mix: mixView, box: boxView, recipes: recipesView, keep: keepView }[h] || findView)();
+  else if (h.startsWith('cook-')) Cooking.view(idOf(h.slice(5))); else if (/^[dr]-/.test(h)) recipeView(idOf(h)); else if (h === 'all' || /^(kind|from|with)-/.test(h)) Shelf.view(h); else if (/^(know|how-|tool-)/.test(h)) Know.view(h);
+  else ({ pair: pairView, box: boxView, recipes: recipesView, keep: keepView }[h] || pairView)();
   $$('#nav a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); if (!own) scrollTo(0, back ? scrolls[h] || 0 : 0); if (slid) $$('.stage svg', app).forEach(x => x.classList.add('still')); if (pending) { toast(...pending); pending = null; } stale = false;
 }
 /* a tab always opens its first screen, fresh. The tab of the screen on show goes back to its top */
-$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; query = rq = ''; if (here !== a.hash.slice(1)) return; e.preventDefault(); if (here === 'find' || here === 'recipes') route(); scrollTo({ top: 0, behavior: smooth() }); });
+$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; query = rq = ''; Know.fresh(); if (here !== a.hash.slice(1)) return; e.preventDefault(); route(); scrollTo({ top: 0, behavior: smooth() }); });
 /* something changed by a sync, or in another window. Nobody is interrupted while typing or in a sheet */
 Notes.on(why => { if (!K) return; $$('.savest').forEach(x => x.textContent = saveText()); if (why === 'list') { stale = true; refresh(); } });
 let stale = false; const later = () => setTimeout(refresh, 400); document.addEventListener('focusout', later); $('#sheet').addEventListener('close', later);
-function refresh() { if (!stale || !K || /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName) || $('#sheet').open) return; stale = false; const y = scrollY; ({ box: boxView, keep: keepView, recipes: recipesView })[here]?.(); scrollTo(0, y); }
+/* what the knowledge base looks like. When it changes on another device, ingredients and tools are put together again */
+let kbWas = ''; const kbNow = () => Notes.live('kb').map(x => x.id + x.edited).join();
+function refresh() { if (!stale || !K || /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName) || $('#sheet').open) return; stale = false; const kb = kbNow(); if (kb !== kbWas) { kbWas = kb; relearn(); } const y = scrollY; ({ box: boxView, keep: keepView, recipes: recipesView })[here]?.(); scrollTo(0, y); }
 addEventListener('hashchange', route); addEventListener('scroll', () => { if (here) scrolls[here] = scrollY; }, { passive: true });
 document.addEventListener('click', e => { if (e.target.closest('[data-back]')) goBack(); });
 /* ---------- slide the screen to the right to go back ---------- */
@@ -39,7 +43,7 @@ const Slide = (() => {
   /* what a slide closes first: the original page, a sheet, then the screen itself */
   function level() {
     if ($('#page').open) return { el: $('#page'), go: () => $('#page').close() }; if ($('#sheet').open) return { el: $('#sheet'), go: closeSheet }; const step = Cooking.back(); if (step) return { el: $('#cp1'), go: step };
-    const i = behind(); if (i >= 0) return { el: app, last: trail[i], go: goBack }; return $('[data-back]', app) ? { el: app, last: { h: 'find', n: -1 }, go: goBack } : null;
+    const i = behind(); if (i >= 0) return { el: app, last: trail[i], go: goBack }; return $('[data-back]', app) ? { el: app, last: { h: homeOf(), n: -1 }, go: goBack } : null;
   }
   function start(l) {
     l.el.style.transition = 'none'; if (l.el !== app) return; app.classList.add('sliding');
@@ -86,7 +90,7 @@ async function open(bytes) {
     const k = await Src.load(bytes, (i, n) => { coverAt(i / n); $('#ptext').textContent = `Reading page ${i} of ${n}`; });
     if (!k) return fail('This PDF does not have the chart layout the app knows how to read. Try the 962-page e-book PDF.');
     try { await Promise.race([Promise.all(['600 16px', '800 16px'].map(w => `${w} ${getComputedStyle(document.body).fontFamily}`).map(f => document.fonts.load(f))), new Promise(r => setTimeout(r, 1500))]); } catch {}
-    K = k; M = window.BOOK = Model.build(k); $('#open').hidden = true; app.hidden = $('#nav').hidden = false; document.body.classList.remove('empty');
+    await Promise.race([Vault.ready, new Promise(r => setTimeout(r, 2500))]); Gear.apply(); K = k; M = window.BOOK = Larder.apply(Model.build(k)); $('#open').hidden = true; app.hidden = $('#nav').hidden = false; document.body.classList.remove('empty');
     picks = store.get('picks', []).map(s => M.bySlug.get(s)).filter(e => e && e.out); recent = store.get('recent', []).filter(s => M.bySlug.get(s)?.out); badge(); route(); if (k.kept === false) toast('This browser would not keep the PDF. You will need to open it again next time.'); Notes.start();
   } catch (e) { console.error(e); fail(/password/i.test(e.message) ? 'This PDF is password protected. Save a copy without the password, then open that.' : 'This file could not be read as a PDF. ' + (e.message || '')); }
 }
@@ -97,3 +101,12 @@ let rs, rw = innerWidth; addEventListener('resize', () => { if (innerWidth === r
 /* on its own site the app works offline, and asks the browser not to clear the PDF and recipes */
 if (/\.github\.io$|^localhost$/.test(location.hostname)) { navigator.serviceWorker?.register('sw.js').catch(() => {}); navigator.storage?.persist?.().catch(() => {}); }
 Src.get('pdf').then(b => { if (b && !K) open(b); });
+/* a new device with the key needs no PDF: the book is in the private folder too */
+async function fromKey() {
+  const say = t => { $('#ptext').textContent = t; }; $('#err').hidden = true; $('#prog').hidden = false; $('#drop').hidden = $('#haskey').hidden = true; say('Fetching your book'); coverAt(.05);
+  try { const b = await Vault.book(p => { coverAt(p); say(p < .5 ? 'Fetching your book' : 'Nearly there'); }); if (!b) throw Error('The book is not in that folder. Open the PDF instead.'); if (b.saved) await Src.put('text', b.saved); await Src.put('pdf', b.pdf); await open(b.pdf); } catch (e) { fail(e.message || 'That did not work. Open the PDF instead.'); $('#haskey').hidden = false; }
+}
+if (Hub.available) { $('#haskey').hidden = false; $('#haskey').onclick = () => Hub.repo ? fromKey() : hubSheet(fromKey); }
+/* the private folder is looked at after a sync, at most every ten minutes, and what is new shows at once */
+Hub.on(s => { if (s === 'ok' && (!Vault.count || Date.now() - Vault.at > 6e5)) Vault.sync(); });
+Vault.on(s => { if (s === 'new' && K) { Shelf.forget(); if (here === 'recipes' && !rq) recipesOut(); else if (here === 'all' || /^(kind|from)-/.test(here)) { const y = scrollY; Shelf.view(here); scrollTo(0, y); } } if (here === 'keep' && !$('#sheet').open) keepView(); });
