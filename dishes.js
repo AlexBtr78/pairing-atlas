@@ -12227,6 +12227,9 @@ total: 80
 active: 15
 level: easy
 source: W | Quiche
+made: Five eggs, 320 ml of cream, tarragon, nutmeg, the layers of cheese, 190 °C and the 20 minutes of waiting follow Wikibooks.
+made: Wikibooks has ¼ teaspoon of salt, too little for this much egg and cream. Here it is ½.
+made: The hot baking sheet is a tip of Wikibooks. Baking the crust blind and the home-made pastry were added by Claude.
 also: savoury tart, custard, Swiss cheese, tarragon, pie crust
 about: Savoury custard of eggs and cream with tarragon, baked with layers of Swiss cheese.
 taste: Wobbly, creamy egg with mild nutty cheese and aniseed hint in crumbly pastry.
@@ -12238,7 +12241,7 @@ tools: blender; grater; sheet; 23 cm tart tin
 - 320 ml | cream | about 30% fat
 - 1 tsp | fresh tarragon | chopped
 - 1 pinch | ground nutmeg
-- ¼ tsp | salt
+- ½ tsp | salt
 - 1 pinch | black pepper
 - 1 sheet | shortcrust pastry | about 230 g, bought or home-made
 1. Put a baking sheet on the lower shelf and heat the oven to 190 °C. The hot sheet cooks the base from below.
@@ -12273,6 +12276,8 @@ total: 15
 active: 15
 level: easy
 source: H | vegetable_dish/西红柿炒鸡蛋
+made: Tomatoes, eggs, oil, salt and sugar are HowToCook's amounts for one person, doubled. The drop of vinegar and the ketchup are its ideas too.
+made: HowToCook gives the tomatoes 20 seconds, or until they are soft. On a home stove that takes about 3 minutes; before that there is no sauce.
 also: scrambled eggs with tomatoes, fanqie chao dan, wok, home cooking, rice dish
 about: Soft scrambled eggs in the juice of fried tomatoes, a Chinese everyday dish for rice.
 taste: Fluffy egg in sweet-sour tomato juice, gentle and homely over rice.
@@ -12282,7 +12287,7 @@ tools: wok; bowl; spatula; chef; board
 - 2 | ripe tomatoes | about 360 g
 - 3 | eggs
 - ½ tsp | salt
-- ½ tsp | rice vinegar | optional, keeps the eggs light
+- ¼ tsp | rice vinegar | optional, keeps the eggs light
 - 1 tbsp | vegetable oil
 - ½ tsp | sugar | up to 1 tsp for a sweeter dish
 - 1 | spring onion | sliced
@@ -12320,6 +12325,9 @@ total: 20
 active: 7
 level: easy
 source: H | breakfast/蒸水蛋
+made: HowToCook lists 260 ml of water, but its method asks for 1.5 times the volume of the eggs. For two eggs that is about 160 ml, which sets better.
+made: The 2 g of salt shrank with the water to 1.5 g. Soy sauce, sesame oil and spring onion are optional in HowToCook; their amounts are Claude's.
+made: HowToCook steams for 4 minutes on the lowest heat after the water boils. Here it is 6, so that the middle is set too.
 also: Chinese steamed eggs, savoury custard, jidan geng, soft food
 about: Savoury, silky custard of eggs and water, steamed gently and eaten with a spoon.
 taste: Trembling and very delicate, almost liquid, with salty soy and sesame on top.
@@ -12328,7 +12336,7 @@ family: Custards
 tools: bowl; sieve; Heatproof bowl; Aluminium foil; Pot with a lid
 - 2 | eggs
 - 160 ml | warm water | 20 to 30 °C, or 1.5 times the volume of the eggs
-- 2 g | salt | about ⅓ tsp
+- 1.5 g | salt | about ¼ tsp
 == To serve
 - 2 tsp | light soy sauce
 - ½ tsp | toasted sesame oil
@@ -12365,22 +12373,33 @@ total: 90
 active: 15
 level: easy
 source: W | Tea_Eggs
-also: marbled eggs, boiled eggs, soy sauce, jasmine tea, street food
-about: Hard-boiled eggs with cracked shells, simmered in tea and soy sauce until marbled.
-taste: Firm egg seasoned salty-savoury right through, with a faint tannic tea aroma.
+ref: Chinese tea eggs, The Woks of Life | https://thewoksoflife.com/chinese-tea-eggs/
+ref: Tea eggs, SBS Food | https://www.sbs.com.au/food/recipe/tea-eggs/b88xataan
+made: Wikibooks has ¼ tablespoon of soy sauce in a litre and no spices, so the eggs stay almost plain. Its tea, ginger, garlic and hour of simmering were kept.
+made: Both soy sauces, sugar, star anise, cinnamon and Sichuan pepper follow The Woks of Life, which soaks 12 eggs in this much liquid. Its 2 teaspoons of salt were halved.
+made: The first boil is 6 minutes; after the 3 of Wikibooks the white still runs out of the cracks. The night in the liquid is SBS Food's.
+also: marbled eggs, boiled eggs, soy sauce, star anise, jasmine tea, street food
+about: Hard-boiled eggs with cracked shells, simmered in tea, soy sauce and spices until marbled.
+taste: Firm egg seasoned salty-savoury right through, with tea, star anise and cinnamon behind it.
 feel: savoury,salty
 tools: saucepan; slotted; chef; board
 - 1 l | water
 - 3 tbsp | jasmine tea leaves | green or black tea works too
-- 60 ml | dark soy sauce
+- 3 tbsp | light soy sauce
+- 4 tsp | dark soy sauce
+- 1 tsp | sugar
+- 1 tsp | salt
+- 3 | star anise
+- 1 | cinnamon stick
+- 1 tsp | Sichuan peppercorns
 - ½ tsp | ginger | finely chopped
 - ½ tsp | garlic | finely chopped
 - 6 | eggs
-1. Bring the water to a boil with the tea, soy sauce, ginger and garlic.
+1. Bring the water to a boil with the tea, both soy sauces, sugar, salt, star anise, cinnamon, Sichuan peppercorns, ginger and garlic.
 time: 8 wait
 heat: high
 planb: Only tea bags | Use 6 bags and take them out after 20 minutes, before they burst.
-planb: No dark soy sauce | Use 60 ml of ordinary soy sauce and 1 tsp of brown sugar. The pattern is paler.
+planb: Only one soy sauce | Use 65 ml of ordinary soy sauce in all and brown sugar for the white. The pattern is paler.
 2. Lower the eggs in with a spoon and boil them.
 time: 6 wait
 heat: medium
@@ -12395,64 +12414,75 @@ planb: Short of time | Simmer for 20 minutes, turn off the heat and leave the eg
 5. Take the pan off the heat and let the eggs stand in the liquid. Peel them and eat them warm.
 time: 10 wait
 keep: 4 days in the fridge, unpeeled and in their liquid. Do not leave them out for more than 2 hours.
-tip: A star anise and a small piece of cinnamon in the pot bring them close to those from a street stall.
+tip: Leave the eggs overnight in the fridge in the cooled liquid. The pattern gets darker and the taste goes right through.
 
 # Okonomiyaki (Japanese cabbage pancake)
 kind: eggs
 from: Japan
+region: Osaka
 diet: none
 serves: 2
 total: 45
-active: 40
+active: 35
 level: easy
 source: W | Okonomiyaki_(Japanese_Savory_Pancake)
+ref: Okonomiyaki, Just One Cookbook | https://www.justonecookbook.com/okonomiyaki/
+ref: Osaka style okonomiyaki, Sudachi | https://sudachirecipes.com/okonomiyaki-recipe/
+made: Wikibooks stirs a handful of cabbage into the batter. Sudachi takes 1½ times the weight of the flour, Just One Cookbook over 5 times; here it is double.
+made: The cooking is Just One Cookbook's: a thick round, 5 minutes under a lid on each side, 2 without. The baking powder and the mayonnaise are in both published recipes.
+made: Flour, eggs, spring onions, cheese and bacon follow Wikibooks. Its 240 ml of water became 120 ml. Tempura crumbs and mountain yam, hard to find, were left out.
 also: savoury pancake, bacon, bonito flakes, nori, Osaka
-about: Small savoury pancakes with cabbage, spring onions and bacon, under a dark sweet sauce.
+about: Two thick savoury pancakes full of cabbage, with bacon, under a dark sweet sauce.
 taste: Soft cabbagey centre, crisp bacon, sticky sweet-tart glaze and smoky fish flakes.
 feel: savoury,sweet,smoky
 family: Pancakes
-tools: chef; board; bowl; whisk; Ladle; spatula; Large non-stick frying pan
-- 75 g | cabbage | cut into fine strips 5 cm long
-- 3 | spring onions | in thin rings
+tools: chef; board; Large bowl; whisk; spatula; Large non-stick frying pan with a lid
+- 250 g | white cabbage | without the core
+- 3 | spring onions
 - 125 g | plain flour
-- 240 ml | water | or cold dashi
+- ¼ tsp | baking powder
+- ¼ tsp | salt
+- 120 ml | cold dashi | or water with 1 tsp of soy sauce
 - 2 | eggs
 - 30 g | mozzarella | grated, optional
-- 2 tbsp | vegetable oil
-- 10 slices | thin streaky bacon | cut in half, about 150 g
+- 1 tbsp | vegetable oil
+- 10 slices | thin streaky bacon | about 120 g, or sliced pork belly
 == To serve
 - 4 tbsp | okonomiyaki sauce
+- 2 tbsp | mayonnaise | Japanese style if you have it
 - 5 g | bonito flakes
 - 1 tbsp | nori flakes | or a sheet of nori, crumbled
-1. Slice the cabbage and the spring onions thinly.
-time: 7
-2. Stir the flour, water and eggs together with a whisk, about 30 strokes. Stop when no dry flour is left.
+1. Chop the cabbage into pieces of about 1 cm and slice the spring onions into thin rings.
+time: 8
+2. Stir the flour, baking powder and salt with the dashi and eggs, about 30 strokes with a whisk. Stop when no dry flour is left.
 time: 2
-done: A thin batter, with a few small lumps.
-3. Fold in the cabbage, spring onions and mozzarella.
+done: A thick batter, with a few small lumps.
+3. Fold in the cabbage, spring onions and mozzarella just before you cook. Left standing, the cabbage turns watery.
 time: 1
-4. Heat 1 tbsp of the oil in a large pan. Pour in about 80 ml of the mixture for each pancake and flatten it a little. Make 2 or 3 at a time.
-time: 3
-heat: medium
-done: The underside is golden brown and the edge is set.
-planb: The batter runs apart | Stir 1 to 2 tbsp of flour into the rest, or use a small pan and make one large pancake at a time.
-5. Lay the bacon on top, press it lightly into the batter and turn the pancakes over. Do not press them again.
+done: Every piece of cabbage has a thin coat of batter.
+planb: The batter runs apart | Stir in 1 to 2 tbsp of flour, then cook at once.
+4. Heat half of the oil in the pan. Shape half of the mixture into a round of 16 cm, 2 cm thick. Lay half of the bacon on top, put the lid on and cook.
 time: 5
 heat: medium
-done: The bacon is crisp and brown, with no pink left.
+done: The underside is brown and the edge is set.
 planb: No bacon | Use very thin raw beef, or chicken in strips 5 mm thick. Chicken must be white all through, 74 °C.
-planb: Turning breaks them | Slide the pancake onto a plate, put the pan on top and turn both over.
-6. Turn once more, with the bacon on top, and cook the base crisp.
-time: 1
+5. Turn the pancake over with two spatulas, so that the bacon is underneath. Put the lid back on. Do not press it flat.
+time: 5
+heat: medium-low
+done: The bacon is crisp and brown, with no pink left.
+planb: Turning breaks it | Slide the pancake onto a plate, put the pan on top and turn both over.
+6. Turn it once more and cook it without the lid.
+time: 2
 heat: medium
-7. Cook the rest in the same way with the other spoon of oil.
-time: 18
+done: A wooden stick in the middle comes out without wet batter.
+7. Cook the second pancake in the same way with the rest of the oil. Keep the first one warm under foil.
+time: 12
 heat: medium
-8. Brush the pancakes with okonomiyaki sauce and scatter bonito flakes and nori over them. Serve hot.
+8. Brush the pancakes with okonomiyaki sauce, draw thin lines of mayonnaise over them and scatter the bonito flakes and nori on top. Serve hot.
 time: 2
 planb: No okonomiyaki sauce | Stir together 3 tbsp of ketchup, 1½ tbsp of Worcestershire sauce, 2 tsp of soy sauce and 1 tsp of sugar.
-veggie: Use sliced mushrooms for the bacon, leave out the bonito flakes, and pick a sauce without oyster or anchovy.
-tip: In Osaka they use far more cabbage. This batter holds up to 250 g, cooked 2 minutes longer on each side.
+veggie: Use sliced mushrooms for the bacon, leave out the dashi and bonito flakes, and pick a sauce without oyster or anchovy.
+tip: With half an hour to spare, rest the batter in the fridge before the cabbage goes in. The pancakes get lighter.
 
 # No-knead bread
 kind: bread
@@ -12463,6 +12493,9 @@ total: 900
 active: 20
 level: easy
 source: P | no-knead-bread
+made: The quarter teaspoon of yeast, the 12 hours, the 48 hours in the fridge, 230 °C and 30 minutes covered, 20 uncovered follow Public Domain Recipes.
+made: Public Domain Recipes bakes straight after the long rise. Folding the dough and the second rise of 60 minutes were added by Claude, for a taller loaf.
+made: Its teaspoon of salt became 1½. That is 8 g for 430 g of flour, a normal amount for bread.
 also: overnight bread, crusty loaf, Dutch oven bread, pain sans pétrissage
 about: Crusty round loaf that rises overnight by itself and bakes in a hot covered pot.
 taste: Thick crackling crust around a moist, chewy, holey, mildly yeasty crumb.
@@ -12511,6 +12544,10 @@ total: 400
 active: 50
 level: hard
 source: W | Baguette
+ref: Baguette tradition, 750g | https://www.750g.com/baguette-tradition-r81612.htm
+made: Flour, water, yeast, the three rises, the folding, the cuts and the very hot start with steam follow Wikibooks.
+made: After the first 12 minutes Wikibooks bakes for 25 to 30 more, too long for these loaves. Here it is 10 to 14; 750g bakes 15 to 20 in all.
+made: Wikibooks has 13.5 g of salt for 500 g of flour, 750g has 7 g. This takes 10 g.
 also: French bread, French stick, crusty white bread, pain
 about: Three long loaves with a crisp crust and open crumb, from a dough that rises slowly.
 taste: Loud, brittle crust and an airy, springy inside with a clean wheaty taste.
@@ -12567,6 +12604,9 @@ total: 65
 active: 20
 level: easy
 source: W | Pizza_Dough
+made: Wikibooks pours 240 ml of water on 250 g of flour, then makes you knead in more flour. 170 ml gives a dough you can press out.
+made: Yeast, sugar, cornmeal under the dough, 30 minutes in a warm place and about 17 minutes at 220 °C follow Wikibooks.
+made: Its pinch of salt became 1 teaspoon. The 5 minutes of kneading and the 300 g of toppings are Claude's.
 also: thin crust, homemade pizza, tray pizza, yeast dough, pâte à pizza
 about: Thin yeast base for one tray pizza, on the table in about an hour.
 taste: Thin, plain base, crunchy underneath from cornmeal, with a soft chewy middle.
@@ -12586,11 +12626,11 @@ time: 8
 done: A soft dough that sticks to your finger a little.
 planb: Runny like batter | Knead in flour, 1 tbsp at a time. If it is dry and does not stick at all, add water, 1 tsp at a time.
 planb: Only active dry yeast | Dissolve 4 g in the lukewarm water with the sugar, wait 5 minutes until it foams, then mix.
-2. Cover the bowl and set it in a larger bowl of warm water, or in another warm place.
+2. Cover the bowl and set it in a larger bowl of warm water, or in another warm place. Heat the oven to 220 °C for the last 10 minutes.
 time: 30 wait
 done: The dough is puffy and about half as big again. A little less is fine.
 planb: Dinner is tomorrow | Use 1 g of yeast and cold water, and leave the dough covered in the fridge for up to 24 hours. It tastes better.
-3. Heat the oven to 220 °C. Spread the oil on a baking sheet and scatter the cornmeal over it.
+3. Spread the oil on a baking sheet and scatter the cornmeal over it.
 time: 2
 heat: oven 220 °C
 4. Flour your hands and press the dough out on the sheet to about 30 by 35 cm, 5 mm thick, with a thicker rim.
@@ -12609,22 +12649,28 @@ tip: Oven too weak for a crisp base? Bake it for 5 minutes without toppings firs
 # Focaccia genovese
 kind: bread
 from: Italy
+region: Liguria
 diet: vegan
 serves: makes 12 pieces
 total: 975
 active: 45
 level: medium
 source: W | Focaccia_(Genovese)
+ref: Focaccia alla genovese, GialloZafferano | https://www.giallozafferano.com/recipes/focaccia-fugassa-alla-genovese-genoa-style-focaccia.html
+ref: Focaccia genovese, Great Italian Chefs | https://www.greatitalianchefs.com/recipes/focaccia-genovese-recipe
+made: Flour, 5¾ cups at 125 g, water, salt, olive oil, the wet hands, the night in the fridge and the three rounds of dimples follow Wikibooks.
+made: Its 2 teaspoons of yeast became 1½, because Wikibooks itself warns that 2 can be tasted. Great Italian Chefs bakes at only 200 °C, for a much smaller dough.
+made: Wikibooks stops before the oven. 230 °C is GialloZafferano's, for 15 minutes with 500 g of dough on a tray; this tray holds 1.3 kg, so 25 minutes.
 also: olive oil bread, flatbread, Ligurian, fougasse
 about: Soft, dimpled olive oil bread from a wet dough that rises overnight in the fridge.
 taste: Spongy and oily, with golden crunchy edges and grains of salt on top.
 feel: rich,salty
 family: Flatbreads
 tools: Kitchen scale; Large bowl; Baking tray 30 by 43 cm with a rim; Baking paper; Dough scraper; Cling film
-- 640 g | bread flour
+- 720 g | bread flour
 - 12 g | salt | 2 tsp
-- 4 g | instant dry yeast | 1¼ tsp
-- 475 ml | cold water
+- 5 g | instant dry yeast | 1½ tsp
+- 500 ml | cold water
 - 150 ml | olive oil | in three parts: 60, 30 and 60 ml
 - 1 tsp | flaky sea salt | for the top
 1. Stir the flour, salt, yeast and water together in a large bowl until all the flour is wet. Work the dough with a wet hand while you turn the bowl, then let it rest for 5 minutes.
@@ -12651,10 +12697,10 @@ time: 150 wait
 heat: oven 230 °C
 done: The dough is about twice as high, full of bubbles, and wobbles when you move the tray.
 8. Sprinkle with the flaky salt and bake.
-time: 22 wait
+time: 25 wait
 heat: oven 230 °C
 done: Golden brown on top and underneath, 93 °C or more in the middle.
-planb: The oven browns unevenly | Turn the tray after 12 minutes, and cover dark spots with foil.
+planb: The oven browns unevenly | Turn the tray after 13 minutes, and cover dark spots with foil.
 9. Lift it out of the tray onto a rack and let it cool until just warm. Cut it into 12 pieces.
 time: 20 wait
 keep: 2 days wrapped at room temperature, or 2 months in the freezer. Warm it at 180 °C for 6 minutes.
@@ -12663,12 +12709,16 @@ tip: For a topping, use things that stand the heat: paper-thin potato and onion 
 # New York–style pizza
 kind: bread
 from: United States
+region: New York
 diet: vegetarian
 serves: 4
 total: 150
 active: 35
 level: medium
 source: W | New_York_City%E2%80%93Style_Pizza
+made: Yeast, water, salt, oil and 250 g of flour follow Wikibooks. It lists plain flour but says that New York crust is made with bread flour, hence that.
+made: Wikibooks puts 450 g of mozzarella and 280 g of sauce on 30 cm. Here 35 cm carry 250 g and 150 g, so that slices can be folded.
+made: Wikibooks bakes the basil with the cheese. It goes on afterwards here and stays green. The night in the fridge is Claude's plan B.
 also: cheese pizza, mozzarella, thin crust, tomato, pizza stone
 about: One large, thin, foldable pizza with tomato sauce, mozzarella, pecorino and oregano.
 taste: Floppy yet crisp slices with salty stretchy cheese, tangy tomato and a chile prickle.
@@ -12702,7 +12752,7 @@ planb: Time until tomorrow | Put the covered dough in the fridge for 24 to 48 ho
 4. Halfway through the rise, put a baking sheet or pizza stone on the lowest shelf and heat the oven as hot as it goes.
 heat: oven 250 °C
 planb: The oven stops at 220 °C | Bake for 16 to 18 minutes, the first 5 with the tomato sauce only.
-5. Flatten the dough on baking paper and stretch or roll it to a circle of about 35 cm with a slightly thicker rim.
+5. Flatten the dough on baking paper and stretch or roll it to a circle of about 35 cm with a slightly thicker rim. Trim the paper close to the dough, so that it does not burn.
 time: 8
 planb: The dough springs back | Cover it, wait 10 minutes and go on. Do not force it.
 planb: The dough tears | Pinch the hole shut and press that spot thin again with a little flour.
@@ -12722,10 +12772,15 @@ kind: bread
 from: Lebanon
 diet: vegan
 serves: makes 8
-total: 145
+total: 135
 active: 35
 level: medium
 source: W | Pita
+ref: Homemade pita bread, Natasha's Kitchen | https://natashaskitchen.com/pita-bread-recipe/
+ref: Homemade pita bread, The Mediterranean Dish | https://www.themediterraneandish.com/homemade-pita-bread-recipe/
+made: Water, salt, oil, durum flour, 8 breads of 15 cm and the half hour of second rise follow Wikibooks.
+made: Wikibooks bakes them for 12 minutes at 225 °C, which dries them out. Natasha's Kitchen and The Mediterranean Dish use a very hot sheet for 2 to 3 minutes.
+made: These are a little thicker, so they get 4 minutes at 250 °C. The 10 minutes of kneading and the hour of first rise were filled in by Claude.
 also: pitta, flatbread, pocket bread, Arabic bread, khubz
 about: Round flatbreads of durum wheat that puff up in a very hot oven.
 taste: Soft, chewy, hollow pockets tasting plainly of toasted wheat.
@@ -12749,15 +12804,15 @@ done: It has doubled.
 4. Divide the dough into 8 pieces of about 80 g, shape them into balls and roll each to an even circle of 15 cm, about 5 mm thick.
 time: 15
 planb: The circles shrink | Let the balls rest for 10 minutes under a cloth before you roll them.
-5. Lay the circles on baking paper, cover with a cloth and let them rise. Put a baking sheet in the oven and heat it to 240 °C.
+5. Lay the circles on baking paper, cover with a cloth and let them rise. Put a baking sheet in the oven and heat it to 250 °C.
 time: 30 wait
-heat: oven 240 °C
+heat: oven 250 °C
 done: They are slightly puffy.
-6. Slide half of the pitas on their paper onto the hot sheet and bake. Then bake the other half.
-time: 16 wait
-heat: oven 240 °C
-done: After 6 to 8 minutes they have blown up like cushions and show pale gold spots.
-planb: No oven | Cook them in a dry, very hot frying pan with a lid, about 2 minutes on each side.
+6. Turn half of the pitas from the paper onto the hot sheet and peel the paper off, as it burns at this heat. Bake for 4 minutes. Heat the sheet up again and bake the other half.
+time: 11
+heat: oven 250 °C
+done: They have blown up like cushions and show pale gold spots.
+planb: No oven | Cook them in a dry, very hot frying pan 30 seconds on the first side, then 1 to 2 minutes on each side.
 planb: They do not puff | The sheet was not hot enough or the dough had creases. They taste the same: split them with a knife.
 7. Wrap the hot pitas in a cloth, so that they stay soft.
 time: 5 wait
@@ -12769,10 +12824,15 @@ kind: bread
 from: India
 diet: vegetarian
 serves: makes 4
-total: 90
+total: 110
 active: 35
 level: easy
 source: W | Naan_(Yeasted)
+ref: Naan, RecipeTin Eats | https://www.recipetineats.com/naan-recipe/
+ref: Indian naan bread, SBS Food | https://www.sbs.com.au/food/recipes/indian-naan-bread
+made: Flour, yeast, yoghurt, milk, oil, baking powder and nigella follow Wikibooks. Its spoon of water leaves most of the flour dry, so Claude uses 70 ml, and twice the salt.
+made: Wikibooks bakes naan at 140 °C, too cool for blisters. SBS Food lays it on a sheet heated to 220 °C for 5 minutes; this goes a little hotter.
+made: The hour of rising and the times for the frying pan are RecipeTin Eats'. Wikibooks lets the dough rise for 20 to 30 minutes.
 also: Indian flatbread, yogurt, nigella, tandoori bread
 about: Soft, blistered yeast flatbreads with yogurt and nigella seeds, for curry and dal.
 taste: Puffy and tender with charred blisters, buttery, with oniony little black seeds.
@@ -12800,17 +12860,17 @@ planb: No nigella seeds | Use the same amount of cumin or sesame seeds.
 3. Knead the dough with your knuckles, wetting them when it feels dry. Let it rest for 10 minutes and knead it for 5 minutes more.
 time: 20
 done: Soft, smooth and only slightly sticky.
-4. Cover the bowl and let the dough rise in a warm place. Heat the oven with a baking sheet inside to 240 °C.
-time: 35 wait
+4. Cover the bowl and let the dough rise in a warm place. For the last 20 minutes, heat the oven to 240 °C with a baking sheet inside.
+time: 60 wait
 heat: oven 240 °C
-done: The dough is clearly puffed up, close to double.
+done: The dough has about doubled.
 5. Divide the dough into 4 balls. Roll each on a floured board into a long oval, 5 mm thick.
 time: 8
 6. Lay the naan on the hot sheet and bake them.
-time: 7 wait
+time: 6 wait
 heat: oven 240 °C
 done: Puffed up, with brown blisters on top and golden underneath.
-planb: No oven | Cook them one by one in a very hot, dry frying pan with a lid, 2 minutes on the first side and 1 minute on the other.
+planb: No oven | Cook them one by one in a very hot frying pan with a film of oil, 1½ minutes on the first side and 1 minute on the other.
 planb: They stay pale | Put them under the hot oven grill for 30 to 60 seconds. Watch them all the time.
 7. Brush the hot naan with the butter and wrap them in a cloth until you eat.
 time: 1
@@ -12822,10 +12882,14 @@ kind: bread
 from: India
 diet: vegetarian
 serves: makes 12
-total: 55
+total: 70
 active: 40
 level: easy
 source: W | Chapati
+ref: Chapati, Swasthi's Recipes | https://www.indianhealthyrecipes.com/chapati/
+made: Flour, a teaspoon of salt, the brushing with ghee and the ways to make them puff, a cloth, a flame or the microwave, follow Wikibooks.
+made: Wikibooks names 350 ml of water for 360 g of flour. Swasthi's Recipes starts with 180 ml for 240 g and adds if needed; 270 ml is the same share.
+made: The dough rests for 30 minutes as in Swasthi's Recipes, not for 5 as in Wikibooks. It rolls out thinner that way.
 also: flatbread, whole wheat, atta, unleavened, phulka
 about: Thin whole wheat flatbreads without yeast, puffed in a dry hot pan.
 taste: Supple and earthy, a nutty wholewheat round with brown freckles.
@@ -12834,17 +12898,17 @@ family: Flatbreads
 tools: Kitchen scale; bowl; pin; board; frying; spatula; Clean tea towel
 - 360 g | fine whole wheat flour | sold as atta or chapati flour, plus some for rolling
 - 1 tsp | salt
-- 230 ml | warm water | more or less, as the flour needs
+- 270 ml | warm water | up to 60 ml more, as the flour needs
 - 30 g | ghee | melted, or oil to keep it vegan
 1. Mix the flour and salt. Add the water little by little while you mix with your hand. Stop when all the flour holds together.
 time: 4
-planb: No chapati flour | Use half ordinary whole wheat flour, sieved, and half plain flour, with about 210 ml of water.
+planb: No chapati flour | Use half ordinary whole wheat flour, sieved, and half plain flour, with about 230 ml of water.
 2. Knead the dough.
 time: 6
 done: Smooth and soft like an earlobe, and it does not stick to your hand.
 planb: The dough is too sticky | Rub 1 tsp of oil on your hands and knead 2 minutes more before you add any flour.
 3. Cover the dough and let it rest, so that it rolls out easily.
-time: 15 wait
+time: 30 wait
 4. Divide it into 12 balls and flatten them. Roll each one to a circle of about 16 cm, not quite 2 mm thick, with a little flour. Keep the others covered.
 time: 12
 5. Heat a dry frying pan until a pinch of flour browns in a few seconds. Lay in a chapati and turn it when small bubbles rise.
@@ -12867,10 +12931,15 @@ kind: bread
 from: Mexico
 diet: vegan
 serves: makes 12
-total: 60
-active: 40
+total: 65
+active: 45
 level: easy
 source: W | Homemade_Corn_Tortillas
+ref: Homemade corn tortillas, Pati Jinich | https://patijinich.com/homemade-corn-tortillas/
+ref: Corn tortillas, Rick Bayless | https://www.rickbayless.com/recipe/corn-tortillas/
+made: Wikibooks pours 480 ml of water on 240 g of masa harina, twice its weight, which makes a paste. Pati Jinich takes 1.7 times, Rick Bayless 1.3; this takes 1.5.
+made: The pieces of plastic, the short third turn and the cloth follow Pati Jinich. Wikibooks rolls out balls of 90 g; 50 g gives a thin tortilla of 15 cm.
+made: Salt and 5 minutes of kneading are from Wikibooks. Rick Bayless uses no salt at all. The rest of 20 minutes was added by Claude.
 also: masa harina, tacos, flatbread, gluten-free, maize
 about: Small soft flatbreads of masa harina and water, cooked in a dry pan.
 taste: Earthy sweet-corn taste, soft and a little grainy, with toasted spots.
@@ -12894,13 +12963,13 @@ time: 4
 5. Press each ball between two sheets of plastic to a circle of about 15 cm, 2 mm thick.
 time: 8
 planb: No tortilla press | Press the ball under a flat, heavy pan, or roll it out between the plastic sheets.
-6. Peel off the plastic and lay the tortilla in a dry, hot, heavy pan. Turn it when the edge lifts, and cook the other side.
-time: 2
+6. Peel off the plastic and lay the tortilla in a dry, hot, heavy pan. After 45 seconds, when it comes off easily, turn it and cook the other side for 80 seconds. Turn it once more for 15 seconds.
+time: 2.5
 heat: medium-high
-done: Brown spots on both sides. Often it puffs up for a moment.
+done: Brown freckles underneath. Often it puffs up for a moment after the last turn.
 planb: It breaks when peeled off | The masa is too wet or the tortilla too thin. Press it again, a little thicker.
 7. Cook the rest and stack them in a cloth. Leave them wrapped for 5 minutes, which makes them soft.
-time: 18
+time: 22
 heat: medium-high
 keep: 3 days in the fridge, well wrapped. Warm them in a dry pan for 20 seconds on each side.
 
@@ -12913,6 +12982,9 @@ total: 115
 active: 15
 level: easy
 source: W | Irish_Soda_Bread
+made: Flour, both raising agents, sugar, salt, egg, buttermilk, butter and nearly 70 minutes at 160 °C in a loaf tin follow Wikibooks.
+made: Egg, butter, sugar and baking powder make it soft like cake. The plain farmhouse loaf has only flour, soda, salt and buttermilk.
+made: Wikibooks also mentions 190 °C on a hot stone. The round loaf in plan B is that way, with less buttermilk by Claude, as this batter would run.
 also: buttermilk, quick bread, no yeast, loaf
 about: A soft loaf without yeast, raised by buttermilk and baking soda.
 taste: Tender, cakey crumb with a gentle tang and faint sweetness, no yeastiness.
@@ -12959,6 +13031,9 @@ total: 300
 active: 55
 level: medium
 source: P | challah-bread
+made: Water, yeast, honey, oil, eggs, salt, poppy seeds, both rises and about 40 minutes at 190 °C follow Public Domain Recipes.
+made: It works in 1.5 kg of flour. Here you start with 1.25 kg and add up to 250 g only if needed, as a stiff dough bakes dry.
+made: The 90 °C inside, the foil and the plait that becomes a snail were added by Claude.
 also: Jewish bread, braided bread, Shabbat, honey, plaited loaf, brioche
 about: Two braided loaves, lightly sweet with honey, rich in egg and shiny on top.
 taste: Feathery, stretchy strands, honeyed and eggy under a thin glossy crust.
@@ -13014,6 +13089,9 @@ total: 5760
 active: 20
 level: easy
 source: P | sourdough-starter
+made: 50 g of flour and 80 g of water, stirred in daily for four days, the storage in the fridge and the floating test follow Public Domain Recipes.
+made: It calls the starter ready on day 4. Often it is not, so Claude added the test, doubling in 4 to 8 hours, and up to 10 more days.
+made: Throwing part away when the jar fills up, and the warning about pink or mouldy starter, are Claude's too.
 also: levain, wild yeast, rye, natural leaven, fermentation
 about: Flour and water, fed daily until wild yeast makes it rise: the base of sourdough bread.
 taste: Bubbly, sticky paste that smells vinegary and fruity; not eaten on its own.
@@ -13050,6 +13128,9 @@ total: 35
 active: 20
 level: easy
 source: W | Plain_Scones
+made: Wikibooks lists 450 g of cake flour and calls it 2 cups. Two cups are about 250 g, and only that suits its butter, egg and cream.
+made: Butter, sugar, baking powder, salt, egg, cream, rounds of 5 cm and 10 minutes at 230 °C follow Wikibooks.
+made: The amount of jam, the mix of plain flour and cornflour, and the ways without food processor or cutter are Claude's.
 also: afternoon tea, cream, jam, breakfast
 about: Small, tall, crumbly tea breads with cream in the dough, eaten warm with jam.
 taste: Crumbly and barely sweet, soft inside, made for thick jam.
@@ -13101,6 +13182,8 @@ total: 120
 active: 25
 level: easy
 source: W | Shortcrust_Pastry
+made: Butter, sugar, lemon zest, plain flour, potato starch and the hour in the fridge follow Wikibooks. The pinch of salt is new.
+made: Wikibooks stops at the raw dough. Rolling it between paper, and 15 minutes with beans and 8 without at 180 °C, were added by Claude.
 also: pâte sablée, tart dough, pie crust, eggless, lemon zest
 about: Crumbly, buttery tart dough without egg, scented with lemon zest.
 taste: Sandy, melting crumbs tasting of butter with a whisper of lemon.
@@ -13112,10 +13195,11 @@ tools: Kitchen scale; bowl; sieve; grater; Cling film; pin; Baking paper; 25 cm 
 - 1 tsp | lemon zest | finely grated
 - 120 g | plain flour | plus some for rolling
 - 120 g | potato starch | sold as potato flour or fécule
+- 1 pinch | salt
 1. Beat the butter, sugar and lemon zest in a bowl until pale and creamy.
 time: 4
 planb: The butter is fridge-hard | Cut it into small pieces and press it flat with a fork. Wait 10 minutes. Do not melt it.
-2. Sift the flour and potato starch together, make a well in the middle and add the butter mixture.
+2. Sift the flour, potato starch and salt together, make a well in the middle and add the butter mixture.
 time: 3
 planb: No potato starch | Use the same weight of cornflour, or 240 g of plain flour in all. With plain flour alone it is less crumbly.
 3. Bring it together with your fingertips and knead it lightly. Stop as soon as it is even.
@@ -13140,28 +13224,36 @@ keep: The raw dough keeps 3 days in the fridge or 2 months in the freezer. The b
 kind: bread
 more: starter
 from: China
+region: Guangdong
 diet: none
 serves: makes 12
 total: 250
 active: 65
 level: medium
 source: W | Steamed_Buns_with_BBQ_Pork
+ref: Steamed BBQ pork buns, The Woks of Life | https://thewoksoflife.com/steamed-bbq-pork-buns-char-siu-bao/
+ref: Steamed bao buns, Great British Chefs | https://www.greatbritishchefs.com/recipes/steamed-bao-buns-recipe
+made: Wikibooks fills these buns with bottled barbecue and teriyaki sauce. That gave way to the filling of The Woks of Life: oyster sauce, two soy sauces, shallots and stock.
+made: The dough, 225 g of pork, the five-spice and the two rises follow Wikibooks.
+made: They steam for 15 minutes, as at Great British Chefs. Wikibooks takes 20; The Woks of Life takes 12 for smaller buns.
 also: bao, dim sum, steamed dumplings, yeast dough, baozi
-about: Fluffy steamed yeast buns filled with chopped pork in a sweet and salty sauce.
+about: Fluffy steamed yeast buns filled with diced roast pork in a glossy oyster and soy sauce.
 taste: Cottony white dough hiding sticky, sweet-salty chopped pork.
 feel: sweet,savoury,light
 family: Steamed buns
-tools: Kitchen scale; Food processor; Large bowl; pin; board; Baking paper; steamer; pot; Clean tea towel
+tools: Kitchen scale; chef; board; frying; Large bowl; pin; Baking paper; steamer; pot; Clean tea towel
 == Filling
-- 225 g | cooked pork | roast or char siu, shredded, or cooked chicken
-- 120 ml | barbecue sauce
-- 1 tbsp | soy sauce
 - 1 tbsp | vegetable oil
+- 50 g | shallots | finely chopped
 - 1 tbsp | sugar
-- 1 tbsp | teriyaki sauce
-- 1 tsp | garlic chile sauce
+- 1 tbsp | light soy sauce
+- 2 tsp | dark soy sauce
+- 1½ tbsp | oyster sauce
+- 2 tsp | toasted sesame oil
 - ¼ tsp | five-spice powder
-- ¼ tsp | toasted sesame oil
+- 120 ml | chicken stock | cold, without salt
+- 2 tbsp | plain flour
+- 225 g | char siu | or other roast pork, in 5 mm dice
 == Dough
 - 350 ml | warm water | about 35 °C
 - 9 g | active dry yeast | 3 tsp
@@ -13170,36 +13262,39 @@ tools: Kitchen scale; Food processor; Large bowl; pin; board; Baking paper; stea
 - 2 tbsp | vegetable oil | for the dough
 - 1 tsp | baking powder
 - ½ tsp | salt
-1. Put everything for the filling in a food processor and chop it finely. Keep it in the fridge until you need it.
+1. Fry the shallots in the oil for 1 minute. Add the sugar, both soy sauces, the oyster sauce, sesame oil and five-spice and stir until it bubbles.
+time: 3
+heat: medium
+planb: No oyster sauce | Use 1½ tbsp of hoisin sauce and only half of the sugar.
+2. Stir the plain flour into the cold stock until smooth and pour it into the pan. Stir for 2 minutes, take it off the heat and mix in the char siu. Let the filling get cold.
 time: 5
-planb: No food processor | Chop the pork finely with a large knife and stir it with the sauces in a bowl.
-planb: No barbecue sauce | Use 90 ml of hoisin sauce with 1 tbsp of ketchup and 1 tbsp of honey.
-2. Stir the yeast and 1 tbsp of the dough sugar into the warm water.
+heat: medium-low
+done: The sauce is thick, shiny and clings to the pork.
+planb: No char siu | Rub 300 g of pork shoulder in strips with 2 tbsp of hoisin sauce, 1 tbsp of soy sauce and 1 tbsp of honey. Roast at 200 °C for 30 minutes, to 71 °C, and dice.
+3. Stir the yeast and 1 tbsp of the dough sugar into the warm water.
 time: 10 wait
 done: The surface is foamy.
-3. Mix in the rest of the sugar, the flour, oil, baking powder and salt. Knead for 10 minutes.
+4. Mix in the rest of the sugar, the bread flour, oil, baking powder and salt. Knead for 10 minutes.
 time: 14
 done: The dough is smooth and springs back when pressed.
-4. Cover the dough and let it rise in a warm place.
+5. Cover the dough and let it rise in a warm place.
 time: 90 wait
 done: It has doubled.
 planb: You want to split the work | Put the dough in the fridge overnight instead. Shape it cold the next day and allow 15 minutes more for the second rise.
-5. Knock the air out and cut the dough into 12 pieces of about 80 g. Roll each into a ball, then into a circle of 12 to 15 cm, thinner at the edge than in the middle.
+6. Knock the air out and cut the dough into 12 pieces of about 80 g. Roll each into a ball, then into a circle of 12 to 15 cm, thinner at the edge than in the middle.
 time: 14
-6. Put about 2 tbsp of filling in the middle. Pull the edge up around it in small folds and pinch it shut. Set each bun on a square of baking paper.
+7. Put about 2 tbsp of filling in the middle. Pull the edge up around it in small folds and pinch it shut. Set each bun on a square of baking paper.
 time: 16
 planb: The bun will not close | Use less filling and wipe the edge dry, as sauce stops the dough sticking. Then steam it with the seam down.
-7. Cover the buns with a cloth and let them rise in a warm place.
-time: 50 wait
+8. Cover the buns with a cloth and let them rise in a warm place.
+time: 60 wait
 done: They look swollen and feel light. A finger dent comes back slowly.
-8. Steam half of the buns over boiling water, 4 cm apart, for 20 minutes. Wrap the lid in a cloth so that no water drips on them. Keep the other half in the fridge, then steam them the same way.
-time: 20 wait
+9. Steam 6 buns at a time over boiling water, 4 cm apart, for 15 minutes, with a cloth around the lid to catch drops. Turn off the heat and wait 3 minutes before you open. Keep the others in the fridge meanwhile.
+time: 36 wait
 heat: medium-high
 done: The skin is dry and springy, and the filling is steaming hot, 74 °C.
 planb: No steamer | Set a plate on an upturned bowl in a large pot with 3 cm of water. Put the lid on and top up with boiling water.
-9. Turn off the heat, wait 3 minutes and then open the lid slowly, so that the buns do not collapse. Peel off the paper and serve them warm.
-time: 5 wait
-veggie: Use fried mushrooms and firm tofu for the pork, and check that the sauces contain no fish or oyster.
+veggie: Use fried mushrooms and firm tofu for the pork, vegetable stock, and the vegetarian oyster sauce that is made from mushrooms.
 keep: 3 days in the fridge or 2 months in the freezer. Steam them again for 5 minutes, or 12 from frozen, until hot all through.
 
 # Potato samosas (Aloo pies)
@@ -13212,6 +13307,9 @@ total: 90
 active: 55
 level: medium
 source: W | Potato_Samosas_(Aloo_Pies)
+made: The dough, 600 g of potatoes, the cumin and 9 circles of 10 cm follow Wikibooks. Of its ¾ cup of water, 180 ml, this takes 160 ml.
+made: Salt, pepper and chilli have no amounts in Wikibooks: ½, ¼ and ½ teaspoon are Claude's.
+made: So are the oil at 175 °C, the 4 to 5 minutes of frying and the version from the oven.
 also: fried turnovers, spiced potato, cumin, street food, Caribbean
 about: Half-moon pies of soft dough with spiced potato inside, fried until golden.
 taste: Chewy golden fried dough, filled with fluffy, cumin-warm potato and mild chile.
@@ -13270,6 +13368,11 @@ total: 45
 active: 40
 level: easy
 source: P | venezuelan-arepa
+ref: How to make arepas, Laylita's Recipes | https://www.laylita.com/recipes/how-to-make-arepas/
+ref: Venezuelan corn bread, SBS Food | https://www.sbs.com.au/food/recipe/venezuelan-corn-bread-arepa/i8ayau04v
+made: Corn flour and water follow Public Domain Recipes, 2 cups to 2½ cups, as do kneading out the lumps, the butter and the free choice of filling.
+made: 2½ minutes a side on low heat, as in Public Domain Recipes, leave the middle raw. Laylita takes 5 minutes a side; these thicker ones get 6 to 7.
+made: Finishing them in the oven is the way of Laylita and SBS Food. The amounts of salt, 40 g of butter and 200 g of cheese are Claude's.
 also: corn cakes, masarepa, maize, gluten-free, stuffed bread
 about: Thick corn cakes, crisp outside and soft inside, split and filled.
 taste: Crunchy corn shell, steaming soft middle and salty melting cheese.
@@ -13316,6 +13419,9 @@ total: 290
 active: 25
 level: medium
 source: P | creme-brulee
+made: Cream, milk, yolks, sugar, vanilla, lemon, the rest of half an hour, 55 minutes at 150 °C in hot water and the 2 hours of chilling follow Public Domain Recipes.
+made: Added by Claude: the sieve, the 78 °C that tells you it is done, the hour of cooling and drying the tops before the sugar.
+made: The oven grill is an idea of Public Domain Recipes for cooks without a blowtorch; 5 cm and 2 to 4 minutes are Claude's.
 also: custard, cream, vanilla, burnt sugar, egg yolks
 about: Baked vanilla custard, served cold under a thin sheet of burnt sugar.
 taste: Glassy burnt-sugar lid cracking into cold, silky vanilla custard.
@@ -13361,6 +13467,9 @@ total: 270
 active: 30
 level: medium
 source: W | Chocolate_Mousse
+made: Chocolate, eggs, cream, sugar and hot water follow Wikibooks. So does the order: whip whites and cream first, so that the melted chocolate never has to wait.
+made: Of its 4 to 6 hours in the fridge this takes 4.
+made: The mousse without raw eggs and the ways to save stiff or grainy chocolate were added by Claude.
 also: mousse au chocolat, dark chocolate, cream, eggs
 about: Dark chocolate folded with beaten egg yolks, whipped whites and whipped cream.
 taste: Airy yet intense, dark bittersweet chocolate that melts to nothing.
@@ -13405,6 +13514,9 @@ total: 155
 active: 35
 level: easy
 source: W | Tiramis%C3%B9
+made: Egg whites and yolks, sugar, mascarpone, 400 g of biscuits and the order of the layers follow Wikibooks.
+made: Its four small cups of coffee became 300 ml, because 400 g of biscuits soak up a lot. Of its 1 to 2 hours in the fridge this takes 2.
+made: The dish of 20 x 30 cm, 2 spoons of cocoa and the version without raw eggs are Claude's.
 also: mascarpone, coffee, ladyfingers, savoiardi, cocoa, no-bake
 about: Coffee-soaked sponge fingers layered with mascarpone and egg cream, dusted with cocoa.
 taste: Moist coffee-bitter sponge in soft, sweet, milky cream with dusty cocoa.
@@ -13443,12 +13555,16 @@ keep: 24 hours in the fridge, covered. The eggs are raw, so do not give it to sm
 # Panna cotta
 kind: dessert
 from: Italy
+region: Piemonte
 diet: none
 serves: 4
 total: 265
 active: 15
 level: easy
 source: W | Panna_Cotta_(Basic)
+made: Cream, gelatin, sugar, vanilla, the 5 minutes of swelling in a spoon of cream and 4 hours in the fridge follow Wikibooks.
+made: Wikibooks writes ½ cup (60 g) of sugar, but half a cup is 100 g. This keeps the 60 g.
+made: So little gelatin sets the cream only just. The 5 g for turning it out, the agar version and 200 g of berries are Claude's.
 also: cream, vanilla, gelatin, no-bake, agar
 about: Sweet vanilla cream, set just firm enough to tremble, with fresh berries.
 taste: Cool, smooth, quivering cream, mildly sweet against tart berries.
@@ -13484,12 +13600,16 @@ keep: 3 days in the fridge, covered.
 # Tarte Tatin
 kind: dessert
 from: France
+region: Centre-Val de Loire
 diet: vegetarian
 serves: 8
 total: 110
 active: 35
 level: medium
 source: W | Tarte_Tatin
+made: Five Golden Delicious, a cup of sugar, 60 g of butter, 60 ml of water, 40 minutes at 200 °C and 15 minutes of waiting follow Wikibooks.
+made: Wikibooks rolls the pastry 1.3 cm thick, which stays doughy inside. Here it is 4 mm.
+made: The caramel only has to cool for 20 minutes, not to room temperature. Boiling down watery juice at the end is Claude's addition.
 also: apple, caramel, upside-down tart, pastry, golden delicious
 about: Apples baked in caramel under pastry, then turned upside down.
 taste: Jammy, dark-caramel apples with a bitter edge on flaky pastry.
@@ -13524,6 +13644,7 @@ done: The pastry is deep golden and caramel bubbles up at the edge.
 7. Leave the tart in the pan for 15 minutes. Then put a plate on top, hold both with oven gloves and turn them over, away from you.
 time: 15 wait
 planb: Apples stick to the pan | Warm the pan on the hob for 1 minute, lift the apples off with a knife and press them back into place.
+planb: A lot of thin juice | Before you turn the tart, tip the juice into a small pan. Boil it for 3 to 5 minutes until syrupy and pour it over the turned tart.
 keep: 1 day at room temperature, 3 days in the fridge. Warm it for 10 minutes at 160 °C.
 
 # American apple pie
@@ -13535,6 +13656,9 @@ total: 440
 active: 65
 level: hard
 source: W | Classic_American_Apple_Pie
+made: Dough, filling, spices, 90 minutes of draining, the reduced juice as a glaze, 50 minutes at 220 °C and 4 hours of cooling follow Wikibooks.
+made: Wikibooks starts the pie on the floor of the oven. A hot baking sheet on the lowest shelf does the same job in an oven where that is not possible.
+made: The swaps for applejack, grains of paradise and tapioca were added by Claude.
 also: apples, cinnamon, double crust, pastry, applejack
 about: Double-crust pie with drained apples, cinnamon and a glaze of their own juice.
 taste: Flaky crust packed with firm, spiced, sweet-tart apple slices.
@@ -13596,6 +13720,8 @@ total: 55
 active: 20
 level: easy
 source: W | Apple_Crisp_II
+made: Flour, sugar, oats, salt, cinnamon, butter, lemon juice and 30 minutes at 190 °C follow Wikibooks. It feeds 8 there; 6 is closer to the truth.
+made: Its 4 cups of sliced apples are given here as 4 apples, 600 g. The slices of 5 mm are Claude's, thin enough to be soft in half an hour.
 also: crumble, oats, cinnamon, baked fruit, brown sugar
 about: Sliced apples baked under a crumbly topping of oats, brown sugar and butter.
 taste: Soft tangy apples under crunchy, cinnamon-warm, buttery oat rubble.
@@ -13639,6 +13765,9 @@ total: 240
 active: 30
 level: medium
 source: W | Lemon_Meringue_Pie_(British)
+made: Biscuits, condensed milk, one yolk, three whites, sugar, 45 minutes at 160 °C and 2 hours in the fridge follow Wikibooks. So does the yolk before the lemon.
+made: Butter went from 35 to 50 g; with less, 120 g of crumbs do not hold together. Of its one or two lemons this takes two.
+made: This is the sticky British pie. The one with a clear lemon jelly in a pastry case is another recipe.
 also: condensed milk, digestive biscuits, citrus tart, tarte au citron
 about: Sticky lemon and condensed milk filling on a biscuit base, under baked meringue.
 taste: Puckering gooey lemon under chewy sweet foam, on a crumbly base.
@@ -13687,6 +13816,10 @@ total: 325
 active: 20
 level: medium
 source: W | Spanish_Flan
+ref: Flan de huevo, Directo al Paladar | https://www.directoalpaladar.com/postres/mejor-receta-flan-huevo-tradicional-trucos-salga-perfecto
+made: Five eggs, two cans of milk, vanilla, bought caramel sauce and an hour in a water bath follow Wikibooks.
+made: Wikibooks bakes at 190 °C, where custard gets holes; here it is 170 °C. Three hours in the fridge were added by Claude, so that it comes out whole.
+made: In Spain flan is made with fresh milk. The plan B without cans keeps the proportions of Directo al Paladar, 500 ml and 125 g of sugar to 3 eggs.
 also: caramel custard, crème caramel, eggs, condensed milk
 about: Baked egg and milk custard, turned out so that its caramel runs over it.
 taste: Dense, milky custard, very sweet, pooled in bittersweet amber syrup.
@@ -13704,7 +13837,7 @@ planb: No caramel sauce | Boil 150 g sugar with 3 tbsp water, without stirring, 
 2. Blend the eggs, condensed milk, evaporated milk and vanilla on low speed for 2 minutes. Let the foam settle for 5 minutes, then skim it off.
 time: 7
 planb: No blender | Whisk by hand without making foam, then pour it through a sieve to catch the strings of egg.
-planb: No evaporated milk | Simmer 800 ml whole milk, stirring often, until 400 ml are left. Let it cool before you add the eggs.
+planb: No canned milk | Use 830 ml of whole milk, 210 g of sugar and the 5 eggs, as in Spain. The flan is lighter and less sweet.
 3. Pour the custard slowly over the back of a spoon onto the caramel.
 time: 1
 4. Stand the tin in a roasting tin and put both in the oven. Pour hot water into the roasting tin until it is 2.5 cm deep. Bake for 1 hour.
@@ -13725,43 +13858,55 @@ kind: dessert
 from: France
 diet: vegetarian
 serves: 4
-total: 25
-active: 15
+total: 35
+active: 22
 level: easy
 source: P | lavacake
+ref: Chocolate lava cakes, Natasha's Kitchen | https://natashaskitchen.com/chocolate-lava-cakes/
+ref: Molten chocolate cakes, RecipeTin Eats | https://www.recipetineats.com/molten-chocolate-cakes/
+made: Public Domain Recipes mixes one egg, 75 g of chocolate and as much flour as butter, without sugar. That stiff batter leaves little to run, so the recipe was rebuilt.
+made: Chocolate, butter, eggs, yolks, sugar, salt, flour and 10 to 12 minutes at 230 °C follow Natasha's Kitchen.
+made: RecipeTin Eats has nearly the same batter, with twice the sugar. The muffin tin of Public Domain Recipes became a plan B.
 also: moelleux au chocolat, fondant, coulant, quick
-about: Small warm chocolate cakes, baked for 7 minutes so that the centre stays liquid.
+about: Small warm chocolate cakes from a hot oven, set outside and liquid in the centre.
 taste: Thin cake crust breaking into warm, runny dark chocolate, with cold ice cream.
 feel: rich,sweet,bitter
-tools: 6 or 12 hole muffin tin; saucepan; bowl; whisk; Pastry brush; paring; Kitchen scale
-- 25 g | butter | plus a little for the tin
-- 75 g | dark chocolate | 50 to 60% cocoa, because no sugar is added
-- 1 | egg | very fresh
-- 25 g | plain flour
+tools: 4 ramekins of 200 to 240 ml; saucepan; bowl; Second bowl; Electric hand mixer; spatula; Pastry brush; paring; sheet; Kitchen scale
+- 115 g | butter | plus a little for the ramekins
+- 170 g | dark chocolate | 50 to 60% cocoa
+- 2 | eggs | very fresh
+- 2 | egg yolks
+- 50 g | sugar
+- ¼ tsp | salt
+- 1 tsp | vanilla extract
+- 25 g | plain flour | plus a little for the ramekins
 - 150 g | berries | to serve
 - 4 scoops | vanilla ice cream | to serve
-1. Heat the oven to 200 °C. Brush 4 holes of the muffin tin thickly with butter.
-time: 4
-planb: No muffin tin | Butter 4 small ramekins or ovenproof coffee mugs and bake them for 9 minutes.
-2. Melt the butter and the chocolate in a bowl over barely simmering water. Take it off the heat and let it cool for 2 minutes.
+1. Heat the oven to 230 °C. Brush the ramekins with butter, dust them with flour and knock out what does not stick.
+time: 5
+heat: oven 230 °C
+planb: No ramekins | Butter and flour 8 holes of a muffin tin. The small cakes need only 6 to 7 minutes.
+2. Melt the butter and the chocolate in a bowl over barely simmering water. Take it off the heat.
 time: 6
 heat: low
 done: The mix is smooth, and warm but not hot.
 planb: No time for a water bath | Microwave the chocolate and butter at half power in 20-second bursts and stir after each one.
-3. Beat in the egg quickly, then stir in the flour until no white is left.
+3. Beat the eggs, egg yolks, sugar and salt at full speed for 5 minutes.
+time: 5
+done: Thick, pale yellow and three times the volume.
+planb: No electric mixer | Beat by hand over a bowl of warm water for 6 to 8 minutes. The cakes rise a little less.
+4. Fold in the chocolate and the vanilla, then the flour. Stop when you see no more white.
 time: 2
 planb: The batter looks oily and split | It was too hot. Beat in 1 tbsp cold milk until it is smooth.
-4. Divide the batter between the 4 holes.
-time: 1
-5. Bake for 7 minutes. Set a timer, because one minute decides it.
-time: 7 wait
-heat: oven 200 °C
-done: The rim is firm and the middle is still soft under your finger.
-planb: The centre has set | It is now a small chocolate sponge. Serve it with extra ice cream, and bake the next batch for 6 minutes.
-6. Wait 1 minute, loosen the edges with a knife and lift the cakes out. Serve them hot with the berries and the vanilla ice cream.
-time: 2
-keep: Eat at once. The raw batter keeps 1 day in the fridge in the buttered tin and then bakes for 8 to 9 minutes.
-tip: The egg in the liquid centre is barely cooked. For small children, pregnant women or anyone in weak health, bake for 10 to 12 minutes, until firm in the middle.
+5. Divide the batter between the ramekins, set them on a baking sheet and bake for 11 minutes. Set a timer, because one minute decides it.
+time: 11 wait
+heat: oven 230 °C
+done: The rim is firm and dry, and the middle still wobbles a little.
+planb: The centre has set | It is now a small chocolate sponge. Serve it with extra ice cream, and bake the next batch 2 minutes less.
+6. Wait 1 minute, loosen the edges with a knife and turn the cakes out onto plates. Serve them at once with the berries and the vanilla ice cream.
+time: 3
+keep: Eat at once. The raw batter keeps 1 day in the fridge in the buttered ramekins and then bakes 2 to 3 minutes longer.
+tip: The egg in the liquid centre is barely cooked. For small children, pregnant women or anyone in weak health, bake for 16 to 18 minutes, until firm in the middle.
 
 # Fudge brownies
 kind: dessert
@@ -13772,6 +13917,9 @@ total: 165
 active: 20
 level: easy
 source: W | Fudge_Brownies
+made: Cups and grams in Wikibooks do not agree: ¾ cup of cocoa is 75 g, not 170, and ½ cup of flour 65 g, not 110. This follows the cups.
+made: Butter, eggs, the 50 strokes after the flour, 26 minutes at 160 °C and cooling in the fridge inside the foil follow Wikibooks.
+made: The freezer for 40 minutes, when time is short, was added by Claude.
 also: chocolate, cocoa, tray bake, squares
 about: Dense, dark cocoa brownies, chilled in the tin so that the centre stays fudgy.
 taste: Squidgy, heavy squares, deeply cocoa-dark, with a thin papery top.
@@ -13818,6 +13966,9 @@ total: 65
 active: 35
 level: easy
 source: W | Chocolate_Chip_Cookies_I
+made: Butter, both sugars, eggs, flour, salt, soda, 340 g of chocolate, 150 g of nuts and 10 to 12 minutes follow Wikibooks.
+made: Wikibooks converts its 375 °F to 210 °C. Correct is 190 °C, and 175 °C for chewy cookies.
+made: What to do when the cookies run flat comes partly from its notes: cold dough and more flour.
 also: biscuits, brown sugar, butter, nuts
 about: Butter cookies with two sugars, crisp at the edge, with chocolate and nuts.
 taste: Chewy middle, crunchy rim, caramel-like dough with melty chocolate and nuts.
@@ -13862,12 +14013,16 @@ keep: 5 days in a closed tin. Freeze balls of raw dough for up to 3 months and b
 # Shortbread
 kind: dessert
 from: United Kingdom
+region: Scotland
 diet: vegetarian
 serves: makes 24
 total: 110
 active: 25
 level: easy
 source: W | Shortbread
+made: Flour, butter, sugar, salt, 1.3 cm of thickness, the rows of fork holes and 140 °C follow Wikibooks.
+made: Of its 30 to 40 minutes in the oven this takes 40, as biscuits this thick are still pale after 30.
+made: The block of 20 x 23 cm for 24 fingers and pressing a crumbly dough into a tin are Claude's.
 also: Scottish biscuits, butter cookies, tea, sablés
 about: Thick, crumbly butter biscuits, baked slowly until just coloured.
 taste: Plain, buttery and sandy, crumbling then melting, with a gentle sweetness.
@@ -13909,6 +14064,9 @@ total: 110
 active: 25
 level: easy
 source: W | Victoria_Sandwich
+made: 170 g each of butter, sugar and self-raising flour, three eggs, vanilla and two tins of 18 cm follow Wikibooks.
+made: Wikibooks bakes at 200 °C for 20 to 30 minutes. Here it is 190 °C for 20, so that the thin sponges do not get dark and dry.
+made: Jam and cream have no amounts in Wikibooks: 100 g and 150 ml are Claude's.
 also: layer cake, jam, whipped cream, tea cake, birthday
 about: Two light butter sponges with jam and whipped cream between them.
 taste: Tender buttery sponge with fruity, tangy jam and soft cool cream.
@@ -13955,6 +14113,9 @@ total: 190
 active: 35
 level: easy
 source: W | Carrot_Cake_I
+made: Carrots, flour, butter, sugar, cinnamon, one egg, the icing and 50 minutes at 180 °C follow Wikibooks.
+made: Wikibooks has no salt; ¼ teaspoon was added. Raisins and nuts are optional there without amounts; 75 g and 50 g are Claude's.
+made: The butter melted with the sugar cools for 10 minutes here, so that the egg does not set in it.
 also: cream cheese frosting, cinnamon, brown sugar, raisins, nuts
 about: Moist spiced cake with grated carrot and a thin cream cheese icing.
 taste: Damp, cinnamon-warm crumb with chewy raisins, walnuts and tangy icing.
@@ -13968,6 +14129,7 @@ tools: grater; peeler; saucepan; Large bowl; Second bowl; Wooden spoon; 20 cm ro
 - 225 g | plain flour
 - 1½ tsp | baking powder
 - 2 tsp | ground cinnamon
+- ¼ tsp | salt
 - 1 tbsp | lemon juice
 - 1 | egg
 - 75 g | raisins | optional
@@ -13983,7 +14145,7 @@ planb: No deep 20 cm tin | Use a 900 g loaf tin and bake for 60 to 65 minutes.
 2. Melt the 150 g butter with the brown sugar, stirring. Then let it cool for 10 minutes, so that it does not cook the egg.
 time: 14
 heat: low
-3. Mix the flour, baking powder and cinnamon in a large bowl. Stir in the melted butter, the lemon juice and the carrots.
+3. Mix the flour, baking powder, cinnamon and salt in a large bowl. Stir in the melted butter, the lemon juice and the carrots.
 time: 3
 4. Beat the egg and stir it into the batter. Then stir in the raisins and the walnuts.
 time: 2
@@ -14010,6 +14172,9 @@ total: 190
 active: 30
 level: easy
 source: W | Banana_Bread_with_Walnuts
+made: Flour, baking powder, butter, sugar, eggs, 950 g of banana, 290 g of walnuts and at least an hour at 175 °C follow Wikibooks.
+made: Its pinch of salt became 1 teaspoon, as a pinch is lost in more than 2 kg of batter.
+made: The half recipe for one loaf and the trick with unripe bananas in the oven were added by Claude.
 also: ripe bananas, loaf cake, quick bread, leftovers
 about: Two dense, moist loaves with plenty of banana and coarse walnuts.
 taste: Heavy, moist slices tasting of ripe banana and toffee, with nutty crunch.
@@ -14018,7 +14183,7 @@ family: Quick breads
 tools: Two 900 g loaf tins (23 x 13 cm); Baking paper; bowl; Large bowl; masher; Electric hand mixer; spatula; Kitchen scale
 - 490 g | plain flour
 - 5½ tsp | baking powder | about 25 g
-- 1 pinch | salt
+- 1 tsp | salt
 - 225 g | butter | soft, plus a little for the tins
 - 320 g | demerara sugar | turbinado, or light brown sugar
 - 4 | eggs | about 200 g without shells
@@ -14027,7 +14192,7 @@ tools: Two 900 g loaf tins (23 x 13 cm); Baking paper; bowl; Large bowl; masher;
 - 2 tbsp | demerara sugar | for the tops
 1. Heat the oven to 175 °C. Grease the loaf tins with butter and line them with baking paper. Mix the flour, baking powder and salt.
 time: 7
-planb: You want only one loaf | Halve everything: 245 g flour, 2¾ tsp baking powder, 115 g butter, 160 g sugar, 2 eggs, 475 g banana, 145 g walnuts.
+planb: You want only one loaf | Halve everything: 245 g flour, 2¾ tsp baking powder, ½ tsp salt, 115 g butter, 160 g sugar, 2 eggs, 475 g banana, 145 g walnuts.
 2. Beat the soft butter with the 320 g sugar until light and fluffy.
 time: 5
 3. Beat the eggs with a fork. Add them to the butter little by little, beating all the time.
@@ -14050,12 +14215,15 @@ keep: 4 days at room temperature, wrapped. Sliced, 3 months in the freezer, and 
 # Madeleines
 kind: dessert
 from: France
+region: Lorraine
 diet: vegetarian
 serves: makes 24
 total: 40
 active: 20
 level: easy
 source: W | Madeleines
+made: Eggs, sugar, flour, baking powder, butter, the zest of a lemon and 12 to 15 minutes at 180 °C follow Wikibooks.
+made: Wikibooks bakes the batter at once and makes no promise of a hump. The hour in the fridge in the tip is Claude's, as are the times for muffin tins.
 also: small cakes, lemon, butter, shell mould, goûter
 about: Small shell-shaped butter cakes with lemon zest, best on the day they are baked.
 taste: Golden, lightly crisp edges and a fine, lemony, buttery sponge.
@@ -14094,12 +14262,16 @@ tip: One hour in the fridge makes the batter thicker and gives the cakes a talle
 # New York cheesecake
 kind: dessert
 from: United States
+region: New York
 diet: vegetarian
 serves: 12
 total: 475
 active: 35
 level: medium
 source: W | New_York_Cheesecake
+made: Base, filling and the three heats follow Wikibooks: 245 °C for 15 minutes, 105 °C for an hour, 120 °C for the last 15 minutes.
+made: Wikibooks puts the hot cake into the fridge for one hour. Here it cools for an hour first, then chills for 4, as it is too soft to cut before.
+made: It counts 8 portions, each over 250 g. Here it is 12. The 70 °C inside was added by Claude.
 also: baked cheesecake, cream cheese, digestive biscuits, lemon
 about: Tall, firm baked cream cheese cake with lemon zest on a biscuit base.
 taste: Thick, velvety, tangy and sweet, clinging to the palate.
@@ -14157,6 +14329,9 @@ total: 140
 active: 30
 level: medium
 source: W | Pavlova
+made: Three egg whites, 250 g of sugar, water, vinegar, vanilla, cornflour and 45 minutes at 150 °C follow Wikibooks.
+made: Wikibooks folds the sugar in. Here it is beaten in by the spoon, so that no grains are left to leak syrup.
+made: Leaving it in the switched-off oven is a tip of Wikibooks. 250 ml of cream and 300 g of berries are Claude's amounts.
 also: meringue, egg whites, whipped cream, summer fruit, berries
 about: Meringue with a crisp shell and a soft centre, under cream and fresh fruit.
 taste: Brittle sugar shell, marshmallow heart, billowy cream and sharp fruit.
@@ -14205,6 +14380,9 @@ total: 390
 active: 55
 level: medium
 source: W | Baklava
+made: Filo, walnuts, sugar, spices, 340 g of butter, the syrup and 90 minutes at 150 °C follow Wikibooks. So does cold syrup on hot pastry.
+made: Wikibooks is vague about the layers. Here 18 sheets make 6 below, 2 between the layers of nuts and 6 on top.
+made: The 4 hours of soaking and the rescue for forgotten syrup were added by Claude.
 also: filo, phyllo, walnuts, syrup, nuts, cinnamon
 about: Thin buttered pastry sheets with spiced walnuts, soaked in lemon syrup.
 taste: Syrup-drenched, shattering layers, sticky and intensely sweet around spiced walnuts.
@@ -14257,6 +14435,9 @@ total: 100
 active: 40
 level: medium
 source: W | Churros_I
+made: The same weight of flour and boiling water, bicarbonate of soda, salt and an hour of rest follow Wikibooks.
+made: Wikibooks squeezes smooth sausages from a freezer bag. This takes a star nozzle, because smooth churros can burst in the hot oil.
+made: Oil at 180 °C, about 4 minutes a batch and 50 g of sugar are Claude's; Wikibooks only says until golden brown.
 also: fried dough, doughnuts, sugar, street food, hot chocolate
 about: Fried sticks of plain flour and water dough, crisp outside, rolled in sugar.
 taste: Crunchy ridged fingers, chewy and hot inside, gritty with cinnamon sugar.
@@ -14304,6 +14485,9 @@ total: 550
 active: 70
 level: hard
 source: W | Gulab_Jamun_(Fried_Milk_Balls_in_Syrup)
+made: Milk powder, milk, water, sugar, cardamom and the night in the syrup follow Wikibooks.
+made: Wikibooks uses Bisquick, an American baking mix with fat in it. Self-raising flour takes its place, with 40 g of butter instead of 30 g.
+made: Wikibooks only says to fry until dark brown. 30 balls, oil at 150 °C and 5 to 6 minutes are Claude's; hotter oil leaves them raw inside.
 also: Pakistani sweets, milk powder, cardamom syrup, fried dough balls
 about: Fried milk powder balls, soaked overnight in warm cardamom syrup.
 taste: Spongy milky balls that squirt warm, perfumed syrup; extremely sweet.
@@ -14354,24 +14538,29 @@ keep: 5 days in the fridge, in the syrup.
 kind: dessert
 from: India
 diet: vegetarian
-serves: 6
-total: 45
+serves: 4
+total: 60
 active: 40
 level: easy
 source: W | Kheer_(Rice_Pudding)
+ref: Kheer, Swasthi's Recipes | https://www.indianhealthyrecipes.com/rice-kheer-recipe-chawal-ki-kheer/
+ref: Indian rice pudding, Saveur | https://www.saveur.com/article/Recipes/Classic-Indian-Rice-Pudding/
+made: Wikibooks cooks 200 g of rice in a litre of milk, which turns solid. Swasthi's Recipes takes 50 to 70 g; this takes 65 g.
+made: The 30 minutes for the rice and 10 more after the sugar also follow Swasthi's Recipes. Saveur lets the milk boil down for over an hour.
+made: Cardamom, sultanas, almonds and rosewater are those of Wikibooks, with a little less of most, for 4 people instead of 6.
 also: payasam, milk, cardamom, rosewater, almonds, sultanas
-about: Thick rice pudding with cardamom, sultanas, almonds and rosewater.
+about: Creamy, flowing rice pudding with cardamom, sultanas, almonds and rosewater.
 taste: Loose, milky rice scented with cardamom and rose, with chewy fruit.
 feel: sweet,creamy
 family: Puddings
 tools: Large heavy saucepan; Wooden spoon; mortar; sieve
 - 1 l | whole milk
-- 200 g | long-grain white rice
-- 6 | cardamom pods
-- 100 g | sugar
-- 40 g | sultanas
+- 65 g | basmati rice | or another white rice
+- 4 | cardamom pods
+- 60 g | sugar
+- 30 g | sultanas
 - 30 g | slivered almonds
-- 1 tbsp | rosewater
+- 2 tsp | rosewater
 1. Bring the milk to a boil in a large heavy pan, stirring often. Watch it, because milk boils over in seconds.
 time: 10
 heat: medium
@@ -14379,20 +14568,21 @@ planb: No heavy pan | Rinse the pan with cold water first, use low heat and stir
 2. Meanwhile rinse the rice in a sieve. Take the seeds out of the cardamom pods and crush them.
 time: 4
 planb: No cardamom pods | Use ½ tsp ground cardamom, or a small cinnamon stick that cooks with the rice.
-3. Add the rice and simmer gently for 20 minutes. Stir often and scrape along the bottom.
-time: 20
+3. Add the rice and simmer it gently for 30 minutes. Stir every 3 minutes and scrape along the bottom.
+time: 30
 heat: low
-done: The rice is soft and the pudding is thick and creamy.
+done: The rice is very soft and begins to fall apart.
 planb: It catches on the bottom | Do not scrape. Pour the loose pudding into a clean pan and go on over lower heat.
-planb: Thick, but the rice is hard | Add 150 ml hot milk and cook for 5 minutes more.
-4. Stir in the sugar, sultanas and cardamom and cook for 5 minutes.
-time: 5
+planb: The rice is still hard | Add 150 ml hot milk and cook for 5 to 10 minutes more.
+4. Stir in the sugar, sultanas and cardamom and cook for 10 minutes more.
+time: 10
 heat: low
+done: Creamy, but it still flows from the spoon. It gets thicker as it cools.
 5. Take it off the heat. Stir in the almonds and the rosewater and cover the pan until you serve it.
 time: 1
 planb: No rosewater | Use 1 tsp orange blossom water, or a pinch of saffron soaked in 1 tbsp hot milk.
-keep: 3 days in the fridge. Cool it fast in a shallow dish. It thickens, so stir in a little milk.
-tip: To eat it cold, cook only 140 g rice and use twice the sugar, sultanas and almonds.
+keep: 3 days in the fridge. Cool it fast in a shallow dish. Stir in a little cold milk before you serve it.
+tip: To eat it cold, make it a little sweeter, with 80 g of sugar. Cold food tastes less sweet.
 
 # Mango coconut sticky rice
 kind: dessert
@@ -14403,6 +14593,11 @@ total: 50
 active: 40
 level: easy
 source: W | Mango_Coconut_Sticky_Rice
+ref: Thai mango and sticky rice, Hot Thai Kitchen | https://hot-thai-kitchen.com/mango-sticky-rice/
+ref: Thai black sticky rice pudding, Hot Thai Kitchen | https://hot-thai-kitchen.com/black-sticky-rice-pudding/
+made: The amounts follow Wikibooks. It is a soft pudding of boiled sticky rice, a pale relative of the black rice pudding of Hot Thai Kitchen.
+made: It is not the firm steamed rice with raw mango of the Thai street stalls. That one is the plan B, in the proportions of Hot Thai Kitchen.
+made: Wikibooks simmers the rice for 15 minutes. It got 20 here, because sticky rice that was not soaked is still hard before that.
 also: glutinous rice, pandan, coconut water, rice pudding
 about: Soupy sticky rice pudding with pandan, ripe mango and young coconut.
 taste: Warm chewy grains in salty-sweet coconut soup with cool, juicy mango.
@@ -14420,6 +14615,7 @@ tools: pot; sieve; Wooden spoon; paring; board
 1. Rinse the sticky rice in a sieve until the water runs almost clear.
 time: 3
 planb: No sticky rice | Use round pudding rice or sushi rice and simmer it for 25 minutes. It is creamy, but less chewy.
+planb: You want the street stall version | Soak 200 g of rice for 4 hours and steam it for 25 minutes. Stir in 160 ml of hot coconut milk with 100 g of sugar and ½ tsp of salt. Wait 40 minutes, then serve it with raw mango.
 2. Bring the coconut milk to a gentle boil in a large pot with the pandan leaves and the salt.
 time: 5
 heat: medium
@@ -14450,6 +14646,9 @@ total: 45
 active: 40
 level: medium
 source: W | Daifuku_(Sweet_Filled_Mochi)
+made: Rice flour, water, sugar, potato starch, 12 pieces and twice 2 minutes in the microwave follow Wikibooks.
+made: Wikibooks leaves the bean paste open; 20 g for each piece is Claude's, and so is the way to cook it from dried beans.
+made: Steaming for 20 minutes without a microwave, and the warning about choking, were added by Claude.
 also: anko, red bean paste, glutinous rice flour, microwave
 about: Soft, stretchy rice dough wrapped around balls of sweet red bean paste.
 taste: Stretchy, powdery skin around dense, earthy, sweet bean paste.
@@ -14493,6 +14692,11 @@ total: 80
 active: 35
 level: easy
 source: W | Sticky_Toffee_Pudding_(with_dates)
+ref: Sticky date pudding, RecipeTin Eats | https://www.recipetineats.com/sticky-toffee-pudding/
+ref: Sticky toffee pudding, Great British Chefs | https://www.greatbritishchefs.com/recipes/sticky-toffee-pudding
+made: The sponge follows Wikibooks: 250 g each of flour, sugar and dates, 100 g of butter, 2 eggs, 300 ml of water, 40 minutes at 180 °C.
+made: Its sauce has 375 g of butter to 120 g of sugar, mostly fat. RecipeTin Eats takes 70 g to 200 g, with 360 ml of cream; this comes close.
+made: The 2 minutes of simmering are RecipeTin Eats' too. Great British Chefs makes a thicker sauce, with more butter than cream.
 also: dates, toffee sauce, caramel, warm cake, cream
 about: Warm date sponge, pierced and soaked with brown sugar and cream sauce.
 taste: Soaked dark sponge, gooey and warm, tasting of toffee and dates.
@@ -14510,7 +14714,7 @@ tools: Large bowl; Wooden spoon; spatula; chef; board; Two saucepans; 30 x 20 cm
 - 1 tsp | bicarbonate of soda | baking soda
 == Sauce
 - 400 ml | whipping cream
-- 120 g | dark brown sugar
+- 200 g | dark brown sugar
 - 75 g | butter
 - 1 tsp | vanilla extract
 1. Heat the oven to 180 °C and grease the tin with butter. Beat the soft butter with the caster sugar and the vanilla for 5 minutes.
@@ -14529,9 +14733,9 @@ time: 40 wait
 heat: oven 180 °C
 done: The sponge springs back and a skewer comes out clean.
 planb: The top is dark too early | Lay foil on it and bake until the skewer comes out clean.
-6. Warm the cream, brown sugar, butter and vanilla for the sauce, stirring often. Do not let it bubble.
+6. Warm the cream, brown sugar, butter and vanilla for the sauce, stirring often. When the butter has melted, let it simmer gently for 2 minutes.
 time: 7
-heat: low
+heat: medium
 done: The sauce is smooth and coats a spoon, with no grains of sugar.
 planb: The sauce splits and looks oily | Take it off the heat and whisk in 2 tbsp cold cream until it is smooth again.
 7. Cut the warm cake into 12 pieces and pierce them all over with a skewer. Pour the sauce over slowly, so that it runs into the holes.
@@ -14547,6 +14751,9 @@ total: 240
 active: 50
 level: medium
 source: W | Tres_Leches_Cake_I
+made: Sponge, the three milks, vanilla, the meringue and 20 minutes at 175 °C follow Wikibooks. So does warming the milks for 5 minutes and pouring them on cold.
+made: Wikibooks does not say how long the cake should soak. The 2 hours in the fridge are Claude's.
+made: The meringue is only toasted. The way to heat the egg whites to 71 °C first was added by Claude.
 also: three milks, condensed milk, evaporated milk, meringue, pastel
 about: Airy egg sponge soaked in three kinds of milk, under toasted meringue.
 taste: Dripping milky sponge, cold and very sweet, under toasted soft foam.
@@ -14607,6 +14814,9 @@ total: 75
 active: 35
 level: easy
 source: P | brigadeiro
+made: One can of condensed milk, 3 spoons of cocoa, a spoon of butter and stirring on low heat until it leaves the pan follow Public Domain Recipes.
+made: Public Domain Recipes gives no time and rolls the balls while hot. Here it is 10 to 12 minutes and 40 of cooling, as the hot paste burns your hands.
+made: 20 balls, 60 g of sprinkles and the microwave way are Claude's.
 also: condensed milk, cocoa, chocolate truffles, no-bake, party sweets
 about: Chewy balls of condensed milk, cocoa and butter, rolled in chocolate sprinkles.
 taste: Dense fudgy chew, milky chocolate that sticks to the teeth.
@@ -14641,73 +14851,79 @@ kind: dessert
 from: France
 diet: vegetarian
 serves: makes 12
-total: 160
+total: 125
 active: 55
 level: hard
 source: W | Cream_Puff
-also: choux pastry, custard, vanilla cream, profiteroles
-about: Hollow choux buns, baked until crisp and filled with thick vanilla custard.
+ref: Choux à la crème, 750g | https://www.750g.com/choux-a-la-creme-r4342.htm
+ref: Choux à la crème pâtissière, 750g | https://www.750g.com/choux-a-la-creme-patissiere-r72382.htm
+ref: Cuisson des choux et éclairs, Chef Simon | https://chefsimon.com/gourmets/chef-simon/recettes/cuisson-des-choux-et-eclairs
+made: Wikibooks makes the shells with shortening and baking powder, and a custard with one egg and a cup of sugar. The recipe was rebuilt the French way.
+made: Shells: 125 g of flour, 250 ml of water, butter and 3 eggs follow 750g. The oven, 200 °C and then 170 °C, follows Chef Simon.
+made: Cream: 500 ml of milk, 4 egg yolks and 80 g of sugar come from a second recipe on 750g. The 40 g of cornflour are those of Wikibooks.
+also: choux pastry, crème pâtissière, custard, vanilla, profiteroles
+about: Hollow choux buns, baked until crisp and filled with vanilla pastry cream.
 taste: Crisp airy shell that gives way to cool, thick vanilla cream.
 feel: sweet,creamy,light
 family: Choux pastry
-tools: Two saucepans; Wooden spoon; bowl; Second bowl; whisk; sieve; sheet; Baking paper; Wire rack; bread; Kitchen scale
-== Choux
-- 120 g | plain flour
-- ⅛ tsp | salt
-- 240 ml | water
-- 100 g | vegetable shortening | or 115 g butter, for more flavour
-- 3 | eggs | large
-- 2 tsp | baking powder
-== Filling
-- 480 ml | whole milk
-- 200 g | sugar
+tools: Two saucepans; Wooden spoon; bowl; Second bowl; whisk; sieve; Shallow dish; Cling film; sheet; Baking paper; Wire rack; bread; Kitchen scale
+== Cream
+- 500 ml | whole milk
+- 1 tsp | vanilla extract | or 1 split vanilla pod
+- 4 | egg yolks
+- 80 g | sugar
 - 40 g | cornflour | cornstarch
+== Choux
+- 250 ml | water
+- 80 g | butter | in small pieces
 - ¼ tsp | salt
-- 1 | egg
-- 1 tsp | vanilla extract
-1. Sift the flour with the salt. Boil the water with the shortening, then tip in all the flour at once and stir hard until the dough leaves the sides of the pan.
+- 125 g | plain flour | sifted
+- 3 | eggs | medium, about 150 g without shells
+1. Heat the milk with the vanilla until it steams. Meanwhile whisk the egg yolks with the sugar until pale, then the cornflour. Whisk in the hot milk, little by little.
 time: 8
 heat: medium
-planb: The dough stays wet and sticky | Stir it over low heat for 1 to 2 minutes more, until a thin film forms on the bottom of the pan.
-2. Take it off the heat and cool it for 5 minutes. Beat in the eggs one at a time, until smooth each time, then the baking powder. Heat the oven to 200 °C.
-time: 12
+2. Pour it all back into the pan and whisk until it boils. Let it bubble for 2 minutes, whisking all the time.
+time: 5
+heat: medium
+done: The cream is thick, and the whisk leaves deep trails.
+planb: Lumps in the cream | Press it through a sieve while hot and whisk it smooth.
+3. Scrape the cream into a shallow dish, lay film right on the surface and chill it until it is cold.
+time: 60 wait
+planb: No time for the cream | Whip 400 ml whipping cream with 40 g icing sugar and 1 tsp vanilla and use that.
+4. Heat the oven to 200 °C. Boil the water with the butter and salt, take it off the heat and tip in all the flour. Stir hard, then dry this dough over low heat for 1 minute.
+time: 8
+heat: medium
+done: The dough is one smooth lump, and a thin film sticks to the bottom of the pan.
+5. Let the dough cool for 5 minutes. Beat in the eggs one at a time, until smooth each time.
+time: 10
 done: The dough is glossy and falls slowly from the spoon in a V shape.
 planb: The dough has gone runny | It cannot be thickened with raw flour. Cook a half batch without egg and beat the runny dough into it.
-3. Put 12 heaped spoons of dough on a lined baking sheet, 4 cm apart, high in the middle.
+6. Put 12 heaped spoons of dough on a lined baking sheet, 4 cm apart, high in the middle.
 time: 5
-4. Bake for 30 minutes. Do not open the oven in the first 25 minutes.
-time: 30 wait
+7. Bake for 25 minutes and keep the oven shut. When they are brown, open the door for a few seconds, turn the oven down to 170 °C and bake for 8 minutes more.
+time: 33 wait
 heat: oven 200 °C
 done: The puffs are brown all over, feel light and sound hollow.
 planb: They sink after baking | They were still wet inside. Prick each one at the side and dry them for 8 minutes at 160 °C.
-5. Prick each puff at the side to let the steam out, and cool them on a wire rack.
+8. Prick each puff at the side to let the steam out, and cool them on a wire rack.
 time: 30 wait
-6. Meanwhile heat the milk until it steams. Mix the sugar, cornflour and salt in a bowl, beat in the egg, then whisk in the hot milk little by little.
-time: 6
-heat: medium
-7. Set the bowl over a pan of simmering water and stir for 15 minutes.
-time: 15
-heat: low
-done: The filling is very thick, and the spoon leaves a clear path on the bottom.
-planb: Lumps in the filling | Press it through a sieve while hot and whisk it smooth.
-planb: Short of time | Cook it straight in the pan over medium heat, whisking all the time, and let it bubble for 1 minute.
-8. Take it off the heat and whisk in the vanilla until creamy. Lay film on the surface and chill for 1 hour.
-time: 60 wait
-9. Cut the puffs open near the base and spoon in the cold filling.
-time: 8
-planb: No time for the filling | Whip 400 ml whipping cream with 40 g icing sugar and 1 tsp vanilla and use that.
+9. Whisk the cold cream smooth. Cut the puffs open near the base and spoon in the cream.
+time: 10
 keep: Eat them within 1 day and keep them in the fridge. Empty puffs freeze for 2 months, then need 5 minutes at 180 °C.
-tip: This filling is very sweet, in the old American way. 120 g sugar is enough for most people.
+tip: Steam is all that lifts them. That is why the oven stays shut for the first 25 minutes.
 
 # Egg tarts (Dan ta)
 kind: dessert
 from: China
+region: Guangdong
 diet: vegetarian
 serves: makes 30
 total: 65
 active: 30
 level: easy
 source: H | dessert/烤蛋挞/烤蛋挞
+made: Cream, milk, 8 egg yolks, sugar, 30 bought shells and 25 minutes at 200 °C follow HowToCook, which also freezes the filled tarts raw.
+made: The sugar is its middle value; it allows 60 to 100 g. The shells from puff pastry and the custard without cream were added by Claude.
 also: dan tat, custard tarts, puff pastry, egg yolks, cream
 about: Small puff pastry cases filled with egg yolk and cream custard, baked until browned.
 taste: Flaky pastry holding a warm, wobbly, eggy custard with browned spots.
@@ -14748,6 +14964,8 @@ total: 20
 active: 12
 level: easy
 source: H | drink/杨枝甘露
+made: Chia seeds in place of sago, 50 ml of milk, one mango, half a grapefruit and 150 ml of coconut milk for one glass are HowToCook's own version.
+made: The usual Hong Kong dessert has sago pearls. The plan B with 30 g of sago was added by Claude.
 also: yeung ji gam lou, yangzhi ganlu, coconut milk, grapefruit, chia pudding
 about: Cold mango and coconut cream with grapefruit, and chia seeds in place of sago.
 taste: Cold, fruity coconut soup with slippery seeds and a bitter citrus pop.
@@ -14788,6 +15006,8 @@ total: 320
 active: 30
 level: medium
 source: W | Vanilla_Ice_Cream_(Custard-Based)
+made: Milk, sugar, six egg yolks and 150 ml of whipped cream follow Wikibooks, and so does freezing it in a tub with a whisk every hour.
+made: Wikibooks heats the custard until thickened. The 82 °C, the sieve and 2 more hours in the freezer after churning were added by Claude.
 also: glace vanille, custard, crème anglaise, frozen dessert, egg yolks
 about: Egg yolk custard with softly whipped cream, churned and frozen.
 taste: Smooth, dense, cold custard with a round, warm vanilla taste.
@@ -14827,12 +15047,16 @@ keep: 2 weeks in the freezer. Do not freeze it again once it has melted.
 # Lemon granita
 kind: dessert
 from: Italy
+region: Sicilia
 diet: vegan
 serves: 6
 total: 930
 active: 45
 level: easy
 source: P | granita
+made: Lemon, sugar and water, 10 minutes of boiling, the plastic box and the stirring every 2 hours, later every 4, follow Public Domain Recipes.
+made: Public Domain Recipes freezes it for 15 to 20 hours. In a flat box of 2 litres about 14 are enough.
+made: The quick way in a thin metal tray, scraped every half hour, was added by Claude.
 also: Sicilian ice, sorbet, citrus, frozen dessert, no machine
 about: Loose lemon ice from Sicily, stirred with a fork while it freezes.
 taste: Crunchy icy flakes, sharply sour and sweet, gone in seconds.
@@ -14872,6 +15096,11 @@ total: 150
 active: 25
 level: easy
 source: W | Egyptian_Milk_Pudding_(Mahalabiya)
+ref: Mahalabia, The Mediterranean Dish | https://www.themediterraneandish.com/mahalabia-milk-pudding/
+ref: Muhallebi, Vidar Bergum | https://vidarbergum.com/recipe/muhallebi-mahalabia/
+made: Milk, sugar, rosewater, orange blossom water, cinnamon and the method follow Wikibooks.
+made: Its ¼ cup of cornflour, 32 g for a litre, hardly sets. The Mediterranean Dish takes twice that, Vidar Bergum 70 g; this takes 60 g.
+made: The 40 g of pistachios are Vidar Bergum's amount; Wikibooks gives none.
 also: muhallebi, malabi, rosewater, orange blossom, pistachio, cornflour
 about: Smooth chilled milk pudding with rosewater, orange blossom and pistachios.
 taste: Soft, spoonable chilled milk, floral as perfume, with crunchy green nuts.
@@ -14880,15 +15109,15 @@ family: Puddings
 tools: saucepan; whisk; 6 small bowls; chef; board
 - 1 l | whole milk | cold
 - 100 g | sugar
-- 35 g | cornflour | cornstarch
+- 60 g | cornflour | cornstarch
 - 1 tsp | rosewater
 - 1 tsp | orange blossom water
 - ¼ tsp | ground cinnamon
 - 40 g | pistachios | unsalted, or almonds, crushed
 1. Whisk the cold milk, the sugar and the cornflour in a saucepan until no lumps are left. Do this before you turn on the heat.
 time: 3
-2. Cook for 10 to 15 minutes, stirring all the time, until it thickens and starts to bubble.
-time: 13
+2. Cook for about 10 minutes, whisking all the time, until it thickens and starts to bubble.
+time: 10
 heat: medium
 planb: Lumps form | Take the pan off the heat and whisk hard, or press the pudding through a sieve. Then go on.
 3. Turn the heat down and stir for 3 minutes more, so that it does not taste of raw starch.
@@ -14915,6 +15144,8 @@ total: 35
 active: 35
 level: easy
 source: W | B%C3%A9chamel_Sauce_(Basic)
+made: Butter, flour, milk, the whole onion, the bay leaf, milk at 80 °C and 15 minutes of cooking follow Wikibooks.
+made: Wikibooks leaves the salt open; 1 teaspoon for a litre is Claude's, and so are the ways to save a lumpy or thin sauce.
 also: white sauce, mother sauce, lasagne, gratin, roux
 about: Milk scented with onion and bay, thickened with a pale butter and flour roux.
 taste: Thick, smooth, mild milky coating with a hint of onion and bay.
@@ -14926,7 +15157,7 @@ tools: saucepan; Second saucepan; whisk
 - 1 | bay leaf
 - 50 g | butter
 - 50 g | plain flour
-- | salt
+- 1 tsp | salt | then to taste
 - | black pepper | or white pepper, for a sauce without specks
 1. Put the milk, the whole onion and the bay leaf in a saucepan. Heat, stirring along the bottom so that the milk does not catch.
 time: 8
@@ -14964,6 +15195,9 @@ total: 25
 active: 25
 level: easy
 source: W | Velout%C3%A9_Sauce
+made: Stock, butter, 2 minutes for the roux and the boiling stock poured in all at once, off the heat, follow Wikibooks.
+made: Wikibooks writes ¼ cup (60 g) of flour, but ¼ cup is 30 g. With 60 g it gets as thick as a croquette filling; this takes 35 g.
+made: The 10 minutes of simmering are Claude's; Wikibooks says until it coats a spoon.
 also: mother sauce, white stock, roux, chicken, fish
 about: Light stock thickened with a pale roux, smooth enough to coat poultry or fish.
 taste: Satiny, pale and gently chickeny, lighter in taste than a milk sauce.
@@ -15009,6 +15243,9 @@ total: 200
 active: 50
 level: medium
 source: W | Espagnole_Sauce_(Escoffier)
+made: This is a quarter of the Escoffier recipe in Wikibooks: 120 g of roux, 1.5 litres of brown stock, 2 spoons of tomato paste, 120 g of vegetables.
+made: Wikibooks starts with a finished brown roux. Making it, 15 minutes on low heat or 20 in the oven, was added by Claude.
+made: Of its 2 to 3 hours of simmering this takes two and a half.
 also: brown sauce, demi-glace, mother sauce, Escoffier, beef stock, roux
 about: Brown stock, brown roux, tomato and vegetables, simmered slowly into a base for meat sauces.
 taste: Dark, glossy and meaty, with roasted depth and a little tomato tartness.
@@ -15066,6 +15303,8 @@ total: 20
 active: 20
 level: hard
 source: W | Hollandaise_Sauce
+made: Yolks, butter, water, lemon, salt, cayenne and the order follow Wikibooks: the butter goes in first, then the bowl over the steam for about 4 minutes.
+made: The 65 °C to stop at, and the version in a jar with a stick blender, were added by Claude.
 also: butter sauce, eggs benedict, asparagus, emulsion, lemon
 about: Warm egg yolks and melted butter whisked thick, sharpened with lemon and cayenne.
 taste: Warm, thick, buttery foam with lemon sharpness and a tiny cayenne glow.
@@ -15113,6 +15352,9 @@ total: 25
 active: 20
 level: hard
 source: W | B%C3%A9arnaise_Sauce
+made: Vinegar, wine, shallot, herbs, two yolks and butter follow Wikibooks; of its 75 to 100 g of butter this takes 100 g.
+made: Wikibooks boils all the herbs in the vinegar and strains them out. Here half of them go in at the end, so that the sauce tastes of tarragon.
+made: The spoon of water with the yolks is Claude's; it gives you more time before the egg sets.
 also: steak sauce, tarragon, emulsion, egg yolk, shallot
 about: Egg yolk and butter sauce on a tarragon, shallot and vinegar reduction, for grilled meat.
 taste: Lush buttery sauce, vinegar-sharp and smelling of aniseed-like tarragon.
@@ -15154,12 +15396,16 @@ keep: Do not keep it. Eat it within 1 hour and throw away the rest. The egg yolk
 # Beurre blanc
 kind: sauce
 from: France
+region: Pays de la Loire
 diet: vegetarian
 serves: 4
 total: 25
 active: 15
 level: medium
 source: W | Beurre_Blanc
+made: Wine, the juice of a lemon, shallots, cold butter and boiling down to 2 spoons follow Wikibooks; of its 140 to 170 g of butter this takes 160 g.
+made: The spoon of cream that helps the butter to hold is optional in Wikibooks, and frowned on by purists. Here it is a plan B.
+made: How to save a split sauce was added by Claude.
 also: white butter sauce, white wine, shallot, emulsion, Loire
 about: Cold butter whisked into boiled-down white wine, lemon and shallot, for fish.
 taste: Pourable, winey melted butter with a bright acidic edge.
@@ -15203,6 +15449,8 @@ total: 15
 active: 15
 level: medium
 source: W | Basic_Mayonnaise
+made: All amounts, the towel that holds the bowl, half the lemon at the start and half in the middle, and the rescue with a fresh yolk follow Wikibooks.
+made: The version without egg, with the liquid from a can of chickpeas, was added by Claude, as was the limit of 2 days in the fridge.
 also: mayo, emulsion, egg yolk, mustard, dip
 about: Raw egg yolks whisked with oil, lemon and a little mustard until thick.
 taste: Stiff, glossy, cool and oily, with a mild lemony tang.
@@ -15242,6 +15490,9 @@ total: 60
 active: 30
 level: easy
 source: W | Marinara_Sauce
+made: Onion, garlic, red pepper, herbs, oil, sugar and 30 minutes of simmering follow Wikibooks. It writes 1.3 kg of tomatoes but 850 g in pounds; this takes 1.3 kg.
+made: Wikibooks gives onion and garlic 2 minutes together. Here the onion has 5 minutes alone, because it stays hard, and the garlic comes later.
+made: The teaspoon of salt to start with is Claude's.
 also: tomato sauce, pasta sauce, pizza sauce, basil, salsa al pomodoro
 about: Plum tomatoes simmered with onion, garlic, red pepper, thyme and basil.
 taste: Bright, garlicky tomato, sweet-tart and loose, with fresh herbs.
@@ -15256,7 +15507,7 @@ tools: chef; board; Large bowl; dutch
 - 2 tsp | thyme leaves | or ½ tsp dried
 - 4 tsp | basil leaves | chopped, or 1 tsp dried
 - 1 tbsp | sugar | less if the tomatoes are sweet
-- | salt
+- 1 tsp | salt | then to taste
 1. Dice the onion and bell pepper, and slice the garlic. Crush the tomatoes in a bowl with your hands, keeping the juice.
 time: 10
 planb: Fresh tomatoes with skin | Cut a cross in each one, leave them for 30 seconds in boiling water, then put them in cold water. The skin slips off.
@@ -15290,6 +15541,9 @@ total: 115
 active: 30
 level: easy
 source: W | Bolognese_Sauce
+made: Beef mixed with egg white, whole garlic, tomato paste, tomatoes, an hour under a lid and half an hour of rest follow Wikibooks.
+made: Wikibooks calls this the sauce of North American restaurants, not the ragù of Bologna. That is why it has no onion, carrot, wine or milk.
+made: Bay leaf and oregano have no amounts there; one leaf and 1 teaspoon are Claude's.
 also: spaghetti, meat sauce, ground beef, minced beef, ragù, lasagne
 about: Minced beef in very fine crumbs, simmered for an hour with tomato and whole garlic.
 taste: Thick, fine-grained meat sauce, concentrated tomato and mellow garlic.
@@ -15338,46 +15592,53 @@ tip: Salt at the end. Canned tomatoes and tomato paste often bring enough.
 # Basil pesto
 kind: sauce
 from: Italy
+region: Liguria
 diet: vegetarian
-serves: makes 350 ml
+serves: makes 300 ml
 total: 30
 active: 30
 level: medium
 source: W | Pesto_I
-also: pesto alla genovese, pine nuts, pecorino, pasta sauce, garlic
-about: Basil crushed with softened garlic, toasted pine nuts, pecorino and olive oil.
+ref: Genoese pesto, GialloZafferano | https://www.giallozafferano.com/recipes/Genoese-pesto-Pesto-alla-genovese.html
+ref: Pesto, RecipeTin Eats | https://www.recipetineats.com/pesto/
+made: Wikibooks has twice as much oil as basil and only 35 g of cheese. Cheese, oil, garlic and pine nuts now follow GialloZafferano, for 100 g of basil.
+made: Wikibooks fries the garlic. GialloZafferano and RecipeTin Eats use it raw, and so does this; the fried garlic is a plan B.
+made: Toasting the pine nuts is from Wikibooks and RecipeTin Eats. GialloZafferano grinds them as they are.
+also: pesto alla genovese, pine nuts, Parmesan, pecorino, pasta sauce, garlic
+about: Basil crushed with garlic, toasted pine nuts, two cheeses and olive oil.
 taste: Pungent green paste, peppery-sweet basil, salty cheese and resinous nuts, oily.
 feel: herby,nutty,salty
 family: Herb sauces
 tools: frying; mortar; grater; Kitchen paper
-- 35 g | pine nuts
-- 200 ml | extra virgin olive oil
-- 4 cloves | garlic | crushed
+- 40 g | pine nuts
 - 100 g | fresh basil leaves
-- 35 g | pecorino | finely grated; Parmesan, or a rennet-free hard cheese to keep it vegetarian
-- | salt
+- 3 cloves | garlic
+- ½ tsp | coarse salt
+- 70 g | Parmesan | finely grated, or a rennet-free hard cheese to keep it vegetarian
+- 40 g | pecorino | finely grated, or a rennet-free hard cheese to keep it vegetarian
+- 120 ml | extra virgin olive oil
 - | black pepper
 1. Toast the pine nuts in a dry frying pan, shaking it all the time. Tip them onto a plate as soon as they are done.
 time: 4
 heat: medium
 done: Golden in patches. They burn within seconds after that.
 planb: No pine nuts | Use the same weight of walnuts or almonds. If nuts are a problem, use sunflower seeds. Toast them in the same way.
-2. In the same pan, soften the crushed garlic in 2 tbsp of the oil for 2 minutes. Let it cool.
-time: 2
-heat: low
-done: Soft and sweet-smelling, without colour.
-3. Rinse the basil leaves and dry them completely in a towel. Wet leaves make a watery, dull pesto.
+2. Rinse the basil leaves and dry them completely in a towel. Wet leaves make a watery, dull pesto.
 time: 5
 planb: Not enough basil | Replace up to half of it with rocket, flat-leaf parsley or young spinach, by weight.
-4. Crush the garlic and pine nuts with a pinch of salt in the mortar. Add the basil by the handful and grind in circles.
-time: 12
-done: A rough, bright green paste with no whole leaves.
-planb: No mortar | Use a food processor, in short bursts so that it stays cool: nuts and garlic first, then the basil, then the oil in a thin stream.
-5. Work in the pecorino, then the rest of the oil, a little at a time. Season with salt and pepper.
+3. Crush the garlic with the coarse salt in the mortar until it is a cream. Add the pine nuts and grind them to a paste.
+time: 4
+planb: Raw garlic is too strong | Soften the crushed cloves in 1 tbsp of the oil over low heat for 2 minutes, without colour, and let them cool. It gets mild and sweet.
+4. Add the basil by the handful. Bruise it first, then grind it in circles along the wall of the mortar.
+time: 10
+done: A bright green paste with no whole leaves.
+planb: No mortar | Use a food processor, in short bursts so that it stays cool: nuts and garlic first, then the basil and cheese, then the oil in a thin stream.
+5. Work in the pecorino and the Parmesan, then the oil, a little at a time. Add black pepper and taste it for salt.
 time: 5
 done: It drops slowly from a spoon.
 planb: Too thick for pasta | Stir in hot pasta water, 1 tbsp at a time, just before serving. Never cook the pesto.
-keep: 4 days in the fridge, under a thin layer of oil. Never at room temperature: garlic in oil can grow botulism bacteria that you cannot see or smell. Freezes for 3 months.
+keep: 3 days in the fridge, under a thin layer of oil. Never at room temperature: garlic in oil can grow botulism bacteria that you cannot see or smell. Freezes for 3 months.
+tip: 80 g of this pesto is enough for 100 g of dry pasta for one.
 
 # Chimichurri
 kind: sauce
@@ -15388,6 +15649,9 @@ total: 590
 active: 20
 level: easy
 source: W | Chimichurri
+made: Oil, vinegar, herbs, spices, salt and the two rests of 30 minutes follow Wikibooks, which also chills the sauce overnight or, better, for a few days.
+made: Wikibooks leaves the chilli to taste. The 1 tsp of flakes is Claude's, and so are the 60 g for its one bunch of parsley.
+made: The limit of 4 days in the fridge was added by Claude, because raw garlic lies in the oil.
 also: parsley, steak sauce, grilled meat, marinade, oregano, vinegar
 about: Chopped parsley, onion and garlic in oil and vinegar, rested overnight, for grilled meat.
 taste: Loose, sharp, garlicky parsley oil that cuts through fatty meat.
@@ -15434,6 +15698,8 @@ total: 30
 active: 15
 level: easy
 source: P | salsa-verde
+made: Tomatillos, chillies, garlic, onion, oil and both cooking times follow Public Domain Recipes. It names coriander without an amount; the 15 g are Claude's.
+made: Half of its teaspoon of salt waits until the end. The 5 minutes of cooling before the blender and the plan with green tomatoes were added by Claude.
 also: green salsa, tomatillos, tacos, enchiladas, jalapeño
 about: Boiled tomatillos and green chillies, blended with coriander, then fried until thick.
 taste: Tart and green with a lively chile burn, thickened by frying.
@@ -15478,6 +15744,8 @@ total: 45
 active: 15
 level: easy
 source: W | Pico_de_Gallo
+made: Tomato, onion, coriander, lime, garlic, pepper and the 30 minutes of standing follow Wikibooks. Its 1½ tbsp of chopped chilli is one or two jalapeños.
+made: Wikibooks leaves the hot sauce to taste; the 1 tsp is Claude's. It goes in after the rest here, once the extra juice is poured off.
 also: fresh tomato salsa, salsa fresca, tacos, jalapeño, lime
 about: Raw tomato, onion, chilli and coriander, chopped small and dressed with lime.
 taste: Juicy crunch of raw tomato and onion, limey with a chile nip.
@@ -15520,6 +15788,9 @@ total: 15
 active: 15
 level: easy
 source: W | Guacamole_I
+made: Avocados, pico de gallo, lime, garlic and oil follow Wikibooks, which mashes one part and folds in the rest until there are more chunks than mash.
+made: Wikibooks uses three jalapeños, one of them chopped very finely. That is hot for most tables, so here you start with one.
+made: Wikibooks reports three days in the fridge thanks to the oil. The 1 day given here is Claude's safer limit.
 also: avocado dip, tortilla chips, tacos, jalapeño, lime
 about: Avocado, half mashed and half in chunks, with lime, chilli and garlic.
 taste: Buttery, lumpy and cool, with lime zing and green chile heat.
@@ -15555,12 +15826,16 @@ keep: 1 day in the fridge, with film pressed onto the surface. Scrape off any br
 # Barbecue sauce (Kansas City style)
 kind: sauce
 from: United States
+region: Kansas City
 diet: none
 serves: makes 500 ml
 total: 30
 active: 10
 level: easy
 source: W | Barbecue_Sauce_(Kansas_City-style)
+made: All eleven ingredients, their amounts and the 20 minutes on low heat follow Wikibooks.
+made: Wikibooks puts everything in the pan at once. Warming it until the sugar has dissolved, before it simmers, is Claude's addition, so that nothing catches.
+made: The plans without liquid smoke or Worcestershire sauce and the 2 weeks in the fridge are Claude's.
 also: bbq sauce, ribs, pulled pork, ketchup, smoky, sweet
 about: Ketchup, brown sugar, Worcestershire sauce and smoke, simmered into a thick, sweet glaze.
 taste: Clingy, molasses-like sweetness with vinegar tang and a campfire note.
@@ -15606,6 +15881,8 @@ total: 5
 active: 5
 level: easy
 source: W | Basic_Vinaigrette
+made: Two tablespoons of vinegar, six of oil and 2 tsp of mustard are Wikibooks' recipe, the classic one part to three.
+made: Wikibooks seasons at the end. Claude puts the first pinch of salt into the vinegar, because salt does not dissolve in oil.
 also: salad dressing, French dressing, mustard, red wine vinegar, olive oil
 about: One part vinegar to three parts oil, held together with mustard.
 taste: Sharp, mustardy and oily, thin enough to gloss every leaf.
@@ -15642,6 +15919,9 @@ total: 260
 active: 20
 level: easy
 source: W | Tzatziki
+made: Yogurt, garlic, oil, cucumbers, dill, 3 hours of draining and 1 hour in the fridge follow Wikibooks.
+made: Wikibooks calls its 4 tbsp of lemon juice optional. This starts with 2, and you add the rest if you want it sharper.
+made: Wikibooks salts and drains the cucumber too; ½ tsp, 30 minutes and wringing it out in a cloth are Claude's details.
 also: yogurt sauce, cucumber, garlic, dill, gyros, meze
 about: Thick drained yogurt with garlic, olive oil, dill and salted cucumber.
 taste: Cold, thick and tangy, with raw garlic bite, cucumber crunch and dill.
@@ -15684,6 +15964,9 @@ total: 35
 active: 20
 level: easy
 source: P | hummus
+made: Tahini whipped with ice water, 10 minutes for the garlic in lemon juice and 20 minutes of boiling for canned chickpeas follow Public Domain Recipes.
+made: That page lists ½ tsp of bicarbonate of soda and then uses 1 tsp. This takes ½ tsp, so that no soapy taste is left.
+made: It keeps hummus for up to a week. The 4 days here are Claude's limit, because of the raw garlic.
 also: chickpea dip, garbanzo beans, tahini, meze, spread
 about: Soft-boiled chickpeas blended with whipped tahini, lemon, garlic and cumin.
 taste: Silky, earthy chickpea with toasted sesame, lemon and a little garlic.
@@ -15704,7 +15987,7 @@ tools: saucepan; sieve; blender; spatula; Shallow bowl
 time: 20 wait
 heat: medium-high
 done: The skins float off and a chickpea squashes to cream between two fingers.
-planb: Only dried chickpeas | Soak 120 g in cold water for 8 to 12 hours, then drain. Boil them with the soda for 45 to 90 minutes, until they squash easily.
+planb: Only dried chickpeas | Soak 120 g in cold water for 8 to 12 hours, then drain. Boil them with the soda until they squash easily, 45 minutes at the earliest, 2 hours or more if they are old.
 2. Meanwhile blend the garlic, lemon juice and salt. Let this stand for 10 minutes, so that the garlic loses its bite.
 time: 10 wait
 planb: No blender | Crush the garlic and whisk it by hand with the lemon juice, then with the tahini and water. Push the hot chickpeas through a sieve with a spoon and whisk them in.
@@ -15734,6 +16017,9 @@ total: 50
 active: 20
 level: easy
 source: W | Baba_Ganoush
+made: Aubergine, tahini, garlic, lemon, oil, salt and the turning under the grill every 3 to 4 minutes follow Wikibooks.
+made: Wikibooks gives no cooking time, only a burnt skin and soft flesh. The 25 minutes under the grill and the plans with flame or oven are Claude's.
+made: Wikibooks catches the juice in a pan and throws it away. Draining the slit aubergine for 10 minutes more was added by Claude.
 also: aubergine dip, eggplant, tahini, smoky, meze
 about: Aubergine charred until the flesh collapses, mixed with tahini, lemon and garlic.
 taste: Soft, smoky aubergine pulp, lemony with a faintly bitter sesame finish.
@@ -15778,6 +16064,8 @@ total: 40
 active: 10
 level: easy
 source: W | Raita
+made: Yogurt, cucumber, mint and onion are Wikibooks' small amounts, enough beside curry for two.
+made: Wikibooks gives no amounts for salt, cumin and chilli powder, and no time in the fridge. The pinches and the 30 minutes are Claude's.
 also: yogurt sauce, cucumber, mint, curry side, cooling
 about: Cold yogurt with grated cucumber, mint and cumin, to cool a hot curry.
 taste: Cooling, runny yogurt with watery crunch, mint and a dusting of spice.
@@ -15812,36 +16100,42 @@ keep: 1 day in the fridge, covered. Stir in the water that rises to the top.
 kind: sauce
 from: Vietnam
 diet: none
-serves: makes 450 ml
+serves: makes 250 ml
 total: 10
 active: 10
 level: easy
 source: W | Vietnamese_Fish_Dipping_Sauce_(N%C6%B0%E1%BB%9Bc_m%E1%BA%AFm_pha)
+ref: Nước chấm, Saveur | https://www.saveur.com/article/Recipes/Nuoc-Cham-Vietnamese-Dipping-Sauce/
+ref: Vietnamese dressing (nuoc mam cham), SBS Food | https://www.sbs.com.au/food/recipe/vietnamese-dressing-nuoc-mam-cham/ffc7ltm6r
+made: Wikibooks stretches 60 ml of fish sauce with 360 ml of water, 1 tbsp of lemon juice and 1 tbsp of sugar. That is thin and hardly sour.
+made: Fish sauce, lime juice, sugar and warm water are now three quarters of the amounts that Andrea Nguyen gives in Saveur, with her garlic and chillies.
+made: SBS Food takes about the same water and sugar for 60 ml of fish sauce, and rice vinegar with a little lime juice. That is the plan B.
 also: nuoc mam pha, fish sauce, spring rolls, summer rolls, garlic, chilli
-about: Thin, salty and sour table sauce of fish sauce, lemon, garlic and chilli.
-taste: Watery, funky-salty and lemon-sour, a little sweet, with chile and raw garlic.
+about: Thin table sauce of fish sauce, lime, sugar, garlic and chilli, for rolls and noodles.
+taste: Watery, funky-salty and lime-sour, clearly sweet, with chile and raw garlic.
 feel: salty,sour,sweet
 family: Asian sauces
-tools: bowl; whisk; chef; board
-- 1 tbsp | sugar
-- 360 ml | water
+tools: bowl; whisk; chef; board; juicer
+- 28 g | sugar | 2¼ tbsp
+- 120 ml | water | warm
+- 60 ml | lime juice | from 2 to 3 limes
 - 60 ml | fish sauce
-- 1 tbsp | lemon juice | or lime juice
-- 2 cloves | garlic | very finely chopped or pressed
-- ½ tsp | sambal oelek | or another plain chilli paste
-1. Put the sugar in a bowl. Add 100 ml of the water, hot from the kettle, and stir until the sugar has dissolved.
-time: 1
-2. Add the rest of the water, cold, then the fish sauce and lemon juice.
-time: 1
-planb: Neither lemon nor lime | Use 1 tbsp rice vinegar or cider vinegar.
-3. Chop the garlic very finely. Stir it in with the sambal oelek.
+- 2 cloves | garlic | finely chopped
+- 1 to 2 | bird's eye chillies | thinly sliced, or ½ tsp sambal oelek
+1. Stir the sugar into the warm water and the lime juice until it has dissolved.
+time: 2
+done: Nothing crunches under the spoon.
+planb: Only one lime | Use 2 tbsp of lime juice and 60 ml of rice vinegar, as SBS Food does.
+2. Stir in the fish sauce.
+time: 0.5
+3. Chop the garlic very finely, slice the chillies thinly, and stir both in. Wash your hands before you touch your eyes.
 time: 4
-planb: No sambal oelek | Use ½ small red chilli, finely chopped, or a pinch of chilli flakes.
-planb: Raw garlic is too strong | Boil the finished sauce for 1 minute and let it cool. Open the window, because the smell is strong.
-4. Taste, and wait 5 minutes for the garlic to come through. Serve in small bowls.
-time: 5 wait
+planb: Raw garlic is too strong | Pour 2 tbsp of the warm water over it, wait 5 minutes and drain it before it goes into the sauce.
+planb: No fresh chillies | Use ½ tsp of sambal oelek or a pinch of chilli flakes.
+4. Taste, adjust, and serve it in small bowls.
+time: 2
 done: Salty, sour and sweet, with no one taste on top.
-planb: Out of balance | Too salty: add 2 tbsp water. Flat: 1 tsp lemon juice. Too sharp: 1 tsp sugar.
+planb: Out of balance | Too salty: 1 tbsp of water. Flat: 1 tsp of lime juice. Too sharp: 1 tsp of sugar.
 veggie: Use 60 ml light soy sauce or a vegan fish sauce.
 keep: 5 days in the fridge in a closed jar. It has raw garlic in it, so do not leave it at room temperature for more than 2 hours.
 
@@ -15849,97 +16143,120 @@ keep: 5 days in the fridge in a closed jar. It has raw garlic in it, so do not l
 kind: sauce
 from: Thailand
 diet: none
-serves: makes 200 g
-total: 30
-active: 30
+serves: makes 180 g
+total: 65
+active: 35
 level: medium
 source: W | Thai_Red_Curry_Paste
-also: prik gaeng phet, red chilli, lemongrass, shrimp paste, coconut curry
-about: Red chillies, lemongrass, garlic and shrimp paste, ground for coconut curries.
+ref: Thai red curry paste, Hot Thai Kitchen | https://hot-thai-kitchen.com/red-curry-paste/
+ref: Thai red curry paste, RecipeTin Eats | https://www.recipetineats.com/thai-red-curry-paste/
+made: Wikibooks pounds fresh chillies with onion, ginger and oil. Hot Thai Kitchen and RecipeTin Eats use dried chillies, shallots, galangal and lime zest, so the paste now follows them.
+made: Amounts and the order of pounding are Hot Thai Kitchen's. Shaking out the seeds and the soaking water for the blender come from RecipeTin Eats.
+made: Wikibooks keeps it for a month. RecipeTin Eats says 3 days in the fridge, and with raw garlic in it that is the limit here.
+also: prik gaeng phet, dried chillies, galangal, lemongrass, shrimp paste, coconut curry
+about: Dried red chillies, lemongrass, galangal, garlic and shrimp paste, pounded for coconut curries.
 taste: Fierce, concentrated paste, salty from shrimp and fragrant with lemongrass.
 feel: spicy,savoury
 family: Curry pastes
-tools: chef; board; grater; mortar; Clean jar with a lid
-- 12 | small red chillies | stalks removed, chopped
+tools: chef; board; bowl; grater; frying; mortar; Clean jar with a lid
+- 20 g | mild dried red chillies | such as guajillo
+- 10 g | hot dried red chillies | such as Thai or arbol
+- 2 tsp | coriander seeds
+- 1 tsp | cumin seeds
+- ½ tsp | white peppercorns
 - 1 stalk | lemongrass
-- 3 cloves | garlic
-- 1 | small onion | finely chopped
-- 1 tbsp | fresh ginger | grated
-- 2 tbsp | fresh coriander | leaves and stems, chopped
-- 1 pinch | ground cumin
-- 1 tbsp | shrimp paste | trassi or kapi
-- 2 tbsp | neutral oil
-1. Peel the hard outer leaves off the lemongrass. Slice only the pale lower 10 cm, as thinly as you can.
-time: 3
-planb: No lemongrass | Use the finely grated zest of 1 lemon or 2 limes, only the coloured part.
-2. Chop the chillies, garlic and onion finely. Wear gloves, or wash your hands with soap at once, and do not touch your eyes.
-time: 6
-planb: No fresh red chillies | Soak 8 large dried red chillies in hot water for 20 minutes. Drain them, take out the seeds and chop them.
-planb: Too hot for you | Take the seeds and white ribs out of all the chillies, or use half chillies and half red bell pepper.
-3. Crush the chillies, garlic, lemongrass and onion in the mortar, a little at a time.
-time: 12
-done: You see no more threads of lemongrass.
-planb: No mortar | Blend everything with the oil and 2 tbsp water for 2 to 3 minutes. Scrape down the sides often.
-4. Add the ginger, coriander, cumin and shrimp paste, and keep grinding.
-time: 5
-done: A moist, even, red paste.
-planb: No shrimp paste | Use 4 anchovy fillets, mashed, or stir 1 tbsp fish sauce into the finished curry.
-5. Mix in the oil and fill the paste into a clean, small jar. Put it in the fridge at once.
+- 2 tbsp | galangal | 15 g, finely chopped
+- 10 | coriander stems | or 4 coriander roots, chopped
+- 2 tsp | makrut lime zest | or zest of an ordinary lime
+- 6 cloves | garlic | chopped
+- 70 g | shallots | chopped
+- 1 tsp | coarse salt
+- 2 tsp | shrimp paste | kapi
+1. Cut the mild and the hot chillies open and shake out the seeds. Soak the chillies in hot water for 30 minutes, then drain and squeeze them dry. Keep the water. Do not touch your eyes.
+time: 30 wait
+done: They are soft and bend without cracking.
+planb: No dried chillies | Use 12 small fresh red chillies, as Wikibooks does, and take out the seeds. The paste is wetter, sharper and lighter in colour.
+planb: Too hot for you | Use 30 g of mild chillies and no hot ones.
+2. Toast the coriander and cumin seeds in a dry pan, shaking it. Grind them with the white peppercorns in the mortar and tip the powder onto a plate.
+time: 4
+heat: medium
+done: The seeds smell strong and the first ones jump.
+planb: Only ground spices | Use ½ tsp each of ground coriander and ground cumin, and a pinch of white pepper. Do not toast them.
+3. Peel the hard leaves off the lemongrass and slice only its lower half, very thinly. Chop the galangal, coriander stems, garlic and shallots finely.
+time: 8
+planb: No galangal | Use 1 tbsp of grated fresh ginger and 1 tsp more lime zest. It is softer and less piney.
+planb: No lemongrass | Use the finely grated zest of 1 lemon, only the yellow part.
+4. Crush the chillies with the salt until they look mashed. Add the ground spices and crush to a fine paste.
+time: 7
+planb: No mortar | Blend everything together with 60 ml of the soaking water for about 1 minute. Scrape down the sides often.
+5. Crush in the lemongrass, galangal, coriander stems and lime zest until fine, then the garlic and shallots, and last the shrimp paste.
+time: 14
+done: A moist, even, red paste without threads of lemongrass.
+planb: No shrimp paste | Use 2 tsp of light miso, or stir 1 tbsp of fish sauce into the finished curry.
+6. Fill it into a clean, small jar and put it in the fridge at once.
 time: 2
-veggie: Use 1 tbsp light miso for the shrimp paste.
-keep: 4 days in the fridge. Never at room temperature: raw garlic in oil can grow botulism bacteria that you cannot see or smell. To keep it longer, freeze it by the spoonful for 3 months.
-tip: Do not eat the paste raw. Fry 2 tbsp of it in oil for 2 minutes, until it smells strong, then add coconut milk. That is enough for four.
+veggie: Use 2 tsp light miso for the shrimp paste.
+keep: 3 days in the fridge, 3 months in the freezer in two portions. It has raw garlic in it: never leave it at room temperature.
+tip: Half of it is enough for a curry for four. Fry it in a little oil until it smells strong before the coconut milk goes in.
 
 # Thai green curry paste
 kind: sauce
 from: Thailand
 diet: none
-serves: makes 200 g
+serves: makes 130 g
 total: 35
 active: 35
 level: medium
 source: W | Thai_Green_Curry_Paste
-also: kaeng khiao wan, green chilli, lemongrass, shrimp paste, coconut curry
-about: Green chillies, lemongrass, spring onion and toasted spices, ground for coconut curries.
+ref: Thai green curry paste, Hot Thai Kitchen | https://hot-thai-kitchen.com/green-curry-paste/
+ref: Thai green curry paste, RecipeTin Eats | https://www.recipetineats.com/thai-green-curry-paste-recipe/
+made: Wikibooks has caraway, cloves and a whole tablespoon of nutmeg in it. Neither Hot Thai Kitchen nor RecipeTin Eats uses them, so they are gone.
+made: The amounts are Hot Thai Kitchen's, half very hot and half mild chillies, with galangal, lime zest and coriander stems. It is one curry for 4 to 6 people.
+made: The coriander leaves in the plan B and the 2 days in the fridge come from RecipeTin Eats. Wikibooks says a month.
+also: kaeng khiao wan, green chilli, galangal, lemongrass, shrimp paste, coconut curry
+about: Green chillies, lemongrass, galangal and lime zest, pounded with toasted spices for coconut curries.
 taste: Searing fresh-chile heat, citrusy and aromatic, with toasted seed warmth.
 feel: spicy,herby,fresh
 family: Curry pastes
 tools: chef; board; grater; frying; mortar; Clean jar with a lid
-- 1 tbsp | coriander seeds
-- 1 tbsp | cumin seeds | or caraway seeds, for an aniseed note
-- 4 | whole cloves
-- ½ tsp | nutmeg | freshly grated
-- 2 stalks | lemongrass
-- 16 | small green chillies | stalks removed, chopped
-- 3 cloves | garlic | chopped
-- 3 | spring onions | chopped
-- 1 tbsp | fresh ginger | grated
-- 1 tbsp | shrimp paste | trassi or kapi
-- 3 tbsp | neutral oil
-1. Toast the coriander seeds, cumin seeds and cloves in a dry frying pan, shaking it.
-time: 2
+- 2 tsp | coriander seeds
+- 1 tsp | cumin seeds
+- ½ tsp | white peppercorns
+- 15 g | small hot green chillies | Thai or serrano
+- 15 g | mild green chillies | long ones, or green pepper
+- 1 tsp | coarse salt
+- 15 | Thai basil leaves | optional, for a greener colour
+- 3 tbsp | lemongrass | lower half of 2 stalks, thinly sliced
+- 1½ tbsp | galangal | finely chopped
+- 2 tsp | makrut lime zest | or zest of ½ ordinary lime
+- 4 | coriander stems | or 2 coriander roots, chopped
+- 3 tbsp | shallots | finely chopped
+- 2 tbsp | garlic | finely chopped, about 5 cloves
+- 1 tsp | shrimp paste | kapi
+1. Toast the coriander and cumin seeds in a dry frying pan, shaking it. Grind them with the white peppercorns in the mortar and tip the powder onto a plate.
+time: 5
 heat: medium
 done: They smell strong and the first seeds jump.
-planb: Only ground spices | Use 2 tsp ground coriander, 2 tsp ground cumin and a pinch of ground cloves. Do not toast them, and add them with the ginger.
-2. Grind the toasted spices to a powder in the mortar. Stir in the nutmeg and tip everything onto a plate.
-time: 4
-planb: Nothing to grind with | Put the toasted spices in a strong bag and crush them with a rolling pin or a heavy pan, for about 3 minutes.
-3. Peel the hard outer leaves off the lemongrass and slice the pale lower 10 cm very thinly. Chop the chillies, garlic and spring onions. Wear gloves.
-time: 8
-planb: No lemongrass | Use the finely grated zest of 2 lemons or 3 limes, only the coloured part.
-planb: Too hot for you | Use 8 small chillies and ½ green bell pepper, and take out all the seeds.
-4. Crush the chillies, garlic, lemongrass and spring onions in the mortar, a little at a time.
-time: 12
+planb: Only ground spices | Use 1 tsp each of ground coriander and ground cumin and ¼ tsp of white pepper. Do not toast them.
+2. Put on gloves and chop both kinds of chillies. Chop the lemongrass, galangal, coriander stems, shallots and garlic as finely as you can.
+time: 11
+planb: Too hot for you | Scrape the seeds and white ribs out of all the chillies. You can add heat to the curry later.
+planb: No galangal | Use 1 tbsp of grated fresh ginger and 1 tsp more lime zest.
+3. Crush the chillies with the salt until mostly fine. If it gets slippery, add a spoon of the ground spices. Crush in the basil leaves.
+time: 6
+planb: No mortar | Blend everything with 2 to 3 tbsp of water in a small blender. Scrape down the sides often.
+4. Add the lemongrass, galangal, lime zest and coriander stems, and crush them to a fine paste.
+time: 7
 done: You see no more threads of lemongrass.
-planb: No mortar | Blend everything with the oil and 2 tbsp water for 2 to 3 minutes. Scrape down the sides often.
-5. Add the ground spices, ginger and shrimp paste, and keep grinding until the paste is even.
+5. Add the shallots, the garlic and the rest of the ground spices and crush until smooth. Work in the shrimp paste.
 time: 5
-planb: The paste looks brown | Grind in 15 g fresh coriander, leaves and stems. It makes the paste greener and fresher.
-6. Mix in the oil and fill the paste into a clean, small jar. Put it in the fridge at once.
-time: 2
-veggie: Use 1 tbsp light miso for the shrimp paste.
-keep: 4 days in the fridge. Never at room temperature: raw garlic in oil can grow botulism bacteria that you cannot see or smell. To keep it longer, freeze it by the spoonful for 3 months.
-tip: Do not eat the paste raw. Fry 2 tbsp of it in oil for 2 minutes, until it smells strong, then add coconut milk. That is enough for four.
+planb: The paste looks dull | Grind in a small handful of coriander leaves, about 5 g. It makes the paste greener and fresher.
+planb: No shrimp paste | Use 1 tsp of light miso, or stir 1 tbsp of fish sauce into the finished curry.
+6. Fill it into a clean, small jar and put it in the fridge at once.
+time: 1
+veggie: Use 1 tsp light miso for the shrimp paste.
+keep: 2 days in the fridge, 1 month in the freezer. It has raw garlic in it: never leave it at room temperature.
+tip: Fry the paste in a little oil or thick coconut cream until it smells strong, before the rest of the coconut milk goes in.
 
 # Mushroom sauce
 kind: sauce
@@ -15950,6 +16267,9 @@ total: 30
 active: 30
 level: easy
 source: W | Mushroom_Sauce
+made: Mushrooms, onion, wine, crème fraîche, parsley and the order of work follow Wikibooks, which fries the mushrooms for 3 to 4 minutes.
+made: Wikibooks lists a whole tablespoon each of salt and pepper, far too much for four. This takes ½ tsp of each.
+made: The crème fraîche is only warmed for 2 minutes, not boiled. That, and the ways to save a grainy sauce, are Claude's.
 also: button mushrooms, crème fraîche, white wine, steak sauce, pasta sauce
 about: Sliced mushrooms in white wine and crème fraîche, for steak, chicken or pasta.
 taste: Earthy sliced mushrooms in a velvety, winey cream with slight tartness.
@@ -16000,6 +16320,9 @@ total: 20
 active: 20
 level: easy
 source: W | Brown_Gravy
+made: Onion, oil, flour, stock and yeast extract follow Wikibooks. It allows vegetable, beef or mushroom stock; this takes vegetable stock and stays vegan.
+made: Wikibooks starts with 1 tsp of salt. Here it is ¼ tsp, because stock and yeast extract are already salty.
+made: Wikibooks stops when the gravy simmers. Claude lets it bubble for 5 minutes, so that the flour loses its raw taste.
 also: onion gravy, roast dinner, mashed potatoes, vegetable stock, yeast extract
 about: Browned onion and flour with stock and yeast extract, for a gravy without a roast.
 taste: Smooth, salty and oniony, with a meaty taste despite having no meat.
@@ -16045,6 +16368,9 @@ total: 30
 active: 30
 level: medium
 source: W | Cr%C3%A8me_Anglaise
+made: Milk, four egg yolks, 85 g of sugar and whisking half of the hot milk into the yolks first follow Wikibooks.
+made: Wikibooks cooks it over medium heat and tests it with a finger on the spatula. The low heat and the 82 to 84 °C were added by Claude.
+made: Wikibooks strains it and then stands it in ice. Here the cold bowl is ready before cooking starts, because this sauce curdles within seconds.
 also: custard, vanilla sauce, dessert sauce, egg yolk, milk
 about: Thin vanilla custard of milk, egg yolks and sugar, for cakes, fruit and puddings.
 taste: Pourable cold or warm custard, silky, sweet and speckled with vanilla.
@@ -16086,30 +16412,36 @@ total: 50
 active: 20
 level: medium
 source: W | Caramel_Sauce_I
+ref: Sauce caramel liquide, 750g | https://www.750g.com/sauce-caramel-liquide-r99862.htm
+ref: Le caramel et sa décuisson, Chef Simon | https://chefsimon.com/gourmets/chef-simon/recettes/le-caramel-et-sa-decuisson
+ref: Caramel sauce, Natasha's Kitchen | https://natashaskitchen.com/easy-caramel-sauce-recipe/
+made: Boiling sugar and water without stirring, then loosening the caramel with more water, follows 750g and Chef Simon. The creamy plan B is from Natasha's Kitchen.
+made: 750g loosens it with as much water as sugar and boils it down, Chef Simon a third of the sugar's volume. The 150 ml are Claude's middle way.
+made: Wikibooks pours 1.2 litres of boiling water on 480 g of sugar, far too thin for a sauce. Only its boiling water and 3 minutes of simmering are kept.
 also: burnt sugar, liquid caramel, dessert sauce, ice cream, flan
-about: Dark melted sugar loosened with boiling water, for ice cream, flan and pancakes.
+about: Dark sugar syrup loosened with boiling water, for ice cream, flan and pancakes.
 taste: Runny amber syrup, sweet first, then toasty and pleasantly bitter.
 feel: sweet,bitter
-tools: Kettle; Heavy pan with high sides; Long-handled spoon; Clean jar
+tools: Kettle; Heavy pan with high sides; whisk; Clean jar
 - 240 g | sugar
-- 150 ml | water | boiling
-1. Boil the water in a kettle and keep it hot. Put on long sleeves and keep children away. Melted sugar is far hotter than boiling water and sticks to the skin.
+- 230 ml | water | 80 ml cold, 150 ml boiling
+1. Boil 150 ml of the water in a kettle and keep it hot. Put on long sleeves and keep children away. Melted sugar is far hotter than boiling water and sticks to the skin.
 time: 3
-2. Spread the sugar in a wide, heavy pan with high sides. When the edges turn liquid, stir slowly until all of it has melted.
+2. Put the sugar in a heavy pan with high sides and pour the 80 ml of cold water over it. Bring it to the boil. Do not stir, only tilt the pan now and then.
 time: 9
 heat: medium
-done: A clear, golden liquid with no grains left.
-planb: The sugar forms lumps | Turn the heat to low and keep stirring. The lumps melt within a few minutes.
-planb: Melting it dry goes wrong | Start again: put the sugar in the pan with 60 ml water. Do not stir. Boil it until it is golden, about 8 minutes.
-3. Cook it a little longer, until the colour is right, then take the pan off the heat at once.
-time: 1
+done: The bubbles get big and slow, and the edge turns blond.
+planb: The sugar goes grainy | Add 3 tbsp of water, put a lid on for 1 minute and let it boil again. The steam washes the grains down.
+planb: You prefer it without water | Melt the sugar dry, as Wikibooks does, stirring slowly over medium heat for about 9 minutes, until no grain is left.
+3. Stay with it now and swirl the pan until the colour is right, then take it off the heat at once.
+time: 2
 heat: medium
 done: The colour of a copper coin. The first wisp of smoke means stop.
 planb: It has turned black | Burnt sugar stays bitter. Let it cool in the pan, dissolve it with hot water, and start again.
-4. Off the heat, add the boiling water a little at a time. Stand back and use a long spoon. It spits and steams hard.
+4. Off the heat, pour in the boiling water a little at a time. Stand back and use a long whisk. It spits and steams hard.
 time: 2
-planb: You want it creamy | Instead of the water, add 150 ml hot cream just as carefully, then 40 g butter and a pinch of salt. Keep it 2 weeks in the fridge at most.
-5. Put the pan back on the heat and simmer for 3 minutes, stirring.
+planb: You want it creamy | Leave out the hot water. Whisk in 100 g of butter in pieces, then 140 ml of warm cream and 1 tsp of salt. Keep it 2 weeks in the fridge.
+5. Put the pan back on the heat and simmer for 3 minutes, whisking.
 time: 3
 heat: low
 done: All the hard bits of caramel have dissolved.
@@ -16122,41 +16454,48 @@ keep: 1 month in the fridge in a clean, closed jar. Warm it for a moment if it i
 kind: sauce
 from: United States
 diet: vegetarian
-serves: makes 300 ml
-total: 12
-active: 10
+serves: makes 450 ml
+total: 14
+active: 12
 level: easy
 source: W | Hot_Fudge
-also: chocolate sauce, ice cream, sundae, cocoa, dessert sauce
-about: Cocoa, sugar and milk boiled for a minute, then beaten with butter, for ice cream.
-taste: Thick, hot, gritty-smooth chocolate that turns chewy on cold ice cream.
+ref: Hot fudge sundae, Akis Petretzikis | https://akispetretzikis.com/en/recipe/1613/pagwto-me-spitikh-khrhthra-kai-sokolata-fudge
+ref: Hot fudge sauce, Saveur | https://www.saveur.com/article/Recipes/Hot-Fudge/
+made: Wikibooks boils 1½ tbsp of cocoa with 1½ cups of sugar and has no chocolate at all. That is mostly sugar, so the sauce was rebuilt.
+made: Chocolate, butter, sugar, syrup, cocoa and water are Akis Petretzikis' amounts. Saveur has the same build, with unsweetened chocolate and more butter, and boils it for 10 minutes.
+made: Salt, vanilla, the short rest and beating with a spoon come from Wikibooks. The 2 minutes of boiling are Claude's; Akis only brings the syrup to the boil.
+also: chocolate sauce, ice cream, sundae, cocoa, dark chocolate, dessert sauce
+about: Dark chocolate, cocoa, sugar and syrup boiled into a glossy sauce, poured hot over ice cream.
+taste: Thick, hot, dark chocolate, sweet and glossy, turning chewy on cold ice cream.
 feel: sweet,rich
-tools: saucepan; whisk
-- 1½ tbsp | cocoa powder | unsweetened
-- 300 g | sugar
+tools: saucepan; whisk; chef; board
+- 150 g | sugar
+- 1 tbsp | cocoa powder | unsweetened
 - 1 pinch | salt
-- 120 ml | whole milk
-- 10 g | butter
-- ½ tsp | vanilla extract
-1. Whisk the cocoa, sugar and salt together in a saucepan, dry, until you see no lumps. Then stir in the milk. Use a pan three times as deep as the mixture.
-time: 2
-planb: No milk | Use 120 ml single cream or oat drink. Water also works, with 10 g more butter.
-2. Bring it to a full boil, stirring, which takes about 4 minutes.
+- 140 g | glucose syrup | or light corn syrup
+- 160 ml | water
+- 130 g | dark chocolate | about 55 % cocoa, chopped
+- 20 g | butter
+- 1 tsp | vanilla extract
+1. Whisk the sugar, cocoa powder and salt together in a saucepan, dry, until you see no lumps. Stir in the glucose syrup and the water.
+time: 3
+planb: No glucose syrup | Use 140 g of golden syrup or mild honey. Do not replace it with sugar: the syrup keeps the sauce smooth.
+2. Bring it to a full boil, stirring.
 time: 4
 heat: medium
 done: The bubbles rise and do not sink when you stir.
 planb: It rises over the edge | Lift the pan off the heat until it sinks, then go on with lower heat.
-3. Let it boil hard for 1 minute.
-time: 1
+3. Boil it for 2 minutes and keep stirring.
+time: 2
 heat: medium
-4. Turn off the heat. Add the butter and vanilla, and leave it alone for 2 minutes.
+4. Take the pan off the heat. Add the chocolate, butter and vanilla, and leave it alone for 2 minutes.
 time: 2 wait
 5. Beat with a spoon until smooth. Let it cool a little before you pour it: boiling sugar burns badly.
 time: 2
 done: Glossy, and it runs slowly off the spoon.
-planb: It turns grainy or hard | Add 2 tbsp milk and warm it on low heat, stirring, until it is smooth again.
-keep: 1 week in the fridge. It sets hard and may turn sugary. Warm it slowly with 1 to 2 tbsp milk.
-tip: For a darker sauce that is less sweet, use 4 tbsp cocoa and 50 g less sugar.
+planb: Too thin for you | Simmer it over low heat for 3 to 5 minutes, stirring along the bottom. It also thickens as it cools.
+planb: It turns grainy or hard | Add 2 tbsp of hot water and warm it on low heat, stirring, until it is smooth again.
+keep: 1 week in the fridge in a closed jar. It sets firm. Warm it slowly before you pour it.
 
 # Chilli oil
 kind: sauce
@@ -16167,6 +16506,11 @@ total: 85
 active: 20
 level: medium
 source: W | Chili_Oil
+ref: How to make chili oil, The Woks of Life | https://thewoksoflife.com/how-to-make-chili-oil/
+ref: Homemade rayu, Sudachi | https://sudachirecipes.com/homemade-rayu/
+made: Oil, flakes, Sichuan pepper and paprika follow Wikibooks. It cooks the chillies until they are black, which tastes burnt; here they stay dark red.
+made: 120 to 135 °C is what The Woks of Life gives for dry flakes. Its test with a few flakes first and its salt were taken over too.
+made: The Woks of Life uses up to twice as many flakes for the same oil. Sudachi takes 2 tbsp of chilli powder and 5 pods for 250 ml.
 also: chili oil, Sichuan, dumplings, noodles, dim sum, hot oil
 about: Chilli flakes and Sichuan pepper steeped in hot oil until it turns deep red.
 taste: Red, slick and burning, with crunchy flakes and lip-numbing pepper.
@@ -16178,6 +16522,7 @@ tools: frying; chef; board; deep; thermo; Long-handled spoon; Clean jar
 - 480 ml | neutral oil | sunflower, rapeseed or groundnut
 - 45 g | chilli flakes
 - 2 tsp | hot paprika
+- 1 tsp | salt
 1. Open a window. Toast the dried chillies and the peppercorns in a dry frying pan, stirring all the time. Then chop the chillies.
 time: 4
 heat: medium
@@ -16187,7 +16532,8 @@ planb: No Sichuan peppercorns | Use 1 star anise and a 3 cm piece of cinnamon st
 2. Heat the oil in a dry, deep pan, no more than half full. Do not leave it alone. If it smokes, turn off the heat. Never put water on hot oil.
 time: 6
 heat: medium
-done: 130 to 140 °C. One chilli flake fizzes gently and stays red.
+done: 120 to 135 °C. One chilli flake fizzes gently and stays red.
+planb: No thermometer | Drop in one chilli flake every 30 seconds. The oil is ready when the flake sizzles at once and is still red after 10 seconds.
 planb: The test flake turns black | The oil is too hot. Take it off the heat for 5 minutes, then test again with a new flake.
 3. Take the pan off the heat. Carefully stir in the chilli flakes, chopped chillies and peppercorns. It foams up.
 time: 1
@@ -16196,7 +16542,7 @@ time: 5
 heat: low
 done: The oil is deep red. The flakes are dark red, not black.
 planb: The flakes turned black | The oil will be bitter. Strain them out at once. Let the oil cool for 5 minutes, then steep 20 g new flakes in it off the heat.
-5. Off the heat, stir in the hot paprika. Let the oil cool completely.
+5. Off the heat, stir in the hot paprika and the salt. Let the oil cool completely.
 time: 60 wait
 6. Fill it into a clean, dry jar, with the flakes or without.
 time: 3
@@ -16207,12 +16553,15 @@ keep: 3 months in the fridge. Use a dry spoon. Never put fresh garlic, ginger or
 kind: sauce
 more: starter
 from: France
+region: Provence
 diet: none
 serves: 6
 total: 10
 active: 10
 level: easy
 source: W | Tapenade
+made: Six anchovies, 1 tbsp of capers and the olives follow Wikibooks, which blends them rather than using a mortar.
+made: Wikibooks asks for a few tablespoons of oil; the 4 here are Claude's, and so is the repair with lemon or goat cheese when it is too salty.
 also: olive paste, Provence, capers, anchovies, aperitif, spread
 about: Black olives, capers and anchovies blended with olive oil into a salty spread.
 taste: Intensely briny, dark olive paste with a fishy depth and sour capers.
@@ -16249,6 +16598,8 @@ total: 15
 active: 15
 level: easy
 source: W | Coriander_Chutney
+made: Coriander, onion, chillies, lemon, cumin and salt follow Wikibooks. It calls for one bunch; the 100 g are Claude's measure for it.
+made: Wikibooks allows coconut, garlic and ginger as extras. They are left out here, which keeps the chutney sharp and green.
 also: green chutney, cilantro, hari chutney, mint, papadum, dip
 about: Raw coriander, green chilli and onion blended with lemon and cumin.
 taste: Raw, grassy and zingy, with green chile heat and lemon.
@@ -16280,11 +16631,14 @@ keep: 3 days in the fridge in a closed jar. It loses its bright colour, not its 
 kind: sauce
 from: India
 diet: vegan
-serves: makes 1.2 kg
+serves: makes 1.5 kg
 total: 95
 active: 50
 level: easy
 source: W | Mango_Chutney_(Chunky)
+made: Six mangoes, vinegar, sugar, raisins, spices and the times of 15, 15 and 5 minutes follow Wikibooks.
+made: Wikibooks keeps it for 6 months in the fridge. Claude says 2, because 200 g of sugar is little for more than a kilo of fruit.
+made: Wikibooks puts it in Andhra Pradesh, but gives a chutney with vinegar and raisins. The shorter simmer for ripe mangoes is Claude's.
 also: relish, papadum, curry side, raisins, ginger, sweet and sour
 about: Firm mango cubes cooked in spiced vinegar and brown sugar with raisins and ginger.
 taste: Sticky chunks, sweet and vinegary, warm with ginger and a little chile.
@@ -16330,43 +16684,45 @@ tip: It tastes sharp on the first day. Wait two days if you can.
 kind: sauce
 from: Yemen
 diet: vegan
-serves: makes 450 ml
-total: 25
-active: 25
+serves: makes 350 ml
+total: 15
+active: 15
 level: easy
 source: W | Zhug_II
-also: skhug, schug, green hot sauce, cilantro, garlic, falafel
-about: Fiery raw paste of red and green chillies, coriander and a lot of garlic.
+ref: Zhoug, Vidar Bergum | https://vidarbergum.com/recipe/zhoug-yemenite-hot-sauce/
+ref: Schug, Saveur | https://www.saveur.com/article/Recipes/Schug/
+made: Wikibooks blends two or three heads of garlic with six to eight chillies and a cup of water. That is a thin garlic sauce, so zhug was rebuilt.
+made: Chillies, garlic, cumin, cardamom, pepper, salt, lemon and oil are nearly twice Vidar Bergum's amounts. Using only coriander, without his parsley, is Wikibooks' way.
+made: Saveur has the same 225 g of chillies and 6 cloves of garlic. Its 5 tbsp of water are now only for a blender that gets stuck.
+also: skhug, schug, zhoug, green hot sauce, cilantro, falafel
+about: Fiery raw paste of green chillies and coriander with garlic, cumin and lemon.
 taste: Blazing green paste, raw with garlic, salty, herbal and cumin-scented.
 feel: spicy,herby,salty
 family: Hot sauces
 tools: chef; board; blender; Kitchen gloves; Clean jar with a lid
-- 2 heads | garlic | about 20 cloves
-- 3 | red chillies | stalks removed
-- 5 | green chillies | stalks removed
-- 1 bunch (100 g) | fresh coriander | leaves and thin stems, washed
-- 1 tbsp | salt
+- 225 g | green chillies | medium-hot, such as jalapeños. Up to a third may be red ones
+- 6 cloves | garlic | peeled
+- 100 g | fresh coriander | leaves and thin stems, washed and dried
 - 1 tsp | ground cumin
+- ½ tsp | ground cardamom | optional
 - 1 tsp | black pepper
-- 240 ml | water
-- 1 tbsp | olive oil
-1. Break the heads of garlic into cloves and peel them.
-time: 10
-planb: Peeling takes too long | Shake the cloves hard in a closed jar for 30 seconds, or soak them in hot water for 5 minutes. The skins come off.
-planb: Too much garlic for you | Use 1 head. The sauce is then milder, and all other amounts stay the same.
-2. Put on gloves and chop the red chillies and green chillies roughly. Do not touch your face.
-time: 4
-planb: Too hot for you | Take the seeds and white ribs out of all the chillies, or use green bell pepper for half of the green ones.
+- 1 tsp | salt
+- 2 tbsp | lemon juice
+- 3 tbsp | olive oil | and a little to cover the top
+1. Put on gloves. Cut the stalks off the chillies and chop them and the garlic roughly. Do not touch your face.
+time: 5
+planb: Too hot for you | Cut the chillies open and scrape out the seeds and white ribs, or use green bell pepper for half of them.
 planb: Your hands burn | Rub them with cooking oil, then wash them with dish soap. Water alone spreads the heat.
-3. Blend the chillies, garlic and coriander.
+2. Chop the chillies and garlic in the blender in short bursts.
+time: 1
+done: Small, even pieces, not yet a paste.
+3. Add the coriander, cumin, cardamom, black pepper, salt, lemon juice and olive oil. Blend in bursts and scrape down the sides.
+time: 4
+done: A coarse, bright green paste with no whole leaves.
+planb: The blades spin in the air | Add cold water, 1 tbsp at a time, up to 5 tbsp.
+planb: No blender | Crush the chillies, garlic and salt in a mortar, then the chopped coriander, a handful at a time. Stir in the rest.
+4. Taste for salt and lemon. Fill it into a clean jar, cover it with a thin layer of oil, close it and put it in the fridge at once.
 time: 3
-done: A coarse paste with no whole leaves.
-planb: No blender | Crush them in a mortar with the salt, a handful at a time. Use only 100 ml of the water.
-4. Add the salt, cumin and black pepper. Pour in the water bit by bit while you blend, and stop when you like the thickness.
-time: 3
-planb: It got too thin | Let it stand in a sieve for 10 minutes. Keep the juice for a soup or a marinade.
-5. Fill it into a clean jar, pour the oil on top, close it and put it in the fridge at once.
-time: 2
 keep: 4 days in the fridge. Never at room temperature: raw garlic under oil can grow botulism bacteria that you cannot see or smell. Freezes for 3 months in an ice cube tray.
 
 # Chicken stock
@@ -16378,6 +16734,9 @@ total: 330
 active: 30
 level: easy
 source: W | Chicken_Stock
+made: Half of Wikibooks' amounts, to fit a normal pot. The vegetables and herbs go in for the last hour, the second of its two ways.
+made: The bones cook for 4 hours in all, the short end of its 4 to 5. The 2-hour plan B is its first way.
+made: Its parsnip, leek, dill, coriander and fennel seeds stay optional. Straining without pressing is Claude's advice, for a clear stock.
 also: bouillon, fond de volaille, bones, carcass, soup base
 about: Clear golden stock from chicken carcasses, with vegetables and herbs in for the last hour.
 taste: Light golden liquid, gently meaty and herbal, with a soft body.
@@ -16434,6 +16793,9 @@ total: 1025
 active: 50
 level: medium
 source: W | Beef_Stock
+made: Half of Wikibooks' amounts. The 30 minutes before the vegetables go in follow it, and 7 hours lie in the middle of its 6 to 8.
+made: Wikibooks also has the dark version with bones roasted at 200 °C. It gives no time for that; the 45 minutes are Claude's.
+made: The pressure cooker plan and the kitchen paper for the fat are Claude's.
 also: bouillon, marrow bones, fond, shin, soup base
 about: Pale, full-bodied stock from beef bones and short ribs, simmered very gently for seven hours.
 taste: Round, deeply meaty liquid that coats the lips, only lightly salted.
@@ -16489,6 +16851,9 @@ total: 1100
 active: 75
 level: medium
 source: W | Veal_Stock
+made: Half of Wikibooks' amounts in its brown version, with butter, tomato and tomato purée.
+made: Wikibooks writes 400 °F (180 °C), which does not match. 400 °F is about 200 °C, and that is used here.
+made: It gives no roasting times: 30 minutes for the bones and 25 more with the vegetables are Claude's. The 7 hours lie within its 6 to 8.
 also: fond brun de veau, brown stock, demi-glace, bones, sauce base
 about: Brown stock from roasted veal bones and tomato that sets to jelly, for sauces and braises.
 taste: Brown, sticky-bodied and mellow, with roasted sweetness; wobbles when cold.
@@ -16552,6 +16917,9 @@ total: 100
 active: 35
 level: easy
 source: W | Fish_Stock_(Fumet_de_poisson)
+made: Trimmings, wine, vegetables and herbs, 5 minutes of simmering before they go in and 30 after, follow Wikibooks.
+made: Cutting out the gills and rinsing off all blood were added by Claude, because both make the stock bitter.
+made: Wikibooks lets it cool to room temperature. Here iced water cools it faster, and it keeps 2 days, the short end of its 2 to 3.
 also: white fish, bones, white wine, bouillon, soup base
 about: Light stock from white fish bones, white wine and celery, simmered for half an hour.
 taste: Thin and clean, faintly briny, with a winey sharpness.
@@ -16593,19 +16961,24 @@ kind: broth
 from: Japan
 diet: none
 serves: makes 1.4 l
-total: 35
+total: 40
 active: 25
 level: easy
 source: W | Simple_Soup_Dashi_(Japanese_Soup_Stock)
+ref: How to make dashi, Just One Cookbook | https://www.justonecookbook.com/how-to-make-dashi/
+ref: Awase dashi, Sudachi | https://sudachirecipes.com/awase-dashi/
+made: Wikibooks counts handfuls of bonito and sheets of kombu for 1 to 2 litres and gives no weights. Its method, with 30 seconds of boiling, is kept.
+made: 10 g of kombu per litre is Just One Cookbook's dose. It takes as much bonito, Sudachi two handfuls per litre; 20 g for 1.5 l is close to both.
+made: Wikibooks squeezes the flakes hard. Both Japanese sites warn against that, so they are only pressed lightly here, after 10 minutes of settling.
 also: ichiban dashi, kombu, katsuobushi, miso soup, bonito, seaweed
 about: Clear smoky stock from kelp and shaved bonito, the base of miso soup.
 taste: Watery-clear yet deeply savoury, tasting of sea and wood smoke.
 feel: savoury,smoky,light
 family: Asian broths
 tools: saucepan; sieve; slotted; Kitchen scissors; Cheesecloth; Large bowl
-- 20 g | kombu | dried kelp, 4 to 5 pieces about 10 cm long
+- 15 g | kombu | dried kelp, a piece of about 10 by 15 cm
 - 1.5 l | cold water
-- 30 g | bonito flakes | katsuobushi, 3 large handfuls
+- 20 g | bonito flakes | katsuobushi, 3 handfuls
 1. Brush any sand off the kombu with a dry cloth and snip a few cuts into the edges. Do not wash it: the white powder on it carries the taste.
 time: 2
 2. Heat the kombu slowly in the cold water. Skim off any foam.
@@ -16620,8 +16993,8 @@ time: 3
 heat: medium
 planb: No bonito flakes | Soak 4 dried shiitake with the kombu for 1 hour before you heat it. Take them out at the end. This version is vegan.
 5. Wait until the flakes have sunk to the bottom.
-time: 4 wait
-6. Strain through a sieve lined with damp cheesecloth and squeeze the flakes gently.
+time: 10 wait
+6. Strain through a sieve lined with damp cheesecloth and press the flakes only lightly. Squeezing makes the dashi bitter.
 time: 3
 done: The dashi is clear and pale gold and smells lightly of smoke.
 planb: No cheesecloth | Use a paper coffee filter in the sieve and let it drip for 5 minutes without squeezing.
@@ -16638,6 +17011,8 @@ total: 60
 active: 40
 level: hard
 source: W | Consomm%C3%A9
+made: Stock, two egg whites, Madeira and the four times 5 minutes with a quarter turn follow Wikibooks.
+made: Wikibooks strains it through five layers of cheesecloth. The coffee filter and the ways to save lumps or a broken lid of egg white are Claude's.
 also: clear soup, clarified stock, egg white, bouillon, madeira
 about: Stock made clear as tea with egg white, finished with a little Madeira.
 taste: Crystal-clear, concentrated chicken taste with a sweet note of fortified wine.
@@ -16686,6 +17061,9 @@ total: 180
 active: 40
 level: easy
 source: W | Mutton_Broth
+made: Mutton neck, water, herbs and 1½ hours of gentle boiling follow Wikibooks, which took the broth from the Household Cyclopedia of 1881.
+made: The old text says a few turnips and a little salt. The 300 g and the 1 tsp are Claude's.
+made: The extra hour for the meat in the tip is Claude's: after 1½ hours the broth is ready, but neck is often still tough.
 also: lamb, sheep, turnip, neck, stock, bouillon
 about: Plain old-fashioned broth of mutton neck, turnips and thyme.
 taste: Thin, homely and sheepy, with peppery turnip sweetness and a fatty sheen.
@@ -16723,13 +17101,20 @@ tip: Do not throw the meat away. Simmer it in a little of the broth until a fork
 # Tonkotsu ramen
 kind: soup
 from: Japan
+region: Fukuoka
 diet: none
 serves: 6
-total: 590
-active: 150
+total: 595
+active: 155
 level: hard
 source: W | Tonkotsu_Ramen
-also: noodles, pork broth, chashu, marinated eggs, noodle soup
+ref: Easy tonkotsu ramen, Just One Cookbook | https://www.justonecookbook.com/easy-tonkotsu-ramen-recipe/
+ref: Tonkotsu ramen, SBS Food | https://www.sbs.com.au/food/recipe/tonkotsu-ramen/ssjtkngvq
+ref: Tonkotsu ramen, Wikipedia | https://en.wikipedia.org/wiki/Tonkotsu_ramen
+made: Bones, eggs, marinade, pork belly, noodles and 6 hours of boiling follow Wikibooks. It lists onions, apple and garlic without saying when; the last 2 hours are Claude's choice.
+made: Wikibooks salts the soup only in the bowl. The tare is three quarters of Just One Cookbook's, without its kombu: 1 tbsp for 350 ml of broth.
+made: SBS Food boils its bones for 5 hours before the vegetables go in, and 1¼ hours after that, close to the times here.
+also: noodles, pork broth, Hakata, chashu, marinated eggs, noodle soup
 about: White pork-bone broth with homemade noodles, braised pork belly and marinated eggs.
 taste: Milky, lip-sticking pork broth, springy noodles, melting belly and jammy egg.
 feel: rich,savoury,salty
@@ -16761,6 +17146,11 @@ tools: pot; saucepan; frying; slotted; colander; sieve; chef; board; bowl; pin; 
 - 2 tbsp | sugar
 - 120 ml | water
 - 12 | eggs
+== Tare
+- 3 tbsp | light soy sauce | Japanese usukuchi
+- 1½ tbsp | sake
+- 1½ tbsp | mirin
+- 18 g | salt | 1 tbsp of fine salt
 == Noodles
 - 500 g | plain flour | or strong flour
 - 5 g | kansui powder | alkaline salt for noodles
@@ -16775,7 +17165,7 @@ planb: Bones cannot be sawn | Use 2 kg of pig's trotters, cut in pieces, with so
 time: 240 wait
 heat: medium
 done: After about 2 hours the broth turns white and cloudy.
-planb: No 6 hours to spare | Use a pressure cooker, no more than two thirds full: 2 hours at high pressure, with as much of the water as fits. Then do step 6 with an open pot, for 45 minutes.
+planb: No 6 hours to spare | Use a pressure cooker, no more than two thirds full: 2 hours at high pressure, with as much of the water as fits. Then do step 6 in an open pot, for 45 minutes.
 3. Meanwhile brown the pork belly all over in vegetable oil. Add the soy sauce, mirin, sugar and 500 ml of water, and simmer it covered for 2 hours. Turn it once and let this char siu cool in its liquid.
 time: 120 wait
 heat: low
@@ -16789,22 +17179,25 @@ done: The meat has no pink left inside.
 time: 190 wait
 heat: high
 done: 7 minutes leaves the yolk soft and barely cooked. Give children, pregnant or frail guests 9-minute eggs.
-6. When the broth has boiled for 4 hours, brown the onions, apple, spring onions, garlic and ginger in the sesame oil. Add them, boil gently for 2 more hours, then strain.
+6. When the broth has boiled for 4 hours, brown the onions, apple, spring onions, garlic and ginger in the sesame oil. Add them, boil gently for 2 more hours, then strain. You need about 2.1 l.
 time: 120 wait
 heat: medium
 done: The bones are empty and the broth is white, rich and slightly sticky on the lips.
-7. Dissolve the kansui powder in the water and stir it into the flour until crumbly. Press it into a ball and knead hard for 10 minutes. Wrap it and chill for 30 minutes.
+7. For the tare, simmer the light soy sauce, sake and mirin with 1½ tbsp of water for 3 minutes. Take the pan off the heat and stir in the salt until it has dissolved.
+time: 5
+heat: low
+8. Dissolve the kansui powder in the water and stir it into the flour until crumbly. Press it into a ball and knead hard for 10 minutes. Wrap it and chill for 30 minutes.
 time: 45
 done: The dough is very stiff and may show cracks. That is right.
 planb: No kansui powder | Bake 10 g of baking soda on baking paper for 1 hour at 120 °C. Dissolve 5 g of it in the water instead. Do not touch it with bare fingers.
-8. Roll the dough 5 mm thick, then thinner step by step in the pasta machine to 1.5 mm. Dust with potato starch and cut into thin strands. Keep them on a dusted tray in the fridge.
+9. Roll the dough 5 mm thick, then thinner step by step in the pasta machine to 1.5 mm. Dust with potato starch and cut into thin strands. Keep them on a dusted tray in the fridge.
 time: 25
 planb: No pasta machine | Cut the dough in four. Roll each piece 1.5 mm thin with a rolling pin, dust, fold loosely and cut thin strips with a knife.
-9. Boil the noodles for 1 to 2 minutes and drain them well. Put them in warm bowls, pour on the hot broth and add salt to taste. Top with sliced char siu, the diced meat and halved eggs.
+10. Boil the noodles for 1 to 2 minutes. Meanwhile put 1 tbsp of tare in each warm bowl and pour in 350 ml of hot broth. Drain the noodles well and add them. Top with sliced char siu, the diced meat and halved eggs.
 time: 10
 heat: high
 done: The noodles are springy, not soft.
-planb: The broth tastes flat | Stir 1 to 2 tbsp of the char siu liquid into each bowl instead of more salt.
+planb: The broth tastes flat | Stir 1 tsp more of the tare or 1 tbsp of the char siu liquid into each bowl.
 keep: Broth 3 days in the fridge or 3 months in the freezer. Eggs and char siu 3 days in the fridge.
 tip: The broth needs a real boil, unlike other stocks. Only strong bubbles beat fat and gelatine into the white, creamy broth.
 
@@ -16817,6 +17210,9 @@ total: 40
 active: 25
 level: easy
 source: P | garam-masala
+made: All spices and amounts follow Public Domain Recipes. There is no cinnamon in it, because the source has none.
+made: The source washes the spices and dries them in the sun for a day, or in the pan until they smell. The 7 minutes on low heat are Claude's.
+made: Star anise and mace stay optional, as in the source, which keeps them for biryani.
 also: spice mix, curry, cardamom, cumin, coriander
 about: Warm North Indian spice mix, roasted whole and ground, stirred in near the end of cooking.
 taste: Toasty, fragrant powder, warming rather than hot, with sweet and bitter notes.
@@ -16863,6 +17259,8 @@ total: 20
 active: 15
 level: easy
 source: W | Five_Spice_Powder
+made: The five spices, their amounts and 3 minutes of toasting for the Sichuan pepper follow Wikibooks.
+made: Black pepper as a replacement and the salt dip in the tip, 1 tsp to 3 tbsp of salt, are Claude's. Wikibooks describes such a salt, but without amounts.
 also: wu xiang fen, star anise, sichuan pepper, cinnamon, fennel, spice mix
 about: Star anise, Sichuan pepper, cinnamon, cloves and fennel for roast duck and braised beef.
 taste: Strong liquorice sweetness with cinnamon warmth and a tingling pepper edge.
@@ -16899,6 +17297,8 @@ total: 30
 active: 10
 level: easy
 source: P | zaatar
+made: Equal volumes of za'atar leaves, sesame and sumac are half of the Palestinian-Lebanese recipe at Public Domain Recipes, with half of its salt.
+made: The thyme and oregano mix for cooks who find no za'atar leaves, and the lemon zest in place of sumac, are Claude's.
 also: zaatar, thyme, sumac, sesame, spice mix, lebanese
 about: Dried wild thyme, toasted sesame and sour sumac, eaten with bread and olive oil.
 taste: Mouth-puckering, lemony, resinous thyme with crunchy toasted seeds.
@@ -16937,6 +17337,8 @@ total: 5
 active: 5
 level: easy
 source: P | fajita-seasoning
+made: All eleven spices and their amounts are those of Public Domain Recipes, which imitates a well-known packet mix.
+made: The source does not say for how much meat. The 500 g, and the oil and lime juice in the tip, are Claude's.
 also: tex-mex, taco, chili powder, cumin, spice mix, mexican
 about: Mild Tex-Mex spice mix, enough for 500 g of meat or vegetables.
 taste: Salty, smoky-sweet chile dust with cumin and only mild heat.
@@ -16967,21 +17369,26 @@ tip: Mix it with 2 tbsp of oil and 1 tbsp of lime juice before it goes on the fo
 # Tandoori marinade (Tandoori masala)
 kind: larder
 from: India
+region: Punjab
 diet: vegetarian
 serves: makes 450 g
-total: 25
-active: 25
+total: 20
+active: 20
 level: easy
 source: W | Tandoori_Masala
+ref: Tandoori chicken, Swasthi's Recipes | https://www.indianhealthyrecipes.com/tandoori-chicken-recipe/
+ref: Oven baked tandoori chicken, RecipeTin Eats | https://www.recipetineats.com/oven-baked-tandoori-chicken/
+made: Ground spices, garlic, ginger, two jalapeños, the bunch of coriander, lemon juice, oil and yogurt follow Wikibooks.
+made: Wikibooks lists 1 tbsp of fenugreek seeds or methi. That many seeds turn bitter; 1½ tsp of dried leaves is close to Swasthi's 1 tsp for 750 g of chicken.
+made: Salt is doubled to 1 tsp, because RecipeTin Eats takes that for 1.2 kg. Wikibooks marinates fish for 8 hours too; the 30 to 60 minutes are Claude's.
 also: tikka, yogurt, tandoor, spice paste, punjabi, barbecue
 about: Spiced yogurt paste for about 1 kg of chicken, fish, paneer or vegetables.
 taste: Tangy red yogurt paste, garlicky, earthy and hot, for coating before cooking.
 feel: spicy,sour,savoury
 family: Spice mixes
 tools: frying; mortar; blender; Large bowl; chef; board
-- 1 tbsp | fenugreek seeds
 - ½ tsp | nigella seeds | often sold as onion seeds
-- ½ tsp | salt
+- 1 tsp | salt
 - 1 tsp | garam masala
 - ½ tsp | ground turmeric
 - ½ tsp | curry powder
@@ -16995,22 +17402,22 @@ tools: frying; mortar; blender; Large bowl; chef; board
 - 1 bunch | fresh coriander | without the thick stalks
 - 2 tbsp | vegetable oil
 - 60 ml | lemon juice
+- 1½ tsp | dried fenugreek leaves | kasuri methi
 - 240 g | plain yogurt | thick, Greek style, or drained in a cloth for 1 hour
-1. Toast the fenugreek seeds and nigella seeds in a dry frying pan and shake it all the time.
-time: 3
-heat: medium-low
-done: The fenugreek is one shade darker and smells of maple. Red-brown seeds are burnt and bitter.
-planb: No fenugreek seeds | Use 2 tbsp of dried fenugreek leaves (kasuri methi), added in step 3 without toasting. Or use ½ tsp of ground mustard: it is bitter too, but has no maple smell.
-2. Grind both seeds to a powder in a mortar.
+1. Toast the nigella seeds in a dry frying pan, shaking it all the time, then grind them to a powder in a mortar.
 time: 4
-3. Blend this powder with the salt, garam masala, turmeric, curry powder, ground coriander, cumin, chilli powder, paprika, garlic, ginger, jalapeños, fresh coriander, oil and lemon juice.
+heat: medium-low
+done: They smell nutty and a little of onion.
+planb: No nigella seeds | Use ½ tsp of cumin seeds, toasted and ground in the same way.
+2. Blend this powder with the salt, garam masala, turmeric, curry powder, ground coriander, cumin, chilli powder, paprika, garlic, ginger, jalapeños, fresh coriander, oil and lemon juice.
 time: 8
 done: A smooth, thick paste with no pieces of ginger.
 planb: No blender | Grate the garlic and ginger, chop the jalapeños and fresh coriander very finely, and stir everything together. The paste is coarser, but works.
-4. Stir the paste into the yogurt in a large bowl.
+3. Put the yogurt in a large bowl. Rub the fenugreek leaves between your palms over it and stir in the paste.
 time: 2
+planb: No fenugreek leaves | Toast ½ tsp of fenugreek seeds until one shade darker and grind them fine. Do not take more, because they are very bitter.
 planb: Yogurt too thin | Hang it in a clean cloth over a bowl for 1 hour. A thin marinade runs off and burns under the food.
-5. Take out a few spoonfuls for basting now, before raw food touches the bowl. Then turn the food in the rest and put it in the fridge.
+4. Take out a few spoonfuls for basting now, before raw food touches the bowl. Then turn the food in the rest and put it in the fridge.
 time: 5
 done: Chicken needs 8 hours, fish 30 to 60 minutes, vegetables and paneer just a few minutes.
 keep: 3 days in the fridge without meat. Never reuse marinade in which raw meat or fish has lain.
@@ -17025,8 +17432,10 @@ total: 5
 active: 5
 level: easy
 source: W | Spice_Rub_for_Chicken
+made: The seven ingredients and their amounts are those of Wikibooks. The swap with celery salt is Claude's.
+made: Wikibooks says it serves four, but this is far more than one chicken takes. Claude counts 2 to 3 tbsp for each bird, so it lasts for five.
 also: barbecue, dry rub, paprika, roast chicken, spice mix, cayenne
-about: Hot red rub of paprika, celery seed and thyme, enough for three whole chickens.
+about: Hot red rub of paprika, celery seed and thyme, enough for five whole chickens.
 taste: Salty paprika coating with a peppery burn and celery-like bitterness.
 feel: spicy,salty,smoky
 family: Spice mixes
@@ -17057,6 +17466,11 @@ total: 160
 active: 15
 level: easy
 source: P | pickled-onions
+ref: Pickled red onions, The Daring Gourmet | https://www.daringgourmet.com/pickled-red-onions/
+ref: Pickled red onion slices, Pati Jinich | https://patijinich.com/pickled-red-onion-slices/
+made: Vinegar and water in equal parts, poured on boiling hot, follow Public Domain Recipes, which gives no amounts at all.
+made: The salt has nearly the strength of The Daring Gourmet's brine, 2 tsp for 475 ml. Pati Jinich takes more, 1 tbsp of coarse salt for 415 ml.
+made: Pati Jinich eats them after an hour, which is the plan B. Three weeks in the fridge is the short end of The Daring Gourmet's 3 to 4.
 also: quick pickle, vinegar, cebolla encurtida, tacos, topping
 about: Red onions in hot vinegar brine, bright pink and ready the same day.
 taste: Crunchy pink rings, sharply vinegared and salty, their raw bite tamed.
@@ -17083,6 +17497,7 @@ planb: Onions stick out | Press them down for a minute, they soon go limp. If li
 5. Close the jar and put it in the fridge.
 time: 120 wait
 done: The onions are bright pink all through and still crisp.
+planb: Tacos are ready now | Leave the jar on the table for 1 hour after pouring and serve. The onions are paler, but already sour and tender.
 keep: 3 weeks in the fridge, under the liquid. This is a fridge pickle: do not store it in a cupboard. Throw it out if it goes cloudy, slimy or mouldy.
 tip: A bay leaf, a few peppercorns or 1 tsp of sugar in the hot vinegar changes the taste, not the method.
 
@@ -17095,6 +17510,9 @@ total: 10140
 active: 60
 level: medium
 source: W | Sauerkraut_I
+made: Cabbage, the 3-litre jar, salt without iodine, the care every morning and evening and about a week of waiting follow Wikibooks.
+made: Wikibooks says 2 to 3 tbsp of salt for 2.5 kg, about 35 to 50 g. Weighing 2 % of the sliced cabbage is Claude's, because spoons are inexact.
+made: Kneading instead of beating, the weight on top, 18 to 22 °C and the signs of spoilage were added by Claude.
 also: fermented cabbage, choucroute, lacto-fermentation, pickle, probiotic
 about: Raw white cabbage and salt, left to turn sour in a jar for a week.
 taste: Crunchy shreds with a clean, salty, cellar-like sourness.
@@ -17137,6 +17555,9 @@ total: 5560
 active: 100
 level: medium
 source: W | Cabbage_Kimchi
+made: Chilli paste, coarse salt, 6 to 8 hours of salting and one night at room temperature follow Wikibooks.
+made: Wikibooks asks for ¼ of a Korean radish, which can weigh ½ to 1 kg. The 150 g are Claude's, and so are the three rinses.
+made: Wikibooks lets it ripen 2 to 3 days in the fridge; this takes the 3. The quick version in 4 cm pieces is Claude's.
 also: baechu kimchi, fermented, gochugaru, chinese cabbage, pickle, banchan
 about: Salted cabbage quarters filled with chilli, garlic and fish sauce, then fermented for four days.
 taste: Crunchy, fizzy-sour leaves with chile burn, garlic and fishy funk.
@@ -17188,21 +17609,26 @@ tip: Salt until the ribs bend. Under-salted cabbage stays watery and spoils.
 kind: larder
 from: United Kingdom
 diet: vegetarian
-serves: makes 4 jars of 300 g
+serves: makes 5 jars of 280 g
 total: 90
 active: 65
 level: medium
 source: W | Jam_(recipe)
+ref: Classic strawberry jam, Great British Chefs | https://www.greatbritishchefs.com/recipes/classic-strawberry-jam-recipe
+ref: Confiture de fraises, 750g | https://www.750g.com/confiture-de-fraises-r99832.htm
+made: Wikibooks measures fruit and sugar in cups and boils for about an hour. 750g needs 10 to 15 minutes and Great British Chefs 20, and that is used here.
+made: 750 g of sugar for 1 kg of fruit is Great British Chefs' amount. It is jam sugar there, so the optional pectin replaces that. 750g takes equal weights.
+made: Butter and lemon come from Wikibooks. Boiling the filled jars, instead of turning them over as Wikibooks and 750g do, was added by Claude.
 also: confiture, strawberry, berries, plum, peach, preserve
 about: Strawberries or any other soft fruit, boiled hard with sugar and lemon until it sets.
 taste: Set, spoonable fruit, very sweet with a bright tart lift.
 feel: sweet,sour,fresh
 family: Jams and preserves
-tools: pot; saucepan; masher; thermo; chef; board; Ladle; 4 glass jars with lids; Wooden spoon
+tools: pot; saucepan; masher; thermo; chef; board; Ladle; 5 glass jars with lids; Wooden spoon
 - 1 kg | soft fruit | strawberries, cherries, plums, peaches or berries, weighed without stones
 - 60 ml | lemon juice | all of it for peaches and sweet cherries, half for sour fruit
 - ½ tsp | butter | stops the foam. Leave it out for a vegan jam
-- 650 g | sugar | up to 1 kg for very sour fruit
+- 750 g | sugar | up to 1 kg for very sour fruit
 - 10 g | pectin | optional, for strawberries, cherries and peaches
 1. Put a saucer in the freezer. Wash the jars and lids, boil them in a pot of water for 10 minutes and leave them in the hot water until you fill them.
 time: 20 wait
@@ -17243,6 +17669,9 @@ total: 43260
 active: 60
 level: medium
 source: W | Lemon_Pickle_I
+made: Lemons, salt, sugar, chilli, spices and one month of sun in summer or two in winter follow Wikibooks.
+made: Its ½ cup of salt is weighed here: 140 g, about 15 % of the lemons. The advice never to take less is Claude's.
+made: Topping up with juice, the ripening indoors and the quick version with steamed lemons were added by Claude.
 also: indian pickle, achaar, fermented, chilli, salted lemons, condiment
 about: Lemon pieces in salt, chilli and roasted spices, ripened in the sun without oil.
 taste: Chewy rind, fiercely sour, salty and hot, with a bitter kick.
@@ -17291,6 +17720,8 @@ total: 150
 active: 25
 level: easy
 source: W | Onion_Confit
+made: Onions, butter, bouquet garni, salt and two hours of very gentle cooking follow Wikibooks, and so does boiling off liquid at the end.
+made: Wikibooks allows oil for cooks without dairy; the 100 ml are Claude's. The oven at 110 °C and the 3 months in the freezer are Claude's too.
 also: slow-cooked onions, butter, quiche filling, thyme, confit d'oignons
 about: Onion wedges cooked for two hours in butter and thyme, soft and still pale.
 taste: Jammy, buttery strands, mild and sweet with a touch of thyme.
@@ -17338,6 +17769,8 @@ total: 220
 active: 35
 level: easy
 source: W | Homemade_Paneer
+made: Milk, lemon juice and 2 to 3 hours under a weight in the fridge follow Wikibooks, and so does steaming a block that crumbles.
+made: Rinsing the curds, which takes the sour taste away, and 30 minutes of pressing before the fridge were added by Claude.
 also: fresh cheese, indian cheese, curd, milk, no rennet
 about: Firm fresh cheese from milk and lemon juice, for curries, skewers and frying.
 taste: Squeaky-firm, milky and bland, holding its shape and soaking up sauces.
@@ -17371,81 +17804,89 @@ tip: Stop adding lemon juice as soon as the whey is clear. Too much acid makes t
 kind: larder
 from: India
 diet: vegetarian
-serves: makes 430 g
-total: 60
-active: 50
+serves: makes 450 g
+total: 105
+active: 30
 level: medium
 source: W | Ghee_III
-also: clarified butter, smoked ghee, samneh, semolina, cooking fat
-about: Butter boiled until only clear fat is left, with toasted fenugreek and optional smoke.
-taste: Golden fat smelling of toasted nuts and browned butter, sometimes smoky.
+ref: How to make ghee, RecipeTin Eats | https://www.recipetineats.com/how-to-make-ghee-and-clarified-butter/
+ref: Ghee, Swasthi's Recipes | https://www.indianhealthyrecipes.com/ghee/
+made: Wikibooks melts the butter with at least as much margarine and adds semolina, fenugreek and wood smoke. For a plain ghee only its 600 g of butter is left.
+made: Simmering until the foam is gone and the milk solids are golden follows RecipeTin Eats and Swasthi's Recipes. The 20 minutes for 600 g are Claude's estimate.
+made: The curry leaves are Swasthi's option. Both keep ghee for 3 months in the cupboard and a year in the fridge.
+also: clarified butter, desi ghee, beurre clarifié, cooking fat, curry leaves
+about: Butter simmered until the water is gone and only clear golden fat is left.
+taste: Golden fat smelling of toasted nuts and browned butter.
 feel: rich,nutty
 family: Homemade basics
-tools: saucepan; frying; mortar; sieve; Cheesecloth; Clean jar with a lid
-- 1.5 tsp | fenugreek seeds | optional
-- 600 g | unsalted butter | in pieces. The cheaper way is half butter, half milk-flavoured margarine
-- 40 g | semolina | gathers the milk solids. It is wheat, so leave it out if you avoid gluten
-- 1 | hardwood chip | hickory or grape vine, 5 cm, clean and untreated, optional
-1. Toast the fenugreek seeds in a dry pan until one shade darker, then grind them to a powder.
-time: 6
+tools: saucepan; sieve; Cheesecloth; Clean jar with a lid
+- 600 g | unsalted butter | in pieces
+- 2 sprigs | fresh curry leaves | completely dry, optional
+1. Melt the butter in a heavy saucepan, no more than half full.
+time: 7
 heat: medium-low
-2. Melt the butter in a heavy saucepan and bring it to a gentle boil. Let it bubble without a lid and stir now and then.
-time: 15
-heat: medium
-done: The loud crackling grows quiet, because the water is gone. The fat is clear and the bits below are pale gold.
-planb: It foams up too high | Lift the pan off the heat until the foam sinks, then go on at a lower heat. The pan should be no more than half full.
-3. Stir in the semolina and keep stirring over low heat.
-time: 6
+planb: Only salted butter | Use it in the same way. It foams more, and the salt sinks to the bottom with the milk solids, so do not scrape the pan.
+2. Turn the heat down and let it simmer without a lid. Stir now and then, right along the bottom. Stay close for the last minutes.
+time: 20
 heat: low
-done: The semolina is golden and smells nutty. Brown means burnt and bitter, so take it off early.
-4. Take the pan off the heat and wait until the bubbles stop. Strain the ghee slowly through a sieve lined with dry cheesecloth. Take care, it is hotter than boiling water.
-time: 15
+done: The crackling has grown quiet, the foam is almost gone, the fat is clear and the bits on the bottom are golden.
+planb: It foams up too high | Lift the pan off the heat until the foam sinks, then go on at a lower heat.
+planb: The bits turn dark brown | Strain it at once into a cold metal bowl. If it smells burnt, start again, because the bitterness stays.
+3. If you use the curry leaves, drop them in now and stand back, because they spit. Take the pan off the heat.
+time: 1
+done: The leaves are crisp.
+4. Let it stand for 10 minutes. Strain it slowly through a sieve lined with dry cheesecloth or kitchen paper into a dry jar.
+time: 13
 done: Clear, golden fat without crumbs.
-planb: Ghee is cloudy | Let it stand warm for 20 minutes. Pour the clear part off slowly through a dry coffee filter and leave the white rest behind.
-5. For smoked ghee, light the hardwood chip outside, blow out the flame and hold the dry jar upside down over the smoke. Close the jar with only the smoke inside. Put the wood out in water.
-time: 5
-planb: No wood or balcony | Fill the jar without smoke and stir ½ tsp of smoked salt or smoked paprika into the warm ghee.
-6. Stir the fenugreek into the ghee. When it is just warm, pour it quickly into the dry jar, close it and shake it once.
-time: 10
-keep: 1 month in a cool, dark cupboard, 6 months in the fridge. Use a dry spoon: water makes it go mouldy.
-tip: Never put a glowing chip or anything wet into hot ghee. The fat can catch fire or spit.
+planb: Ghee is cloudy | Let it stand warm for 20 minutes. Pour the clear part off slowly and leave the white rest behind.
+5. Let it cool in the open jar until it is no longer warm, then close it.
+time: 60 wait
+keep: 3 months in a cool, dark cupboard, 1 year in the fridge. Use a dry spoon: water makes it go mouldy.
+tip: The fat is hotter than boiling water. Keep the jar, sieve and spoon completely dry, or it spits.
 
 # Preserved lemons
 kind: larder
 from: Morocco
 diet: vegan
 serves: makes 6
-total: 21630
+total: 44670
 active: 30
 level: easy
 source: W | Preserved_Lemon
+ref: Moroccan preserved lemons, Taste of Maroc | https://tasteofmaroc.com/how-to-make-preserved-lemons/
+ref: Homemade preserved lemons, Vidar Bergum | https://vidarbergum.com/recipe/homemade-preserved-lemons/
+ref: Preserved lemons, The Mediterranean Dish | https://www.themediterraneandish.com/preserved-lemons/
+made: Wikibooks gives no amounts, only pricks the lemons and waits two weeks. All three published recipes cut them open and salt the inside, and so does this one now.
+made: 1 tbsp of salt for each lemon and the month of waiting follow Taste of Maroc. The Mediterranean Dish waits 3 weeks to a month.
+made: Vidar Bergum uses them after 14 days, which is a plan B here, and finds them better after 28.
 also: citrons confits, salted lemons, tagine, pickle, fermented
-about: Whole lemons packed in salt until the rind is soft, for tagines, salads and fish.
+about: Lemons packed in salt until the rind is soft, for tagines, salads and fish.
 taste: Silky soft rind, intensely salty and perfumed, with mellow sourness.
 feel: salty,sour
 family: Pickles
 tools: paring; juicer; Kitchen scale; 1.5 l glass jar with lid
 - 8 | unwaxed lemons | 6 to pack, about 750 g, and 2 for their juice
-- 150 g | coarse salt | without iodine, 20 % of the weight of the 6 lemons
+- 120 g | coarse salt | without iodine, 1 tbsp for each lemon and 2 tbsp for the jar
 1. Scrub the lemons in hot water and dry them. Scald the jar and lid with boiling water and let them dry.
 time: 10
 planb: Only waxed lemons | Drop them into boiling water for 1 minute, scrub them hard with a brush and dry them.
-2. Pierce 6 lemons deeply with the tip of a sharp knife, about 10 times each, all around.
+2. Cut 6 lemons lengthways into quarters, but stop 2 cm before the end, so that each one holds together.
 time: 5
-planb: They will not fit whole | Cut them lengthways in quarters, but not all the way through, and rub salt into the cuts. They are also ready sooner.
-3. Put 2 tbsp of the salt in the jar. Pack in the lemons as tightly as you can, with the rest of the salt between them so that no two touch. Close the jar.
+planb: You want them whole | Pierce each lemon about 10 times with the tip of a sharp knife, as Wikibooks does. Give them 2 more weeks.
+3. Put 2 tbsp of the salt in the jar. Fill each lemon with 1 tbsp of salt, press it shut and pack it in. Push hard, so that juice runs out and nothing can move. Close the jar.
 time: 10
 planb: Only a metal lid | Lay a double piece of baking paper between jar and lid. Salt and lemon eat into metal.
-4. Leave the jar in a dark place for 1 day and turn it over a few times.
-time: 1440 wait
-done: Juice has collected at the bottom.
-5. Squeeze the other 2 lemons. Press the packed ones down and pour in the juice until they are covered.
+4. Leave the jar at room temperature for 3 days. Turn it over once a day and press the lemons down again.
+time: 4320 wait
+done: The lemons are softer and stand in their own juice.
+5. Squeeze the other 2 lemons and pour in the juice until the packed ones are covered.
 time: 5
 done: No piece of lemon sticks out of the liquid.
 planb: Still not covered | Boil 100 ml of water with 20 g of salt, let it cool and top up with that.
-6. Leave the closed jar in a cool, dark place for at least 2 weeks. Turn it over every day. Then put it in the fridge.
-time: 20160 wait
-done: The rind is soft and looks a little glassy. If it is still hard, wait 1 or 2 more weeks.
+6. Leave the closed jar in a cool, dark place for 4 weeks. Turn it over every few days. Then put it in the fridge.
+time: 40320 wait
+done: The rind is soft and looks a little glassy.
+planb: No month to wait | Use the first lemon after 2 weeks. The rind is firmer and sharper. Leave the others in the jar.
 planb: Needed today | Simmer the peel of 2 lemons, cut in strips, for 10 minutes in 100 ml of lemon juice and 1 tbsp of salt. Keep it in the fridge.
 keep: 1 year in the fridge, under the liquid. Salt crystals are harmless. Throw everything out if you see fuzzy mould or it smells rotten.
 tip: Rinse a lemon before use, scrape out the pulp and use the rind. Then salt the dish late, because it brings its own.
@@ -17459,6 +17900,8 @@ total: 5
 active: 5
 level: easy
 source: W | Jamaican_Jerk_Spice_I
+made: All nine ingredients and their amounts follow Wikibooks, with twice as much cayenne as sugar or salt.
+made: Wikibooks stops at the dry mix. The 1½ tbsp for 500 g of meat, the oil, the lime and the 4 hours in the fridge are Claude's.
 also: jerk chicken, allspice, cayenne, dry rub, barbecue, caribbean
 about: Very hot dry rub of cayenne, allspice and thyme, enough for 2 kg of meat.
 taste: Fiery dry powder with sweet baking-spice warmth, thyme and salt.
@@ -17493,6 +17936,8 @@ total: 10
 active: 10
 level: easy
 source: W | Lemonade
+made: Lemon juice, sugar and water lie inside the ranges Wikibooks gives, 160 to 225 g of sugar and 1.2 to 1.5 litres of water for one cup of juice.
+made: Dissolving the sugar in warm water and bruising the peel are its own tips. The 20 minutes for the peel are Claude's.
 also: lemon, citronnade, summer drink, cold drink, juice
 about: Fresh lemon juice, sugar and cold water, stirred together in a jug.
 taste: Cold, thin and clear-tasting, a simple tug between sour and sweet.
@@ -17525,6 +17970,11 @@ total: 10
 active: 10
 level: easy
 source: W | Sweet_Mango_Lassi
+ref: Mango lassi, Swasthi's Recipes | https://www.indianhealthyrecipes.com/mango-lassi-recipe/
+ref: Mango lassi, The Daring Gourmet | https://www.daringgourmet.com/mango-lassi/
+made: Two parts of mango to one of yogurt and one of milk, whisked by hand, follow Wikibooks.
+made: Wikibooks adds a whole cup of sugar. Swasthi's Recipes takes 18 to 36 g for 280 g of mango, or 65 to 130 g here; it is 120 g now.
+made: The cardamom comes from Swasthi's Recipes and The Daring Gourmet. Both add it only as an option or a pinch.
 also: yogurt drink, milk, mango pulp, smoothie, sweet lassi
 about: Sweet mango purée thinned with yogurt and cold milk.
 taste: Thick, chilled, sweet tropical fruit with a soft yogurt tang.
@@ -17532,10 +17982,11 @@ feel: sweet,creamy
 family: Smoothies
 tools: Large bowl; whisk; Large jug
 - 1 l | mango purée | strained, fresh or canned
-- 220 g | sugar | start with 80 g if the purée is already sweetened
+- 120 g | sugar | start with half; none at all if the purée is already sweetened
+- ½ tsp | ground cardamom | optional
 - 500 g | full-fat yogurt
 - 500 ml | cold milk
-1. Stir the sugar into the mango purée with a whisk.
+1. Stir the sugar and cardamom into the mango purée with a whisk.
 time: 3
 done: The sugar has dissolved and does not crunch.
 planb: Only fresh mangoes | Blend the flesh of 5 to 6 ripe mangoes, about 1 kg, and push it through a sieve to hold back the fibres.
@@ -17558,6 +18009,11 @@ total: 20
 active: 20
 level: easy
 source: W | Masala_Chai_I
+ref: Masala chai, Swasthi's Recipes | https://www.indianhealthyrecipes.com/masala-tea-chai/
+ref: Spiced Indian tea (masala chai), SBS Food | https://www.sbs.com.au/food/recipe/spiced-indian-tea-masala-chai/qkoiqfbgy
+made: The spice mix is one fifth of Wikibooks', strong in ginger and pepper. Boiling milk and water together is its way too.
+made: Wikibooks puts ¾ tsp of tea and a pinch of spice in a cup. Swasthi's Recipes and SBS Food brew stronger, so two cups now have 2 tsp of tea.
+made: The ½ tsp of spice mix is Swasthi's lower dose for two cups. Both sites boil the tea in water before the milk goes in, like the oat drink plan.
 also: spiced tea, milk tea, cardamom, ginger, cinnamon, assam
 about: Strong black tea boiled with milk and ground ginger, pepper and cardamom.
 taste: Milky, sweet strong tea with ginger and black pepper heat.
@@ -17575,7 +18031,7 @@ tools: Spice grinder; Kitchen scale; Airtight jar; saucepan; sieve
 - 240 ml | water
 - 240 ml | milk
 - 3 tsp | sugar
-- 1.5 tsp | black tea | loose leaves, a strong one such as Assam
+- 2 tsp | black tea | loose leaves, a strong one such as Assam
 1. Grind the ginger, peppercorns, cinnamon, cardamom, cloves and nutmeg to a fine powder. Keep this spice mix in a dry jar.
 time: 6
 done: A fine powder with no splinters of cinnamon.
@@ -17584,7 +18040,7 @@ planb: No spice grinder | Use ground spices: 20 g ginger, 20 g pepper, 8 g cinna
 time: 4
 heat: medium
 planb: No dairy milk | Boil the water with the tea and spices for 5 minutes. Then add 240 ml of oat drink and only warm it, because it can split when it boils.
-3. Add the sugar, the tea and ¼ tsp of the spice mix. Let it bubble gently and stir now and then. Lift the pan when the foam rises.
+3. Add the sugar, the tea and ½ tsp of the spice mix. Let it bubble gently and stir now and then. Lift the pan when the foam rises.
 time: 7
 heat: medium-low
 done: It is the colour of caramel. The longer it boils, the stronger it gets.
@@ -17603,6 +18059,9 @@ total: 20
 active: 15
 level: easy
 source: W | Algerian_Mint_Tea
+made: Green tea, mint, ten sugar cubes, the quick rinse of the leaves and pouring from high up follow Wikibooks.
+made: Wikibooks gives no amount of water and no weight for the mint. The 800 ml and 40 g for four are Claude's.
+made: Wikibooks waits until the pot boils. Here it comes off at the first bubbles, because boiled green tea turns bitter.
 also: the a la menthe, atay, green tea, maghreb, hot drink
 about: Green tea with fresh mint and sugar, poured from high up for a light foam.
 taste: Hot, very sweet and minty, with a slight green-tea astringency.
@@ -17642,6 +18101,9 @@ total: 560
 active: 25
 level: easy
 source: W | Horchata
+made: Rice, almonds, lime peel and water are one quarter of Wikibooks' amounts, which fill a party bowl. The two blendings and the straining follow it.
+made: A quarter of its sugar would be 250 g. This starts with 200 g, since Wikibooks sweetens to taste.
+made: Wikibooks does not say where the rice should soak. Claude puts it in the fridge, because soaked rice spoils in the warmth.
 also: rice drink, almond, cinnamon, agua fresca, rice milk
 about: Cold drink of soaked rice and almonds, blended with cinnamon and lime peel.
 taste: Chalky-smooth, sweet almond-rice milk with cinnamon and a lime-peel hint.
@@ -17684,67 +18146,84 @@ kind: soft
 from: United Kingdom
 diet: vegetarian
 serves: 1
-total: 5
-active: 5
+total: 7
+active: 7
 level: easy
 source: W | Hot_Chocolate
+ref: Homemade hot chocolate, Natasha's Kitchen | https://natashaskitchen.com/hot-chocolate-recipe/
+ref: Chocolat chaud onctueux au cacao amer, 750g | https://www.750g.com/chocolat-chaud-maison-r98495.htm
+made: Wikibooks stirs 1 tsp of cocoa and 1 tsp of sugar into 240 ml of milk. That is a very weak cup, so it was changed.
+made: Cocoa, sugar, dark chocolate, salt and milk are one quarter of Natasha's Kitchen's recipe for four. Its vanilla is left out.
+made: Whisking in the chocolate off the heat, and the cream in the tip, come from 750g, which takes 30 g of chocolate for each person.
 also: cocoa, chocolat chaud, milk, hot drink, winter
-about: A light mug of cocoa, sugar and hot milk, without lumps.
-taste: Thin, mildly sweet warm milk with a gentle cocoa taste.
+about: A mug of hot milk with cocoa, a little dark chocolate and a pinch of salt.
+taste: Warm and milky, clearly chocolatey, moderately sweet, with a light foam.
 feel: sweet,creamy
 family: Hot drinks
-tools: saucepan; Small whisk
-- 240 ml | milk | or water
-- 1 tsp | cocoa powder | unsweetened
-- 1 tsp | sugar
-1. Heat the milk in a small saucepan and stir now and then. Do not let it boil.
+tools: saucepan; whisk; chef; board
+- 1 tbsp | cocoa powder | unsweetened
+- 1 tbsp | sugar
+- 1 pinch | salt
+- 240 ml | whole milk
+- 20 g | dark chocolate | finely chopped
+1. Whisk the cocoa powder, sugar and salt with 2 tbsp of the milk in a small saucepan.
+time: 1
+done: A smooth, dark paste without lumps.
+planb: The cocoa stays lumpy | Press the paste against the side of the pan with the back of a spoon, then whisk again.
+2. Whisk in the rest of the milk and heat it, stirring now and then. Do not let it boil.
 time: 4
 heat: medium
 done: It steams and small bubbles form at the edge.
 planb: No dairy milk | Use oat or soy drink, heated in the same way. Oat drink is sweeter, so halve the sugar.
-2. Meanwhile mix the cocoa powder and sugar in a mug and crush all the lumps with a spoon.
+3. Take the pan off the heat. Add the chocolate and whisk hard until it has melted.
 time: 1
-planb: The cocoa stays lumpy | Stir in 1 tbsp of the warm milk first and rub it to a smooth paste. Then add the rest.
-3. Fill the mug halfway with hot milk and stir well. Then pour in the rest and stir again.
-time: 1
-done: Even brown, with no dry powder at the bottom.
-tip: This is a light drink. For a rich one, use 1 tbsp of cocoa powder, 2 tsp of sugar and a few grains of salt.
+done: Even brown, with a little foam on top.
+planb: No dark chocolate | Use ½ tbsp more cocoa powder and ½ tbsp more sugar in step 1. It is thinner, but still tastes clearly of cocoa.
+tip: For a thicker cup, replace 50 ml of the milk with cream.
 
 # Iced tea
 kind: soft
 from: United States
 diet: vegan
-serves: 24
-total: 135
+serves: 8
+total: 140
 active: 10
 level: easy
 source: W | Iced_Tea
-also: black tea, concentrate, lemon, cold drink, thé glacé, stevia
-about: Sour-sweet tea concentrate for the fridge, stretched with cold water, glass by glass.
-taste: Brisk, cold black tea, tart like citrus and lightly sweetened.
+ref: Iced tea, Natasha's Kitchen | https://natashaskitchen.com/iced-tea-recipe/
+ref: Lemon iced tea, The Woks of Life | https://thewoksoflife.com/lemon-iced-tea/
+made: Wikibooks runs 3 tea bags through a coffee maker and thins that to 24 glasses, with citric acid. That is hardly tea, so it was replaced.
+made: 8 tea bags for 2 litres lie between Natasha's Kitchen, 6, and The Woks of Life, about 10. Steeping ten minutes in half of the water is Natasha's way.
+made: The lemon juice is The Woks of Life's dose and Wikibooks' own swap for the acid. The 100 g of sugar are Claude's; Natasha takes ⅓ cup, without lemon.
+also: black tea, lemon, sweet tea, cold drink, thé glacé, jug
+about: Black tea steeped for ten minutes, sweetened, soured with lemon and chilled.
+taste: Brisk, cold black tea, lemony and lightly sweetened.
 feel: sour,sweet,fresh
 family: Tea
-tools: Drip coffee maker; Glass bottle or jug
-- 1.5 l | cold water
-- 3 | black tea bags
-- 1 tsp | pure stevia | or 200 g of sugar in all, if you do not like stevia
-- 4 tsp | sugar
-- 2 tsp | citric acid
+tools: pot; juicer; Large jug; chef; board
+- 2 l | water | half boiling, half cold
+- 8 | black tea bags
+- 100 g | sugar | or to taste
+- 120 ml | lemon juice | from 3 lemons
+- 1 | lemon | in slices, to serve
 - | ice | to serve
-1. Pour the cold water into a clean drip coffee maker and put the tea bags in the filter basket.
-time: 2
-planb: No drip coffee maker | Pour 1.5 l of just-boiled water over the tea bags in a pot. Take them out after 5 minutes, then stir in the rest.
-2. Put the stevia, sugar and citric acid in the glass jug of the machine, set it in place and let the machine run.
+1. Bring 1 litre of the water to the boil in a pot. Take it off the heat and hang the tea bags in it.
+time: 6
+heat: high
+planb: No tea bags | Use 8 heaped tsp of loose black tea and pour it through a fine sieve after 10 minutes.
+2. Let the tea steep for 10 minutes, no longer. Lift out the tea bags and do not squeeze them.
 time: 10 wait
-done: Stir once. Everything has dissolved and the tea is clear.
-planb: No citric acid | Use 120 ml of lemon or lime juice, added after the tea has cooled a little. The tea turns cloudy, but tastes fresher.
-3. Let this concentrate cool, then chill it in the fridge.
-time: 120 wait
-4. Put ice in a tall glass and fill it to about four fifths with cold water. Top it up with the concentrate and stir.
+done: The tea is dark red-brown and tastes too strong to drink hot.
+planb: It tastes bitter | It stood too long. Add 300 ml of water and 1 tbsp of sugar, and use plenty of lemon.
+3. Stir in the sugar while the tea is hot.
 time: 1
-planb: Too weak for you | Use half concentrate and half water, or brew the next batch with 6 tea bags. The concentrate then gives about 10 glasses.
-keep: 5 days in the fridge, closed. Throw it out when it goes cloudy or stringy.
-tip: Swap up to a quarter of the water in the glass for cranberry, orange or passion fruit juice.
+4. Pour in 1 litre of cold water and the lemon juice. Pour it into a jug and chill it for 2 hours.
+time: 120 wait
+planb: Guests are here now | Stir in 1 kg of ice instead of the cold water and serve it as soon as it is cold.
+planb: It turned cloudy | It is harmless and comes from cooling fast. Stir in 100 ml of boiling water and it clears.
+5. Serve it over ice with a slice of lemon.
+time: 2
+keep: 3 days in the fridge, closed. Throw it out when it smells sour or goes stringy.
 
 # Ginger beer
 kind: soft
@@ -17755,6 +18234,9 @@ total: 2130
 active: 45
 level: medium
 source: W | Ginger_Beer
+made: Half of Wikibooks' batch: 250 g of sugar for 5 litres. The whole lemon is kept, so it is more sour.
+made: Wikibooks gives no amount of yeast; the ½ tsp is Claude's. 8 to 12 hours in the bucket and bottling in plastic follow it.
+made: Wikibooks chills the bottles once they are hard. The 12 to 36 hours for that, and opening a bulging bottle over the sink, are Claude's.
 also: fermented, yeast, fizzy, homemade soda, lemon
 about: Fizzy ginger and lemon drink, fermented for two days with a little yeast.
 taste: Prickly bubbles, throat-warming ginger and lemon over gentle sweetness.
@@ -17802,6 +18284,9 @@ total: 220
 active: 15
 level: easy
 source: W | Wonjo_Bissap_(Gambian_Hibiscus_Beverage)
+made: Water, sugar, lemon and steeping off the heat for 20 to 30 minutes follow Wikibooks.
+made: Wikibooks measures 2 cups of flowers. The 80 g are Claude's weight for that, so taste it before you strain.
+made: The quick way with ice, and hibiscus tea bags in place of the flowers, are Claude's.
 also: karkade, sorrel, agua de jamaica, red drink, iced tea
 about: Deep red, sour drink of dried hibiscus flowers, sugar and lemon, served ice cold.
 taste: Icy crimson liquid, cranberry-like tartness softened with plenty of sugar.
@@ -17837,12 +18322,16 @@ tip: It stains cloth and wood. Use a glass or steel jug and wipe up drops at onc
 # Shikanjvi (Punjabi spiced lemonade)
 kind: soft
 from: India
+region: Punjab
 diet: vegan
 serves: 2
 total: 5
 active: 5
 level: easy
 source: W | Shikanjvi_(Punjabi_Spiced_Lemonade)
+made: Two lemons, ginger, salt and pepper follow Wikibooks, which puts them into a single glass. Here they make two, with 2 tsp of sugar for each.
+made: Wikibooks says only cold water and a small chunk of ginger. The 500 ml and 2 cm are Claude's.
+made: Cumin and mint are named by Wikibooks as common additions; the amount in the tip is Claude's.
 also: nimbu pani, shikanji, lemon, ginger, black pepper, summer drink
 about: Lemonade with ginger, salt and black pepper, for hot days.
 taste: Sour-salty-sweet lemon with peppery ginger tingle, very thirst-quenching.
@@ -17877,6 +18366,8 @@ total: 440
 active: 25
 level: easy
 source: H | drink/酸梅汤/酸梅汤
+made: Every amount, 2 hours of soaking, both brews and the osmanthus at 60 to 70 °C follow HowToCook, a Chinese recipe collection.
+made: The tamarind, plain sugar, honey and orange blossom water for ingredients that are hard to find are Claude's. HowToCook gives no replacements.
 also: suan mei tang, smoked plum, hawthorn, osmanthus, cold drink, summer
 about: Dark sour-sweet cold drink of smoked plums, hawthorn, rock sugar and osmanthus.
 taste: Smoky, tangy-sweet dark infusion with a fruit-leather and floral aftertaste.
@@ -17923,41 +18414,47 @@ kind: soft
 from: Thailand
 diet: vegetarian
 serves: 2
-total: 260
+total: 265
 active: 20
 level: easy
 source: H | drink/泰国手标红茶/泰国手标红茶
+ref: Thai iced tea, Hot Thai Kitchen | https://hot-thai-kitchen.com/thai-iced-tea/
+ref: Thai iced tea, The Woks of Life | https://thewoksoflife.com/thai-iced-tea/
+made: Tea, water, sugar and pouring the tea 20 times through the bag follow HowToCook. It calls this one portion; here it fills two glasses.
+made: HowToCook has 24 g of condensed milk and 18 ml of fresh. Both milks are now Hot Thai Kitchen's, 1½ tbsp condensed and 2 to 3 tbsp evaporated per glass.
+made: The 5 minutes of steeping are Hot Thai Kitchen's too. The Woks of Life steeps the tea for 2 hours and also finishes each glass with creamy milk.
 also: thai milk tea, condensed milk, cha tra mue, orange tea, cold drink
-about: Strong orange-red Thai tea with condensed milk and sugar, drunk very cold.
+about: Strong orange-red Thai tea with condensed and evaporated milk, poured over ice.
 taste: Creamy, syrupy and tannic, with a vanilla-like scent over ice.
 feel: sweet,creamy,bitter
 family: Tea
 tools: saucepan; Cloth tea filter bag; Kitchen scale; Two heatproof jugs, 1 l
 - 600 ml | water
 - 20 g | Thai tea mix | ground black tea with spices and colour
-- 24 g | sweetened condensed milk | about 1 heaped tbsp
+- 60 g | sweetened condensed milk | 3 tbsp
 - 24 g | sugar | 2 tbsp
-- 18 ml | milk
+- 80 ml | evaporated milk | unsweetened, to pour on top
 - | ice | 6 to 8 cubes, to serve
 1. Bring the water to a full boil.
 time: 5
 heat: high
 2. Put the Thai tea mix in the cloth filter bag and hang it in a jug. Pour the boiling water slowly through it.
 time: 2
-3. Pour the tea from jug to jug through the bag, 20 times in all. Hold the bag by its handle, because the tea is scalding.
-time: 6
+3. Pour the tea from jug to jug through the bag, 20 times in all. Hold the bag by its handle, because the tea is scalding. Then let the bag hang in the tea for 5 minutes.
+time: 11
 done: The tea is dark red-orange and smells strong.
 planb: No cloth filter bag | Simmer the tea mix in the water for 3 minutes, let it stand for 5 and strain it through a paper coffee filter.
 planb: No Thai tea mix | Use 15 g of strong black tea, 1 star anise, 2 crushed cardamom pods and 2 drops of vanilla. The colour stays brown.
-4. Put the condensed milk, sugar and milk in the other jug. Pour in the hot tea and stir.
+4. Take out the bag. Put the condensed milk and sugar in the other jug, pour in the hot tea and stir.
 time: 2
 done: The sugar has dissolved and the tea is evenly orange.
-planb: No condensed milk | Use 40 ml of cream and 2 tsp more sugar.
+planb: No condensed milk | Stir in 30 g more sugar, and pour single cream on top in place of the evaporated milk.
 5. Let the tea cool a little, then chill it for 4 hours.
 time: 240 wait
 planb: No 4 hours to spare | Stand the jug in iced water for 20 minutes and stir. Then pour the tea into glasses full of ice.
-6. Pour it into two tall glasses over ice.
+6. Fill two tall glasses with ice, pour in the tea and trickle the evaporated milk on top.
 time: 1
+planb: No evaporated milk | Use 80 ml of single cream, or half cream and half milk.
 keep: 2 days in the fridge.
 tip: Make it stronger and sweeter than you would drink it hot. Cold and ice dull both.
 
@@ -17970,6 +18467,8 @@ total: 740
 active: 15
 level: easy
 source: W | Coffee_Concentrate
+made: Half of Wikibooks' amounts. The 12 hours are the long end of its 10 to 12, and thinning with 2 to 3 parts of water is its advice.
+made: Wikibooks keeps it for 2 to 3 weeks; this says 2. The way to save finely ground coffee is Claude's.
 also: iced coffee, chicory, new orleans, café glacé, no heat
 about: Coarse coffee steeped overnight in cold water, to thin with water, milk or ice.
 taste: Syrupy-strong, smooth coffee with chocolatey bitterness and little acidity.
@@ -18006,6 +18505,8 @@ total: 5
 active: 5
 level: easy
 source: P | ayran
+made: Equal parts of yogurt and ice-cold water, drunk plain or with mint or basil, follow Public Domain Recipes. Twice the yogurt is its creamier way.
+made: It salts to taste. The ½ tsp for two glasses is Claude's, and so is the thinner mix for Greek yogurt.
 also: doogh, yogurt drink, salty, savoury, buttermilk, mint
 about: Yogurt and ice-cold water beaten with salt, drunk with grilled meat or at breakfast.
 taste: Frothy, salty, sour thinned yogurt, cold and cleansing with herbs.
@@ -19405,6 +19906,8 @@ total: 3
 active: 3
 level: easy
 source: W | White_Russian_Cocktail
+made: Two parts of vodka to one of coffee liqueur and one of cream follow Wikibooks, and so do oat milk and Irish cream as swaps.
+made: Wikibooks stirs the cream in. Letting it float over the back of a spoon first, and the espresso with brown sugar, are Claude's.
 also: vodka, coffee liqueur, cream, stirred, after dinner
 about: Vodka and coffee liqueur over ice, softened with cream or milk.
 taste: Like boozy melted coffee ice cream, cold, smooth and sweet.
@@ -19435,6 +19938,9 @@ total: 90
 active: 20
 level: easy
 source: W | Sangr%C3%ADa
+made: Wine, fruit, brandy, sugar, 1 hour in the fridge and 10 minutes with ice follow Wikibooks. The 24 hours and the late banana are its tips too.
+made: Wikibooks writes 125 ml (¼ cup) of brandy, but 125 ml is half a cup. The recipe takes the 125 ml.
+made: Two lemons are squeezed and one is sliced here. The version without alcohol is Claude's.
 also: red wine, brandy, fruit, punch, party, long
 about: Red wine with brandy, lemon and fresh fruit, left in the fridge for an hour.
 taste: Chilled, fruity red wine, sweetened, with cinnamon and soaked fruit pieces.
@@ -19481,6 +19987,9 @@ total: 35
 active: 10
 level: easy
 source: P | gluehwein
+made: Wine, blackcurrant juice, sugar, raisins, orange and spices for one litre follow Public Domain Recipes.
+made: It measures cloves and ginger as one spoon each. Claude reads that as a teaspoon, because a tablespoon of cloves would cover everything.
+made: The source only says to warm it without boiling. The 70 to 75 °C and 15 minutes of steeping are Claude's.
 also: red wine, blackcurrant, cinnamon, star anise, hot drink, Christmas
 about: Red wine and blackcurrant juice, warmed slowly with orange, cinnamon, cloves and star anise.
 taste: Steaming, sweet berry-dark wine smelling of cloves, orange and cinnamon.
@@ -19526,6 +20035,9 @@ total: 135
 active: 15
 level: medium
 source: W | Eggnog
+made: Whole raw eggs, sugar, brandy, rum, cream, milk and nutmeg follow the first of Wikibooks' versions.
+made: Wikibooks also has a cooked one, with egg yolks and hot milk. The plan here heats whole eggs with the milk to 71 °C, which is Claude's.
+made: Wikibooks only says to chill it well. The 2 hours and the limit of 1 day with raw eggs are Claude's.
 also: brandy, dark rum, cream, milk, punch, Christmas
 about: A cold, creamy punch of beaten eggs, milk and cream with brandy, rum and nutmeg.
 taste: Thick as melted ice cream, sweet, nutmeg-scented and warming with liquor.
@@ -19560,5 +20072,6 @@ planb: Little time | Stand the bowl in a sink of cold water and plenty of ice, a
 time: 3
 keep: With raw eggs 1 day in the fridge, with the cooked base 3 days. Never leave it out for more than 2 hours.
 tip: For small children, pregnant, old or ill people, make only the cooked version, and without alcohol.
+
 `;
 if (typeof module !== 'undefined') module.exports = DISHES;
