@@ -2,6 +2,7 @@
    Adapted from the Wikibooks Cookbook (CC BY-SA 4.0), Public Domain Recipes and HowToCook (both public domain). The measures of the
    classic cocktails are the official ones of the International Bartenders Association. The line "source:" of each recipe says which one it is from.
    They were rewritten in one form, in metric, and tools, times, "done when" and plan Bs were added where the source had none.
+   Where a source gives no amounts, they follow the published recipes named in the "ref:" lines, and "made:" says what came from where.
    This file is therefore under CC BY-SA 4.0 as well: https://creativecommons.org/licenses/by-sa/4.0/ */
 const DISHES = `
 # Ratatouille
@@ -1598,18 +1599,26 @@ kind: vegetables
 from: China
 diet: vegetarian
 serves: 4
-total: 50
-active: 30
+total: 60
+active: 35
 level: easy
 source: P | tofu-stir-fry
+ref: Broccoli tofu bowls, The Woks of Life | https://thewoksoflife.com/broccoli-tofu-bowls/
+ref: Everyday vegetable stir-fry, The Woks of Life | https://thewoksoflife.com/everyday-vegetable-stir-fry/
+ref: Pan-fried tofu, The Woks of Life | https://thewoksoflife.com/pan-fried-tofu/
+ref: Mixed vegetable stir-fry, Hot Thai Kitchen | https://hot-thai-kitchen.com/mixed-veg-stir-fry/
+made: The open collection gives one block of tofu, three eggs, 2 tbsp of garlic and the vegetables to choose from. It has no amount for the soy sauce or the vegetables.
+made: Soy sauce is now 3 tbsp for four. The Woks of Life takes 2 tbsp and 1 tsp with 450 g of tofu; its sesame oil and sugar are added too.
+made: The water and cornflour that make the sauce cling follow The Woks of Life's everyday vegetable stir-fry.
+made: Hard vegetables first with a splash of water, then peas and cabbage, is Hot Thai Kitchen's order. The weights of the vegetables are Claude's.
 also: wok, eggs, broccoli, cabbage, soy sauce, quick dinner
-about: Browned soy-soaked tofu with crisp vegetables and scrambled egg.
+about: Browned soy-soaked tofu with crisp vegetables and scrambled egg in a light soy sauce.
 taste: Chewy browned bean curd and crunchy greens, salty and clean, with soft egg
 feel: savoury, light, crisp
 family: Stir-fries
-tools: chef; board; peeler; bowl; wok; spatula; Kitchen paper
+tools: chef; board; peeler; bowl; Small bowl; wok; spatula; Kitchen paper
 - 400 g | extra-firm tofu
-- 80 ml | soy sauce | or teriyaki sauce
+- 3 tbsp | soy sauce
 - 4 tbsp | coconut oil
 - 3 | eggs | beaten
 - 2 | carrots | thinly sliced
@@ -1617,33 +1626,38 @@ tools: chef; board; peeler; bowl; wok; spatula; Kitchen paper
 - 150 g | sugar snap peas
 - 2 tbsp | garlic | finely chopped, about 5 cloves
 - 200 g | cabbage | in ribbons
-1. Wrap the tofu in kitchen paper and press it under a heavy board. Cut it into 2 cm cubes.
-time: 10 wait
-2. Turn the tofu in the soy sauce and leave it. Lift it out, pat it dry and keep the soy sauce. Wet tofu makes hot oil spit.
-time: 10 wait
-3. Heat 1 tbsp of the coconut oil in the wok. Scramble the eggs until firm, then set them aside.
+== Sauce
+- 100 ml | water
+- 2 tsp | cornflour
+- 1 tsp | sesame oil
+- ½ tsp | sugar
+1. Wrap the tofu in kitchen paper and press it under a heavy board. Meanwhile cut the vegetables.
+time: 15
+2. Cut the tofu into 2 cm cubes and turn them in 1 tbsp of the soy sauce. Leave them for 10 minutes, then pat them dry. Wet tofu makes hot oil spit.
+time: 12 wait
+3. Stir the sauce ingredients and the rest of the soy sauce smooth in a small bowl.
+time: 2
+planb: You have teriyaki sauce | Use 4 tbsp of it for the soy sauce and leave out the sugar.
+4. Heat 1 tbsp of the coconut oil in the wok. Scramble the eggs until firm, then set them aside.
 time: 2
 heat: medium
 done: No runny egg is left.
 planb: No eggs, or vegan | Leave them out and add 150 g of shelled edamame with the sugar snap peas.
-4. Heat 2 tbsp of coconut oil. Spread out the tofu, let it brown, then turn it. Set it aside.
-time: 8
+5. Heat 2 tbsp of coconut oil. Spread out the tofu and fry it for 5 minutes without touching it. Turn it, fry it for 5 minutes more and set it aside.
+time: 10
 heat: medium-high
-done: Brown and crisp on two or three sides.
+done: Golden brown and crisp on two or three sides.
 planb: Tofu sticks to the wok | Leave it alone for 1 more minute, as it lets go once it is brown. Or bake it at 200 °C for 25 minutes.
 planb: No wok | Use your widest frying pan and cook the vegetables in two batches, so that they fry and do not steam.
-5. Heat the last coconut oil. Stir-fry the carrots and broccoli for 4 minutes with 2 tbsp of water, then the sugar snap peas and garlic for 2 minutes.
-time: 6
+6. Heat the last coconut oil. Stir-fry the carrots and broccoli for 3 minutes with 2 tbsp of water. Add the sugar snap peas, garlic and cabbage, and keep stirring for 2 minutes.
+time: 5
 heat: high
-done: Bright in colour and just tender.
-planb: Other vegetables in the fridge | Use 600 to 700 g in all. Cook hard ones such as cauliflower first, and leaves last.
-6. Add the cabbage and keep stirring.
+done: Bright in colour and just tender, with the cabbage limp at the edges.
+planb: Other vegetables in the fridge | Use 700 to 800 g in all. Cook hard ones such as cauliflower first, and leaves last.
+7. Stir the sauce again and pour it in. Put the tofu and eggs back and toss until the sauce thickens.
 time: 2
 heat: high
-done: Limp at the edges, with some crunch.
-7. Put the tofu and eggs back, pour in the kept soy sauce and toss everything.
-time: 1
-heat: high
+done: The sauce is glossy and clings to the vegetables.
 keep: 2 days in the fridge.
 tip: Freeze the tofu for a day and thaw it before you start. It turns spongy, chewy and takes up more sauce.
 
@@ -2930,49 +2944,66 @@ keep: 3 days in the fridge, 3 months in the freezer. Good cold in a sandwich.
 kind: meat
 from: United States
 diet: none
-serves: 4
-total: 440
+serves: 6
+total: 465
 active: 50
 level: medium
 source: P | baby-back-ribs
+ref: Tuffy Stone's competition ribs, Saveur | https://www.saveur.com/article/Recipes/Tuffy-Stones-Competition-Ribs/
+ref: Smoked ribs with the best glaze, Natasha's Kitchen | https://natashaskitchen.com/smoked-ribs/
+ref: Oven pork ribs with barbecue sauce, RecipeTin Eats | https://www.recipetineats.com/oven-baked-barbecue-pork-ribs/
+made: The open collection has the same three stages of 3, 2 and 1 hours, but starts at 82 °C and gives no amounts for rub, sugar, honey or sauce.
+made: All three stages now run at 110 °C: Natasha's Kitchen holds 107 °C throughout, and the pit master Tuffy Stone 107 to 135 °C.
+made: The rub is half of Tuffy Stone's for the same weight of meat, with less cayenne. Honey, brown sugar and butter in the foil are his amounts.
+made: In the plan Bs, the oven way is RecipeTin Eats' and the quick sauce is the glaze of Natasha's Kitchen. The times for small racks and the 93 °C are Claude's.
 also: barbecue, BBQ, pork, smoker, honey, spare ribs
-about: Pork ribs smoked, steamed in foil with honey and brown sugar, then glazed.
+about: Pork ribs smoked, steamed in foil with honey, butter and brown sugar, then glazed.
 taste: Sticky, lacquered, woodsmoke meat that pulls cleanly off the bone, very sweet
 feel: smoky, sweet, rich
 family: Barbecue
-tools: paring; board; Kitchen paper; smoker; Aluminium foil; Pastry brush; tongs; thermo
-- 2 racks | baby back ribs | about 1 kg each
-- 8 tbsp | barbecue rub
+tools: paring; board; Kitchen paper; Small bowl; smoker; Aluminium foil; Pastry brush; tongs; thermo
+- 2 racks | baby back ribs | about 1.3 kg each
 - 4 chunks | applewood | for smoking, or cherry or maple
-- 100 g | brown sugar
-- 80 ml | honey
-- 60 g | butter | in slices, optional
+- 110 g | butter | melted
+- 60 ml | honey
+- 50 g | light brown sugar
 - 250 ml | barbecue sauce
+== Rub
+- 50 g | light brown sugar
+- 2 tbsp | sweet paprika
+- 1½ tsp | mild chilli powder
+- 1½ tsp | onion powder
+- 1½ tsp | garlic powder
+- 1½ tsp | black pepper
+- 1½ tsp | salt
+- ½ tsp | cayenne pepper
 1. Lay the ribs bone side up. Slide a knife under the thin skin on the bones, grip the skin with kitchen paper, and pull it off.
 time: 10
 planb: Skin will not come off | Cut a diamond pattern into it with a sharp knife, 2 cm apart, so that rub and smoke get through.
-2. Keep 2 tablespoons of the rub and spread the rest over both sides of the ribs. Leave them to stand while the smoker heats.
+2. Mix the rub. Keep 2 tablespoons of it, and spread the rest over both sides of the ribs.
 time: 5
-planb: No barbecue rub | Mix 3 tbsp brown sugar, 2 tbsp paprika, 1 tbsp salt, 2 tsp garlic powder, 2 tsp black pepper and ½ tsp cayenne.
-3. Light the smoker with the applewood and bring it to 80 °C.
-time: 30 wait
+planb: You have a bought rub | Use 8 tablespoons of it in all, and check the label: if salt comes first, 5 are enough.
+3. Leave the ribs for 1 hour. Meanwhile light the smoker with the applewood and bring it to 110 °C.
+time: 60 wait
 planb: No smoker | Use a grill with a lid. Heat one side only, put the wood on it in foil with holes, and lay the ribs on the other side.
-4. Lay the ribs in the smoker, bone side down, and smoke them at 80 °C.
+planb: Only a kitchen oven | Lay the ribs on a tray with 180 ml of apple juice, cover with foil and bake 1½ hours at 160 °C. Uncover and bake 40 minutes at 180 °C, brushing with sauce every 10.
+4. Lay the ribs in the smoker, bone side down. Close the lid and smoke them for 3 hours at 110 °C.
 time: 180 wait
 heat: low
 done: The surface is dry and red-brown.
-planb: Only a kitchen oven | Add 1 tablespoon of smoked paprika to the rub. Bake the ribs on a rack at 110 °C for 2 hours, then do the next steps in the oven at 110 °C too.
-5. Lay each rack on a double sheet of foil. Coat both sides with the brown sugar, honey and the last of the rub. Put the butter on the meat side, and wrap tightly.
+planb: Racks under 1 kg each | Smoke them for 2 hours, give them 1½ hours in the foil and 45 minutes with the sauce. Test early.
+5. Lay each rack on a double sheet of foil. Spread the butter, honey, brown sugar and the last of the rub over both sides. Turn the meat side up and wrap tightly.
 time: 10
-6. Raise the smoker to 110 °C and cook the parcels in it.
+6. Put the parcels back in the smoker for 2 hours at 110 °C.
 time: 120 wait
 heat: low
 done: The meat has drawn back about 1 cm from the ends of the bones.
 7. Open the foil with care: the steam and syrup burn. Put the ribs back bone side down, still at 110 °C. Brush with half of the barbecue sauce now, and the rest after 30 minutes.
 time: 60 wait
 heat: low
-done: The rack bends and starts to crack when you lift one end. About 93 °C between the bones.
+done: The tip of a knife slides in and out easily, and the surface cracks when you lift one end. About 93 °C between the bones.
 planb: Ribs are still tough | Wrap them in foil again and give them 30 to 45 minutes more at 110 °C.
+planb: No barbecue sauce | Stir 160 ml ketchup, 80 ml mild mustard, 80 ml maple syrup, 2 tbsp white vinegar and 1 tsp black pepper together.
 8. Let the ribs rest under foil, then cut between the bones.
 time: 15 wait
 keep: 3 days in the fridge. Reheat in foil at 150 °C for 20 minutes.
@@ -2982,12 +3013,18 @@ kind: meat
 from: United States
 diet: none
 serves: 6
-total: 110
-active: 50
+total: 145
+active: 45
 level: easy
 source: P | chili-con-carne
+ref: Chilli con carne, RecipeTin Eats | https://www.recipetineats.com/chilli-con-carne/
+ref: Chili con carne, 196 flavors | https://www.196flavors.com/chili-con-carne/
+made: The open collection gives the ingredients and the order of work, but only one figure: 45 to 60 minutes of simmering at least.
+made: Beef, tomatoes, beans, tomato paste, stock, salt, cumin, paprika and oregano are the amounts of RecipeTin Eats. A second onion and more garlic replace its onion and garlic powder.
+made: The simmer of an hour and a half, covered, is the shorter end of RecipeTin Eats' slow version; 196 flavors cooks diced beef for two and a half hours.
+made: The dark chocolate is in the proportion of 196 flavors, 28 g for 680 g of beef, but goes in at the end, as in the open collection.
 also: Tex-Mex, beef mince, kidney beans, tomato, chocolate
-about: Browned beef simmered with tomatoes, peppers and spices, with beans and dark chocolate.
+about: Browned beef simmered with tomatoes, pepper and plenty of cumin, with beans and dark chocolate.
 taste: Thick, dark, hot and earthy, with a faint bitter cocoa depth
 feel: spicy, savoury, rich
 family: Beans
@@ -2995,33 +3032,32 @@ tools: chef; board; dutch; slotted; colander
 - 500 g | beef mince
 - 2 tbsp | neutral oil
 - 1½ tsp | salt
-- 2 | white onions | diced
-- 2 | red peppers | diced
-- 2 | fresh chillies | finely chopped, without seeds for less heat
-- 4 cloves | garlic | finely chopped
-- 1 tbsp | chilli powder | mild
-- 2 tsp | ground cumin
-- 2 tsp | paprika
-- 1 tsp | dried oregano
-- ½ tsp | chilli flakes
-- 2 tbsp | tomato paste
+- 2 | onions | diced
+- 1 | red pepper | diced
+- 1 | fresh red chilli | finely chopped, without seeds for less heat
+- 5 cloves | garlic | finely chopped
+- 5 tsp | ground cumin
+- 4 tsp | paprika
+- 2 tsp | dried oregano
+- 1 tsp | hot chilli powder | pure ground chilli such as cayenne; ½ tsp is mild, 2 tsp is hot
+- 3 tbsp | tomato paste
 - 800 g | canned whole tomatoes
-- 300 ml | beef stock | or water
-- 2 cans (400 g each) | kidney beans | drained and rinsed
+- 375 ml | beef stock | or water
+- 1 can (400 g) | kidney beans | drained and rinsed
 - 20 g | dark chocolate | at least 70 % cocoa
-- 1 tsp | sugar
+- 1½ tsp | sugar
 == To serve
-- 400 g | rice | cooked
+- 1 kg | cooked rice | from about 400 g raw
 - 1 handful | fresh coriander | chopped
-1. Fry the beef in the oil in a heavy pot with the salt. Break it into small pieces, and let all the water boil away. Lift it out.
+1. Fry the beef in half of the oil in a heavy pot with the salt. Break it into small pieces, and let all the water boil away. Lift it out.
 time: 12
 heat: high
 done: The sound changes from bubbling to sizzling, and the beef is dark brown.
-2. Turn the heat down and cook the onions, red peppers and chillies in the same pot.
-time: 10
+2. Turn the heat down, add the rest of the oil and cook the onions, red pepper and chilli in the same pot.
+time: 8
 heat: medium
-done: The onions are translucent.
-3. Add the garlic, chilli powder, cumin, paprika, oregano and chilli flakes, and stir for 1 minute. Add the tomato paste and fry it too.
+done: The onions are soft and translucent.
+3. Add the garlic, cumin, paprika, oregano and chilli powder, and stir for 1 minute. Add the tomato paste and fry it too.
 time: 3
 heat: medium
 done: The paste turns from bright to brick red.
@@ -3029,20 +3065,21 @@ planb: Spices stick or burn | Add 3 tablespoons of water at once and scrape the 
 4. Put the beef back. Add the tomatoes, crush them with the spoon, and pour in the stock. Bring to the boil.
 time: 6
 heat: medium-high
-5. Simmer with the lid half on. Stir every 10 to 15 minutes, and add a little water if it gets dry.
-time: 60 wait
+5. Turn the heat to low and simmer with the lid on for 1½ hours. Stir now and then, and add a little water if it gets dry.
+time: 90 wait
 heat: low
-done: Thick and glossy, with a red film of fat on top.
-planb: Short of time | Use only 100 ml of stock and simmer 30 minutes at medium heat without a lid, stirring often.
-6. Stir in the kidney beans, chocolate and sugar, and heat them through.
-time: 10
+done: The beef is very tender and the sauce is dark, with a red film of fat on top.
+planb: Short of time | Use only 125 ml of stock and simmer it for 30 minutes over medium-low heat without a lid. Stir often.
+6. Stir in the kidney beans, chocolate and sugar. Leave the lid off and let it bubble gently until it is as thick as you like.
+time: 12
 heat: low
-planb: Only dried kidney beans | Soak 250 g overnight and drain. Boil them hard in fresh water for 10 minutes, as undercooked beans are poisonous, then simmer about 1 hour until soft.
+planb: Only dried kidney beans | Soak 125 g overnight and drain. Boil them hard in fresh water for 10 minutes, as undercooked beans are poisonous, then simmer about 1 hour until soft.
 planb: No dark chocolate | Use 1 tablespoon of unsweetened cocoa and 1 more teaspoon of sugar.
 7. Taste for salt and heat. Serve over the rice with the fresh coriander.
 time: 2
 veggie: Use 400 g of firm tofu, crumbled and fried until brown, and vegetable stock.
 keep: 3 days in the fridge, 3 months in the freezer. Cool it fast in a shallow dish. It is better the next day.
+tip: Sour cream or plain yogurt on the side calms the heat for guests who want it milder.
 
 # Buttermilk fried chicken with gravy
 kind: meat
@@ -4203,12 +4240,20 @@ tip: Keep some sauce back for the noodles. They drink a lot of it.
 # Mouthwatering chicken (Kou shui ji)
 kind: meat
 from: China
+region: Sichuan
 diet: none
 serves: 2
 total: 100
 active: 40
 level: medium
 source: H | meat_dish/口水鸡/口水鸡
+ref: Kou shui ji, The Woks of Life | https://thewoksoflife.com/sichuan-chicken-chili-oil-sauce-kou-shui-ji/
+ref: Poached chicken with Sichuan pepper dressing, SBS Food | https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/poached-chicken-sichuan-pepper-dressing/yrpw00mb3
+ref: How to make chili oil, The Woks of Life | https://thewoksoflife.com/how-to-make-chili-oil/
+made: The open collection gives the method and most amounts, but 1 tsp each of soy sauce and vinegar for half a chicken, and as much MSG as sugar.
+made: Soy sauce, vinegar, garlic and the spoonfuls of broth in the dressing are now those of The Woks of Life. SBS Food has the same soy sauce for 2, and twice the vinegar.
+made: Star anise, cinnamon, sesame seeds and the slow heating of the oil also come from The Woks of Life. Its sesame paste is left out; it says that is not a must.
+made: 20 g of chilli flakes is the open collection's amount, but with 20 ml of oil. 100 ml comes close to The Woks of Life's chilli oil, 350 ml for 65 g.
 also: Sichuan, saliva chicken, cold dish, chilli oil, peanuts, poulet
 about: Cold poached chicken under homemade chilli oil with Sichuan pepper and crushed peanuts.
 taste: Chilled, silky meat drenched in fragrant red oil that numbs and stings
@@ -4216,24 +4261,28 @@ feel: spicy, nutty, sour
 tools: chef; board; pot; Large bowl; frying; saucepan; sieve; Heatproof bowl; thermo
 - ½ | chicken | about 600 g, on the bone
 - 20 g | fresh ginger | sliced
-- 2 | spring onions
-- 30 | Sichuan peppercorns
+- 3 | spring onions
+- 2 tsp | Sichuan peppercorns
 - 30 g | raw peanuts
 - 100 ml | vegetable oil
-- 2 cloves | garlic | finely chopped
+- 1 | star anise
+- 1 small piece | cinnamon stick
+- 5 cloves | garlic | 2 sliced, 3 finely chopped
 - 20 g | chilli flakes | Sichuan style, mild and fragrant
+- 1 tbsp | toasted sesame seeds
 - 1 tbsp | fresh coriander | chopped
 == Dressing
 - 2 tbsp | light soy sauce
 - 1 tbsp | black rice vinegar
-- 1 tsp | sugar
+- 1½ tsp | sugar
 - 1 tsp | sesame oil
 - 1 tsp | ground Sichuan pepper
 - ¼ tsp | MSG | optional
-1. Put the chicken in a pot with cold water to cover. Add the ginger, 1 spring onion and half of the peppercorns, and bring it to the boil.
+1. Put the chicken in a pot with cold water to cover. Add half of the ginger, 1 spring onion and ½ tsp of the peppercorns. Bring it to the boil and skim off the foam.
 time: 12 wait
 heat: high
-2. Turn the heat down until the water barely moves. Poach the chicken for 25 minutes.
+planb: No half chicken | Use 2 whole chicken legs, thigh and drumstick together, about 600 g, and cook them in the same way.
+2. Turn the heat down until the water barely moves. Poach the chicken for 25 minutes. Keep 2 tbsp of the broth.
 time: 25 wait
 heat: low
 done: The thickest part of the thigh reads 74 °C.
@@ -4245,18 +4294,19 @@ planb: No ice | Use cold tap water, change it twice in 10 minutes, then put the 
 time: 8
 heat: low
 done: The skins crack and the nuts are light brown.
-5. Slice the other spring onion. Heat the oil and fry it with the rest of the peppercorns and half of the garlic.
-time: 4
-heat: medium
-done: The onion is golden and the oil smells of pepper.
-6. Strain the hot oil. Wait 1 minute, then pour it slowly over the chilli flakes in a heatproof bowl, stirring. Keep your face away.
+5. Cut the other spring onions into pieces. Heat them slowly in the oil with the rest of the ginger and peppercorns, the sliced garlic, star anise and cinnamon stick.
+time: 10
+heat: low
+done: Small bubbles rise all the time, and the spring onions end up brown and wrinkled.
+6. Strain the hot oil into a clean saucepan and warm it to 120 to 135 °C. Pour it slowly over the chilli flakes in a heatproof bowl, stirring. Keep your face away.
 time: 3
+heat: medium
 done: It foams and turns deep red. It must not smell burnt.
-planb: The chilli goes black | The oil was too hot. Start again with new flakes, and wait until a breadcrumb only sizzles gently in the oil.
-7. Leave the chilli oil for 10 minutes, then strain it. Stir in all the dressing ingredients and the rest of the garlic, and let it cool.
+planb: The chilli goes black | The oil was too hot. Start again with new flakes, and test the oil first: one flake must sizzle gently and stay red.
+7. Leave the chilli oil for 10 minutes, then strain it. Stir in the dressing ingredients, the chopped garlic and the 2 tbsp of broth, and let it cool.
 time: 10 wait
 planb: Too hot for you | Use half of the strained chilli oil and make up the rest with plain oil.
-8. Cut the chicken into pieces, on the bone or off, and lay it on a plate. Pour the dressing over, then scatter the peanuts and coriander on top.
+8. Cut the chicken into pieces, on the bone or off, and lay it on a plate. Pour the dressing over, then scatter the peanuts, sesame seeds and coriander on top.
 time: 6
 keep: Chicken 2 days in the fridge. The chilli oil has raw garlic in it: keep it in the fridge and use it within 2 days.
 tip: Take the chicken out at 74 °C. A few minutes more and the breast is dry.
@@ -5179,17 +5229,24 @@ kind: meat
 from: Lebanon
 diet: none
 serves: 4
-total: 50
-active: 30
+total: 215
+active: 35
 level: easy
 source: P | chicken-shawarma
+ref: Chicken shawarma with tahini yoghurt, Vidar Bergum | https://vidarbergum.com/recipe/chicken-shawarma-tahini-yoghurt/
+ref: Chicken shawarma, RecipeTin Eats | https://www.recipetineats.com/chicken-sharwama-middle-eastern/
+made: The open collection lists chicken thighs, oil, lemon, garlic, onions, cinnamon, cumin and salt without any amount, fried whole in a pan and put in pita.
+made: The marinade is now Vidar Bergum's, one and a half times for 900 g of chicken. Urfa pepper and cloves are left out, and there is a little more cinnamon.
+made: Salt per kilo, at least 3 hours of marinating, the frying times for whole thighs and the rest under foil follow RecipeTin Eats.
+made: The sauce is half of Vidar Bergum's tahini yoghurt. The raw garlic, which the open collection puts straight into the bread, goes into it.
 also: sandwich, pita, kebab, cumin, wrap, poulet
-about: Chicken thighs in lemon, cumin and cinnamon, seared, sliced and packed into pita.
-taste: Lemony, cinnamon-warm browned meat with cool crunchy salad in soft bread
+about: Chicken thighs in lemon, cumin, paprika and allspice, seared, sliced and packed into pita.
+taste: Lemony, warmly spiced browned meat with cool crunchy salad and nutty yogurt in soft bread
 feel: savoury, sour, fresh
 family: Sandwiches
-tools: chef; board; juicer; grater; Large bowl; Small bowl; frying; tongs; thermo
-- 800 g | boneless chicken thighs | skinless
+tools: chef; board; juicer; grater; Large bowl; Small bowl; frying; tongs; thermo; Aluminium foil
+- 900 g | boneless chicken thighs | skinless
+- 1 tbsp | olive oil | for frying
 - 4 | pita breads
 - 1 | red onion | thinly sliced
 - 2 | tomatoes | sliced
@@ -5197,35 +5254,42 @@ tools: chef; board; juicer; grater; Large bowl; Small bowl; frying; tongs; therm
 == Marinade
 - 3 tbsp | olive oil
 - 3 tbsp | lemon juice
-- 2 tsp | ground cumin
+- 3 cloves | garlic | finely chopped
+- 1 tbsp | ground cumin
+- 1 tbsp | sweet paprika
+- 1½ tsp | ground allspice
+- 1¾ tsp | salt
+- ¾ tsp | ground turmeric
 - ½ tsp | ground cinnamon
-- 1 tsp | salt
-== Garlic oil
-- 1 clove | garlic | finely grated
-- 2 tbsp | olive oil
+- ½ tsp | black pepper
+== Tahini yogurt
+- 200 g | Greek yogurt
+- 50 g | tahini
 - 1 tbsp | lemon juice
-1. Mix the marinade in a large bowl and turn the chicken in it. Cover and leave it in the fridge for 15 minutes, or up to 8 hours.
-time: 15 wait
-planb: You have breast, not thighs | Cut 700 g breast flat through the middle, so that the pieces are thin. Fry them for 6 to 8 minutes in all, to 74 °C.
-2. Stir the garlic with its oil and lemon juice and a pinch of salt. Make it just before you eat and throw away what is left.
-time: 3
-planb: Raw garlic is too strong | Stir the garlic into 100 g plain yogurt with 1 tbsp lemon juice, and wait 10 minutes.
-3. Heat a large dry frying pan. Lay the thighs in it close together, but not on top of each other. The oil from the marinade is enough.
-time: 3
+- 1 clove | garlic | finely grated
+1. Mix the marinade in a large bowl and turn the chicken in it until every piece is coated. Cover and leave it in the fridge for 3 hours, or up to 24.
+time: 180 wait
+planb: Only half an hour | Leave it 30 minutes at room temperature while you prepare the rest. The crust is the same, the inside is milder.
+planb: You have breast, not thighs | Cut 800 g of breast flat through the middle, so that the pieces are thin, and fry them for 3 minutes on each side, to 74 °C.
+2. Stir the yogurt, tahini, lemon juice, garlic and a pinch of salt smooth. Keep the tahini yogurt cold.
+time: 5
+planb: No tahini | Use 250 g of yogurt with the same lemon juice and garlic, and ½ tsp of ground cumin.
+3. Heat the tablespoon of olive oil in a large frying pan. Lift the thighs out of the marinade and lay them flat, with a little space between them.
+time: 4
 heat: medium-high
-4. Fry the chicken for 12 minutes. Leave it alone at first, and turn it when the underside is deep brown.
-time: 12
+planb: The pan is too small | Fry in two batches with a little more oil. Crowded thighs steam and stay pale.
+4. Fry them for 4 to 5 minutes without moving them. Turn them and fry the other side for 3 to 4 minutes.
+time: 9
 heat: medium-high
-done: Both sides are brown with dark edges, and the thickest thigh reads 74 °C.
-planb: The pan is too small | Fry in two batches, or roast the thighs on a sheet at 220 °C for 20 to 25 minutes, to 74 °C.
+done: Both sides are deep brown with dark edges, and the thickest thigh reads 74 °C.
 planb: Dark outside, raw inside | Turn the heat to low, put a lid on and cook for 4 minutes more.
-5. Let the chicken rest on a board for 5 minutes, then slice it thin. Warm the pita breads in the hot pan.
+5. Let the chicken rest on a board under loose foil for 5 minutes. Meanwhile warm the pita breads in the hot pan.
 time: 5
 heat: low
-6. Fill the pita breads with the chicken, onion, tomatoes and cucumber. Spoon the garlic oil on top.
-time: 3
-keep: Chicken 3 days in the fridge. Fill the bread only when you eat.
-tip: Slice it, then put it back in the hot pan for 1 minute. The cut edges go crisp, as from the spit.
+6. Slice the chicken thin. Spread the tahini yogurt in the pita breads and fill them with the chicken, onion, tomatoes and cucumber.
+time: 6
+keep: Chicken and sauce 3 days in the fridge. Fill the bread only when you eat.
+tip: Put the slices back in the hot pan for 1 minute. The cut edges go crisp, as from the spit.
 
 # Chicken karahi
 kind: meat
@@ -6094,42 +6158,56 @@ kind: fish
 from: United States
 diet: none
 serves: 2
-total: 45
-active: 22
+total: 60
+active: 25
 level: easy
 source: P | baked-trout
-also: whole fish, foil, garlic, oven, butter
-about: Whole trout with garlic butter inside, wrapped in thin bacon and baked in foil.
+ref: Bacon-wrapped smoked trout with tarragon, Saveur | https://www.saveur.com/article/Recipes/Bacon-Wrapped-Smoked-Trout-With-Tarragon/
+ref: Campfire trout, Wikibooks Cookbook | https://en.wikibooks.org/wiki/Cookbook:Campfire_Trout
+ref: Forelle im Backofen, GuteKueche.at | https://www.gutekueche.at/forelle-im-backofen-rezept-21673
+ref: How to bake trout, Great British Chefs | https://www.greatbritishchefs.com/how-to-cook/how-to-bake-trout
+made: The open collection gives the filling, the foil and 15 minutes at 175 °C, but no weights. The fish is eaten straight from the foil, so its bacon stays soft.
+made: Baking the bacon for 10 minutes before wrapping and crisping it under the grill at the end come from Saveur, which cooks its trout in a smoker.
+made: Two slices of bacon and 1 tbsp of butter for each fish are Wikibooks' amounts. GuteKueche puts the garlic in the belly, and Great British Chefs lemon slices in the foil.
+made: 20 minutes in foil for a 300 g fish is Claude's figure. GuteKueche bakes 250 g trout for 20 to 25 minutes at 200 °C without foil.
+also: whole fish, foil, garlic, lemon, oven, butter
+about: Whole trout with garlic butter and lemon inside, wrapped in bacon and baked in foil.
 taste: Smoky, crisp wrapping around delicate, garlicky-buttery flesh with a faint tingle
 feel: savoury, smoky, salty
-tools: chef; board; Aluminium foil; sheet; Kitchen paper
+tools: chef; board; Aluminium foil; sheet; Kitchen paper; thermo
+- 4 slices | thin smoked streaky bacon
 - 2 | whole trout | gutted, about 300 g each
 - 2 cloves | garlic | finely chopped
+- ¼ tsp | salt
 - 1 pinch | cayenne pepper | optional
-- 20 g | butter | in 2 slices
-- 4 slices | thin smoked streaky bacon
-- | salt
-1. Heat the oven to 180 °C. Rinse the trout inside, then dry them well inside and out with kitchen paper.
-time: 10
-heat: oven 180 °C
-2. Rub the trout inside and out with the garlic, the cayenne pepper and a small pinch of salt. Put a slice of butter in each belly.
-time: 3
-planb: No fresh garlic | Use ½ tsp garlic powder for the two fish.
-3. Wind 2 slices of bacon around each fish. Wrap each one in a large piece of foil, with the edges folded over so that no juice runs out.
-time: 4
-planb: Bacon too thick or short | Lay it on the board and stretch it with the back of a knife until it is thin and half as long again.
-planb: No bacon or no pork | Use 2 tbsp olive oil, ½ tsp smoked paprika and a little more salt on the skin.
-4. Put the parcels on a baking sheet and bake them for 20 minutes.
+- 1 | lemon | one half sliced, the other in wedges
+- 30 g | butter | in slices
+1. Heat the oven to 180 °C. Lay the bacon on a baking sheet and bake it for about 10 minutes, until it is half cooked. Let it cool a little.
 time: 20 wait
 heat: oven 180 °C
-done: The skin peels off easily and the flesh at the bone is opaque, 60 °C.
-5. Open the foil, watch out for the steam, and brown the bacon under a very hot grill for 3 minutes.
+done: Some fat has run out, but the slices still bend.
+planb: Only thick bacon | Lay it on the board, stretch it with the back of a knife until it is half as long again, and bake it 3 minutes longer.
+2. Meanwhile dry the trout well inside and out with kitchen paper. Rub them inside and out with the salt and cayenne pepper.
+time: 4
+3. Put the garlic, butter and lemon slices into the bellies.
+time: 3
+planb: No fresh garlic | Use ½ tsp garlic powder for the two fish.
+4. Wind 2 slices of bacon around each fish, with the ends underneath. Wrap each one in a large piece of foil and fold the edges over, so that no juice runs out.
+time: 5
+planb: No bacon or no pork | Brush the skin with 2 tbsp olive oil mixed with ½ tsp smoked paprika and ¼ tsp more salt.
+5. Put the parcels on the baking sheet and bake them for 20 minutes.
+time: 20 wait
+heat: oven 180 °C
+done: The skin peels off easily and the flesh at the bone is opaque, at least 60 °C.
+planb: Fish still glassy inside | Close the foil again and give it 4 minutes more, then look at the bone.
+6. Open the foil, watch out for the steam, and brown the bacon under a very hot grill for 2 to 3 minutes.
 time: 4
 heat: high
-done: The bacon is cooked through and crisp at the edges.
+done: The bacon is crisp at the edges.
 planb: No grill in your oven | Take the bacon off and fry it in a dry pan for 2 minutes over high heat. Put it back on the fish.
-6. Lift the trout onto plates and pour the juices from the foil over them.
+7. Lift the trout onto plates, pour the juices from the foil over them and serve with the lemon wedges.
 time: 1
+tip: A sprig of tarragon, thyme or parsley in the belly goes well with the bacon.
 
 # Bouillabaisse
 kind: fish
@@ -8735,43 +8813,51 @@ tip: The pan must be off the heat when the egg goes in. That is the whole trick.
 # Cacio e pepe
 kind: pasta-rice
 from: Italy
+region: Lazio
 diet: vegetarian
 serves: 2
 total: 25
 active: 15
 level: medium
 source: P | cacio-e-pepe
+ref: Spaghetti cacio e pepe, SBS Food | https://www.sbs.com.au/food/recipe/spaghetti-with-pecorino-romano-and-black-pepper-sauce-spaghetti-cacio-e-pepe/t5kph7jbz
+ref: Spaghetti cacio e pepe, GialloZafferano | https://www.giallozafferano.com/recipes/Spaghetti-Cacio-e-Pepe-Pecorino-and-black-pepper-spaghetti.html
+ref: Cacio e pepe, Il Cucchiaio d'Argento | https://www.cucchiaio.it/ricetta/cacio-e-pepe/
+made: The open collection gives the method, close to GialloZafferano's, without amounts: half of the pepper toasted, pasta finished in the pan, cheese stirred to a cream apart.
+made: 100 g of pecorino for 2 is what all three cooks take. They serve it with 160 g of pasta (both Italian sites) or 225 g (SBS Food); 200 g lies between.
+made: GialloZafferano boils the pasta in half the usual water, SBS Food in 3 litres. This recipe takes 1.5 litres, for more starch.
+made: Pepper runs from 40 peppercorns for 2 at SBS Food to 2 tbsp for 4 at Il Cucchiaio d'Argento. The 2 tsp are Claude's middle way.
 also: spaghetti, pecorino, black pepper, Rome, quick
 about: Spaghetti in a cream of pecorino, toasted black pepper and pasta water.
 taste: Sharp, salty sheep's cheese cream with a prickly pepper heat, very plain
 feel: salty, creamy, spicy
 family: Roman pasta
 tools: pot; frying; bowl; whisk; mortar; grater; tongs
-- 1 tsp | salt | for the pasta water
+- 1½ tsp | salt | for the pasta water
 - 2 tsp | black peppercorns
 - 100 g | pecorino romano | grated very finely, or a rennet-free hard cheese to keep it vegetarian
 - 200 g | spaghetti
-1. Bring only 2 litres of water to a boil with the salt. Little water makes it starchy, and that binds the sauce.
-time: 9 wait
+1. Bring only 1.5 litres of water to a boil with the salt. Little water makes it starchy, and that binds the sauce.
+time: 8 wait
 heat: high
 2. Crush the peppercorns coarsely in the mortar. Grate the pecorino as finely as you can.
 time: 5
 planb: No mortar | Put the peppercorns on a board under a folded cloth and crush them with the base of a heavy pan.
-3. Boil the spaghetti for 3 minutes less than the packet says, about 7 minutes. After 5 minutes, scoop out 100 ml of the water and leave it to cool a little.
+3. Boil the spaghetti for 3 minutes less than the packet says, about 7 minutes. Stir often, as there is little water. After 5 minutes, scoop out 100 ml of the water to cool a little.
 time: 7 wait
 heat: high
-4. Toast half of the peppercorns in the dry frying pan. Shake the pan so that they do not burn.
-time: 1
+4. Toast half of the peppercorns in the dry frying pan and shake it so that they do not burn. Pour in a ladle of the pasta water and let it bubble.
+time: 2
 heat: medium
-done: They smell sharp and warm.
-5. Lift the spaghetti straight into the frying pan with 200 ml of its water. Keep the rest of the water. Cook and toss until the pasta is just firm.
+done: They smell sharp and warm before the water goes in.
+5. Lift the spaghetti straight into the frying pan with another 150 ml of its water. Keep the rest of the water. Cook and toss until the pasta is just firm.
 time: 3
-heat: medium
+heat: medium-high
 done: About 3 tbsp of cloudy liquid are left in the pan.
-6. Meanwhile whisk three quarters of the pecorino with 4 tbsp of the cooled water to a thick, smooth cream.
+6. Meanwhile put three quarters of the pecorino in a bowl. Whisk in 4 tbsp of the cooled water, little by little, to a thick, smooth cream.
 time: 2
 planb: Cheese forms lumps | The water was too hot. Blend the cream for 20 seconds with 1 tbsp of cold water.
-7. Take the pan off the heat and wait 1 minute. Add the cream and toss fast, with splashes of the kept water until it flows. Serve with the rest of the pecorino and peppercorns.
+7. Take the pan off the heat and wait 1 minute. Add the cream and toss fast, with splashes of the kept water until it flows. Serve at once with the rest of the pecorino and peppercorns.
 time: 2
 done: The sauce coats the strands and does not pull into threads.
 planb: Cheese melts into strings | Off the heat, add 3 tbsp of warm pasta water and toss hard for 1 minute.
@@ -9052,53 +9138,67 @@ kind: pasta-rice
 from: Italy
 diet: vegetarian
 serves: 4
-total: 90
-active: 55
+total: 105
+active: 60
 level: medium
 source: P | gnocchi
+ref: Gnocchi di patate, ricetta base, Il Cucchiaio d'Argento | https://www.cucchiaio.it/ricetta/ricetta-gnocchi-patate-ricetta-base/
+ref: Potato gnocchi, GialloZafferano | https://www.giallozafferano.com/recipes/potato-gnocchi.html
+ref: Pumpkin gnocchi with sage butter sauce, RecipeTin Eats | https://www.recipetineats.com/easy-pumpkin-gnocchi/
+ref: Gnocchi with brown butter and sage pesto, Great British Chefs | https://www.greatbritishchefs.com/recipes/gnocchi-brown-butter-sage-pesto-recipe
+made: The open collection gives no amounts and a dough without egg. Il Cucchiaio d'Argento and GialloZafferano agree on 1 kg of potatoes, about 300 g of flour and 1 egg.
+made: The eggless dough stays as a plan B with GialloZafferano's flour. Il Cucchiaio d'Argento says that egg makes the dough easier for a cook with little practice.
+made: Browning the gnocchi first, then crisping about 20 sage leaves in the butter, is how RecipeTin Eats finishes its pumpkin gnocchi.
+made: Butter and parmesan are what Great British Chefs use for 1 kg of gnocchi. The tomato of the open collection is gone, since none of these cooks adds it.
 also: potatoes, dumplings, parmesan, homemade pasta
-about: Soft potato dumplings, boiled, then browned in butter with sage and parmesan.
+about: Soft potato dumplings, boiled, browned in a pan and tossed in sage butter with parmesan.
 taste: Pillowy, tender morsels with crisp browned sides in nutty, herbal butter
 feel: rich, savoury, herby
 family: Fresh pasta
-tools: pot; frying; masher; slotted; chef; board; grater; Large bowl
+tools: pot; frying; masher; slotted; chef; paring; board; grater; Large bowl
 - 1 kg | floury potatoes | all about the same size
+- 300 g | plain flour | plus a little for the table
+- 1 | egg | beaten
 - 1 tsp | salt | plus more for the water
-- 250 g | plain flour | plus a little for the table
-- 80 g | butter
-- 12 leaves | sage | or 6 sprigs of thyme or oregano
-- 1 | ripe tomato | grated, skin thrown away
+- 1 pinch | nutmeg | grated
+- 2 tbsp | olive oil
+- 100 g | butter
+- 20 leaves | sage | or 6 sprigs of thyme
 - 50 g | parmesan | grated, or a rennet-free hard cheese to keep it vegetarian
-1. Put the potatoes in a large pot, whole and in their skins. Cover with cold water and simmer until soft.
-time: 35 wait
+1. Put the potatoes in a large pot, whole and in their skins. Cover with cold water, bring to the boil and cook them until soft, 30 to 40 minutes.
+time: 45 wait
 heat: medium
-done: A knife slides to the centre with no resistance.
-planb: Short of time | Prick them and cook in the microwave at full power for 12 to 15 minutes. Turn them once.
-2. Drain, cut the potatoes in half and scoop out the flesh while hot. Mash it with the salt until no lump is left, then let it steam dry.
-time: 10
+done: The tip of a knife slides to the centre with no resistance.
+planb: Short of time | Prick them and cook them in the microwave at full power for 12 to 15 minutes. Turn them once.
+2. Drain and peel the potatoes while hot. Mash them until no lump is left, spread them on the table and let the steam escape for a few minutes.
+time: 12
 planb: No masher | Push the hot flesh through a sieve with the back of a spoon. The result is even finer.
-3. Work in the flour in three goes, first with a fork, then by hand. Stop kneading as soon as the dough holds together.
+3. Add the flour, egg, salt and nutmeg. Bring the dough together by hand, and stop as soon as it holds.
 time: 5
-done: Soft, smooth and barely sticky.
-planb: Dough sticks to everything | Work in more flour, 1 tbsp at a time, up to 50 g. More than that makes the gnocchi hard.
-4. Bring a large pot of well salted water to a boil. Boil one test piece until it floats.
-time: 10 wait
+done: Soft, smooth and barely sticky. Long kneading makes the gnocchi hard.
+planb: No egg | Use very floury potatoes and 350 g of flour, and handle the dough gently. The gnocchi are lighter but break more easily.
+planb: Dough sticks to everything | Dust the table and your hands again, and work in up to 30 g more flour.
+4. Bring a large pot of salted water to the boil. On the floured table, roll the dough in portions into ropes 2 cm thick. Cut them into 2 cm pieces and roll each one over a fork with your thumb.
+time: 20
 heat: high
-planb: Test piece falls apart | Knead 1 egg yolk and 30 g of flour into the dough and test again.
-5. On a floured table, roll the dough into ropes 2 cm thick. Cut them into 2 cm pieces and press a dent in each one with a finger.
-time: 15
-6. Boil the gnocchi in three batches. Lift them out with a slotted spoon 30 seconds after they float. Keep 100 ml of the water.
+5. Boil the gnocchi in three batches for 2 to 3 minutes. Lift them out with a slotted spoon when they float. Keep 100 ml of the water.
+time: 9
+heat: medium-high
+done: One cut in half is the same colour all through and tastes of no raw flour.
+planb: Gnocchi fall apart | The water boils too hard, or the dough needs flour. Turn the heat down, knead 30 g of flour into the rest and test one.
+6. Heat half of the olive oil in a wide frying pan. Brown half of the gnocchi in one layer, then do the same with the rest.
 time: 8
 heat: medium-high
-7. Melt the butter in a wide frying pan with the sage. Add the gnocchi and fry them in one layer, in two rounds if needed.
-time: 5
-heat: medium-high
-done: Golden patches underneath, and the sage is crisp.
-8. Stir in the tomato and a splash of the kept water for 1 minute, to make a light sauce. Serve with the parmesan.
+done: Golden patches on two sides.
+7. Set the gnocchi aside. Melt the butter in the pan with the sage and let it foam until it smells of nuts.
+time: 3
+heat: medium
+done: The sage is crisp and the butter is light brown, not black.
+8. Put the gnocchi back with 3 tbsp of the kept water and toss them until they shine. Serve at once with the parmesan.
 time: 1
 heat: medium
-keep: Freeze them raw on a floured tray, up to 2 months. Boil them straight from the freezer.
-tip: Old, floury potatoes need less flour, and that keeps gnocchi light. New potatoes do not work.
+keep: Freeze them raw on a floured tray, then in a bag, up to 2 months. Boil them straight from the freezer.
+tip: Old, floury potatoes take up less flour, and that keeps gnocchi light. New potatoes do not work.
 
 # Baked macaroni and cheese
 kind: pasta-rice
@@ -17111,90 +17211,102 @@ kind: broth
 from: France
 diet: vegan
 serves: makes 2 l
-total: 125
-active: 30
+total: 140
+active: 35
 level: easy
-source: A | own
+source: A | 4
+ref: How to make vegetable stock, Great British Chefs | https://www.greatbritishchefs.com/how-to-cook/how-to-make-vegetable-stock
+ref: Bouillon de légumes clair, Swissmilk | https://www.swissmilk.ch/fr/recettes-idees/recettes/KB_SP2004_122A/bouillon-de-legumes-clair/
+ref: Homemade vegetable stock, RecipeTin Eats | https://www.recipetineats.com/homemade-vegetable-stock/
+ref: Bouillon de légumes de Philippe Etchebest, 750g | https://www.750g.com/c-est-facile-et-ce-n-est-pas-cher-voici-la-recette-de-bouillon-de-legumes-de-philippe-etchebest-parfaite-pour-l-automne-a35130.htm
+made: Water, onions, leeks, carrots, garlic, parsley and thyme, and one hour in a half covered pot, are Swissmilk's recipe doubled. Celery stalks and mushrooms replace its celeriac and fennel.
+made: The mushrooms and ten minutes in oil until the edges take colour come from Great British Chefs, who simmer for one hour too.
+made: RecipeTin Eats and the chef Philippe Etchebest simmer for two hours. One hour is enough here, because there are more vegetables for the water.
+made: Swissmilk, RecipeTin Eats and Etchebest add salt. This stock has none, so that it can be boiled down for a sauce.
 also: bouillon, broth, leek, carrot, mushroom, vegetarian stock
-about: Clear stock from leek, carrot, celery and mushrooms, cooked in under an hour.
+about: Clear stock from onion, leek, carrot, celery and mushrooms, simmered for one hour.
 taste: Clean amber liquid, gently sweet from vegetables with mushroom earthiness.
 feel: light,savoury
 family: Vegetable stocks
-tools: pot; chef; board; sieve; Large bowl
-- 1 tbsp | olive oil
-- 2 | onions | about 250 g, with one brown skin for colour
-- 1 | leek | about 200 g, with the green part, washed well
-- 2 | carrots | about 200 g
+tools: pot; chef; board; sieve; slotted; Large bowl
+- 2 tbsp | olive oil
+- 2 | onions | about 250 g
+- 2 | leeks | about 400 g, with the green part, washed well
+- 4 | carrots | about 400 g
 - 3 stalks | celery | about 150 g, with the leaves
-- 200 g | mushrooms | or their stalks
-- 1 | tomato | halved
-- 2 cloves | garlic | crushed
+- 200 g | mushrooms | or their stalks and trimmings
+- 4 cloves | garlic | crushed
 - 2.5 l | cold water
-- 6 sprigs | parsley | with the stalks
-- 2 sprigs | thyme
-- 1 | bay leaf
-- 6 | black peppercorns
-1. Wash the vegetables and cut the onions, leek, carrots, celery and mushrooms into 1 to 2 cm pieces.
-time: 12
-done: Small, even pieces. They give up their taste in 45 minutes.
-planb: No whole vegetables, only scraps | Use up to 1 kg of clean, fresh peelings, ends and stalks. The vegetables to avoid are in the tip.
-2. Heat the olive oil in a large pot. Cook the onions, leek, carrots, celery and mushrooms and stir often.
+- 4 sprigs | parsley | with the stalks
+- 4 sprigs | thyme
+- 2 | bay leaves
+- ½ tsp | black peppercorns
+1. Wash the vegetables and cut the onions, leeks, carrots, celery and mushrooms into 1 cm pieces.
+time: 15
+done: Small, even pieces give up their taste within the hour.
+planb: Only scraps in the kitchen | Weigh out up to 1.4 kg of clean, fresh peelings, leek greens, mushroom stalks and herb stalks, and use them in place of the vegetables.
+2. Heat the olive oil in a pot of at least 5 litres. Cook the onions, leeks, carrots, celery and mushrooms and stir often.
 time: 10
 heat: medium
-done: They are soft and shiny and smell sweet, with hardly any colour.
-planb: Darker stock wanted | Roast the cut vegetables in the oil for 35 minutes at 220 °C until brown at the edges. Boil the tin out with some of the water.
-3. Add the tomato, garlic and cold water, then the parsley, thyme, bay leaf and peppercorns. Bring it slowly to a simmer.
+done: They are soft and shiny, and the first edges start to colour.
+planb: Darker stock wanted | Fry them over high heat for 15 minutes until well browned. Pour in 200 ml of white wine or water and scrape the bottom clean.
+3. Add the garlic and cold water, then the parsley, thyme, bay leaves and peppercorns. Bring to a simmer and lift off the foam with a slotted spoon.
 time: 15 wait
-heat: medium
-4. Simmer gently for 45 minutes with the lid ajar. No longer: vegetables have given everything by then and start to taste dull.
-time: 45 wait
+heat: medium-high
+4. Simmer gently for 1 hour with the lid half on. The surface should only tremble.
+time: 60 wait
 heat: low
-done: The carrot has no taste left and the liquid is golden and sweet.
-planb: It tastes thin | Strain it and boil it down by a third. Or add 10 g of dried mushrooms or a 5 cm piece of kombu for the last 15 minutes.
-5. Strain the stock through a fine sieve into a bowl. Let it drip and press only lightly. Do not salt it: salt the final dish.
+done: The carrots have hardly any taste left, and the liquid is golden and sweet.
+planb: It tastes thin | Strain it, put it back in the pot and boil it down by a third without a lid.
+5. Strain the stock through a fine sieve into a large bowl. Line the sieve with a clean cloth if you want it clear.
 time: 5
+planb: No fine sieve | Use a colander lined with a wet, clean tea towel that was washed without softener.
 6. Stand the bowl in a sink of iced water until it is cool, then put it in the fridge.
 time: 35 wait
 done: Cool to the touch within 2 hours at most.
 keep: 4 days in the fridge, 6 months in the freezer.
-tip: Keep out cabbage, broccoli, cauliflower, sprouts and turnip (sulphur smell), beetroot (turns it red), potato (cloudy), and artichoke, aubergine and green pepper (bitter).
+tip: Beetroot turns the stock red and potato makes it cloudy. Cabbage, cauliflower and broccoli take it over quickly: a few pieces at most.
 
 # Kombu dashi
 kind: broth
 from: Japan
 diet: vegan
 serves: makes 1 l
-total: 520
+total: 500
 active: 10
 level: easy
-source: A | own
+source: A | 3
+ref: Kombu dashi, Just One Cookbook | https://www.justonecookbook.com/how-to-make-kombu-dashi-vegetarian-dashi/
+ref: Kombu dashi, 2 ways, Sudachi | https://sudachirecipes.com/kombu-dashi/
+ref: Vegan dashi, Just One Cookbook | https://www.justonecookbook.com/vegan-shiitake-kombu-dashi/
+made: The strength is that of Just One Cookbook, 10 g of kombu for 800 ml. Sudachi gives 10 to 15 g for 1 litre.
+made: Both sites give a cold and a hot way. This recipe does one after the other, as Just One Cookbook does for its shiitake and kombu dashi.
+made: Just One Cookbook takes the kombu out just before a simmer; Sudachi holds it at 60 °C for an hour. The slow ten minutes are enough after a night in water.
 also: vegan dashi, kelp, seaweed, shojin, miso soup, umami
 about: Clear vegan stock from kelp, soaked overnight and warmed without boiling.
 taste: Nearly colourless water with a quiet, marine, mouth-filling savouriness.
 feel: light,savoury
 family: Asian broths
-tools: saucepan; thermo; Large jar or jug; sieve
-- 15 g | kombu | dried kelp, 2 pieces about 10 cm long
+tools: saucepan; Large jar or jug; sieve; Kitchen scissors
+- 12 g | kombu | dried kelp, 1 piece about 10 x 12 cm
 - 1 l | cold water | soft water with little lime is best
-1. Brush sand off the kombu with a dry cloth. Leave the white powder on it: that is where much of the taste sits.
+1. Wipe grit off the kombu with a cloth that is barely damp. Leave the white powder on, as it carries taste. Cut a few slits into the edges.
 time: 1
 2. Put the kombu in a jar with the cold water, cover it and leave it in the fridge overnight.
 time: 480 wait
 done: The kombu is wide, soft and slippery and the water is pale yellow.
-planb: No time to soak overnight | Soak it for 30 minutes at room temperature. Then warm it as in step 3, but hold it at 60 °C for 45 to 60 minutes.
-planb: Taste too plain for you | Add 3 dried shiitake, about 10 g, to the jar. Strain them out with the kombu. The stock is browner and stronger.
-3. Pour the water and kombu into a saucepan and heat it slowly.
-time: 12
-heat: low
-done: 60 to 65 °C: steam rises and tiny bubbles sit on the kombu.
-planb: No thermometer | Warm it until you can only just hold a finger in it for 1 second. Take out the kombu when the first bubbles leave the bottom.
-4. Take the pan off the heat and let it stand for 10 minutes.
-time: 10 wait
-5. Lift out the kombu before the stock is heated any further, and strain the stock. Season it only in the dish.
+planb: No time to soak overnight | Soak it in the saucepan for 30 minutes at room temperature. Then keep it at about 60 °C, steaming but without bubbles, for 1 hour.
+planb: Taste too plain for you | Add 3 dried shiitake, about 10 g, to the jar. Take them out with the kombu. The stock is browner and stronger.
+3. Pour the water and kombu into a saucepan and heat it slowly, for about 10 minutes. Skim off any foam.
+time: 10
+heat: medium-low
+done: Steam rises and tiny bubbles gather at the edge, but nothing simmers yet.
+planb: No stove free | Take the kombu out of the jar and use the cold stock as it is. It is milder, and good for chilled dishes.
+4. Lift out the kombu before the stock simmers, take the pan off the heat and strain it. Season it only in the dish.
 time: 2
-done: Clear and pale gold, with a mild taste of the sea. Boiled kombu makes it slimy and bitter.
-keep: 3 to 4 days in the fridge, 3 months in the freezer. Cool it within 2 hours.
-tip: Cut the used kombu into strips and simmer it with soy sauce, mirin and a little sugar until glossy. It goes well with rice.
+done: Clear and pale gold, with a mild taste of the sea. Kombu that boils makes it slimy and bitter.
+keep: 4 days in the fridge, 2 weeks in the freezer, where the taste slowly fades. Cool it within 2 hours.
+tip: The used kombu keeps for a week in the fridge. Cut it into strips and simmer it with soy sauce, mirin and a little sugar until glossy, to eat with rice.
 
 # Negroni
 kind: cocktail
