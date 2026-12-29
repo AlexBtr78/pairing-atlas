@@ -43,6 +43,7 @@ It is a static site with no build step: serve this folder with any web server, f
 | `recipes.js` | The Recipes screen, and the page of one |
 | `world.js` | The outlines of the map: [Natural Earth](https://www.naturalearthdata.com/), public domain, prepared by `tools/make-world.js` |
 | `atlas.js` | The map: countries, regions and restaurants, and what is still to come |
+| `write.js` | The screen where a recipe is written or changed |
 | `swipe.js` | Pushing a recipe aside to delete it, and a message away |
 | `shelf.js` | A set of recipes: the one card, the groups, the box for ingredients and the filters |
 | `sandbox.js` | Writing or changing a recipe |

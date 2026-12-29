@@ -7,18 +7,20 @@ const Marks = (() => {
   const DOING = /^(?:whisk|sieve|skewers?|pot|foil|jar|pan)$/i, HOT = /\b\d{2,3}(?:(?: ?[–-] ?| to )\d{2,3})? ?°(?: ?[CF]\b)?|\b(?:very |fairly )?(?:low|gentle|medium|moderate|high|strong)(?:[- ](?:low|high))?(?: to (?:medium|high))? heat\b/gi;
   const KNOWS = /(?:^|\b)(?:a|an|the|your|with|in|into|through|on|of|two|clean|large|small|hot|same|second)\s+$/i;
   /* seen: the techniques already underlined in this recipe. {at, len, k: kind, v: what it is} in the order of the text */
-  function find(text, items, mine, seen) {
+  function find(text, items, mine, seen, tools = []) {
     const out = [], free = (at, len) => out.every(x => at >= x.at + x.len || at + len <= x.at), put = (at, len, k, v) => { if (len && free(at, len)) out.push({ at, len, k, v }); };
     for (const t of Amt.times(text)) put(t.at, t.len, 'time', t.sec); for (const m of text.matchAll(HOT)) put(m.index, m[0].length, 'time', 0);
     for (const s of Amt.spots(text, items, mine)) put(s.at, s.len, 'food', s.item);
     for (const m of text.matchAll(TOOL)) { const id = Kit.toolOf(m[0].toLowerCase()); if (id && (!DOING.test(m[0]) || KNOWS.test(text.slice(0, m.index)))) put(m.index, m[0].length, 'tool', id); }
+    /* the recipe's own tools, by the names they have in its list */
+    for (const t of tools) { const w = (Kit.TOOLS[t]?.[0] || t).toLowerCase(), re = new RegExp(`(?<![\\p{L}])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]")}(?![\\p{L}])`, 'giu'); for (const m of text.matchAll(re)) if (!DOING.test(m[0]) || KNOWS.test(text.slice(0, m.index))) put(m.index, m[0].length, 'tool', Kit.toolOf(t) || t); }
     for (const h of Hows.inText(text)) if (!seen.has(h.id)) { const n = out.length; put(h.at, h.len, 'how', h.id); if (out.length > n) seen.add(h.id); }
     return out.sort((a, b) => a.at - b.at);
   }
   /* one step as markup. r: the recipe, with uses for each step (Cooking.usesOf) */
   function html(r, n, mine, seen) {
     const text = r.steps[n].text; let at = 0, s = '';
-    for (const x of find(text, r.items, mine, seen)) {
+    for (const x of find(text, r.items, mine, seen, r.tools)) {
       const w = esc(text.slice(x.at, x.at + x.len)), e = x.k === 'food' && itemEnt(r.items[x.v]); s += esc(text.slice(at, x.at)); at = x.at + x.len;
       s += x.k === 'time' ? `<span class="mtime">${w}</span>` : `<button class="m${x.k}" data-m="${x.k}" data-v="${esc(x.v)}"${e ? ` style="--c:var(--g-${e.group})"` : ''}>${w}</button>`;
     }

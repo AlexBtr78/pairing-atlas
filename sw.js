@@ -1,7 +1,7 @@
 /* Keeps the app's own files so it opens without a connection. Newest copy first, saved copy when offline.
    The PDF and the recipes are never handled here: they stay in the browser's own storage. */
 const NAME = 'pairing-atlas-app';
-const FILES = ['./', 'style.css', 'parser.js', 'families.js', 'kit.js', 'pantry.js', 'techs.js', 'model.js', 'read.js', 'flower.js', 'amounts.js', 'french.js', 'notes.js', 'pics.js', 'dishes.js', 'cookbook.js', 'larder.js', 'hub.js', 'vault.js', 'reader.js', 'core.js', 'find.js', 'pair.js', 'marks.js', 'know.js', 'sandbox.js', 'swipe.js', 'world.js', 'atlas.js', 'shelf.js', 'recipes.js', 'cook.js', 'keep.js', 'app.js', 'lib/pdf.min.js', 'lib/pdf.worker.min.js', 'manifest.json', 'icons/logo.svg', 'icons/icon-192.png'];
+const FILES = ['./', 'style.css', 'parser.js', 'families.js', 'kit.js', 'pantry.js', 'techs.js', 'model.js', 'read.js', 'flower.js', 'amounts.js', 'french.js', 'notes.js', 'pics.js', 'dishes.js', 'cookbook.js', 'larder.js', 'hub.js', 'vault.js', 'reader.js', 'core.js', 'find.js', 'pair.js', 'marks.js', 'know.js', 'sandbox.js', 'write.js', 'swipe.js', 'world.js', 'atlas.js', 'shelf.js', 'recipes.js', 'cook.js', 'keep.js', 'app.js', 'lib/pdf.min.js', 'lib/pdf.worker.min.js', 'manifest.json', 'icons/logo.svg', 'icons/icon-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 /* files of earlier versions go, fonts stay */
 self.addEventListener('activate', e => e.waitUntil((async () => {
