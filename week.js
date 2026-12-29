@@ -21,15 +21,33 @@ const Week = (() => {
 
   /* ---------- what the week shares ---------- */
   /* what is bought fresh and rarely used up at once. Onions, garlic, eggs, butter and the like are in every kitchen, so they say nothing */
-  const COMMON = /^(onions?|garlic|butter|eggs?|milk|shallots?|carrots?|potatoes|lemons?|lemon juice|rice|flour|sugar|cornstarch|breadcrumbs|bread)$/i, FRESH = new Set(['veg', 'root', 'herb', 'dairy', 'meat', 'fish', 'fruit']);
+  const COMMON = /^(onions?|garlic|butter|eggs?|egg whites?|egg yolks?|milk|shallots?|carrots?|potatoes|lemons?|lemon juice|rice|flour|sugar|cornstarch|breadcrumbs|bread)$/i, FRESH = new Set(['veg', 'root', 'herb', 'dairy', 'meat', 'fish', 'fruit']);
   const freshOf = r => [...new Set(recEnts(tie(r)))].filter(e => FRESH.has(e.group) && isMain(e) && !COMMON.test(e.label));
   let memo = null, memoFor = ''; function basket() { const k = Notes.rev + start(); if (memoFor === k) return memo; memoFor = k; const m = new Map(), R = plans().filter(p => !p.x).map(recOf).filter(Boolean); for (const r of R) for (const e of freshOf(r)) m.set(e, (m.get(e) || 0) + 1); return memo = { foods: m, R, ids: new Set(R.map(r => r.id)) }; }
   const shared = r => { const B = basket(); return B.ids.has(r.id) || !B.foods.size ? [] : freshOf(r).filter(e => B.foods.has(e)); }, line = r => { const L = shared(r); return L.length ? `Shares ${nameMany(L.map(e => e.label), 2)} with your week` : ''; };
-  /* recipes that use up what the week already buys, but are not more of the same: another main ingredient, another type of dish, another country */
-  function goesWith(n = 10) {
-    const B = basket(); if (!B.R.length) return []; const lead = r => mainsOf(r)[0], leads = B.R.map(lead), fam = new Set(B.R.map(r => r.family).filter(Boolean)), land = new Set(B.R.map(r => r.from)), used = new Map();
-    const L = Shelf.all().filter(r => !B.ids.has(r.id) && Cookbook.KINDS[r.kind]?.[2] === 'Meals').map(r => { const S = shared(r); return [S.reduce((s, e) => s + (e.group === 'herb' || e.group === 'dairy' ? 1.4 : e.group === 'meat' || e.group === 'fish' ? .6 : 1), 0) - Math.max(0, freshOf(r).length - S.length) * .25 - (leads.includes(lead(r)) ? 1.5 : 0) - (fam.has(r.family) ? .8 : 0) - (land.has(r.from) ? .3 : 0), r, S]; }).filter(x => x[2].length > 1 || x[2].length && x[0] > .5).sort((a, b) => b[0] - a[0]), out = [];
-    for (const [, r] of L) { const k = lead(r); if ((used.get(k) || 0) > 1) continue; used.set(k, (used.get(k) || 0) + 1); out.push(r); if (out.length === n) break; } return out;
+  /* ---------- ideas ---------- */
+  /* what suits a meal. Parts of a dish, such as a dough or a topping for ramen, are no meal */
+  const PART = /^(Homemade basics|Pastry doughs|Fresh pasta|Pan sauces and gravies|Terrines and pâtés|Dips|Pickles|Chutneys and raita|Salsas)$/, LIGHT = /^(Green salads|Grain and bean salads|Sandwiches|Pizza|Quiches and savoury tarts|Omelettes|Baked eggs|Burgers|Empanadas and pasties)$/, MORNING = /^(Pancakes|Quick breads|Enriched dough|Rice porridge|Smoothies|Omelettes)$/;
+  const isMeal = r => ['meat', 'fish', 'vegetables', 'soup', 'pasta-rice'].includes(r.kind) && !(r.kind === 'meat' && r.family === 'Ramen') && mainsOf(r).filter(isMain).length > 2;
+  const SUITS = { breakfast: r => !['cocktail', 'meat', 'fish', 'side', 'larder', 'dessert'].includes(r.kind) && ((r.kind !== 'soft' || r.family === 'Smoothies') && /breakfast|morning/i.test(`${r.about || ''} ${r.taste || ''} ${r.name}`) || (r.kind === 'eggs' || MORNING.test(r.family)) && typeOf(r) === 'veg'), lunch: r => isMeal(r) || LIGHT.test(r.family), dinner: r => isMeal(r) || /^(Pizza|Burgers|Quiches and savoury tarts)$/.test(r.family), snack: r => ['dessert', 'soft'].includes(r.kind) || r.kind === 'bread' && /^(Quick breads|Enriched dough)$/.test(r.family) };
+  const typeOf = r => { const E = recEnts(tie(r)); return E.some(e => e.group === 'fish') ? 'fish' : E.some(e => e.group === 'meat') ? 'meat' : 'veg'; }, chance = t => { let x = 2166136261; for (const c of t) x = Math.imul(x ^ c.charCodeAt(0), 16777619) >>> 0; x ^= x >>> 15; x = Math.imul(x, 2246822519) >>> 0; return ((x ^ x >>> 13) >>> 0) / 4294967296; };
+  /* Recipes for one meal of one day, best first, as [recipe, why]. What counts: ingredients the week already buys, what has a heart or is the cook's own, something else than the rest of the week, not much work on a working day,
+     and only tools they have, once they have said which. In an empty week the hearts, the time and some chance decide. seen: those already offered */
+  function ideas(d, m, seen = new Set(), n = 10) {
+    const B = basket(), lead = r => mainsOf(r)[0], leads = new Set(B.R.map(lead)), fam = new Set(B.R.map(r => r.family).filter(Boolean)), land = new Set(B.R.map(r => r.from)), types = new Set(B.R.map(typeOf)), work = (at(d).getDay() + 6) % 7 < 5 && m !== 'snack', own = Own.set() && Own.list();
+    const L = Shelf.all().filter(r => !B.ids.has(r.id) && !seen.has(r.id) && !PART.test(r.family) && !/\bdough\b/i.test(r.name) && SUITS[m](r) && !(own && Own.lacks(r, true, own).length)).map(r => {
+      const S = shared(r), t = typeOf(r), heart = kept(r.id), first = B.R.length > 1 && /lunch|dinner/.test(m) && !types.has(t), long = work && ((r.active || r.total || 0) > 45 || (r.total || 0) > 100);
+      const s = Math.min(4, S.reduce((s, e) => s + (e.group === 'herb' || e.group === 'dairy' ? 1.4 : e.group === 'meat' || e.group === 'fish' ? .6 : 1), 0)) + (heart ? 2 : 0) + (r.own ? 1.5 : 0) + (first ? 1 : 0) - (long ? 1.3 : 0) - (leads.has(lead(r)) ? 1.5 : 0) - (fam.has(r.family) ? .8 : 0) - (land.has(r.from) ? .3 : 0) + chance(r.id + d + m) * 1.6;
+      return [s, r, S.length ? line(r) : heart ? 'You gave it a heart' : r.own ? 'Your own recipe' : first ? { fish: 'The first fish of your week', meat: 'The first meat of your week', veg: 'Without meat or fish, for a change' }[t] : work && r.total && r.total <= 40 ? `Ready in ${Cookbook.clock(r.total)}` : r.from && B.R.length && !land.has(r.from) ? `From ${r.from}, new this week` : r.from ? `From ${r.from}` : '', t];
+    }).sort((a, b) => b[0] - a[0]), out = [], used = new Set(), from = new Map(), T = {};
+    for (const [, r, why, t] of L) { const k = lead(r); if (used.has(k) || (from.get(r.from) || 0) > 1 || (from.get(r.place) || 0) > 2 || t === 'meat' && (T.meat || 0) >= n / 2) continue; used.add(k); for (const x of [r.from, r.place]) from.set(x, (from.get(x) || 0) + 1); T[t] = (T[t] || 0) + 1; out.push([r, why]); if (out.length === n) break; } return out;
+  }
+  /* the row of ideas: for the day and the meal being filled, or under the week. A tap on + is what puts one in, nothing else does */
+  let offered = new Set(), offeredFor = '', row1 = [];
+  function ideasBox(more) {
+    const b = $('#ideas'); if (!b) return; const d = aim ? aim.d : days().find(x => x >= today() && !on(x).length) || start(), m = aim ? aim.m : 'dinner', k = d + m + !!aim; if (k !== offeredFor) { offeredFor = k; offered = new Set(); row1 = []; }
+    if (more) row1.forEach(([r]) => offered.add(r.id)); row1 = ideas(d, m, offered); if (!row1.length && offered.size) { offered = new Set(); row1 = ideas(d, m); }
+    b.innerHTML = row1.length ? `<div class="lh"><h2>${aim ? `Ideas for ${nameOf(d)}${m === 'snack' ? '' : ' ' + MEALS[m].toLowerCase()}` : 'Ideas for your week'}</h2><button class="lnk" id="imore">Others</button></div><ul class="strip rms">${row1.map(([r, why]) => Shelf.card(r, why, 1)).join('')}</ul>` : ''; $('#imore')?.addEventListener('click', () => ideasBox(1));
   }
   /* what the week is made of, to see at a glance whether it varies */
   function mixOf() { const n = {}; for (const p of plans()) { const r = recOf(p); if (!r || p.x) continue; const E = recEnts(tie(r)), k = E.some(e => e.group === 'fish') ? 'with fish' : E.some(e => e.group === 'meat') ? 'with meat' : 'without meat or fish'; n[k] = (n[k] || 0) + 1; } return Object.entries(n).sort((a, b) => b[1] - a[1]); }
@@ -44,7 +62,7 @@ const Week = (() => {
   function dock() {
     document.body.classList.toggle('picking', !!aim); box.hidden = !aim; if (!aim) return; const id = /^[dr]-/.test(here) ? idOf(here) : '', r = id && dish(id), is = r && on(aim.d).find(p => p.r === id && mealOf(p) === aim.m);
     box.innerHTML = `${r ? `<button class="main" id="wput">${is ? tick + 'On ' : 'Put it on '}${esc(aimText())}</button>` : ''}<div class="wdays">${days(monday(aim.d)).map(x => dayBtn(x, aim.d)).join('')}</div><div class="wrow">${mealSeg(aim.m)}<button class="main" id="wdone">Done</button></div>`;
-    $$('[data-day]', box).forEach(b => b.onclick = () => { aim.d = b.dataset.day; dock(); }); $$('[data-meal]', box).forEach(b => b.onclick = () => { aim.m = b.dataset.meal; dock(); }); $('#wdone').onclick = () => { stop(); backTo('week'); }; $('#wput')?.addEventListener('click', () => put(id));
+    $$('[data-day]', box).forEach(b => b.onclick = () => { aim.d = b.dataset.day; dock(); ideasBox(); }); $$('[data-meal]', box).forEach(b => b.onclick = () => { aim.m = b.dataset.meal; dock(); ideasBox(); }); $('#wdone').onclick = () => { stop(); backTo('week'); }; $('#wput')?.addEventListener('click', () => put(id));
   }
   const tick = '<svg class="tk" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>';
   /* a tap puts it there, another takes it off again. The + and the days show it, so no message is needed */
@@ -65,12 +83,12 @@ const Week = (() => {
     $$('[data-to]').forEach(b => b.onclick = () => { if (b.dataset.to !== h) go(b.dataset.to, 1); }); $$('.whead [data-go]').forEach(b => b.onclick = () => { first = plus(W, +b.dataset.go * 7); view(h); }); shop ? shopping(L) : planned(L);
   }
   function planned(L) {
-    const now = today(), G = goesWith(), mix = mixOf();
-    $('#wk').innerHTML = `${L.length ? '' : '<p class="lead">Your week is empty. Tap + on a day, then look through the recipes. Each one has a + that puts it there.</p>'}<div class="wlist">${days().map(d => { const T = L.filter(p => p.d === d); return `<section class="wday${d === now ? ' now' : d < now ? ' past' : ''}"><header><h2>${nameOf(d)} <small>${d === now ? 'Today' : dayNo(d)}</small></h2><button class="round" data-add="${d}" aria-label="Add to ${nameOf(d)}">+</button></header>${T.length ? `<ul>${T.map(row).join('')}</ul>` : ''}</section>`; }).join('')}</div>
+    const now = today(), mix = mixOf();
+    $('#wk').innerHTML = `${L.length ? '' : '<p class="lead">Your week is empty. Tap + on a day, then take one of the ideas or look through the recipes. Each one has a + that puts it there.</p>'}<div class="wlist">${days().map(d => { const T = L.filter(p => p.d === d); return `<section class="wday${d === now ? ' now' : d < now ? ' past' : ''}"><header><h2>${nameOf(d)} <small>${d === now ? 'Today' : dayNo(d)}</small></h2><button class="round" data-add="${d}" aria-label="Add to ${nameOf(d)}">+</button></header>${T.length ? `<ul>${T.map(row).join('')}</ul>` : ''}</section>`; }).join('')}</div>
     ${mix.length && L.length > 2 ? `<p class="wmix"><b>This week</b> ${mix.map(([k, n]) => `${n} ${k}`).join(', ')}.</p>` : ''}
-    ${G.length ? `<h2>Shares your ingredients</h2><p class="fine">These use what you already buy this week, so less is left over.</p><ul class="strip rms">${G.map(r => Shelf.card(r, line(r), 1)).join('')}</ul>` : ''}
+    <section id="ideas"></section>
     ${L.length ? '<div class="act"><button id="wclear">Empty this week</button></div>' : ''}`;
-    $$('[data-add]').forEach(b => b.onclick = () => pick(b.dataset.add, on(b.dataset.add).some(p => mealOf(p) === 'dinner') && !on(b.dataset.add).some(p => mealOf(p) === 'lunch') ? 'lunch' : 'dinner')); $$('[data-pid]>.wp').forEach(b => b.onclick = () => planSheet(b.parentElement.dataset.pid));
+    ideasBox(); $$('[data-add]').forEach(b => b.onclick = () => pick(b.dataset.add, on(b.dataset.add).some(p => mealOf(p) === 'dinner') && !on(b.dataset.add).some(p => mealOf(p) === 'lunch') ? 'lunch' : 'dinner')); $$('[data-pid]>.wp').forEach(b => b.onclick = () => planSheet(b.parentElement.dataset.pid));
     $('#wclear')?.addEventListener('click', () => { const was = L.map(p => [p.id, Notes.drop('plan', p.id)]); again(); toast('The week is empty.', ['Undo', () => { was.forEach(([i, v]) => Notes.restore('plan', i, v)); if (here === 'week') again(); }]); });
   }
   const row = p => { const r = recOf(p); return `<li data-pid="${p.id}"><button class="wp${r ? '' : ' txt'}"${r ? ` style="${kindHue(r)}"` : ''}><small>${MEALS[mealOf(p)]}${p.x ? ', leftovers' : ''}</small><b>${esc(titleFor(p))}</b>${r && !p.x ? `<span>${[timeOf(r), whomOf(p)].filter(Boolean).map(esc).join(' · ')}</span>` : ''}</button></li>`; };
@@ -127,5 +145,5 @@ const Week = (() => {
   }
   /* the week in small, for the first screen of Recipes */
   const small = () => { const W = monday(today()), n = plans(W).length; return `<a class="weektile" href="#week"><span><b>My week</b><small>${n ? count(n, 'meal') + ' planned' : 'Plan your meals'}</small></span><span class="wmini" aria-hidden="true">${days(W).map(d => `<i${d === today() ? ' class="now"' : ''}><small>${nameOf(d)[0]}</small>${dots(on(d))}</i>`).join('')}</span></a>`; };
-  return { view, pick, stop, dock, plusOf, line, small, drop: id => drop(id, () => here === 'week' && again()), addText: t => { const n = addText(t), s = aimText(); dock(); toast(`${t}: ${s}.`, ['Undo', () => { Notes.drop('plan', n); dock(); }]); }, daySheet, aimText, sum, needs, goesWith, get picking() { return !!aim; }, fresh: () => { first = ''; } };
+  return { view, pick, stop, dock, plusOf, line, small, drop: id => drop(id, () => here === 'week' && again()), addText: t => { const n = addText(t), s = aimText(); dock(); toast(`${t}: ${s}.`, ['Undo', () => { Notes.drop('plan', n); dock(); }]); }, daySheet, aimText, sum, needs, ideas, ideasBox, get picking() { return !!aim; }, fresh: () => { first = ''; } };
 })();

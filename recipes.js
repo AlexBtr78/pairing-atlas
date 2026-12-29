@@ -88,10 +88,10 @@ function recipesOut() {
   if (s.length > 1) return found(out, Shelf.search(s));
   const L = Shelf.all(), mine = shelfOfYours(), n = {}; for (const r of L) for (const k of r.kinds) n[k] = (n[k] || 0) + 1;
   const tiles = shelf => Object.entries(Cookbook.KINDS).filter(([, k]) => k[2] === shelf).map(([id, [name, g]]) => `<a class="tile${n[id] ? '' : ' none'}" style="--c:var(--g-${g})" ${n[id] ? `href="#kind-${id}"` : 'aria-disabled="true"'}>${kindIcon(id)}<b>${name}</b><small>${n[id] || 'none'}</small></a>`).join('');
-  out.innerHTML = `${Week.picking ? '' : Week.small()}<a class="maptile" href="#map">${Atlas.small()}<b>Around the world</b><small>${count(Atlas.size(), 'country', 'countries')}</small></a>${mine.length ? `<div class="lh gap"><h2>Yours</h2></div><div id="mine"></div>` : ''}
+  out.innerHTML = `${Week.picking ? '<section id="ideas"></section>' : Week.small()}<a class="maptile" href="#map">${Atlas.small()}<b>Around the world</b><small>${count(Atlas.size(), 'country', 'countries')}</small></a>${mine.length ? `<div class="lh gap"><h2>Yours</h2></div><div id="mine"></div>` : ''}
   ${['Meals', 'Basics', 'Drinks'].map(s => `<h2>${s}</h2><div class="tiles">${tiles(s)}</div>`).join('')}
   <p class="fine foot"><a href="#all">All ${count(L.length, 'recipe')}</a>. <button class="lnk" id="rsrc">Where they come from</button></p>`;
-  $('#rsrc').onclick = sourceSheet;
+  Week.ideasBox(); $('#rsrc').onclick = sourceSheet;
   if (mine.length) recRows($('#mine'), mine, 3);
 }
 /* what a search finds. The categories it falls into stand above it, to keep only the soups, say */
