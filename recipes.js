@@ -86,11 +86,10 @@ function recipesView() {
 function recipesOut() {
   const out = $('#rout'); if (!out) return; const s = rq.trim();
   if (s.length > 1) return found(out, Shelf.search(s));
-  const L = Shelf.all(), mine = shelfOfYours(), n = {}, p = {}; for (const r of L) { for (const k of r.kinds) n[k] = (n[k] || 0) + 1; p[r.place] = (p[r.place] || 0) + 1; }
+  const L = Shelf.all(), mine = shelfOfYours(), n = {}; for (const r of L) for (const k of r.kinds) n[k] = (n[k] || 0) + 1;
   const tiles = shelf => Object.entries(Cookbook.KINDS).filter(([, k]) => k[2] === shelf).map(([id, [name, g]]) => `<a class="tile${n[id] ? '' : ' none'}" style="--c:var(--g-${g})" ${n[id] ? `href="#kind-${id}"` : 'aria-disabled="true"'}>${kindIcon(id)}<b>${name}</b><small>${n[id] || 'none'}</small></a>`).join('');
-  out.innerHTML = `${mine.length ? `<div class="lh gap"><h2>Yours</h2></div><div id="mine"></div>` : ''}
+  out.innerHTML = `<a class="maptile" href="#map">${Atlas.small()}<b>Around the world</b><small>${count(Atlas.size(), 'country', 'countries')}</small></a>${mine.length ? `<div class="lh gap"><h2>Yours</h2></div><div id="mine"></div>` : ''}
   ${['Meals', 'Basics', 'Drinks'].map(s => `<h2>${s}</h2><div class="tiles">${tiles(s)}</div>`).join('')}
-  <h2>By kitchen</h2><ul class="names kitchens">${Object.entries(Cookbook.PLACES).filter(([k]) => p[k] > 2).map(([k, [name]]) => `<li><a href="#from-${k}"><span>${name}</span><small>${p[k]}</small></a></li>`).join('')}</ul>
   <p class="fine foot"><a href="#all">All ${count(L.length, 'recipe')}</a>. <button class="lnk" id="rsrc">Where they come from</button></p>`;
   $('#rsrc').onclick = sourceSheet;
   if (mine.length) recRows($('#mine'), mine, 3);
@@ -160,6 +159,11 @@ function changesOf(r) {
   const o = r.orig; if (!o) return ''; const key = i => Cookbook.flat(i.t), A = new Map(tie(o).items.map(i => [key(i), i])), B = new Map(r.items.map(i => [key(i), i])), news = r.items.filter(i => !A.has(key(i))).map(i => i.t), gone = o.items.filter(i => !B.has(key(i))).map(i => i.t), other = r.items.filter(i => A.has(key(i)) && neat(A.get(key(i)).q) !== (i.q || '')).length;
   const T = new Set(o.steps.map(s => s.text)), U1 = new Set(r.steps.map(s => s.text)), st = Math.max(r.steps.filter(s => !T.has(s.text)).length, o.steps.filter(s => !U1.has(s.text)).length); return [news.length && 'with ' + nameMany(news, 2), gone.length && 'without ' + nameMany(gone, 2), other && count(other, 'other amount'), st && count(st, 'step') + ' changed'].filter(Boolean).join(', ');
 }
+/* a restaurant's dish, the classic behind it, and the other versions of the same dish */
+function eatLine(r) {
+  const o = r.orig || r, link = x => `<a class="card" href="#${toR(x.id)}"><span><b>${esc(twoNames(x.name)[0])}</b><small>${esc(x.spot ? `${x.spot.name}, ${x.spot.city}` : 'The classic')}</small></span>${chev}</a>`, same = n => Cookbook.flat(n || ''), base = o.of && Shelf.all().find(x => same(x.name) === same(o.of) || same(twoNames(x.name)[0]) === same(o.of)), root = same(base ? base.name : o.name), also = Shelf.all().filter(x => x.id !== r.id && x.of && (same(x.of) === root || same(x.of) === same(twoNames(base ? base.name : o.name)[0])));
+  return `${o.spot ? `<p class="eat"><i></i><span>As at <b>${esc(o.spot.name)}</b>, ${esc(o.spot.city)}</span></p>` : ''}${base || also.length ? `<h3>Other versions</h3>${[base, ...also].filter(Boolean).map(link).join('')}` : ''}`;
+}
 /* ---------- the page ---------- */
 let plainOne = ''; // the changed recipe whose original is on show
 function recipeView(id) {
@@ -169,10 +173,10 @@ function recipeView(id) {
   <h1${name.length > 26 ? ' class="long"' : ''}>${esc(name)}</h1>${second ? `<p class="second">${esc(second)}</p>` : ''}${r.taste ? `<p class="taste">${esc(r.taste)}</p>` : ''}${r.about ? `<p class="lead">${esc(r.about)}</p>` : ''}
   ${r.pic ? `<span class="photo" data-pic="${esc(r.pic)}"></span>` : ''}
   ${nums.length ? `<dl class="nums">${nums.map(([a, b]) => `<div><dd>${a}</dd><dt>${b}</dt></div>`).join('')}</dl>` : ''}
-  <p class="facts1">${[r.own ? 'Yours' : '', Cookbook.veg(r) ? M.cap(r.diet) : '', r.place ? `<a href="#from-${r.place}">${esc(r.from)}</a>` : esc(r.from), ...r.kinds.filter(k => Cookbook.KINDS[k]).map(k => `<a href="#kind-${k}">${Cookbook.KINDS[k][0]}</a>`), ...(r.feel || []).map(esc)].filter(Boolean).join(' · ')}</p>
+  <p class="facts1">${[r.own ? 'Yours' : '', Cookbook.veg(r) ? M.cap(r.diet) : '', r.place ? `<a href="#${Atlas.to(r.from)}">${esc(r.from)}</a>${r.region ? `, ${esc(r.region)}` : ''}` : esc(r.from), ...r.kinds.filter(k => Cookbook.KINDS[k]).map(k => `<a href="#kind-${k}">${Cookbook.KINDS[k][0]}</a>`), ...(r.feel || []).map(esc)].filter(Boolean).join(' · ')}</p>
   <div class="act">${r.steps.length ? `<button class="main" id="rcook">${on ? `Carry on at step ${on + 1}` : 'Start cooking'}</button>` : ''}<button id="rchange">Change it</button><button id="rsay">Comment</button></div>
   ${mine ? `<div class="card chg"><span><b>${plainOne === id ? 'This is the original' : 'Changed by you'}</b><small>${plainOne === id ? 'Your changes are kept.' : esc(M.cap(changesOf(r)) || 'In small things')}</small></span><button id="rorig">${plainOne === id ? 'Back to yours' : 'See the original'}</button></div>` : ''}
-  <section id="says"></section>
+  ${eatLine(r)}<section id="says"></section>
   <div class="under">${r.items.length ? fold(r, 'in', 'Ingredients', `<small>${r.items.length}${baseOf(r) ? `, <span id="fwhom">${esc(forWhom(r))}</span>` : ''}</small>${gist(r)}`, '<section id="rin"></section>') : ''}
   ${r.tools.length ? fold(r, 'kit', 'To get out', lackLine(r) || `<small class="cut1">${esc(M.cap(r.tools.map(t => toolName(t).toLowerCase()).join(', ')))}</small>`, lackBox(r) + toolBox(r) + (r.guess ? '<p class="fine">A guess from the steps. You can set them yourself with “Change it”.</p>' : '')) : ''}
   ${fitBox(r)}

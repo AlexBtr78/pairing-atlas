@@ -144,6 +144,6 @@ const showPics = root => $$('[data-pic]', root).forEach(x => Pics.url(x.dataset.
 const bin = () => store.get('bin', []).filter(x => x?.v && Date.now() - x.at < 30 * 864e5), freePic = id => { if (id && ![...Notes.live('pages'), ...Notes.live('log'), ...bin().map(x => x.v)].some(o => o.pic === id)) Pics.drop(id); };
 function dropBox(id, after) {
   const was = Notes.drop('pages', id), old = store.get('bin', []); if (!was) return; store.set('bin', [{ id, v: was, at: Date.now() }, ...bin().filter(x => x.id !== id)].slice(0, 40)); old.forEach(x => freePic(x?.v?.pic)); if (boxNow() === id || store.get('box', '') === id) setBox('');
-  const say = [was.of ? 'It is as it was.' : `${titleOf(was)} is deleted.`, ['Undo', () => { unbin(id); if (/^(recipes|box|all|map|kind-|from-|with-|r-|d-)/.test(here)) repaint(); }]]; sayThere(...say); after?.(); if (pending) { toast(...pending); pending = null; }
+  const say = [was.of ? 'It is as it was.' : `${titleOf(was)} is deleted.`, ['Undo', () => { unbin(id); if (/^(recipes|box|all|map|kind-|with-|r-|d-)/.test(here)) repaint(); }]]; sayThere(...say); after?.(); if (pending) { toast(...pending); pending = null; }
 }
 function unbin(id) { const x = bin().find(x => x.id === id); if (x) { Notes.restore('pages', id, x.v); store.set('bin', bin().filter(x => x.id !== id)); } }

@@ -8,9 +8,9 @@ function goBack() {
   const i = behind(), t = i < 0 ? { h: homeOf(), n: -1 } : trail[i]; if (solo && t.n >= 0) return history.go(t.n - cur);
   goingBack = true; trail = trail.slice(0, Math.max(0, i)); if (t.n >= 0) cur = t.n; if (location.hash === '#' + t.h) route(); else location.hash = t.h;
 }
-const ROUTES = /^(pair|box|recipes|all|keep|book|check|know(-[\w-]+)?|f-\w+|p-\d+|b-\d+|[dr]-[\w-]+|(?:cook|kind|from|with|how|tool)-[\w-]+)$/;
+const ROUTES = /^(pair|box|recipes|all|map|keep|book|check|know(-[\w-]+)?|f-\w+|p-\d+|b-\d+|[dr]-[\w-]+|(?:cook|kind|map|with|how|tool)-[\w-]+)$/;
 /* the tab an address belongs to. An ingredient, a family and a page of the book are in two of them, so they stay in the one the cook came from */
-let tabNow = 'pair'; const tabOf = (h, x) => h === 'pair' ? 'pair' : /^(recipes|box|all|[dr]-|(cook|kind|from|with)-)/.test(h) && !x ? 'recipes' : /^(know|keep|check|(how|tool)-)/.test(h) && !x ? 'know' : tabNow === 'recipes' ? 'pair' : tabNow, homeOf = () => tabNow;
+let tabNow = 'pair'; const tabOf = (h, x) => h === 'pair' ? 'pair' : /^(recipes|box|all|map|[dr]-|(cook|kind|with)-)/.test(h) && !x ? 'recipes' : /^(know|keep|check|(how|tool)-)/.test(h) && !x ? 'know' : tabNow === 'recipes' ? 'pair' : tabNow, homeOf = () => tabNow;
 /* addresses of earlier versions of the app */
 const OLD = { home: 'pair', find: 'pair', mix: 'pair', combine: 'pair', cookbook: 'recipes', settings: 'keep', notes: 'recipes' };
 function route() {
@@ -23,12 +23,12 @@ function route() {
   const tab = tabNow = tabOf(h, x); let own = false; document.body.classList.toggle('cooks', !x && h.startsWith('cook-')); awake();
   if (x) x.out ? entView(x, back) : refView(x); else if (h.startsWith('f-') && Fam.GROUPS[h.slice(2)]) familyView(h.slice(2)); else if (h === 'check') Reader.check(app);
   else if (h === 'book' || /^[pb]-/.test(h)) { own = true; const b = h[0] === 'b' && h !== 'book' ? K.blocks[+h.slice(2)] : null; Reader.book(app, h === 'book' ? store.get('page', 1) : b ? b.p : +h.slice(2) || 1, b ? b.id : null); }
-  else if (h.startsWith('cook-')) Cooking.view(idOf(h.slice(5))); else if (/^[dr]-/.test(h)) recipeView(idOf(h)); else if (h === 'all' || /^(kind|from|with)-/.test(h)) Shelf.view(h); else if (/^(know|how-|tool-)/.test(h)) Know.view(h);
+  else if (h.startsWith('cook-')) Cooking.view(idOf(h.slice(5))); else if (/^[dr]-/.test(h)) recipeView(idOf(h)); else if (h === 'map') Atlas.world(); else if (h === 'all' || /^(kind|map|with)-/.test(h)) Shelf.view(h); else if (/^(know|how-|tool-)/.test(h)) Know.view(h);
   else ({ pair: pairView, box: boxView, recipes: recipesView, keep: keepView }[h] || pairView)();
   $$('#nav a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); if (!own) scrollTo(0, back ? scrolls[h] || 0 : 0); if (slid) $$('.stage svg', app).forEach(x => x.classList.add('still')); if (pending) { toast(...pending); pending = null; } stale = false;
 }
 /* a tab always opens its first screen, fresh. The tab of the screen on show goes back to its top */
-$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; query = rq = ''; Know.fresh(); if (here !== a.hash.slice(1)) return; e.preventDefault(); route(); scrollTo({ top: 0, behavior: smooth() }); });
+$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; query = rq = ''; Know.fresh(); Atlas.fresh(); if (here !== a.hash.slice(1)) return; e.preventDefault(); route(); scrollTo({ top: 0, behavior: smooth() }); });
 /* something changed by a sync, or in another window. Nobody is interrupted while typing or in a sheet */
 Notes.on(why => { if (!K) return; $$('.savest').forEach(x => x.textContent = saveText()); if (why === 'list') { stale = true; refresh(); } });
 let stale = false; const later = () => setTimeout(refresh, 400); document.addEventListener('focusout', later); $('#sheet').addEventListener('close', later);
@@ -61,7 +61,7 @@ const Slide = (() => {
   }
   /* the screen behind is about to be drawn for real */
   function done() { clearTimeout(wait); if (!busy || busy.el !== app) return false; clear(busy); busy = 0; return true; }
-  const sideways = (n, x) => { for (; n && n !== document.body; n = n.parentElement) if (n.scrollWidth > n.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(n).overflowX)) return x > 28; return false; };
+  const sideways = (n, x) => { for (; n && n !== document.body; n = n.parentElement) if (n.scrollWidth > n.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(n).overflowX)) return x > 28 && n.scrollLeft > 2; return false; /* a row at its start leaves the slide to the screen */ };
   document.addEventListener('touchstart', e => {
     if (s?.l) return end(false); s = null; if (Swipe.open) return; const t = e.touches[0]; if (busy || !K || e.touches.length > 1 || (window.visualViewport?.scale || 1) > 1.02) return;
     if (e.target === document.activeElement && /^(INPUT|TEXTAREA)$/.test(e.target.tagName) || sideways(e.target, t.clientX) || e.target.type === 'range') return; s = { x: t.clientX, y: t.clientY, pts: [[e.timeStamp, t.clientX]] }; ctl?.abort(); ctl = new AbortController();
@@ -109,4 +109,4 @@ async function fromKey() {
 if (Hub.available) { $('#haskey').hidden = false; $('#haskey').onclick = () => Hub.repo ? fromKey() : hubSheet(fromKey); }
 /* the private folder is looked at after a sync, at most every ten minutes, and what is new shows at once */
 Hub.on(s => { if (s === 'ok' && (!Vault.count || Date.now() - Vault.at > 6e5)) Vault.sync(); });
-Vault.on(s => { if (s === 'new' && K) { Shelf.forget(); if (here === 'recipes' && !rq) recipesOut(); else if (here === 'all' || /^(kind|from)-/.test(here)) { const y = scrollY; Shelf.view(here); scrollTo(0, y); } } if (here === 'keep' && !$('#sheet').open) keepView(); });
+Vault.on(s => { if (s === 'new' && K) { Shelf.forget(); if (here === 'recipes' && !rq) recipesOut(); else if (here === 'map') Atlas.world(); else if (here === 'all' || /^(kind|map)-/.test(here)) { const y = scrollY; Shelf.view(here); scrollTo(0, y); } } if (here === 'keep' && !$('#sheet').open) keepView(); });

@@ -41,6 +41,8 @@ It is a static site with no build step: serve this folder with any web server, f
 | `pair.js` | Pair: search, how the ingredients get on, and what else goes with them |
 | `find.js` | Families and ingredient pages |
 | `recipes.js` | The Recipes screen, and the page of one |
+| `world.js` | The outlines of the map: [Natural Earth](https://www.naturalearthdata.com/), public domain, prepared by `tools/make-world.js` |
+| `atlas.js` | The map: countries, regions and restaurants, and what is still to come |
 | `swipe.js` | Pushing a recipe aside to delete it, and a message away |
 | `shelf.js` | A set of recipes: the one card, the groups, the box for ingredients and the filters |
 | `sandbox.js` | Writing or changing a recipe |
