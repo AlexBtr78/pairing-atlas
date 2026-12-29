@@ -6,13 +6,13 @@ const Swipe = (() => {
   const shift = (x, v, ease = '') => { x.style.transition = ease && `transform ${ease}`; x.style.transform = v ? `translateX(${v}px)` : ''; }, OUT = '.24s cubic-bezier(.2,.8,.3,1)';
   function close() { const li = open; open = null; if (!li) return false; shift(li.firstElementChild, 0, OUT); setTimeout(() => { if (li !== open) $('.wipe', li)?.remove(); }, 260); return true; }
   /* the button waits under the recipe and comes out as far as the recipe is pushed */
-  function ready(li) { if ($('.wipe', li)) return; const b = document.createElement('button'); b.className = 'wipe'; b.innerHTML = `${binIcon}<span>Delete</span>`; b.setAttribute('aria-label', `Delete ${dish(li.dataset.rid)?.name || 'this recipe'}`); b.onclick = () => gone(li); li.append(b); li.classList.add('wiped'); }
+  function ready(li) { if ($('.wipe', li)) return; const b = document.createElement('button'); b.className = 'wipe'; const p = li.dataset.pid; b.innerHTML = `${binIcon}<span>${p ? 'Remove' : 'Delete'}</span>`; b.setAttribute('aria-label', p ? 'Take it off this day' : `Delete ${dish(li.dataset.rid)?.name || 'this recipe'}`); b.onclick = () => gone(li); li.append(b); li.classList.add('wiped'); }
   function gone(li) {
-    open = null; const y = li.offsetHeight, end = () => dropRecipe(li.dataset.rid, repaint); if (smooth() === 'auto') return end();
+    open = null; const y = li.offsetHeight, end = () => li.dataset.pid ? Week.drop(li.dataset.pid) : dropRecipe(li.dataset.rid, repaint); if (smooth() === 'auto') return end();
     li.style.height = y + 'px'; li.style.transition = 'height .22s ease, opacity .18s ease'; li.style.overflow = 'hidden'; requestAnimationFrame(() => { li.style.height = '0px'; li.style.opacity = '0'; }); setTimeout(end, 230);
   }
   document.addEventListener('touchstart', e => {
-    s = null; if (e.touches.length > 1) return; const t = e.touches[0], li = e.target.closest?.('[data-rid]'), here1 = li && !li.closest('.strip') && !li.closest('#under') ? li : null;
+    s = null; if (e.touches.length > 1) return; const t = e.touches[0], li = e.target.closest?.('[data-rid],[data-pid]'), here1 = li && !li.closest('.strip') && !li.closest('#under') ? li : null;
     if (open && open !== here1) { close(); } if (here1 && !e.target.closest('.wipe')) s = { li: here1, x: t.clientX, y: t.clientY, from: open === here1 ? -WIDE : 0, on: false };
   }, { passive: true });
   document.addEventListener('touchmove', e => {

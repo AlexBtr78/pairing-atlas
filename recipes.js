@@ -80,7 +80,7 @@ const kindIcon = k => !Cookbook.KINDS[k] ? `<svg class="ico" viewBox="0 0 24 24"
 /* ---------- the first screen ---------- */
 let rq = '';
 function recipesView() {
-  tidy(); app.innerHTML = `<div class="screen recipes"><header class="head"><h1>Recipes</h1><button id="rnew" class="main">New</button></header><label class="ask1"><input id="rq" type="search" placeholder="curry, smoky, tofu" aria-label="Search the recipes" autocomplete="off" autocapitalize="off" enterkeyhint="search" value="${esc(rq)}"><svg viewBox="0 0 24 24" class="ico"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.500 5.500"/></svg></label><div id="rout"></div></div>`;
+  tidy(); app.innerHTML = `<div class="screen recipes"><header class="head"><h1${Week.picking ? ' class="long"' : ''}>${Week.picking ? 'Pick recipes' : 'Recipes'}</h1><button id="rnew" class="main">New</button></header><label class="ask1"><input id="rq" type="search" placeholder="curry, smoky, tofu" aria-label="Search the recipes" autocomplete="off" autocapitalize="off" enterkeyhint="search" value="${esc(rq)}"><svg viewBox="0 0 24 24" class="ico"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.500 5.500"/></svg></label><div id="rout"></div></div>`;
   const q = $('#rq'); let tm; q.addEventListener('input', () => { rq = q.value; clearTimeout(tm); tm = setTimeout(recipesOut, 120); }); q.addEventListener('keydown', e => { if (e.key === 'Enter') { clearTimeout(tm); recipesOut(); q.blur(); } }); $('#rnew').onclick = writeOwn; recipesOut();
 }
 function recipesOut() {
@@ -88,7 +88,7 @@ function recipesOut() {
   if (s.length > 1) return found(out, Shelf.search(s));
   const L = Shelf.all(), mine = shelfOfYours(), n = {}; for (const r of L) for (const k of r.kinds) n[k] = (n[k] || 0) + 1;
   const tiles = shelf => Object.entries(Cookbook.KINDS).filter(([, k]) => k[2] === shelf).map(([id, [name, g]]) => `<a class="tile${n[id] ? '' : ' none'}" style="--c:var(--g-${g})" ${n[id] ? `href="#kind-${id}"` : 'aria-disabled="true"'}>${kindIcon(id)}<b>${name}</b><small>${n[id] || 'none'}</small></a>`).join('');
-  out.innerHTML = `<a class="maptile" href="#map">${Atlas.small()}<b>Around the world</b><small>${count(Atlas.size(), 'country', 'countries')}</small></a>${mine.length ? `<div class="lh gap"><h2>Yours</h2></div><div id="mine"></div>` : ''}
+  out.innerHTML = `${Week.picking ? '' : Week.small()}<a class="maptile" href="#map">${Atlas.small()}<b>Around the world</b><small>${count(Atlas.size(), 'country', 'countries')}</small></a>${mine.length ? `<div class="lh gap"><h2>Yours</h2></div><div id="mine"></div>` : ''}
   ${['Meals', 'Basics', 'Drinks'].map(s => `<h2>${s}</h2><div class="tiles">${tiles(s)}</div>`).join('')}
   <p class="fine foot"><a href="#all">All ${count(L.length, 'recipe')}</a>. <button class="lnk" id="rsrc">Where they come from</button></p>`;
   $('#rsrc').onclick = sourceSheet;
@@ -96,9 +96,10 @@ function recipesOut() {
 }
 /* what a search finds. The categories it falls into stand above it, to keep only the soups, say */
 let rkind = ''; function found(out, L, n = 18) {
-  if (!L.length) { out.innerHTML = '<p class="none">No recipe by that name yet. Try one ingredient, a country or a taste, or write your own.</p><button class="main" id="rown">Write your own</button>'; $('#rown').onclick = writeOwn; return; }
+  const line = Week.picking && rq.trim() ? `<button class="card" id="wline"><span><b>Just write “${esc(rq.trim())}”</b><small>${esc(Week.aimText())}, without a recipe</small></span>${chev}</button>` : ''; setTimeout(() => $('#wline')?.addEventListener('click', () => Week.addText(M.cap(rq.trim()))));
+  if (!L.length) { out.innerHTML = line + '<p class="none">No recipe by that name yet. Try one ingredient, a country or a taste, or write your own.</p><button class="main" id="rown">Write your own</button>'; $('#rown').onclick = writeOwn; return; }
   const N = {}; L.forEach(r => r.kinds.forEach(k => { N[k] = (N[k] || 0) + 1; })); const V = Object.keys(N).filter(k => Cookbook.KINDS[k]).sort((a, b) => N[b] - N[a]); if (!N[rkind]) rkind = ''; const R = rkind ? L.filter(r => r.kinds.includes(rkind)) : L;
-  out.innerHTML = `${V.length > 1 ? `<div class="strip kinds1">${V.map(k => `<button class="tag" data-rk="${k}" aria-pressed="${k === rkind}"><i class="ball" style="--c:var(--g-${Cookbook.KINDS[k][1]})">${kindIcon(k)}</i>${Cookbook.KINDS[k][0]} <small>${N[k]}</small></button>`).join('')}</div>` : ''}<p class="cnt">${count(R.length, 'recipe')}</p>${Shelf.stack(R.slice(0, n))}${R.length > n ? `<button class="more">Show ${Math.min(30, R.length - n)} more</button>` : ''}`;
+  out.innerHTML = `${V.length > 1 ? `<div class="strip kinds1">${V.map(k => `<button class="tag" data-rk="${k}" aria-pressed="${k === rkind}"><i class="ball" style="--c:var(--g-${Cookbook.KINDS[k][1]})">${kindIcon(k)}</i>${Cookbook.KINDS[k][0]} <small>${N[k]}</small></button>`).join('')}</div>` : ''}<p class="cnt">${count(R.length, 'recipe')}</p>${Shelf.stack(R.slice(0, n))}${R.length > n ? `<button class="more">Show ${Math.min(30, R.length - n)} more</button>` : ''}${line}`;
   $$('[data-rk]', out).forEach(b => b.onclick = () => { const x = $('.kinds1', out).scrollLeft; rkind = rkind === b.dataset.rk ? '' : b.dataset.rk; found(out, L); $('.kinds1', out).scrollLeft = x; }); $('.more', out)?.addEventListener('click', () => found(out, L, n + 30));
 }
 const binIcon = '<svg viewBox="0 0 24 24" class="ico"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13M10.500 11v5M13.500 11v5"/></svg>';
@@ -133,6 +134,7 @@ function byFamily(r, k, still) {
 }
 /* A part of the page that stays small until it is tapped. What was opened stays open for when the cook comes back to the recipe */
 const folds = new Map(), fold = (r, k, title, say, inner, open) => { const f = r.id + '/' + k; return `<details class="fold" data-fold="${f}"${folds.get(f) ?? open ? ' open' : ''}><summary><span><b>${title}</b>${say}</span></summary><div id="fold-${k}">${inner}</div></details>`; };
+const weekIcon = '<svg viewBox="0 0 24 24" class="ico"><path d="M5 6h14v14H5zM5 10.500h14M9 3.500V7M15 3.500V7M12 13v4M10 15h4"/></svg>';
 const heart = '<svg viewBox="0 0 24 24" class="ico"><path d="M12 20C5 15 3 11.500 3 8.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 9 1.500C21 11.500 19 15 12 20z"/></svg>';
 /* what is in it, at a glance: its telling ingredients, as the recipe writes them */
 const gist = r => { const E = mainsOf(r).filter(isMain), L = [...new Set([...E.map(e => r.items.find(i => itemEnt(i) === e)), ...r.items.filter(i => itemEnt(i) && Cookbook.behind(r, i))])].filter(Boolean).slice(0, 5), n = r.items.length - L.length; return L.length ? `<span class="bits">${L.map(i => `<span>${ball(itemEnt(i).group)}${esc(i.t)}</span>`).join('')}${n > 0 ? `<span class="fine">+${n}</span>` : ''}</span>` : ''; };
@@ -169,7 +171,7 @@ let plainOne = ''; // the changed recipe whose original is on show
 function recipeView(id) {
   tidy(id); const own0 = Notes.get('pages', id); if (own0?.of && Cookbook.get(own0.of)) return go(own0.of, 1); if (plainOne !== id) plainOne = ''; const r = dish(id, plainOne === id); if (!r) return go('recipes', 1); const [name, second] = twoNames(r.name), on = Cooking.at(id), mine = r.changed || plainOne === id;
   const nums = [r.total && [Cookbook.clock(r.total), 'in all'], r.active && r.active < r.total && [Cookbook.clock(r.active), 'of work'], r.level && [`<button class="lvl" id="rlevel">${LEVELS[r.level][0]}</button>`, dots(r.level)]].filter(Boolean), use = Cooking.usesOf(r), seen = new Set(), text = r.steps.map((s, n) => Marks.html(r, n, use[n], seen));
-  app.innerHTML = `<article class="screen rec tint" style="${kindHue(r)}">${bar(r.own ? '' : `<button class="round" id="rheart" aria-pressed="${kept(id)}" aria-label="Keep it under Yours">${heart}</button>`)}
+  app.innerHTML = `<article class="screen rec tint" style="${kindHue(r)}">${bar(`<button class="round" id="rweek" aria-label="Put it in the week">${weekIcon}</button>` + (r.own ? '' : `<button class="round" id="rheart" aria-pressed="${kept(id)}" aria-label="Keep it under Yours">${heart}</button>`))}
   <h1${name.length > 26 ? ' class="long"' : ''}>${esc(name)}</h1>${second ? `<p class="second">${esc(second)}</p>` : ''}${r.taste ? `<p class="taste">${esc(r.taste)}</p>` : ''}${r.about ? `<p class="lead">${esc(r.about)}</p>` : ''}
   ${r.pic ? `<span class="photo" data-pic="${esc(r.pic)}"></span>` : ''}
   ${nums.length ? `<dl class="nums">${nums.map(([a, b]) => `<div><dd>${a}</dd><dt>${b}</dt></div>`).join('')}</dl>` : ''}
@@ -194,7 +196,7 @@ function recipeView(id) {
   };
   $$('[data-fold]').forEach(d => d.addEventListener('toggle', () => folds.set(d.dataset.fold, d.open))); list(); says(); showPics(app); bindPairs(app); if ($('.mk')) Marks.bind($('.steps'), r, () => factor(r)); $$('[data-tool]').forEach(b => b.onclick = () => { const t = r.tools[+b.dataset.tool]; Know.toolSheet(t, toolName(t)); }); $$('[data-fit]').forEach(b => b.onclick = () => fitSheet(M.ents[+b.dataset.fit], fitOf(r).E));
   $('#rlevel')?.addEventListener('click', () => levelSheet(r)); $('#rcook')?.addEventListener('click', () => go('cook-' + toR(id))); $('#rchange').onclick = () => { plainOne = ''; changeIt(id); }; $('#rsay').onclick = () => saySheet(id, r, -1, says); $('#rdel')?.addEventListener('click', () => dropRecipe(id, () => goBack()));
-  $('#rheart')?.addEventListener('click', e => { const v = !kept(id); Notes.patch('marks', id, { star: v }); e.currentTarget.setAttribute('aria-pressed', v); toast(v ? 'Kept under Yours.' : 'No longer under Yours.'); });
+  $('#rweek').onclick = () => Week.daySheet(id); $('#rheart')?.addEventListener('click', e => { const v = !kept(id); Notes.patch('marks', id, { star: v }); e.currentTarget.setAttribute('aria-pressed', v); toast(v ? 'Kept under Yours.' : 'No longer under Yours.'); });
   $('#rorig')?.addEventListener('click', () => { plainOne = plainOne === id ? '' : id; recipeView(id); scrollTo(0, 0); }); $('#rundo')?.addEventListener('click', () => { const v = r.page, was = Notes.drop('pages', v); Shelf.forget(); recipeView(id); scrollTo(0, 0); toast('It is as it was.', ['Undo', () => { Notes.restore('pages', v, was); if (here === toR(id)) recipeView(id); }]); });
 }
 const bubble = '<svg viewBox="0 0 24 24" class="ico"><path d="M4 5h16v11H11l-4 4v-4H4z"/></svg>';

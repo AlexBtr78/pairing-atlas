@@ -8,9 +8,11 @@ function goBack() {
   const i = behind(), t = i < 0 ? { h: homeOf(), n: -1 } : trail[i]; if (solo && t.n >= 0) return history.go(t.n - cur);
   goingBack = true; trail = trail.slice(0, Math.max(0, i)); if (t.n >= 0) cur = t.n; if (location.hash === '#' + t.h) route(); else location.hash = t.h;
 }
-const ROUTES = /^(pair|box|recipes|all|map|keep|book|check|know(-[\w-]+)?|f-\w+|p-\d+|b-\d+|[dr]-[\w-]+|(?:cook|kind|map|with|how|tool)-[\w-]+)$/;
+/* back to a screen that was left a few steps ago, rather than one more visit to it */
+function backTo(h) { const i = trail.findLastIndex(t => t.h === h), t = trail[i]; if (!t) return go(h); if (solo && t.n >= 0) return history.go(t.n - cur); goingBack = true; trail = trail.slice(0, i); if (t.n >= 0) cur = t.n; location.hash = h; }
+const ROUTES = /^(pair|box|recipes|all|map|week|week-shop|keep|book|check|know(-[\w-]+)?|f-\w+|p-\d+|b-\d+|[dr]-[\w-]+|(?:cook|kind|map|with|how|tool)-[\w-]+)$/;
 /* the tab an address belongs to. An ingredient, a family and a page of the book are in two of them, so they stay in the one the cook came from */
-let tabNow = 'pair'; const tabOf = (h, x) => h === 'pair' ? 'pair' : /^(recipes|box|all|map|[dr]-|(cook|kind|with)-)/.test(h) && !x ? 'recipes' : /^(know|keep|check|(how|tool)-)/.test(h) && !x ? 'know' : tabNow === 'recipes' ? 'pair' : tabNow, homeOf = () => tabNow;
+let tabNow = 'pair'; const tabOf = (h, x) => h === 'pair' ? 'pair' : /^(recipes|box|all|map|week|week-shop|[dr]-|(cook|kind|with)-)/.test(h) && !x ? 'recipes' : /^(know|keep|check|(how|tool)-)/.test(h) && !x ? 'know' : tabNow === 'recipes' ? 'pair' : tabNow, homeOf = () => tabNow;
 /* addresses of earlier versions of the app */
 const OLD = { home: 'pair', find: 'pair', mix: 'pair', combine: 'pair', cookbook: 'recipes', settings: 'keep', notes: 'recipes' };
 /* a screen that cannot be drawn may mean that old and new files of the app have met: see mend in index.html. An older index.html has none, so then the page itself is fetched anew */
@@ -26,18 +28,18 @@ function draw1() {
   const tab = tabNow = tabOf(h, x); let own = false; document.body.classList.toggle('cooks', !x && h.startsWith('cook-')); awake();
   if (x) x.out ? entView(x, back) : refView(x); else if (h.startsWith('f-') && Fam.GROUPS[h.slice(2)]) familyView(h.slice(2)); else if (h === 'check') Reader.check(app);
   else if (h === 'book' || /^[pb]-/.test(h)) { own = true; const b = h[0] === 'b' && h !== 'book' ? K.blocks[+h.slice(2)] : null; Reader.book(app, h === 'book' ? store.get('page', 1) : b ? b.p : +h.slice(2) || 1, b ? b.id : null); }
-  else if (h.startsWith('cook-')) Cooking.view(idOf(h.slice(5))); else if (/^[dr]-/.test(h)) recipeView(idOf(h)); else if (h === 'map') Atlas.world(); else if (h === 'all' || /^(kind|map|with)-/.test(h)) Shelf.view(h); else if (/^(know|how-|tool-)/.test(h)) Know.view(h);
+  else if (h.startsWith('cook-')) Cooking.view(idOf(h.slice(5))); else if (/^[dr]-/.test(h)) recipeView(idOf(h)); else if (h === 'map') Atlas.world(); else if (/^week/.test(h)) Week.view(h); else if (h === 'all' || /^(kind|map|with)-/.test(h)) Shelf.view(h); else if (/^(know|how-|tool-)/.test(h)) Know.view(h);
   else ({ pair: pairView, box: boxView, recipes: recipesView, keep: keepView }[h] || pairView)();
-  $$('#nav a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); if (!own) scrollTo(0, back ? scrolls[h] || 0 : 0); if (slid) $$('.stage svg', app).forEach(x => x.classList.add('still')); if (pending) { toast(...pending); pending = null; } stale = false;
+  $$('#nav a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); if (!own) scrollTo(0, back ? scrolls[h] || 0 : 0); if (slid) $$('.stage svg', app).forEach(x => x.classList.add('still')); if (pending) { toast(...pending); pending = null; } stale = false; Week.dock();
 }
 /* a tab always opens its first screen, fresh. The tab of the screen on show goes back to its top */
-$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; query = rq = ''; Know.fresh(); Atlas.fresh(); if (here !== a.hash.slice(1)) return; e.preventDefault(); route(); scrollTo({ top: 0, behavior: smooth() }); });
+$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; query = rq = ''; Know.fresh(); Atlas.fresh(); Week.fresh(); if (here !== a.hash.slice(1)) return; e.preventDefault(); route(); scrollTo({ top: 0, behavior: smooth() }); });
 /* something changed by a sync, or in another window. Nobody is interrupted while typing or in a sheet */
 Notes.on(why => { if (!K) return; $$('.savest').forEach(x => x.textContent = saveText()); if (why === 'list') { stale = true; refresh(); } });
 let stale = false; const later = () => setTimeout(refresh, 400); document.addEventListener('focusout', later); $('#sheet').addEventListener('close', later);
 /* what the knowledge base looks like. When it changes on another device, ingredients and tools are put together again */
 let kbWas = ''; const kbNow = () => Notes.live('kb').map(x => x.id + x.edited).join();
-function refresh() { if (!stale || !K || /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName) || $('#sheet').open) return; stale = false; const kb = kbNow(); if (kb !== kbWas) { kbWas = kb; relearn(); } const y = scrollY; ({ box: boxView, keep: keepView, recipes: recipesView })[here]?.(); scrollTo(0, y); }
+function refresh() { if (!stale || !K || /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName) || $('#sheet').open) return; stale = false; const kb = kbNow(); if (kb !== kbWas) { kbWas = kb; relearn(); } const y = scrollY; ({ box: boxView, keep: keepView, recipes: recipesView, week: () => Week.view(here), 'week-shop': () => Week.view(here) })[here]?.(); scrollTo(0, y); }
 addEventListener('hashchange', route); addEventListener('scroll', () => { if (here) scrolls[here] = scrollY; }, { passive: true });
 document.addEventListener('click', e => { if (e.target.closest('[data-back]')) goBack(); });
 /* ---------- slide the screen to the right to go back ---------- */

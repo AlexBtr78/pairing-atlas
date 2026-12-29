@@ -41,7 +41,8 @@ const Shelf = (() => {
   /* ---------- cards ---------- */
   const bits = r => { const E = mainsOf(r).filter(isMain), T = E.slice(0, 4); return `<span class="bits">${T.map(e => `<span>${ball(e.group)}${esc(e.label)}</span>`).join('')}${E.length > 4 ? `<span class="fine">+${E.length - 4}</span>` : ''}</span>`; };
   /* the one card: name, time, how it tastes, what is mainly in it. t: what it takes from the mix */
-  const card = (r, t) => `<li data-rid="${r.id}"><a class="rc" href="#${toR(r.id)}" style="${kindHue(r)}"><span class="rct"><b>${esc(twoNames(r.name)[0])}</b><em>${esc(timeOf(r))}</em></span>${tasteOf(r) ? `<span class="tl">${esc(tasteOf(r))}</span>` : ''}${typeof t === 'string' && t ? `<span class="uses">${esc(t)}</span>` : ''}${bits(r)}</a></li>`;
+  /* put: with a + that puts it in the week, as every card has while the week is being filled */
+  const card = (r, t, put) => { const p = put === 1 || Week.picking; if (p && !t) t = Week.line(r); return `<li data-rid="${r.id}"${p ? ' class="haveput"' : ''}><a class="rc" href="#${toR(r.id)}" style="${kindHue(r)}"><span class="rct"><b>${esc(twoNames(r.name)[0])}</b><em>${esc(timeOf(r))}</em></span>${tasteOf(r) ? `<span class="tl">${esc(tasteOf(r))}</span>` : ''}${typeof t === 'string' && t ? `<span class="uses">${esc(t)}</span>` : ''}${bits(r)}</a>${p ? Week.plusOf(r.id) : ''}</li>`; };
   const stack = (R, says) => `<ul class="rcs">${R.map(r => card(r, says?.(r))).join('')}</ul>`;
 
   /* ---------- groups ---------- */

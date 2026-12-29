@@ -25,7 +25,8 @@ const Notes = (() => {
     /* the knowledge base: an entry of the cook's own, or the fields they changed in one of the app's. k: food, how, tool or sift */
     kb: v => ({ k: /^(food|how|tool|sift)$/.test(v.k) ? v.k : 'food', ...(yes(v.own) && { own: true }), f: Object.fromEntries((plain(v.f) ? Object.entries(v.f) : []).filter(([k, x]) => /^[a-z]{1,12}$/.test(k) && typeof x === 'string').slice(0, 24).map(([k, x]) => [k, txt(x, 4000)])) }),
     shop: v => ({ s: slug(v.s), t: txt(v.t), q: txt(v.q, 80), r: key(v.r), done: yes(v.done), at: num(v.at, FAR) }),
-    plan: v => ({ d: day(v.d), r: key(v.r), t: txt(v.t), serves: few(v.serves) }),
+    /* m: the meal. x: the planned meal these are the leftovers of */
+    plan: v => ({ d: day(v.d), r: key(v.r), t: txt(v.t), serves: few(v.serves), ...(/^(breakfast|lunch|dinner|snack)$/.test(v.m) && { m: v.m }), ...(key(v.x) && { x: key(v.x) }) }),
     pics: v => ({ asset: slug(v.asset) }),
   }, KINDS = Object.keys(SHAPE);
   const plain = o => !!o && typeof o === 'object' && !Array.isArray(o), rows = o => plain(o) ? Object.entries(o).filter(x => key(x[0]) && plain(x[1])) : [];
