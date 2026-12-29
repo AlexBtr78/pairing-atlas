@@ -4301,6 +4301,9 @@ total: 60
 active: 40
 level: medium
 source: H | meat_dish/糖醋里脊
+made: The pork, the egg marinade, the ketchup sauce and the second frying of 40 seconds at 200 °C follow HowToCook.
+made: HowToCook puts 10 g of salt and 5 g of white pepper on 500 g of pork. This takes 3 g and 2.5 g, as the sauces are salty too.
+made: It has 50 g of starch, which barely covers the strips; this has 80 g. The 4 minutes for the first frying are Claude's.
 also: tenderloin, deep-fried, ketchup, crispy, porc
 about: Pork tenderloin strips, fried twice for a crisp coat, in a ketchup and vinegar glaze.
 taste: Glassy crunch outside, juicy within, coated in bright sweet-tart red syrup
@@ -4356,10 +4359,13 @@ more: starter
 from: China
 diet: none
 serves: 3
-total: 55
-active: 30
+total: 60
+active: 32
 level: easy
 source: H | meat_dish/可乐鸡翅
+made: Wings, cola, soy sauces, rice wine, sugar and salt follow HowToCook, and so does the short boil in water before the frying.
+made: HowToCook gives no time for the simmering. The 15 minutes and the 74 °C beside the bone are Claude's.
+made: The sauce boils down on medium heat and ends on low, as in HowToCook, which warns that high heat makes it bitter.
 also: kele ji chi, sweet, soy sauce, glazed, poulet
 about: Browned chicken wings simmered in cola and soy sauce until the liquid becomes a glaze.
 taste: Sticky, finger-licking brown wings, candy-sweet and salty with a ginger hint
@@ -4396,9 +4402,9 @@ time: 15 wait
 heat: medium
 done: The spring onions are yellow. The wings read at least 74 °C beside the bone.
 planb: No dark soy sauce | Use 1 tsp light soy sauce and leave out the salt. The glaze is paler.
-6. Take out the ginger and onions. Turn the wings in the bubbling sauce until it becomes a glaze. Stay with it, the sugar burns fast.
-time: 5
-heat: low
+6. Take out the ginger and onions. Turn the wings in the bubbling sauce until it becomes a glaze, and give it the last minute on low heat. Stay with it, the sugar burns fast.
+time: 9
+heat: medium
 done: The sauce falls from the spoon in slow threads.
 planb: The glaze is dark or bitter | Take it off the heat, stir in 3 tbsp hot water and a few drops of vinegar, and serve.
 keep: 3 days in the fridge.
@@ -4407,12 +4413,16 @@ tip: Diet cola never thickens into a glaze, because there is no sugar in it.
 # Twice-cooked pork (Hui guo rou)
 kind: meat
 from: China
+region: Sichuan
 diet: none
 serves: 2
 total: 75
 active: 30
 level: medium
 source: H | meat_dish/回锅肉/回锅肉
+made: Pork belly boiled whole, cooled, cut 2 mm thin and fried until it curls follows HowToCook. The 400 g are its portions for a man and a woman.
+made: HowToCook boils the pork for 15 minutes, this for 20, so that the middle reaches 63 °C. The 20 minutes in the fridge, for thin slices, are Claude's.
+made: Bean paste is 3 tsp instead of 2 and soy sauce 1½ instead of 1, as nothing else is salted. MSG is 2 g instead of 5.
 also: Sichuan, pork belly, chilli bean paste, stir-fry, porc
 about: Pork belly boiled, sliced thin, then fried with chilli bean paste and garlic shoots.
 taste: Curled, chewy-crisp pork slices in a salty, fermented, garlicky chilli oil
@@ -4464,12 +4474,16 @@ tip: Thin slices make the dish. Thick ones stay greasy and never curl.
 # Big plate chicken (Da pan ji)
 kind: meat
 from: China
+region: Xinjiang
 diet: none
 serves: 4
 total: 85
 active: 40
 level: medium
 source: H | meat_dish/新疆大盘鸡/新疆大盘鸡
+made: Chicken, potatoes, caramel, garlic, dried chillies, sauces, wine and 1 litre of water follow HowToCook. It counts 2 people for 1 kg of chicken, this counts 4.
+made: HowToCook names Sichuan pepper, bay leaves and nutmeg without amounts. Those are Claude's, and so are the cooking times.
+made: HowToCook pulls its own wide noodles. The 250 g of dried ones are Claude's suggestion.
 also: Xinjiang, Uyghur, potatoes, stew, noodles, poulet
 about: Xinjiang stew of chicken and potatoes with chillies, Sichuan pepper and wide noodles.
 taste: Rustic and saucy, slow heat and tingle, soft potatoes and slippery ribbons
@@ -4604,12 +4618,16 @@ tip: Take the chicken out at 74 °C. A few minutes more and the breast is dry.
 # Char siu (Chinese barbecue pork)
 kind: meat
 from: China
+region: Guangdong
 diet: none
 serves: 6
 total: 540
 active: 35
 level: easy
 source: W | Char_Siu_(Chinese_BBQ_pork)
+made: Every amount in the marinade, the 8 to 24 hours in the fridge, 230 °C and brushing the pork twice follow Wikibooks.
+made: Wikibooks roasts for 20 minutes. The 22 minutes and the check for 63 °C in the middle are Claude's.
+made: Claude added the water in the tin against smoke, and the 2 minutes of boiling for the marinade, because raw pork lay in it.
 also: Cantonese, cha shao, roast pork, honey, hoisin, porc
 about: Strips of pork shoulder marinated overnight in soy, hoisin and honey, then roasted hot.
 taste: Charred, sticky edges and juicy slices, honeyed, salty, scented with anise
@@ -4660,6 +4678,9 @@ total: 40
 active: 30
 level: easy
 source: W | Tonkatsu
+made: The sauce of four equal parts, the pork beaten to about 6 mm and the order flour, egg, panko follow Wikibooks.
+made: Wikibooks only says to fry until deep golden. The 170 °C, the 4 minutes in all and the 63 °C are Claude's.
+made: There is 40 g of panko instead of about 30 g, so that both sides are covered. The amounts of rice and cabbage are Claude's too.
 also: pork cutlet, panko, breaded, fried, Japanese schnitzel, porc
 about: Thin pork loin in crisp panko crumbs with a sweet, dark sauce and cabbage.
 taste: Airy crunch around lean juicy meat, dipped in tangy, fruity brown sauce
@@ -4714,6 +4735,9 @@ total: 45
 active: 20
 level: easy
 source: W | Meat_and_Potatoes_in_Broth_(Niku_Jaga)
+made: Beef, onion, water, mirin, soy sauce, sugar and shirataki follow Wikibooks. As there, the beef cooks first, comes out and goes back at the end.
+made: Wikibooks simmers until a third of the broth is left. The 18 minutes for that, and 500 g for its four small potatoes, are Claude's.
+made: Rinsing and boiling the shirataki first, against their smell, was added by Claude.
 also: stew, simmered, soy sauce, mirin, shirataki, boeuf
 about: Thin beef, potatoes and onion simmered in a small amount of sweet soy broth.
 taste: Homely and soft, potatoes drinking up a gentle sweet-salty broth
@@ -4762,31 +4786,37 @@ total: 60
 active: 25
 level: easy
 source: W | Bulgogi
+ref: Korean bulgogi beef stir fry, RecipeTin Eats | https://www.recipetineats.com/korean-beef-bowl-bulgogi-korean-bbq-beef/
+ref: Bulgogi, Just One Cookbook | https://www.justonecookbook.com/bulgogi-korean-grilled-beef/
+made: Beef, onion, spring onions, mushrooms, mirin and at least 30 minutes in the marinade follow Wikibooks.
+made: Wikibooks takes 180 ml of soy sauce, 60 ml of sesame oil and 4 tsp of pepper for 450 g of beef, far too salty and sharp.
+made: Soy sauce, sugar and sesame oil now stay within what RecipeTin Eats and Just One Cookbook use for this weight of beef. Both also grate in pear or apple.
 also: Korean barbecue, grilled, soy sauce, sesame oil, boeuf
-about: Paper-thin beef in a sweet soy and sesame marinade, seared fast in small batches.
+about: Paper-thin beef in a marinade of soy, sesame and pear, seared fast in small batches.
 taste: Caramelised, tender shavings, sweet and nutty-salty, with sesame warmth
 feel: sweet, savoury, smoky
 family: Barbecue
-tools: chef; board; Large bowl; frying; tongs
+tools: chef; board; grater; Large bowl; frying; tongs
 - 450 g | beef sirloin | or ribeye, sliced as thin as possible
 - 3 | spring onions | sliced on the slant
 - 4 | button mushrooms | sliced
 - ½ | onion | thinly sliced
 - 300 g | short-grain rice | raw weight, boiled, to serve
 == Marinade
-- 90 ml | soy sauce
-- 50 g | sugar
-- 2 tbsp | sesame oil
-- 2 tsp | black pepper
+- 50 ml | soy sauce
+- 25 g | sugar
+- 1 tbsp | sesame oil
+- ½ tsp | black pepper
 - 1 tbsp | garlic | finely chopped
 - 1 tbsp | mirin
-1. Stir the marinade in a large bowl until the sugar has dissolved.
-time: 3
+- ½ | Asian pear | or a sweet red apple, finely grated
+1. Grate the pear and stir the marinade in a large bowl until the sugar has dissolved.
+time: 5
 planb: No mirin | Use 1 tbsp water and 1 tsp honey.
 2. Turn the beef, spring onions, mushrooms and onion in the marinade. Cover and put it in the fridge for 30 minutes.
 time: 30 wait
-planb: The beef is thick or tough | Slice it half frozen, across the grain. Add ½ grated pear to the marinade, leave out half the sugar and wait 2 hours.
-planb: You start the day before | Use only 60 ml soy sauce, or the beef gets too salty overnight.
+planb: The beef is thick or tough | Slice it half frozen, across the grain, and leave it in the marinade for 2 hours. The pear softens it.
+planb: You start the day before | Leave it in the fridge overnight and turn it once. This amount of soy sauce does not make it too salty.
 3. Boil the rice while the beef marinates.
 time: 20 wait
 heat: low
@@ -4798,7 +4828,7 @@ time: 8
 heat: high
 done: The beef is brown at the edges with no pink left.
 planb: Liquid fills the pan | You have too much in it. Tip the liquid into a bowl, let the pan get hot again and fry half as much.
-6. Pour the left-over marinade into the pan with 50 ml water and boil it hard for 2 minutes, because raw beef has been in it. Spoon a little over the rice.
+6. Pour what is left of the marinade into the pan with 50 ml water and boil it hard for 2 minutes, because raw beef has been in it. Spoon a little over the rice.
 time: 2
 heat: high
 veggie: Use 400 g king oyster mushrooms, sliced 5 mm thick.
@@ -4814,6 +4844,8 @@ total: 65
 active: 30
 level: easy
 source: W | Adobo_Chicken_(Philippine)
+made: Chicken, vinegar, soy sauce, garlic and peppercorns follow Wikibooks, and so does the order: simmered, drained, browned in oil, then glazed in the sauce.
+made: Wikibooks gives no times. The 120 ml of water, 25 minutes under the lid and 12 minutes for the glaze are Claude's.
 also: Filipino, vinegar, soy sauce, garlic, bay leaf, poulet
 about: Chicken simmered in vinegar and soy sauce, browned, then glazed in the reduced sauce.
 taste: Tangy and salty, vinegar cutting through sticky skin and tender meat
@@ -4861,6 +4893,9 @@ total: 550
 active: 35
 level: easy
 source: P | pork-carnitas
+made: The spices, the garlic pushed into the meat, the low-salt stock, 8 hours on low and 20 minutes more after shredding follow Public Domain Recipes.
+made: It names salt and pepper without amounts: 1½ tsp and ½ tsp are Claude's. It counts 10 to 11 servings, this counts 8.
+made: The oven way and the faster high setting are Claude's estimates.
 also: pulled pork, chipotle, tacos, shredded, porc
 about: Pork shoulder studded with garlic, slow-cooked for 8 hours and shredded for tacos.
 taste: Juicy, stringy shreds with crisped tips, earthy cumin and mild smoky chilli
@@ -4868,7 +4903,7 @@ feel: savoury, rich, smoky
 family: Tacos
 tools: paring; board; frying; tongs; Slow cooker; Two forks
 - 1.1 kg | pork shoulder | boneless, fully thawed
-- 1 tsp | salt
+- 1½ tsp | salt
 - ½ tsp | black pepper
 - 1 tbsp | vegetable oil
 - 6 cloves | garlic | in slivers
@@ -4909,12 +4944,15 @@ tip: Never start with frozen pork in a slow cooker. It stays lukewarm for too lo
 # Cochinita pibil
 kind: meat
 from: Mexico
+region: Yucatán
 diet: none
 serves: 12
 total: 770
 active: 45
 level: medium
 source: W | Cochinita_Pibil_(Mexican_Braised_Pork)
+made: Spices, chillies, juices, vinegar, salt, marinating and 4 hours at 160 °C follow Wikibooks, which took the recipe from a DVD by the film maker Robert Rodríguez.
+made: Wikibooks takes the juice of 5 lemons; 200 ml is Claude's measure for it. The plan B with achiote paste is Claude's as well.
 also: Yucatan, achiote, annatto, puerco pibil, pulled pork, tacos
 about: Pork marinated in annatto, citrus and habanero, baked in banana leaves until it shreds.
 taste: Brick-orange, moist shreds, citrus-sour and earthy, with fruity habanero warmth
@@ -4976,6 +5014,11 @@ total: 125
 active: 40
 level: easy
 source: W | Ropa_Vieja_(Caribbean_Shredded_Beef)
+ref: Ropa vieja, 196 flavors | https://www.196flavors.com/ropa-vieja/
+ref: Ropa vieja (shredded beef), Saveur | https://www.saveur.com/article/Recipes/Shredded-Beef/
+made: Oil, onion, garlic, peppers, tomato, wine, the cup of broth and 25 minutes of simmering follow Wikibooks.
+made: Wikibooks gives the beef 15 minutes under pressure, too short to shred flank steak. The 45 minutes follow 196 flavors; the 3 hours without a pressure cooker follow Saveur.
+made: 196 flavors also seasons with 1 tsp of cumin and ½ tsp of oregano. Add them with the peppers if you like.
 also: shredded beef, flank steak, peppers, Caribbean, boeuf
 about: Boiled flank steak pulled into threads and simmered with peppers, tomato and wine.
 taste: Soft meat threads in a mellow, winey pepper-tomato sauce, gently sweet
@@ -4995,7 +5038,7 @@ tools: chef; board; Pressure cooker; dutch; Two forks
 1. Put the beef in a pressure cooker with 1 l water, half of the salt and 1 tsp of the olive oil. Close it and bring it up to pressure.
 time: 15 wait
 heat: high
-planb: No pressure cooker | Simmer the beef, just covered with water, in a pot with a lid for 2 hours. It is ready when a fork pulls it apart. Then go to step 3.
+planb: No pressure cooker | Simmer the beef, well covered with water, in a pot with a lid for about 3 hours. It is ready when a fork pulls it apart. Then go to step 3.
 2. Cook it for 45 minutes at high pressure. Take it off the heat and let the pressure drop by itself for 10 minutes.
 time: 55 wait
 heat: low
@@ -5030,6 +5073,9 @@ total: 115
 active: 60
 level: medium
 source: W | Lomo_Saltado_(Peruvian_Steak_Stir-fry)
+made: Beef, wine, garlic, onions, puréed tomatoes, soy sauce and vinegar follow Wikibooks, for 6 people.
+made: Wikibooks puts garlic and all the beef into the wok together and fries the potatoes last. Here the potatoes come first and the beef browns alone, in three batches.
+made: The 170 °C for the potatoes, 1 tsp of salt and all the times at the stove are Claude's.
 also: steak stir-fry, chips, fries, soy sauce, aji amarillo, boeuf
 about: Seared steak strips with onion, tomato, soy sauce and fried potatoes, over white rice.
 taste: Smoky seared beef, juicy tomato tang and fries softening in salty juices
@@ -5094,6 +5140,9 @@ total: 115
 active: 60
 level: medium
 source: W | Aj%C3%AD_de_Gallina_(Peruvian_Chili_Chicken)
+made: Chicken, onion, garlic, chillies, pecans, Parmesan, evaporated milk, eggs, potatoes and olives follow Wikibooks.
+made: A quarter of a loaf in Wikibooks became 125 g of bread, and 1.6 kg of boiled rice became 550 g of raw rice.
+made: Wikibooks promises 45 minutes in all. Boiling the chicken, pulling it apart and making the sauce take nearly two hours here.
 also: aji amarillo, shredded chicken, pecans, cheese, rice, poulet
 about: Shredded chicken in a thick yellow sauce of chilli, bread, pecans and cheese.
 taste: Spoonably thick, cheesy, nutty yellow sauce with mellow fruity chilli heat
@@ -5119,7 +5168,7 @@ tools: chef; board; grater; pot; saucepan; dutch; blender; Two forks; thermo
 - 2 cloves | garlic | finely chopped
 - 550 g | long-grain rice
 - 1 tsp | salt
-1. Cover the chicken with 2 l cold water, add the stock cube and bring it to the boil. Simmer for 35 minutes.
+1. Cover the chicken with 2 l cold water, add the stock cube and 1 tsp salt and bring it to the boil. Simmer for 35 minutes.
 time: 35 wait
 heat: low
 done: The thickest piece reads 74 °C beside the bone.
@@ -5162,6 +5211,9 @@ total: 4110
 active: 100
 level: hard
 source: W | Brazilian_Feijoada
+made: The ribs salted three days ahead, smoked meats, canned beans, farofa, greens and orange follow Wikibooks, which wrote it for supermarkets outside Brazil.
+made: Wikibooks takes filet mignon and simmers for 30 minutes with the beans. This takes beef chuck and one hour before the beans, so that chuck and ribs get tender.
+made: Wikibooks often says only a package or some. Most weights of meat, greens and herbs are Claude's.
 also: black beans, pork stew, farofa, collard greens, cassava, porc
 about: Black bean stew with salted ribs, beef and sausage, with rice, farofa, greens and orange.
 taste: Heavy, smoky, inky beans and salty meats, lightened by juicy citrus
@@ -5247,51 +5299,65 @@ kind: meat
 from: Jamaica
 diet: none
 serves: 4
-total: 100
-active: 30
-level: easy
+total: 810
+active: 40
+level: medium
 source: W | Jamaican_Jerk_Chicken
-also: barbecue, grilled, allspice, hot, rum, poulet
-about: Chicken breasts rubbed with rum, mustard, allspice and cayenne, grilled over charcoal.
-taste: Peppery, sweet-spiced crust with blistered smoky edges and a hot kick
+ref: Jamaican jerk, SBS Food | https://www.sbs.com.au/food/recipe/jamaican-jerk/aohyqqdyo
+ref: The best Jamaican jerk chicken, Saveur | https://www.saveur.com/best-jamaican-jerk-chicken-recipe/
+ref: Oven baked jerk chicken, Immaculate Bites | https://www.africanbites.com/oven-baked-jerk-chicken/
+made: Wikibooks rubs skinless breasts with mustard and cayenne, without Scotch bonnet, spring onion or garlic. All three published recipes have these, so its version was dropped.
+made: The paste is a quarter of the one SBS Food makes for 16 legs, with more allspice, ginger and oil, as in Saveur.
+made: Five minutes a side over strong heat, then 30 minutes of gentle heat, follow SBS Food. The oven version follows Immaculate Bites.
+also: barbecue, grilled, allspice, Scotch bonnet, thyme, rum, poulet
+about: Chicken legs in a hot paste of allspice, Scotch bonnet, thyme and rum, grilled until charred.
+taste: Blistered smoky skin, fierce fruity heat, sweet allspice and green thyme
 feel: spicy, smoky
 family: Barbecue
-tools: Large bowl; Small bowl; grill; tongs; thermo; Pastry brush
-- 3 tbsp | dark rum
-- 60 g | brown mustard
-- 4 | chicken breast fillets | about 700 g, skinless
-- | vegetable oil | for the grill
-== Spice rub
-- ½ tsp | ground allspice
-- 1 tsp | salt
-- 1 tsp | black pepper
-- 1 tbsp | cayenne pepper | fiery; 1 tsp for medium heat, 2 tbsp for the full dose
-- ½ tsp | ground ginger
-- 1 tsp | ground cinnamon
-- ¼ tsp | nutmeg | freshly grated
-- 1½ tsp | dried thyme
-- 2 tbsp | dried lemon peel
-1. Beat the thick end of the chicken flatter with your fist, so that it is 2 cm thick everywhere. It then cooks evenly.
+tools: chef; board; Spice grinder; blender; Kitchen gloves; Large dish with lid; grill; tongs; thermo
+- 4 | chicken legs | thigh and drumstick in one piece, with skin, about 1.2 kg
+- 1 | lime | in wedges, to serve
+== Jerk paste
+- 1 tbsp | allspice berries
+- ½ tsp | cloves | whole
+- ½ tsp | black peppercorns
+- 1 to 2 | Scotch bonnet chillies | or habanero
+- 3 | spring onions | roughly chopped
+- 1 tbsp | fresh ginger | chopped
+- 2 cloves | garlic
+- 1 tbsp | fresh thyme leaves | or 1 tsp dried thyme
+- 1 tsp | brown sugar
+- 1½ tsp | salt
+- 2 tbsp | vegetable oil
+- 2 tbsp | dark rum
+1. Grind the allspice berries, cloves and peppercorns to a powder.
 time: 3
-2. Mix the rum and the mustard and rub them all over the chicken.
-time: 3
-planb: No rum | Use 2 tbsp orange juice and 1 tbsp dark brown sugar.
-3. Mix the spice rub and pat it onto the chicken. Wash your hands well, cayenne burns in the eyes. Cover and leave it in the fridge for 1 hour, or overnight.
-time: 60 wait
-planb: No dried lemon peel | Use the finely grated zest of 2 lemons.
-4. Light the grill and let the flames die down. The coals should be grey, and you can hold your hand 15 cm above them for about 4 seconds. Oil the grate.
+planb: No spice grinder | Use 2½ tsp ground allspice, ¼ tsp ground cloves and ½ tsp ground black pepper.
+2. Put on gloves and cut the stalks off the chillies. Take out the seeds for less heat. Blend the chillies with the ground spices, spring onions, ginger, garlic, thyme, sugar, salt, oil and rum.
+time: 6
+done: You have a rough, dark green paste.
+planb: No blender | Chop everything as finely as you can and crush it in a mortar, then stir in the oil and rum.
+planb: No rum | Use 2 tbsp orange juice.
+3. Loosen the skin of the chicken with your fingers. Rub the paste under the skin and all over the legs. Cover the dish and leave it in the fridge overnight, or up to 24 hours.
+time: 720 wait
+planb: Only 2 hours | Cut two slits to the bone in every leg and press the paste into them.
+4. Light the grill on one half only and leave the other half without coals. The coals are ready when they are grey.
 time: 25 wait
-heat: medium-high
-planb: No barbecue | Bake the chicken on a rack at 220 °C for 18 to 20 minutes, or use an oiled grill pan on medium heat for 14 minutes.
-5. Grill the chicken for 14 minutes and turn it every 2 minutes.
-time: 14
-heat: medium-high
-done: It is dark in spots and reads 74 °C in the thickest part.
-planb: The spices burn too early | Move the chicken to the side without coals, close the lid and cook it there until it reads 74 °C.
-6. Take it off and let it rest before you slice it.
+heat: high
+planb: No barbecue | Bake the chicken on a rack over a lined tin at 220 °C for 45 to 50 minutes. Turn it once, halfway.
+5. Grill the chicken over the coals for 5 minutes on each side.
+time: 10
+heat: high
+done: The skin is brown with black spots.
+planb: Flames or black paste | Move the legs to the side without coals at once and let the flames die down.
+6. Move the chicken to the side without coals, skin up. Close the lid and cook it for 30 to 35 minutes.
+time: 33 wait
+heat: medium
+done: The juices run clear and the thickest part of the thigh reads at least 74 °C.
+7. Let the chicken rest, then serve it with the lime wedges.
 time: 10 wait
 keep: 3 days in the fridge. Good cold in a sandwich.
-tip: Allspice is what makes it jerk. Use freshly ground berries, and double them if you like the taste.
+tip: In Jamaica jerk is smoked over the wood of the allspice tree. A handful of allspice berries soaked in water and thrown on the coals gives a little of that smoke.
 
 # Chicken yassa (Yassa poulet)
 kind: meat
@@ -5302,6 +5368,9 @@ total: 200
 active: 45
 level: easy
 source: W | Yassa_Poulet_(Senegalese_Chicken)
+made: Chicken, onions, mustard, lemon juice, spices, stock and 2 to 12 hours in the marinade follow Wikibooks.
+made: Wikibooks fries the onions for 5 minutes and simmers the chicken for 20. That is short for soft onions and thighs on the bone, so this gives 15 and 30.
+made: Wikibooks washes the chicken first. This recipe does not, because the splashes spread germs in the kitchen.
 also: West African, onions, lemon, mustard, braised
 about: Chicken thighs in a sharp sauce of lemon, mustard and a mountain of soft onions.
 taste: Lemon-sharp and mustardy, with jammy, sweet onions smothering tender meat
@@ -5352,37 +5421,44 @@ kind: meat
 from: Ethiopia
 diet: none
 serves: 4
-total: 150
-active: 35
+total: 160
+active: 45
 level: easy
 source: W | Sega_Wat_(Spicy_Ethiopian_Beef_Stew)
-also: berbere, siga wot, injera, spicy, onions, boeuf
-about: Beef simmered until tender in a red sauce of onions and berbere spice.
+ref: Sega wat, The Daring Gourmet | https://www.daringgourmet.com/sega-wat-spicy-ethiopian-beef-stew/
+ref: Spicy Ethiopian chicken stew (doro wot), Saveur | https://www.saveur.com/article/Recipes/Spicy-Chicken-Stew/
+made: Beef, onions, garlic, 2 tbsp of berbere, the other spices, tomato paste, stock and nearly two hours of simmering follow Wikibooks.
+made: Wikibooks fries the onions briefly in olive oil. Spiced butter, ginger and onions cooked slowly for 25 minutes follow The Daring Gourmet and the Ethiopian chicken stew in Saveur.
+made: Salt is 1 tsp instead of ½. The Daring Gourmet takes 1½ tsp for 900 g of beef.
+also: berbere, niter kibbeh, siga wot, injera, spicy, onions, boeuf
+about: Beef simmered until tender in a red sauce of slow-cooked onions, spiced butter and berbere.
 taste: Fiery, brick-red, thick gravy with heady layered spice around soft beef
 feel: spicy, rich, savoury
 family: African stews
 tools: chef; board; dutch; spatula
-- 2 tbsp | olive oil
+- 60 g | spiced butter (niter kibbeh) | or plain butter
 - 2 | onions | large, finely chopped
 - 4 cloves | garlic | finely chopped
+- 1 tbsp | fresh ginger | finely chopped
 - 2 tbsp | berbere spice mix | 1 tbsp for a milder stew
 - 1 tbsp | tomato paste
 - 1 tsp | ground paprika
 - ½ tsp | ground cumin
 - ½ tsp | ground turmeric
-- ½ tsp | salt
+- 1 tsp | salt
 - ¼ tsp | black pepper
 - 750 g | beef chuck | in 3 cm cubes
 - 500 ml | beef stock | or water
 - 1 tbsp | fresh coriander | or parsley, chopped
 - 4 | injera flatbreads | to serve
-1. Heat the oil in a heavy pot and fry the onions, stirring often.
-time: 12
-heat: medium
-done: The onions are soft and light brown.
-2. Add the garlic and stir for 1 minute.
-time: 1
-heat: medium
+1. Melt the spiced butter in a heavy pot and cook the onions slowly. Stir now and then.
+time: 25
+heat: medium-low
+done: The onions are very soft, sweet and light brown.
+planb: No spiced butter | Use 60 g of plain butter with a pinch each of ground cardamom, turmeric and nutmeg.
+2. Add the garlic and the ginger and stir for 3 minutes.
+time: 3
+heat: medium-low
 3. Stir in the berbere, tomato paste, paprika, cumin, turmeric, salt, pepper and 3 tbsp water.
 time: 1
 heat: medium
@@ -5412,58 +5488,64 @@ kind: meat
 from: Morocco
 diet: none
 serves: 4
-total: 80
-active: 30
+total: 85
+active: 40
 level: easy
 source: W | Chicken_Tagine_with_Lemon_and_Olives
-also: Moroccan, cinnamon, ginger, green olives, poulet
-about: Lightly floured chicken simmered with ginger, cinnamon, lemon zest and green olives.
-taste: Bright, salty-bitter olives and citrus peel in a light, gingery, cinnamon sauce
-feel: savoury, sour, fresh
+ref: Chicken, olive, and lemon tagine, Saveur | https://www.saveur.com/article/Recipes/Classic-Chicken-Tagine/
+ref: Moroccan chicken with preserved lemon and olives, Taste of Maroc | https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+made: Wikibooks simmers floured chicken breasts for an hour, which dries them out. Saveur braises legs and Taste of Maroc a cut-up chicken on the bone, and so does this.
+made: Oil, turmeric, onions, stock, olives and times are Saveur's for 6 legs, worked out for 4. Its ground coriander and butter are left out.
+made: Garlic, cinnamon, fresh coriander and the lemon zest of the plan B come from Wikibooks.
+also: Moroccan, preserved lemon, saffron, ginger, cinnamon, green olives, poulet
+about: Browned chicken legs braised with golden onions, saffron and ginger, with olives and preserved lemon.
+taste: Salty-bitter olives and sharp citrus peel in a golden, gingery onion sauce
+feel: savoury, sour
 family: Tagines
-tools: chef; board; grater; juicer; Shallow bowl; Large frying pan with lid; tongs; Kitchen paper; thermo
-- 450 g | chicken breast fillets | skinless, each cut in three
-- 2 tbsp | lemon juice
-- 30 g | flour
-- ½ tsp | salt
+tools: chef; board; dutch; tongs; Kitchen paper; thermo
+- 4 | chicken legs | thigh and drumstick, about 1.2 kg
+- 1 tsp | salt
 - ¼ tsp | black pepper
-- 1 pinch | cayenne pepper
-- ¼ tsp | ground turmeric
-- 1 tbsp | olive oil
-- 1 | onion | medium, chopped
-- 2 tsp | fresh ginger | grated
-- 2 cloves | garlic | finely chopped
-- 120 ml | chicken stock | low in salt
-- 40 g | green olives | stoned
-- 2 tsp | lemon zest | finely grated
+- 2 tbsp | olive oil
+- 2 | onions | sliced
+- 2 cloves | garlic | crushed
+- 1½ tsp | ground ginger
+- ¾ tsp | ground turmeric
+- 1 large pinch | saffron | crushed
 - 1 | cinnamon stick
+- 250 ml | chicken stock | low in salt
+- 110 g | green olives
+- 1 | preserved lemon | rinsed, the rind only, in strips
 - 2 tbsp | fresh coriander | chopped
-1. Turn the chicken in the lemon juice, cover it and put it in the fridge for 30 minutes. Not longer, the acid makes breast meat mealy.
-time: 30 wait
-2. Throw away the juice and pat the chicken dry with paper towels. Mix the flour with the salt, black pepper, cayenne pepper and turmeric. Turn the chicken in it and shake it off.
-time: 5
-planb: No wheat flour | Use 20 g cornflour or 30 g rice flour. The crust is thinner, the sauce still thickens.
-3. Heat the oil in a wide pan and brown the chicken for 6 minutes, turning it once. Lift it out.
-time: 6
+1. Dry the chicken with paper towels and rub it with the salt and the pepper. Heat the oil in a heavy pot and brown the chicken on all sides. Lift it out.
+time: 14
 heat: medium-high
-done: Both sides are lightly golden. The middle is still raw.
-4. Add the onion, ginger and garlic to the pan with 1 tbsp water. Fry them, stirring.
-time: 7
+done: The skin is deep golden and lets go of the pot.
+2. Turn the heat down and cook the onions in the same fat. Stir now and then.
+time: 10
 heat: medium
-done: The onion is soft.
-5. Put the chicken back. Add the stock, olives, lemon zest and cinnamon stick, and bring it to the boil.
-time: 3
-heat: medium-high
-6. Cover and simmer for 15 minutes. Turn the chicken once.
-time: 15 wait
+done: They are soft and golden.
+planb: The onions burn at the edges | Pour in 3 tbsp water, scrape the bottom and lower the heat.
+3. Stir in the garlic, ginger, turmeric and saffron.
+time: 1
+heat: medium
+planb: No saffron | Take 1 tsp turmeric in all. The colour stays, the sauce tastes a little plainer.
+4. Put the chicken back with the cinnamon stick and the stock. Bring it to the boil, cover it and simmer for 40 minutes. Turn the legs once.
+time: 43 wait
 heat: low
-done: The thickest piece reads 74 °C, and the sauce is lightly thick.
-planb: You want a longer simmer | Use boneless thighs and 100 ml more stock, and simmer for 45 minutes. Breast turns dry after 20.
-planb: The sauce catches on the bottom | Add 60 ml hot water, scrape the pan and turn the heat to its lowest.
-7. Take out the cinnamon stick, stir in the coriander and serve.
+done: The meat gives way at the bone, and the thigh reads at least 74 °C.
+planb: You have a clay tagine | Brown everything in a pan, then move it to the tagine with 150 ml stock. Cook it on a heat diffuser over low heat for 1 hour.
+planb: Only boneless breasts | Brown them for 6 minutes, use 120 ml stock and simmer them for 15 minutes only. They turn dry after that.
+5. Add the olives and the preserved lemon and simmer without the lid.
+time: 6
+heat: medium
+done: The sauce is golden and coats a spoon.
+planb: No preserved lemon | Stir in 2 tsp finely grated lemon zest and 1 tbsp lemon juice at this point.
+planb: A lot of thin sauce | Lift out the chicken and boil the sauce hard for 5 minutes.
+6. Take out the cinnamon stick, taste for salt and scatter the coriander on top. Serve it with bread.
 time: 1
 keep: 3 days in the fridge.
-tip: Olives and stock bring salt. Taste at the end before you add any.
+tip: The onions are the sauce. Give them their 10 minutes before the stock goes in.
 
 # Egyptian kofta
 kind: meat
@@ -5474,6 +5556,9 @@ total: 60
 active: 30
 level: easy
 source: W | Egyptian_Meatballs_(Kofta)
+made: Meat, onion, garlic, herbs, spices and 10 to 12 minutes on the grill follow Wikibooks.
+made: Wikibooks chops the onion. Here it is grated and squeezed out, so that the meat holds on the skewer.
+made: Wikibooks salts to taste: 1 tsp of salt and ½ tsp of pepper for 500 g of meat are Claude's.
 also: meatballs, kebab, skewers, grilled, minced lamb, boulettes
 about: Minced beef or lamb with onion, herbs and cumin, grilled on skewers.
 taste: Springy, juicy, charred fingers, herby and oniony with warm cumin
@@ -5590,23 +5675,29 @@ total: 175
 active: 35
 level: easy
 source: W | Chicken_Karahi_(Pakistani_Chicken_with_Tomato_and_Peppers)
+ref: Chicken karahi, SBS Food | https://www.sbs.com.au/food/recipe/chicken-karahi/vndjbwzjv
+ref: Kadai chicken, Swasthi's Recipes | https://www.indianhealthyrecipes.com/kadai-chicken/
+made: Chicken, salt, oil, tomatoes, both kinds of chilli and hours of marinating follow Wikibooks.
+made: Wikibooks gives no amount for the garlic paste and leaves out ginger. One tablespoon of each for 1 kg of chicken is SBS Food's; Swasthi cooks with both too.
+made: Wikibooks cooks the tomatoes for 15 minutes on low heat. Medium heat, then 5 minutes on high until the oil shows, is Claude's.
 also: kadai, curry, tomato, green chillies, wok, poulet
-about: Chicken on the bone cooked down with garlic, tomatoes and whole red chillies.
+about: Chicken on the bone cooked down with garlic, ginger, tomatoes and whole red chillies.
 taste: Clinging, tart tomato masala with sharp garlic and a hot, green bite
 feel: spicy, savoury, sour
 family: Indian curries
 tools: chef; board; Large bowl; Wok with lid; spatula; thermo
 - 1 kg | chicken pieces on the bone | skinned, in 8 to 10 small pieces
-- 2 tbsp | garlic paste
+- 1 tbsp | garlic paste
+- 1 tbsp | ginger paste | or fresh ginger, finely grated
 - 2 tsp | salt
 - 2 tbsp | vegetable oil
 - 5 | dried red chillies | whole
 - 500 g | ripe tomatoes | diced
 - 7 | green chillies | sliced, seeded for less heat
 - 1 handful | fresh coriander | chopped
-1. Mix the garlic paste with the salt and rub it into the chicken. Cover and leave it in the fridge for 2 hours, or longer.
+1. Mix the garlic paste and the ginger paste with the salt and rub them into the chicken. Cover and leave it in the fridge for 2 hours, or longer.
 time: 120 wait
-planb: Only 20 minutes | Cut deep slits in each piece and rub the paste into them. Use 1 more tsp garlic paste in the pan.
+planb: Only 20 minutes | Cut deep slits in each piece and rub the paste into them. Fry 1 more tsp garlic paste with the chillies in step 2.
 2. Heat the oil in a karahi or wok and fry the red chillies until they darken a little.
 time: 1
 heat: medium
@@ -5631,7 +5722,7 @@ done: Oil shows around the edge and the sauce clings to the chicken.
 7. Scatter the green chillies and the coriander on top and serve straight from the pan. Start with half of the chillies if you are not sure.
 planb: Far too hot | Stir 100 g plain yogurt into the pan off the heat, and leave the whole red chillies on the side.
 keep: 3 days in the fridge, 2 months in the freezer.
-tip: No onion and no water go in. The sauce is only tomato, garlic and chicken juice.
+tip: No onion goes in. The sauce is only tomato, garlic, ginger and chicken juice.
 
 # Moules marinière (Mussels in butter and shallots)
 kind: fish
@@ -5642,9 +5733,14 @@ total: 30
 active: 30
 level: easy
 source: W | Mussels_in_Onion_and_Butter_Sauce_(Moules_Mariniere)
-also: seafood, shellfish, sherry, onion, steamed
-about: Mussels steamed open in sherry with golden shallots, butter and parsley.
-taste: Plump, briny morsels in a buttery, faintly nutty broth for bread-dipping
+ref: La meilleure façon de faire des moules marinières, 750g | https://www.750g.com/la-meilleure-facon-de-faire-des-moules-marinieres-r207667.htm
+ref: Moules marinières classiques, Chef Papounet at Chef Simon | https://chefsimon.com/gourmets/chef-papounet/recettes/moules-marinieres-classiques
+made: Mussels, butter, shallots, garlic, bay leaf and parsley follow Wikibooks; its 3 quarts are about 2 kg.
+made: Wikibooks pours in 60 ml of sherry. French recipes take dry white wine: 750g 100 ml, Chef Papounet 200 ml for four people. This takes 150 ml.
+made: 750g cooks the mussels for 3 to 4 minutes, Wikibooks for 6 to 8. The 5 minutes lie between, and open shells decide.
+also: seafood, shellfish, white wine, moules, steamed
+about: Mussels steamed open in white wine with soft shallots, butter and parsley.
+taste: Plump, briny morsels in a buttery, winy broth for bread-dipping
 feel: savoury, light, rich
 family: Shellfish
 tools: pot; chef; board; bowl; colander; slotted
@@ -5652,7 +5748,7 @@ tools: pot; chef; board; bowl; colander; slotted
 - 60 g | butter
 - 6 | shallots | finely chopped
 - 1 clove | garlic | crushed
-- 60 ml | dry sherry
+- 150 ml | dry white wine
 - ½ | bay leaf
 - | black pepper
 - | salt
@@ -5664,12 +5760,12 @@ planb: Not cooking them yet | Keep them dry in a bowl under a damp cloth in the 
 time: 6
 heat: medium
 done: The shallots are soft and golden, not brown.
-3. Pour in the sherry, add the bay leaf and let it boil.
+3. Pour in the white wine, add the bay leaf and let it boil.
 time: 1
 heat: high
-planb: No dry sherry | Use 100 ml of dry white wine, the usual choice in France, or 60 ml of dry vermouth.
+planb: No white wine | Use 60 ml of dry sherry, as Wikibooks does, or 80 ml of dry vermouth, with 60 ml of water.
 4. Tip in the mussels, grind plenty of pepper over them and put the lid on. Cook, and shake the pot hard every 2 minutes.
-time: 6
+time: 5
 heat: high
 done: Nearly all the shells are wide open and the meat is plump and opaque.
 planb: Pot more than half full | Cook in two batches, so that the shells have room to open. Lift out the first batch, cover it with foil, and cook the second in the same liquid.
@@ -5687,6 +5783,11 @@ total: 60
 active: 57
 level: medium
 source: W | Fish_and_Chips
+ref: Traditional fish and chips, Great British Chefs | https://www.greatbritishchefs.com/recipes/traditional-fish-and-chips
+ref: Fish and chips by Adam Liaw, SBS Food | https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/fish-and-chips/wb0r2cgan
+made: Potatoes, fish, equal parts of flour and cornflour, and 5 to 6 minutes of frying at 180 °C follow Wikibooks.
+made: Wikibooks fries the chips once. Frying them twice, first cooler until soft and then at 180 °C, follows Great British Chefs.
+made: Wikibooks gives no amount of water; 300 ml is Claude's. The baking powder, in SBS Food's proportion, makes the crust light. Both pages use beer.
 also: cod, haddock, batter, deep-fried, potatoes
 about: Battered white fish and thick chips, fried twice, with salt, lemon and malt vinegar.
 taste: Crunchy puffed batter, moist white flakes, fluffy chips and a vinegar sting
@@ -5697,8 +5798,9 @@ tools: deep; thermo; slotted; peeler; chef; board; bowl; whisk; Clean tea towel;
 - 1 l | vegetable oil | for deep-frying
 - 125 g | plain flour
 - 125 g | cornflour
+- 2 tsp | baking powder
 - | salt
-- 250 ml | ice-cold water
+- 300 ml | ice-cold water | or cold beer
 - 4 | thick white fish fillets | cod, haddock or monkfish, 150 to 180 g each, no skin or bones
 == To serve
 - | sea salt
@@ -5716,9 +5818,9 @@ planb: No thermometer | Drop in a cube of bread. It browns in about 60 seconds a
 time: 16
 heat: medium
 done: They are soft right through when you press one, and still pale.
-4. Keep 2 tbsp of the plain flour on a plate. Whisk the rest with the cornflour, 1 tsp salt and the ice-cold water.
+4. Keep 2 tbsp of the plain flour on a plate. Mix the rest with the cornflour, baking powder and 1 tsp salt. Whisk in the ice-cold water, the last 50 ml only as needed.
 time: 3
-done: The batter is smooth and coats a spoon like thick cream.
+done: The batter is smooth and coats the back of a spoon like cream.
 planb: Batter runs off the fish | Whisk in 1 tbsp flour at a time until it clings. If it is too thick, add water by the spoon.
 5. Heat the oil to 180 °C. Dry the fish, turn it in the plain flour, dip it in the batter and lower it in, away from you. Fry two fillets at a time for 5 to 6 minutes. Turn them once.
 time: 12
@@ -5738,16 +5840,21 @@ kind: fish
 from: United Kingdom
 diet: none
 serves: 4
-total: 85
-active: 40
+total: 95
+active: 50
 level: medium
 source: W | Fish_Pie
-also: salmon, haddock, prawns, mashed potato, gratin
-about: Salmon, smoked haddock and shellfish baked under nutmeg mash with a cheese crust.
+ref: Fish pie, RecipeTin Eats | https://www.recipetineats.com/fish-pie/
+ref: Smoked fish pie with cheddar mash, Great British Chefs | https://www.greatbritishchefs.com/recipes/smoked-fish-pie-recipe
+made: Fish, shellfish, potatoes, cream, nutmeg, cheese and 30 minutes at 220 °C follow Wikibooks. It names milk and butter without amounts: those are Claude's.
+made: Wikibooks pours the thin poaching milk over the fish. Making it a white sauce follows Great British Chefs and RecipeTin Eats, with 30 g of flour for 450 ml.
+made: Prawns and scallops poach for 1 minute instead of 5, so that they do not get tough in the oven.
+also: salmon, haddock, prawns, mashed potato, white sauce, gratin
+about: Salmon, smoked haddock and shellfish in white sauce, baked under nutmeg mash with cheese.
 taste: Smoky, creamy seafood in white sauce under cheesy, browned, fluffy potato
 feel: creamy, savoury, smoky
 family: Pies
-tools: pot; saucepan; peeler; chef; board; colander; masher; slotted; grater; dish
+tools: pot; saucepan; peeler; chef; board; colander; masher; whisk; sieve; slotted; grater; dish
 - 1 kg | floury potatoes
 - 200 g | salmon fillet
 - 200 g | smoked haddock | undyed if you can
@@ -5756,7 +5863,8 @@ tools: pot; saucepan; peeler; chef; board; colander; masher; slotted; grater; di
 - 100 g | raw prawns | peeled
 - 5 | scallops | cut in half
 - 100 g | cooked mussels | without shells
-- 40 g | butter
+- 70 g | butter
+- 30 g | plain flour
 - 150 ml | single cream
 - ¼ tsp | nutmeg | grated
 - | salt
@@ -5765,32 +5873,37 @@ tools: pot; saucepan; peeler; chef; board; colander; masher; slotted; grater; di
 time: 30 wait
 heat: medium
 done: A knife goes in and out without any resistance.
-2. Meanwhile, lay the salmon and the haddock in a saucepan with the bay leaves and a pinch of salt. Cover with the milk and warm it until it steams. Poach for 5 minutes without boiling.
+2. Meanwhile, lay the salmon and the haddock in a saucepan with the bay leaves. Pour in the milk and warm it until it steams. Poach for 5 minutes without boiling.
 time: 10
 heat: low
-3. Add the prawns and the scallops and poach them for 2 minutes. Lift out all the fish and shellfish. Keep the milk.
+3. Add the prawns and the scallops for 1 minute only, they finish in the oven. Lift out all the fish and shellfish. Pour the milk through a sieve and keep it.
 time: 2
 heat: low
-done: The prawns are pink and the salmon breaks into flakes.
+done: The salmon breaks into flakes and the prawns are just turning pink.
 planb: No scallops or mussels | Use 200 g more salmon or any white fish, cut into 3 cm cubes, and poach it with the prawns.
 4. Take the skin and bones off the salmon and haddock, and break them into large flakes. Heat the oven to 220 °C.
 time: 5
 heat: oven 220 °C
-5. Drain the potatoes and let them steam dry for 2 minutes. Mash them with the butter and nutmeg, then beat in the cream and about 100 ml of the fish milk.
+5. Melt 30 g of the butter in the saucepan and stir in the flour for 1 minute. Whisk in 450 ml of the fish milk little by little and simmer the sauce for 2 minutes.
+time: 6
+heat: medium
+done: The sauce is smooth and coats a spoon.
+planb: The sauce has lumps | Whisk it hard off the heat, or push it through a sieve.
+planb: No flour | Mix 20 g of cornflour with 4 tbsp of cold water, stir it into the hot milk and boil it for 1 minute.
+6. Drain the potatoes and let them steam dry for 2 minutes. Mash them with the rest of the butter and the nutmeg, then beat in the cream and the last of the fish milk.
 time: 8
 done: The mash is smooth and soft, but still holds its shape on a spoon.
 planb: The mash has lumps | Push it through a sieve with a spoon. Do not use a blender, it turns potato to glue.
-6. Spread the salmon, haddock, prawns, scallops and mussels in a baking dish and press them down lightly. Pour over 150 ml of the fish milk.
+7. Spread the salmon, haddock, prawns, scallops and mussels in a baking dish. Taste the sauce for salt and pour it over them.
 time: 3
-planb: You want a thick sauce | Melt 25 g butter, stir in 25 g flour for 1 minute, whisk in 300 ml of the fish milk and simmer for 3 minutes. Pour that over the fish instead.
-7. Cover with the mash, level it and draw ridges in it with a fork. Scatter the Emmental on top.
+8. Cover with the mash, level it and draw ridges in it with a fork. Scatter the Emmental on top.
 time: 4
-8. Bake the pie, then let it stand for 5 minutes before you serve it.
-time: 35 wait
+9. Bake the pie, then let it stand for 5 minutes before you serve it.
+time: 30 wait
 heat: oven 220 °C
 done: The top is golden brown and the edges bubble.
 keep: 2 days in the fridge. Reheat it at 180 °C for 25 to 30 minutes, until it is steaming hot in the middle.
-tip: Smoked haddock is salty. Taste the mash before you salt it.
+tip: Smoked haddock is salty. Taste the sauce and the mash before you salt them.
 
 # Gravlax
 kind: fish
@@ -5802,6 +5915,9 @@ total: 16600
 active: 40
 level: easy
 source: W | Gravlax
+made: Salmon, salt, sugar, juniper, pepper, dill, gin and 4 days in the fridge follow Wikibooks, which traces this recipe to the far north of Sweden.
+made: Wikibooks freezes the salmon for at least 4 days against parasites. This says 7, to be on the safe side with a home freezer.
+made: The plan B with coriander seeds and lemon zest is Claude's. Slicing first and curing for 4 hours is a tip from Wikibooks.
 also: salmon, cured, dill, raw fish, gin, starter
 about: Raw salmon cured for four days with salt, sugar, juniper, dill and gin.
 taste: Cold, buttery-firm slices, sweet-salty with piney, aniseed, boozy notes
@@ -5841,51 +5957,54 @@ kind: fish
 from: Japan
 diet: none
 serves: 4
-total: 90
-active: 30
-level: medium
+total: 20
+active: 20
+level: easy
 source: W | Teriyaki_Salmon
-also: grilled, barbecue, soy, ginger, marinade
-about: Salmon marinated in soy, ginger and chilli, then grilled over hot coals.
-taste: Sweet, salty, smoky glaze on moist, flaky pink fish with chilli prickle
-feel: savoury, sweet, smoky
-tools: blender; grater; grill; tongs; Freezer bag; Kitchen paper; Pastry brush; Aluminium foil; Charcoal, 2 kg
-- 4 | salmon fillets | with skin, about 170 g each, no bones
-- 1 tbsp | sesame oil
-- 1 tbsp | vegetable oil | for the grill bars
-== Marinade
-- 120 ml | soy sauce
-- 1 tbsp | fresh ginger | chopped
-- 2 cloves | garlic
-- 2 tbsp | rice vinegar
-- 1½ tsp | lemon zest | grated
-- 15 g | light brown sugar
-- 2 | bird's eye chillies | without stalks
-1. Blend the soy sauce, ginger, garlic, vinegar, lemon zest, sugar and chillies.
+ref: Teriyaki salmon, Just One Cookbook | https://www.justonecookbook.com/teriyaki-salmon-recipe/
+ref: Pan-fried teriyaki salmon, Sudachi | https://sudachirecipes.com/pan-fried-teriyaki-salmon-recipe/
+made: Wikibooks marinates the salmon with soy sauce, lemon zest and chilli, throws the marinade away and grills the fish. Without a glaze this is not teriyaki, so it was replaced.
+made: The sauce is Just One Cookbook's, doubled for four people. Dusting the fish and finishing it in the sauce is done there and at Sudachi.
+made: Four minutes or a little more on the skin and two on the other side follow Sudachi. The lid for thick fillets comes from Just One Cookbook.
+also: soy sauce, mirin, sake, glaze, pan-fried, saumon
+about: Salmon fried on its skin, then glazed in the pan with soy sauce, mirin and sake.
+taste: Crisp skin and moist pink flesh under a glossy, sweet-salty glaze
+feel: savoury, sweet
+tools: Large frying pan with lid; spatula; Small bowl; Kitchen paper; thermo
+- 4 | salmon fillets | with skin, about 170 g each and 2 cm thick, no bones
+- ¼ tsp | salt
+- 2 tbsp | flour | or potato starch
+- 1 tbsp | vegetable oil
+== Sauce
+- 60 ml | soy sauce
+- 2 tbsp | mirin
+- 2 tbsp | sake
+- 25 g | sugar
+1. Stir the sauce in a small bowl until the sugar has dissolved.
+time: 2
+planb: No mirin or sake | Use 4 tbsp of dry sherry, or water, and 2 tsp more sugar.
+2. Dry the salmon well with kitchen paper and sprinkle it with the salt. Dust it thinly with the flour on all sides and shake off the rest.
+time: 4
+done: You see only a thin veil of flour, no white patches.
+3. Heat the oil in a large frying pan. Lay the salmon in, skin down, and press it flat with a spatula for a moment. Then leave it alone.
 time: 5
-done: The marinade is smooth.
-planb: No blender | Grate the ginger and garlic finely, chop the chillies very small and whisk everything until the sugar melts.
-2. Put the salmon and the marinade in a plastic bag. Press out the air, seal it and leave it in the fridge for 1 hour, or 4 hours at most. After that the fish gets salty.
-time: 60 wait
-planb: No time to marinate | Marinate for 15 minutes at room temperature. Boil the marinade with 2 tbsp water for 3 minutes and brush a thin layer on the cooked fish.
-3. Meanwhile, light the charcoal. When the coals are covered in white ash, spread them out, put the bars on and let them heat for 5 minutes.
-time: 30 wait
-heat: high
-planb: No charcoal grill | Heat a grill pan or heavy frying pan for 4 minutes over medium-high heat. The cooking times stay the same.
-4. Lift out the salmon and throw the marinade away. Dry the fish well with kitchen paper and brush it all over with the sesame oil.
-time: 4
-5. Wipe the hot bars with folded kitchen paper dipped in the vegetable oil, held in tongs. Lay the salmon on them, skin up, and do not move it.
-time: 4
-heat: high
-done: The fish lets go of the bars by itself and has dark lines.
-planb: The fish sticks | Wait 1 more minute, it lets go once it has browned. Then slide a thin spatula under it, do not pull.
-6. Turn the salmon and grill the skin side.
-time: 4
-heat: high
-done: The flesh is opaque and flakes when pressed, 60 °C in the thickest part.
-7. Cover the salmon with foil on a plate and let it rest before you serve it.
-time: 5 wait
+heat: medium
+done: The skin is crisp and brown, and the flesh is pale halfway up the sides.
+planb: The skin sticks | Wait 1 more minute, it lets go once it is crisp. Then slide a thin spatula under it.
+planb: Your pan is small | Fry two fillets at a time. Put all four back for the sauce.
+4. Turn the salmon and fry the other side for 2 minutes.
+time: 2
+heat: medium
+done: It is opaque nearly to the middle.
+planb: Fillets thicker than 2 cm | Add 1 tbsp of water, put the lid on and cook them on low heat for 3 to 5 minutes more.
+5. Pour in the sauce and let it bubble. Tilt the pan and spoon the sauce over the salmon until it is glossy.
+time: 2
+heat: medium-high
+done: The sauce is thick and shiny. The salmon flakes and reads 60 °C.
+planb: The sauce gets dark and sticky | Take the pan off the heat and stir in 2 tbsp of water.
+6. Serve the salmon at once with the rest of the sauce on top.
 keep: 2 days in the fridge. Good cold, flaked over rice.
+tip: Plain rice belongs beside it, about 75 g of dry rice for each person, to take up the sauce.
 
 # Gambas al ajillo (Garlic prawns)
 kind: fish
@@ -5897,6 +6016,8 @@ total: 20
 active: 20
 level: easy
 source: W | Gambas_al_Ajillo_(Garlic_Shrimp)
+made: Every amount and the order follow Wikibooks: one minute for the garlic, then prawns, sherry, lemon juice and paprika for 3 minutes on high heat.
+made: Wikibooks leaves it to you whether to peel the prawns first. Here they are peeled and dried, so that they fry and do not boil.
 also: shrimp, tapas, sherry, paprika, starter
 about: Prawns fried for three minutes in garlic oil with sherry, lemon and paprika.
 taste: Sizzling, snappy shellfish in garlicky, peppery-sweet oil with a lemon splash
@@ -5939,6 +6060,11 @@ total: 60
 active: 45
 level: medium
 source: W | White_Fish_Ceviche_(Cebiche_de_Pescado)
+ref: Peruvian fish cebiche, Laylita's Recipes | https://www.laylita.com/recipes/peruvian-fish-cebiche-or-ceviche/
+ref: Ceviche, 196 flavors | https://www.196flavors.com/ceviche/
+made: Fish, onions, chillies, garlic, corn, sweet potatoes and lettuce follow Wikibooks, for 8 people.
+made: Wikibooks takes 8 limes for 1.8 kg of fish, but wants the fish covered. The 650 ml of juice follow Laylita, who takes 240 ml for 680 g.
+made: Ten to 15 minutes in the juice are within Laylita's 5 to 15; 196 flavors waits 30. Freezing the fish against parasites was added by Claude.
 also: cebiche, raw fish, lime, corn, sweet potato
 about: Cubes of raw white fish firmed in lime juice, with chilli, onion, corn and sweet potato.
 taste: Icy, lip-smacking sour and hot, firm fish against sweet corn and root
@@ -5954,7 +6080,7 @@ tools: pot; chef; board; juicer; Large bowl; colander; Kitchen gloves
 - 1 clove | garlic | finely chopped
 - | salt
 - | black pepper
-- 400 ml | lime juice | from 8 to 10 large limes
+- 650 ml | lime juice | from about 14 large limes
 - 1 bunch | fresh coriander | finely chopped
 - 24 | lettuce leaves
 1. Boil the sweet potatoes in their skins for about 25 minutes. Add the corn for the last 8 minutes. Drain, peel the sweet potatoes and cut them into thick slices.
@@ -5973,7 +6099,7 @@ planb: No Peruvian chillies | Use 2 habanero and 3 mild red chillies, without se
 5. Pour in the lime juice so that it covers the fish. Leave it in the fridge for 10 to 15 minutes, and stir once.
 time: 12 wait
 done: The cubes are white outside and still see-through in the middle.
-planb: Juice does not cover it | Squeeze 2 or 3 more limes, or turn the fish every 3 minutes.
+planb: Juice does not cover it | Press the fish down into it and turn it every 3 minutes, so that every cube gets white.
 6. Stir in the onions and the coriander, and taste for salt.
 time: 2
 7. Put 3 lettuce leaves on each plate. Spoon on the ceviche, with 2 pieces of corn and some sweet potato beside it. Serve at once.
@@ -5985,12 +6111,16 @@ tip: The fish stays raw. Do not serve it to pregnant women, small children or an
 # Moqueca (Brazilian fish stew)
 kind: fish
 from: Brazil
+region: Bahia
 diet: none
 serves: 5
 total: 100
 active: 30
 level: easy
 source: W | Moqueca_de_Peixe_(Brazilian_Seafood_Stew)
+made: Fish, vegetables, coconut milk and the layers follow Wikibooks, and so do the 180 ml of palm oil, which it says must never be left out.
+made: Wikibooks salts only at the end. Here 1 tsp goes on the fish with the lemon juice, and the rest after tasting.
+made: The 8 minutes of slow warming, so that the fish stays whole, and the plan B with olive oil and paprika are Claude's.
 also: Bahia, coconut milk, palm oil, dendê, peppers
 about: White fish layered with peppers and tomatoes, cooked in coconut milk and red palm oil.
 taste: Orange, coconut-silky broth, nutty and mild, around soft flaking fish
@@ -6032,12 +6162,16 @@ tip: Serve it with plain white rice, about 75 g of dry rice per person.
 # Salt cod and potato bake (Bacalhau à Gomes de Sá)
 kind: fish
 from: Portugal
+region: Porto
 diet: none
 serves: 6
 total: 1540
 active: 50
 level: medium
 source: W | Salt_Cod_and_Potato_Casserole_(Bacalhau_%C3%A0_Gomes_de_S%C3%A1)
+made: Cod, olive oil, onions, eggs, olives, the layers and 20 minutes at 200 °C follow Wikibooks, which places the dish in a restaurant in Porto.
+made: Its six potatoes are set at 900 g by Claude. Red wine vinegar stands on the table in place of port vinegar.
+made: The plan B with fresh cod is Claude's: salted for an hour it comes close, but it is not salt cod.
 also: bacalao, morue, Porto, olives, eggs, casserole
 about: Soaked salt cod baked with potatoes, soft onions and olive oil, topped with eggs and olives.
 taste: Salty flakes, soft potato and sweet onion, slick with fruity oil
@@ -6091,6 +6225,9 @@ total: 40
 active: 40
 level: easy
 source: W | Tod_Mun_(Thai_Fish_Cakes)
+made: Fish, curry paste, egg, sugar, salt, green beans, lime leaves and the shallow oil follow Wikibooks.
+made: Wikibooks stirs until smooth. Blending the fish first and stirring hard in one direction, which makes the cakes springy, was added by Claude.
+made: So were the thickness of 1 cm and the 2 to 3 minutes on each side.
 also: starter, snack, red curry, fried, lime leaf
 about: Small, springy fish cakes with red curry paste, green beans and lime leaf.
 taste: Bouncy, rubbery-in-a-good-way patties with curry heat and citrus-leaf perfume
@@ -6141,6 +6278,9 @@ total: 40
 active: 40
 level: easy
 source: W | Crab_Cakes
+made: Crab, breadcrumbs, mayonnaise, mustard, egg, the caper sauce, two cakes per person and 3 to 4 minutes a side follow Wikibooks.
+made: Wikibooks pours 3 cups of oil, about 700 ml, into the pan. For flat cakes 300 ml is enough.
+made: The 100 g for its cup of breadcrumbs, the 71 °C in the middle and the way in the oven are Claude's.
 also: Maryland, shellfish, fried, caper sauce, starter
 about: Eight pan-fried crab patties with a lemon, caper and garlic mayonnaise.
 taste: Crisp crust, sweet moist shellfish inside, with a zesty, salty creamy dollop
@@ -6188,12 +6328,16 @@ keep: 2 days in the fridge, cakes and sauce apart. Reheat the cakes at 180 °C f
 # Kerala prawns
 kind: fish
 from: India
+region: Kerala
 diet: none
 serves: 3
 total: 35
 active: 30
 level: medium
 source: W | Keralan_Prawns
+made: Prawns, spices, curry leaves, coconut, onion and the two stages, first simmered and then fried almost dry, follow Wikibooks.
+made: Wikibooks leaves the amount of kudampuli to your taste and says nothing about the water. Two pieces and 150 ml are Claude's.
+made: Wikibooks takes off only heads and tails. Here the shells and the dark vein go too, so that the spices cling to the prawns.
 also: shrimp, curry, coconut, curry leaves, dry curry
 about: Prawns simmered with sour kudampuli and coconut, then fried almost dry with spices.
 taste: Dry, dark, sticky coating, smoky-sour and hot, with chewy coconut bits
@@ -6243,12 +6387,16 @@ keep: 1 day in the fridge.
 # Cantonese steamed sea bass (Qingzheng luyu)
 kind: fish
 from: China
+region: Guangdong
 diet: none
 serves: 2
 total: 35
 active: 20
 level: easy
 source: H | aquatic/清蒸鲈鱼/清蒸鲈鱼
+made: Ginger, spring onions, soy sauce, hot oil, the chopsticks under the fish and 10 minutes over full steam follow HowToCook.
+made: HowToCook gives no weight for the fish, though the time hangs on it. The 500 to 600 g, and the times for other sizes, are Claude's.
+made: Its 10 g of salt are split: half scrubs the fish and is rinsed off, half stays on.
 also: whole fish, ginger, spring onion, soy, Guangdong
 about: Whole sea bass steamed for ten minutes with ginger, then dressed with soy and hot oil.
 taste: Delicate, silky white flakes, clean and gingery under warm salty oil
@@ -6288,12 +6436,15 @@ tip: Time counts most here. A 700 g fish needs 12 minutes, a 400 g one 8 minutes
 # Shandong braised prawns (Youmen daxia)
 kind: fish
 from: China
+region: Shandong
 diet: none
 serves: 2
 total: 45
 active: 40
 level: hard
 source: H | aquatic/油焖大虾/油焖大虾
+made: The amounts are HowToCook's portion for one, 10 prawns, taken twice. The scented oil, the closed lid and the strained sauce are its method too.
+made: HowToCook gives no times and measures the water as two small bowls. The 400 ml, and 4 minutes under the lid so that the prawns stay juicy, are Claude's.
 also: shrimp, sweet and salty, Sichuan pepper, spring onion oil
 about: Whole prawns fried in spring onion oil, then braised until the sauce turns to glaze.
 taste: Juicy, shell-on sweetness lacquered with salty-sweet, onion-fragrant red glaze
@@ -6324,8 +6475,8 @@ done: The shells are red, and the oil turns orange.
 time: 3
 heat: high
 planb: No Shaoxing wine | Use 60 ml of dry sherry.
-5. Put the lid on, turn the heat down and braise for 6 minutes. Do not lift the lid or add water.
-time: 6 wait
+5. Put the lid on, turn the heat down and braise for 4 minutes. Do not lift the lid or add water.
+time: 4 wait
 heat: low
 done: The shells shine, the prawns are curled and the flesh is opaque.
 6. Lift the prawns onto a plate. Strain the sauce, pour it back into the wok with 1 tbsp of the scented oil and boil it down to a quarter.
@@ -6346,6 +6497,9 @@ total: 40
 active: 35
 level: medium
 source: H | aquatic/红烧鱼
+made: Oil, ginger, garlic, chillies, vinegar, sugar, dark soy sauce and the order in which they go in follow HowToCook.
+made: HowToCook salts one fish with 10 g, on top of soy and oyster sauce. This takes ¾ tsp, less than half of that.
+made: HowToCook fries the fish on low heat. Medium heat, 4 minutes a side and a very dry skin, against sticking, are Claude's.
 also: whole fish, carp, soy, chilli, Chinese home cooking
 about: Whole fried fish simmered in a dark, sweet and salty sauce with ginger and chilli.
 taste: Crisp-edged soft fish in thick, glossy, sweet-salty sauce with gentle burn
@@ -6405,6 +6559,9 @@ total: 55
 active: 25
 level: easy
 source: W | Chraime_(Sephardic_Fish_and_Vegetable_Casserole)
+made: The layers of potatoes, peppers, fish and tomatoes, the water, the oil and 25 to 30 minutes under the lid follow Wikibooks.
+made: Wikibooks calls it a Sephardic dish for the Jewish New Year and names no country. Libya stands here because Libyan Jews made it known in Israel, says Wikipedia.
+made: The 5 mm for the potato slices and the plan Bs for thin fillets and for the oven are Claude's.
 also: Jewish, Israel, paprika, potatoes, one pot, peppers
 about: White fish steamed over potatoes and peppers with paprika, tomatoes and olive oil.
 taste: Moist fish and soft potatoes in red, fruity oil with a slow glow
@@ -6502,12 +6659,16 @@ tip: A sprig of tarragon, thyme or parsley in the belly goes well with the bacon
 # Bouillabaisse
 kind: fish
 from: France
+region: Provence
 diet: none
 serves: 8
 total: 85
 active: 70
 level: hard
 source: W | Bouillabaisse
+made: The six fish, vegetables, saffron, rouille and potatoes follow Wikibooks, which names a Marseille restaurant, the Grand Bar des Goudes, as its source.
+made: Wikibooks simmers gently for 20 minutes. Here the broth bubbles, so that oil and water bind, and the softer fish go in after 10 minutes.
+made: The 3 litres of water, 1 tbsp of salt and 16 slices of bread instead of 10 are Claude's. The optional octopus is left out.
 also: Marseille, fish stew, saffron, rouille, soup
 about: Marseille fish stew with saffron and potatoes, its broth poured over toast with rouille.
 taste: Heady sea-and-saffron broth, garlicky paste melting into soaked toast
@@ -6574,12 +6735,16 @@ tip: The rouille is not safe for pregnant women, small children or people with a
 # Smoky shrimp Creole
 kind: fish
 from: United States
+region: Louisiana
 diet: none
 serves: 4
 total: 60
 active: 25
 level: easy
 source: W | Smoking_Shrimp_Creole
+made: The sauce, the shrimp and all their times follow Wikibooks.
+made: Wikibooks starts from 2 cups of cooked brown rice. That is about 150 g of raw rice, and its 35 minutes of boiling were added.
+made: The plan Bs with kidney beans, white rice and smoked paprika are Claude's.
 also: prawns, Louisiana, chipotle, tomato, rice
 about: Shrimp in a thick tomato sauce with peppers, celery and smoky chipotle, over brown rice.
 taste: Plump shellfish in smoky, tangy red sauce over chewy, nutty grains
@@ -6634,6 +6799,9 @@ total: 40
 active: 40
 level: easy
 source: W | Tuna_Fish_Cakes
+made: Ingredients and both ways of cooking, 5 minutes a side in the pan or 30 to 35 minutes at 200 °C, follow Wikibooks.
+made: Wikibooks measures in cups. The weights for potato, corn, peas, carrots and crumbs are Claude's, and so is the number of 12 cakes.
+made: Pressing the water out of the tuna was added, because wet cakes break in the pan.
 also: canned fish, mashed potato, leftovers, patties, family
 about: Twelve crisp cakes of canned tuna, mashed potato, corn, peas and herbs.
 taste: Crunchy gold outside, soft and homely within, dotted with sweet kernels
@@ -6677,18 +6845,23 @@ kind: soup
 from: France
 diet: none
 serves: 6
-total: 55
-active: 35
+total: 75
+active: 45
 level: easy
 source: W | Onion_Soup
+ref: Soupe à l'oignon gratinée, Chef Simon | https://chefsimon.com/gourmets/chef-simon/recettes/soupe-a-l-oignon-gratinee--5
+ref: Soupe à l'oignons gratinée, 750g | https://www.750g.com/soupe-a-loignons-gratinee-r78902.htm
+made: Beef stock, flour, bouquet garni, nutmeg, port and bread follow Wikibooks.
+made: Wikibooks has 500 g of onions for 1.5 litres of stock, cooked until just blond. The 1 kg follows Chef Simon; the 35 minutes, until golden, are Claude's.
+made: Gruyère is 200 g, as at 750g, where Wikibooks takes 110 g. Butter is 60 g, up from 25 g and close to the 70 g at 750g.
 also: soupe à l'oignon, gratinée, Gruyère, beef stock, port
 about: Golden onions in beef stock with port, under toasted bread and browned Gruyère.
-taste: Sweet, jammy, brown broth with stringy molten cheese over sodden bread
+taste: Sweet onion broth, golden brown, with stringy molten cheese over sodden bread
 feel: savoury, sweet, rich
 family: Clear soups
 tools: chef; board; dutch; grater; Ladle; Ovenproof soup bowls; sheet
-- 25 g | butter
-- 500 g | onions | about 4, thinly sliced
+- 60 g | butter
+- 1 kg | onions | about 8, thinly sliced
 - 1 tbsp | plain flour
 - 1.5 l | beef stock | hot
 - 1 | bouquet garni | thyme, bay and parsley stalks, tied
@@ -6697,11 +6870,11 @@ tools: chef; board; dutch; grater; Ladle; Ovenproof soup bowls; sheet
 - | black pepper
 - 3 tbsp | red port
 - 6 slices | stale French bread | 2 cm thick
-- 110 g | Gruyère | grated
-1. Melt the butter in a heavy pot. Cook the onions in it and stir every minute or two.
-time: 15
+- 200 g | Gruyère | grated
+1. Melt the butter in a heavy pot. Cook the onions with the lid on for 10 minutes, then without it. Stir often.
+time: 35
 heat: medium
-done: The onions are soft, see-through and light gold, not dark.
+done: The onions have shrunk to a third and are soft, sweet and golden, not dark.
 planb: The onions brown too fast | Add 2 tbsp of water, scrape the bottom and turn the heat down.
 2. Sprinkle the flour over the onions and stir gently. Scrape up what sticks to the bottom, it gives taste.
 time: 3
@@ -6740,13 +6913,18 @@ total: 90
 active: 30
 level: easy
 source: W | Potato_and_Leek_Soup
+ref: Potage Parmentier, Chef Simon | https://chefsimon.com/gourmets/chef-simon/recettes/potage-parmentier--4
+ref: Potage parmentier, 750g | https://www.750g.com/potage-parmentier-r46431.htm
+made: Potatoes, stock, lettuce, herbs, the green leek top in the pot and 45 plus 15 minutes of simmering follow Wikibooks.
+made: Wikibooks has a single leek for all this. The 300 g for 600 g of potatoes follow Chef Simon; 750g takes a whole bunch for one big potato.
+made: Both French recipes end with cream. Wikibooks does without, and so does this one, which keeps the soup vegan.
 also: poireau, lettuce, blended, smooth, make ahead
-about: Smooth soup of potatoes, leek and lettuce, light and without cream.
+about: Smooth soup of potatoes, leeks and lettuce, light and without cream.
 taste: Smooth, gentle and earthy, a thin velvet that tastes clean and green
 feel: light, savoury
 family: Vegetable soups
 tools: chef; board; peeler; colander; pot; blender; sieve; Kitchen string; Clean tea towel
-- 1 | leek
+- 3 | leeks | about 300 g of white and pale green part
 - 1 tbsp | olive oil
 - 1 | onion | chopped
 - 2 cloves | garlic | finely chopped
@@ -6758,10 +6936,10 @@ tools: chef; board; peeler; colander; pot; blender; sieve; Kitchen string; Clean
 - 3 sprigs | thyme
 - 140 g | lettuce | washed, roughly chopped
 - | black pepper
-1. Cut the dark green top off the leek, wash it and keep it whole. Slice the white and pale green part and rinse it well in a colander. Sand hides between the layers.
+1. Cut the dark green tops off the leeks. Wash one of them and keep it whole. Slice the white and pale green parts and rinse them well in a colander. Sand hides between the layers.
 time: 12
-2. Heat the olive oil in a large pot. Cook the onion and the sliced leek, and stir now and then.
-time: 5
+2. Heat the olive oil in a large pot. Cook the onion and the sliced leeks, and stir now and then.
+time: 7
 heat: medium
 done: They are soft and not brown.
 3. Add the garlic and ½ tsp salt and stir.
@@ -6795,6 +6973,9 @@ total: 95
 active: 35
 level: easy
 source: W | Butternut_Squash_Soup
+made: Squash, onions, sweet sherry, garlic, nutmeg and the hour in the oven at 200 °C follow Wikibooks.
+made: Wikibooks lets you choose chicken or vegetable stock. Vegetable stock makes the soup vegan.
+made: The 1.2 kg for a medium squash and the way without an oven are Claude's.
 also: pumpkin, courge, roasted, sherry, nutmeg, autumn
 about: Roasted squash and onions blended smooth, with sherry, garlic and nutmeg.
 taste: Thick orange velvet, naturally sweet and nutty from roasting, warmly spiced
@@ -6839,12 +7020,16 @@ keep: 4 days in the fridge or 3 months in the freezer.
 # Gazpacho
 kind: soup
 from: Spain
+region: Andalucía
 diet: vegan
 serves: 4
 total: 100
 active: 35
 level: easy
 source: W | Gazpacho
+made: Tomatoes, peppers, cucumber, onion, bread, oil, the coarse texture and the toppings in small bowls follow Wikibooks.
+made: Wikibooks takes white or red wine vinegar and, if you like, coriander. Sherry vinegar was chosen here and the coriander left out.
+made: Wikibooks chills the soup only with ice. The hour in the fridge is Claude's.
 also: cold soup, tomato, cucumber, summer, Andalusia, raw
 about: Cold, coarse soup of raw tomatoes, peppers and cucumber, with crisp toppings.
 taste: Chilled, tangy, garlicky liquid salad with crunchy bits on top
@@ -6903,6 +7088,11 @@ total: 930
 active: 80
 level: medium
 source: W | Ukrainian_Borscht
+ref: Borscht recipe with meat, Natasha's Kitchen | https://natashaskitchen.com/borscht-recipe-with-meat/
+ref: Borscht, 196 flavors | https://www.196flavors.com/ukraine-borscht/
+made: Beef, beans, beetroot, cabbage, tomato paste, yoghurt and the paste of garlic, dill and bacon at the end follow Wikibooks.
+made: Wikibooks gives 3 cups of water, 700 ml, for all this. The 2.5 litres lie between 196 flavors, 1.9 litres, and Natasha's Kitchen, 3.3.
+made: The spoonful of vinegar comes from Natasha's Kitchen. Boiling the beans hard for 10 minutes first, and the salt, are Claude's.
 also: borshch, beetroot, cabbage, beef, beans, sour cream
 about: Beetroot and cabbage soup with beef and beans, finished with garlic, dill and bacon.
 taste: Ruby, earthy-sweet and hearty, rounded with cool sourness and smoky crumbs
@@ -6919,6 +7109,7 @@ tools: Large bowl; colander; saucepan; pot; Ladle; slotted; peeler; chef; board;
 - 1 | green pepper | chopped
 - 2 | tomatoes | chopped
 - 2 | large potatoes | peeled, in thick slices
+- 1 tbsp | red wine vinegar
 - 1 tsp | dried thyme
 - ½ tsp | chilli flakes
 - | salt
@@ -6946,11 +7137,11 @@ heat: low
 time: 60 wait
 heat: low
 done: The beans are creamy inside, and the beef comes off the bone.
-planb: The soup turns brown | Stir in 1 tbsp of vinegar or lemon juice. The acid brings the red back.
+planb: The soup turns brown | Stir in the vinegar now, and 1 tbsp more at the end. The acid brings the red back.
 6. Meanwhile, cook the rest of the onion and carrot with the green pepper in the vegetable oil, until the onion is yellow and soft.
 time: 10
 heat: low
-7. Lift out the beef, cut the meat small and put it back without the bone. Add the fried vegetables, tomatoes, potatoes, thyme, chilli flakes, 2 tsp salt and some pepper. Simmer for 15 minutes, then add the cabbage for 10 minutes.
+7. Lift out the beef, cut the meat small and put it back without the bone. Add the fried vegetables, tomatoes, potatoes, vinegar, thyme, chilli flakes, 2½ tsp salt and some pepper. Simmer for 15 minutes, then add the cabbage for 10 minutes.
 time: 30
 heat: medium
 done: The potatoes are soft, and the cabbage still has a little bite.
@@ -6967,52 +7158,55 @@ keep: 4 days in the fridge, and it is better on the second day. 3 months in the 
 kind: soup
 from: Italy
 diet: none
-serves: 8
-total: 55
+serves: 6
+total: 65
 active: 35
 level: easy
 source: P | minestrone-soup
+ref: Minestrone soup, The Mediterranean Dish | https://www.themediterraneandish.com/simple-italian-minestrone-soup/
+ref: Minestrone di verdure, Great Italian Chefs | https://www.greatitalianchefs.com/recipes/minestrone-di-verdure-recipe
+made: Onion, celery, courgette, garlic, herbs, 1.4 litres of stock and white beans follow Public Domain Recipes.
+made: That recipe pours in 2.4 kg of canned tomatoes, which makes a tomato soup. One 400 g can follows The Mediterranean Dish; Great Italian Chefs uses no tomato at all.
+made: The second carrot, the green beans, the Parmesan rind and 20 minutes of simmering before the beans are The Mediterranean Dish's too.
 also: vegetable soup, beans, pasta, tomato, courgette
-about: Thick tomato soup with vegetables, white beans and small pasta.
+about: Soup of small-cut vegetables, white beans and pasta in a light tomato broth.
 taste: Chunky, warming tomato broth with soft beans, pasta and salty cheese
 feel: savoury, herby
 family: Vegetable soups
 tools: chef; board; peeler; pot; colander; grater
 - 2 tbsp | olive oil
 - 1 | onion | in small cubes
-- 4 cloves | garlic | finely chopped
+- 2 | carrots | peeled, in small cubes
 - 2 | celery sticks | in small cubes
-- 1 | large carrot | peeled, in small cubes
+- 4 cloves | garlic | finely chopped
 - 1 | courgette | in small cubes
+- 120 g | green beans | in 2 cm pieces
 - 1 tsp | dried oregano
 - 1 tsp | dried basil
-- | salt
+- 1 tsp | salt
 - | black pepper
+- 1 can (400 g) | chopped tomatoes
 - 1.4 l | chicken stock
-- 1 can (800 g) | chopped tomatoes
-- 2 cans (800 g each) | crushed tomatoes
 - 1 can (400 g) | cannellini beans | drained and rinsed
-- 60 g | elbow macaroni
+- 100 g | elbow macaroni | or another small pasta
 - 2 tbsp | parsley | chopped
 - 40 g | Parmesan | grated, to serve
-1. Heat the olive oil in a very large pot, 6 litres or more. Cook the onion for 4 minutes, then stir in the garlic for 30 seconds.
-time: 5
+1. Cut all the vegetables to about the same size, 1 cm. They then get soft at the same time.
+time: 12
+2. Heat the olive oil in a large pot. Cook the onion, carrots and celery and stir often. Add the garlic for the last minute.
+time: 9
 heat: medium
-done: The onion is see-through.
-planb: Your pot is too small | Make half of everything. It still feeds 4.
-2. Add the celery and the carrot and stir often.
-time: 6
-heat: medium
-done: The vegetables are starting to soften.
-3. Add the courgette, oregano, basil, 1 tsp salt and some pepper.
+done: The onion is see-through and the carrots start to soften.
+3. Stir in the courgette, green beans, oregano, basil, salt and some pepper.
 time: 3
 heat: medium
-planb: No courgette | Use 200 g of green beans in short pieces, or 200 g of white cabbage in thin strips.
-4. Pour in the stock, the chopped tomatoes and the crushed tomatoes. Bring it to the boil, then turn it down and simmer for 10 minutes.
-time: 20 wait
-heat: medium
+planb: No courgette or green beans | Use 250 g of white cabbage in thin strips, or 2 potatoes in small cubes.
+4. Add the tomatoes and the stock. Bring the soup to the boil, then let it simmer for 20 minutes with the lid half on.
+time: 25 wait
+heat: low
+done: All the vegetables are soft.
 planb: The soup tastes sour | Stir in ½ tsp of sugar and simmer it for 5 minutes longer.
-5. Add the macaroni and the beans. Simmer for 10 to 12 minutes and stir now and then, so that no pasta sticks to the bottom.
+5. Add the cannellini beans and the macaroni. Simmer for 10 to 12 minutes and stir now and then, so that no pasta sticks to the bottom.
 time: 12
 heat: medium
 done: The pasta is just tender.
@@ -7021,16 +7215,21 @@ planb: You want leftovers | Boil the pasta on its own and add it to each bowl. I
 time: 2
 veggie: Use vegetable stock, and a rennet-free hard cheese instead of Parmesan.
 keep: 3 days in the fridge. 3 months in the freezer if you leave out the pasta.
+tip: A piece of Parmesan rind that simmers in the soup gives it more depth. Take it out before you serve.
 
 # New England clam chowder
 kind: soup
 from: United States
+region: New England
 diet: none
 serves: 6
 total: 50
 active: 40
 level: medium
 source: W | New_England_Clam_Chowder
+made: Clams, salt pork, onion, flour, 240 ml of boiling water, milk and butter follow Wikibooks.
+made: Wikibooks explains it with frozen clams, whose firm parts fry with the onion. Canned clams are already cooked, so here they only get warm at the end.
+made: Frying times and the 250 g for one medium potato are Claude's.
 also: shellfish, milk, potato, salt pork, Boston
 about: Milky clam soup with potato, onion and crisp cubes of salt pork.
 taste: Thick, briny, milky spoonfuls with soft potato and salty crunch
@@ -7081,12 +7280,16 @@ keep: 2 days in the fridge. Warm it slowly, never to the boil.
 # Cullen skink (Scottish smoked haddock soup)
 kind: soup
 from: United Kingdom
+region: Scotland
 diet: none
 serves: 4
 total: 45
 active: 40
 level: easy
 source: W | Cullen_Skink_(Haddock_and_Potato_Soup)
+made: Haddock, milk, mashed potato, butter, 5 minutes for the fish and 10 for the onion follow Wikibooks.
+made: Wikibooks strains the stock and loses the onion. Here the onion stays in the soup.
+made: Wikibooks only says to cover the fish with water. The 600 ml for that are Claude's.
 also: Scotland, smoked fish, potato, milk, chowder
 about: Smoked haddock in a milk broth thickened with mashed potato and butter.
 taste: Smoky, salty fish in a soft, milky, buttery, comforting thickness
@@ -7139,6 +7342,9 @@ total: 40
 active: 30
 level: easy
 source: W | Cream_of_Mushroom_Soup
+made: Four times Wikibooks' amounts, which make one bowl: 240 g of mushrooms, 40 g each of butter and flour, 720 ml of milk, 80 ml of cream.
+made: Only the 2 bay leaves are not multiplied. The 40 g of mushrooms for the top are Claude's amount.
+made: Wikibooks also allows light stock in place of milk; that is a plan B here, with vegetable stock.
 also: velouté, champignon, blended, starter, roux
 about: Mushrooms cooked pale in butter, simmered in milk and blended smooth with cream.
 taste: Pale, silky and woodsy, mellow with cream and a soft pepper
@@ -7198,6 +7404,11 @@ total: 120
 active: 40
 level: easy
 source: W | Goulash_Soup
+ref: Echte Gulaschsuppe, Essen und Trinken | https://www.essen-und-trinken.de/rezepte/echte-gulaschsuppe-das-original-rezept-14058282.html
+ref: Gulasch-Suppe, Gute Küche | https://www.gutekueche.at/gulasch-suppe-rezept-908
+made: Beef, onions, potatoes, 3 tbsp of sweet paprika, vinegar, caraway, marjoram, thyme and stock follow Wikibooks.
+made: Wikibooks simmers it for 30 minutes, too short for beef. Both pages give the meat about 60 minutes, then 20 with the potatoes. This has 50 and 25.
+made: Paprika burns fast. It goes in off the heat, with the vinegar right behind it, much as Gute Küche does with red wine.
 also: Hungary, beef, paprika, caraway, potatoes, winter
 about: Beef and potato soup, red with sweet paprika, sharpened with vinegar and caraway.
 taste: Brick-red, peppery broth with a sour snap and aniseed-like seed warmth
@@ -7217,7 +7428,7 @@ tools: chef; board; peeler; dutch; slotted; bowl
 - 1 tsp | hot paprika
 - 1 | bay leaf
 - | black pepper
-- | salt
+- 1 tsp | salt
 - 2 | large potatoes | peeled, in 1.5 cm cubes
 1. Heat 1 tbsp of the oil in a heavy pot. Dry the beef and fry it in two batches. Lift it into a bowl.
 time: 10
@@ -7235,7 +7446,7 @@ done: The onions are soft and yellow.
 4. Take the pot off the heat. Stir in the sweet paprika for a few seconds, then pour in the vinegar at once. Paprika burns fast, and then it tastes bitter.
 time: 1
 planb: No sweet paprika | Use 1 tbsp of smoked paprika and 2 tbsp of tomato paste, and leave out the hot paprika. The soup gets smoky, but not too hot.
-5. Add the beef, stock, passata, marjoram, thyme, hot paprika, bay leaf and some pepper. Bring it to the boil, then simmer with the lid half on.
+5. Add the beef, stock, passata, marjoram, thyme, hot paprika, bay leaf, salt and some pepper. Bring it to the boil, then simmer with the lid half on.
 time: 50 wait
 heat: low
 done: The beef is nearly tender when you bite a piece.
@@ -7245,7 +7456,7 @@ time: 25 wait
 heat: low
 done: The potatoes and the beef both give way to a spoon.
 planb: The beef is still tough | Let it simmer for 20 to 30 minutes more. Potatoes keep their shape in a sour soup.
-7. Take out the bay leaf and season with salt.
+7. Take out the bay leaf and taste for salt.
 time: 1
 veggie: Use vegetable stock and 500 g of mushrooms with 1 can of kidney beans, and simmer for 30 minutes in all.
 keep: 4 days in the fridge or 3 months in the freezer. It is better the next day.
@@ -7260,6 +7471,11 @@ total: 50
 active: 35
 level: easy
 source: P | finnish-salmon-soup
+ref: Lohikeitto, Valio | https://www.valio.fi/reseptit/lohikeitto/
+ref: Lohikeitto, 196 flavors | https://www.196flavors.com/finland-lohikeitto/
+made: Leek, butter, stock, potatoes, carrots and 240 ml of cream follow Public Domain Recipes.
+made: It only says two pieces of salmon. The 600 g for 6 people, 100 g each, lie between 196 flavors with some 55 g and Valio with 125 g.
+made: Bay leaf, allspice and 5 minutes for the fish come from Valio, a Finnish dairy.
 also: fish soup, dill, cream, potatoes, leek
 about: Salmon, potatoes and leek in a buttery broth with cream and dill.
 taste: Mild, buttery broth with tender pink fish and grassy, aniseed dill
@@ -7272,6 +7488,8 @@ tools: chef; board; peeler; colander; pot; fillet
 - 600 g | salmon fillet | no skin or bones
 - 60 g | butter
 - 1 l | fish stock | or water with 1½ tsp salt
+- 1 | bay leaf
+- 4 | allspice berries
 - 240 ml | double cream
 - | salt
 - | black pepper
@@ -7283,7 +7501,7 @@ planb: The skin is still on | Lay the salmon skin down, hold the tail end, and s
 time: 5
 heat: medium
 done: The leek is soft and not brown.
-3. Add the stock, potatoes and carrots. Bring it to the boil, then cook for 10 to 15 minutes.
+3. Add the stock, potatoes, carrots, bay leaf and allspice berries. Bring it to the boil, then cook for 10 to 15 minutes.
 time: 18 wait
 heat: medium
 done: A knife slides easily into the potatoes.
@@ -7296,7 +7514,7 @@ planb: No double cream | Use 240 ml of single cream or oat cream, and do not let
 time: 5
 heat: low
 done: The salmon is pale pink all through and flakes, 60 °C.
-6. Season with salt and pepper, scatter the dill on top and serve.
+6. Take out the bay leaf. Season with salt and pepper, scatter the dill on top and serve.
 time: 1
 keep: 2 days in the fridge. Warm it slowly, so that the salmon does not dry out.
 tip: Take the pot off the heat as soon as the salmon flakes. It goes on cooking in the hot broth.
@@ -7306,50 +7524,55 @@ kind: soup
 from: Thailand
 diet: none
 serves: 5
-total: 30
+total: 35
 active: 20
 level: easy
 source: W | Tom_Kha_Kai
-also: galangal, lemongrass, coconut milk, lime, mushrooms
-about: Chicken and mushrooms in coconut milk infused with galangal, lemongrass, chilli and lime.
+ref: Authentic tom kha gai, Hot Thai Kitchen | https://hot-thai-kitchen.com/tom-ka-gai/
+ref: Tom kha gai, The Woks of Life | https://thewoksoflife.com/tom-kha-gai-thai-coconut-chicken-soup/
+made: Coconut milk, stock, chicken, mushrooms, galangal, sugar and lime juice follow Wikibooks, for 5 people.
+made: Wikibooks seasons with soy sauce and adds onion and tomato. Fish sauce and lime leaves, and neither onion nor tomato, follow Hot Thai Kitchen and The Woks of Life.
+made: Lemongrass is 2 stalks: Wikibooks takes 4, both pages 1. The soup never boils hard, because coconut milk can then split, as The Woks of Life warns.
+also: galangal, lemongrass, lime leaves, coconut milk, fish sauce, mushrooms
+about: Chicken and mushrooms in coconut milk with galangal, lemongrass, lime leaves and chilli.
 taste: Coconut-sweet, sour and hot at once, perfumed like ginger and lemon peel
 feel: creamy, sour, spicy
 family: Asian broths
 tools: pot; chef; board; Ladle
-- 775 ml | chicken stock
+- 775 ml | chicken stock | low in salt
 - 600 ml | coconut milk
-- 4 stalks | lemongrass | tough outer leaves off, crushed, in 3 cm pieces
+- 2 stalks | lemongrass | lower half only, crushed, in 5 cm pieces
 - 30 g | galangal | a piece about 5 cm long, thinly sliced
-- 3 to 4 | bird's eye chillies | finely chopped
+- 5 | makrut lime leaves | torn
+- 3 | bird's eye chillies | crushed with the knife
 - 1½ tsp | sugar
-- ¼ tsp | ground black pepper
-- 1 | onion | peeled and quartered
-- 1 | tomato | peeled and quartered
-- 150 g | mushrooms | sliced
-- 400 g | boneless chicken | in 2 cm cubes
+- ½ tsp | salt | none if the stock is salted
+- 400 g | boneless chicken thighs | in 2 cm pieces
+- 150 g | oyster mushrooms | torn, or button mushrooms, sliced
+- 3 tbsp | fish sauce
 - 3 tbsp | lime juice
-- 2 tbsp | soy sauce
 - 4 tbsp | fresh coriander | chopped
-1. Bring the chicken stock and coconut milk to the boil in a large pot, stirring now and then.
-time: 7
-heat: medium-high
-planb: The coconut milk splits | It is safe and still good. Take the pot off the heat, whisk hard for a minute, then keep the soup at a gentle simmer.
-2. Set aside a pinch of the chillies. Add the rest to the pot with the lemongrass, galangal, sugar and pepper. Simmer for 5 minutes so that the broth takes their flavour.
-time: 5 wait
+1. Bring the chicken stock and the coconut milk slowly to a simmer in a large pot, stirring now and then.
+time: 8
 heat: medium
-planb: No galangal | Use 20 g of sliced fresh ginger and the grated zest of half a lime. The taste is hotter and less piney.
-planb: No fresh lemongrass | Stir in the finely grated zest of 1 lemon together with the lime juice at the end.
-3. Add the onion, tomato, mushrooms and chicken. Bring back to a lively simmer and cook for 6 minutes.
-time: 6
-heat: medium-high
-done: Cut the biggest cube: the chicken is white right through (74 °C) and its juices are clear.
-4. Take the pot off the heat. Stir in the lime juice and soy sauce, then taste. Add a little more of either until the soup is sour, salty and slightly sweet.
+planb: The coconut milk splits | It is safe and still good. Take the pot off the heat, whisk hard for a minute, then keep the soup at a gentle simmer.
+2. Add the lemongrass, galangal, lime leaves, chillies, sugar and salt. Simmer for 5 minutes so that the broth takes their flavour.
+time: 5 wait
+heat: low
+planb: No galangal | Use 20 g of sliced fresh ginger. The taste is hotter and less piney.
+planb: No lime leaves or lemongrass | Take the peel of 1 lime and 1 lemon in wide strips, without the white part.
+3. Add the chicken, the mushrooms and 2 tbsp of the fish sauce. Simmer gently for 8 to 10 minutes and do not let it boil hard.
+time: 9 wait
+heat: low
+done: Cut the biggest piece: the chicken is white right through (74 °C) and its juices are clear.
+planb: You want softer chicken | Simmer the thighs in the stock alone for 15 minutes first. Then add the coconut milk and go on with step 2.
+4. Take the pot off the heat. Stir in the lime juice, taste, and add the last spoon of fish sauce bit by bit. The soup should be sour, salty and slightly sweet.
+time: 2
+5. Ladle it into bowls and scatter the coriander on top. Leave the lemongrass, galangal and lime leaves at the side of the bowl, they are too tough to eat.
 time: 1
-5. Ladle into bowls and scatter over the coriander and the chillies you kept. Leave the lemongrass and galangal in the bowl: they are too tough to eat.
-time: 1
-veggie: Use firm tofu for the chicken and vegetable stock for the chicken stock.
+veggie: Use firm tofu for the chicken, vegetable stock, and light soy sauce for the fish sauce.
 keep: 2 days in the fridge in a closed box. Reheat until steaming hot, without a hard boil.
-tip: The lime juice goes in off the heat. Boiled, it loses its fresh taste. Wash your hands well after cutting the chillies.
+tip: The lime juice goes in off the heat. Boiled, it loses its fresh taste.
 
 # Tom yum gai (Hot and sour chicken soup)
 kind: soup
@@ -7360,6 +7583,9 @@ total: 30
 active: 20
 level: easy
 source: W | Tom_Yum_Gai
+made: Stock, chicken, mushrooms, tomatoes, lemongrass, lime leaves, chillies, fish sauce and lime juice follow Wikibooks.
+made: Wikibooks cooks the lime juice with the chicken for 15 minutes. Here it goes in at the end, off the heat, where it keeps its fresh taste.
+made: The chicken gets 8 and then 4 minutes instead of 10 and 5. The amount of rice is Claude's.
 also: lemongrass, lime leaves, chilli, fish sauce, straw mushrooms
 about: Clear, hot and sour chicken broth with lemongrass, lime leaves, mushrooms and whole chillies.
 taste: Thin, piercingly sour, searing broth with a citrusy, grassy scent
@@ -7411,6 +7637,11 @@ total: 105
 active: 45
 level: medium
 source: W | Ph%E1%BB%9F_G%C3%A0_(Vietnamese_Chicken_Noodle_Soup)
+ref: Vietnamese chicken pho, RecipeTin Eats | https://www.recipetineats.com/vietnamese-chicken-pho-soup-pho-ga/
+ref: Danny Bowien's breakfast pho, Saveur | https://www.saveur.com/article/recipes/danny-bowiens-hanoi-style-breakfast-pho/
+made: The spice bag, the whole chicken in 2.8 litres of ready-made broth, the ginger and everything in the bowls follow Wikibooks.
+made: Wikibooks gives no weight for the noodles. The 450 g for 6 people, 75 g each, lie within RecipeTin Eats' 60 to 90 g.
+made: Blackening the onion and ginger follows RecipeTin Eats. Saveur simmers a whole chicken for 40 minutes, this 45.
 also: star anise, rice noodles, broth, hoisin, lime
 about: Rice noodles and poached chicken in a clear broth scented with star anise and cinnamon.
 taste: Clear, fragrant broth, faintly sweet-spiced, with slippery noodles and crunchy herbs
@@ -7428,7 +7659,7 @@ tools: pot; Second large pot; sieve; colander; tongs; slotted; thermo; chef; boa
 - 1 | whole chicken | about 1.4 kg
 - 2.8 l | chicken broth | unsalted if you can
 - 4 slices | fresh ginger
-- 1 | brown onion | peeled, left whole
+- 1 | brown onion | peeled, cut in half
 - 1 tbsp | salt | only 1 tsp if the broth is already salted
 - 2 tbsp | fish sauce | plus more for the table
 == Bowls
@@ -7445,78 +7676,86 @@ tools: pot; Second large pot; sieve; colander; tongs; slotted; thermo; chef; boa
 1. Lay the fennel seeds, peppercorns, star anise, cardamom, cinnamon and cloves on a piece of muslin and tie it into a bag.
 time: 3
 planb: No muslin | Use a tea infuser, or drop the spices in loose. The sieve catches them later.
-2. Put the chicken, broth, ginger, whole brown onion, salt, fish sauce and the spice bag in a large pot. Bring to the boil and skim off the foam.
+2. Press the brown onion halves, cut side down, and the ginger onto the bottom of the dry, hot pot. Leave them until they have black spots, turning once.
+time: 4
+heat: high
+done: They smell sweet and smoky and are black in places, not all over.
+3. Add the chicken, broth, salt, fish sauce and the spice bag. Bring to the boil and skim off the foam.
 time: 15
 heat: high
 planb: The chicken is not covered | Add hot water to 2 cm above the bird, or turn it over halfway through the simmering.
-3. Lower the heat, set the lid ajar and simmer gently for 45 minutes.
+4. Lower the heat, set the lid ajar and simmer gently for 45 minutes.
 time: 45 wait
 heat: low
 done: The thickest part of the thigh reads 74 °C and the juices run clear.
 planb: No thermometer | Pull a leg: it should move freely. Cut down to the thigh joint: no pink meat and no red juice.
-4. Lift the chicken onto a clean board to cool until you can handle it. Strain the broth back into the pot and keep it at a simmer.
+5. Lift the chicken onto a clean board to cool until you can handle it. Strain the broth back into the pot and keep it at a simmer.
 time: 15 wait
 heat: low
-5. Pull the chicken off the bones in bite-size pieces. Throw away the skin and bones.
+6. Pull the chicken off the bones in bite-size pieces. Throw away the skin and bones.
 time: 8
-6. Boil the noodles in the second pot of water, following the time on the packet, usually 5 to 8 minutes. Drain, rinse with lukewarm water and drain well again.
+7. Boil the noodles in the second pot of water, following the time on the packet, usually 5 to 8 minutes. Drain, rinse with lukewarm water and drain well again.
 time: 7
 heat: high
 done: The noodles are soft with no hard core, but still springy.
 planb: The noodles stick together | Rinse them again in lukewarm water and loosen them with your fingers just before serving.
-7. Turn the broth up to a rolling boil. Dip the bean sprouts in it for 1 minute and lift them out. Taste, and add fish sauce if the broth needs salt.
+8. Turn the broth up to a rolling boil. Dip the bean sprouts in it for 1 minute and lift them out. Taste, and add fish sauce if the broth needs salt.
 time: 1
 heat: high
-8. Divide the noodles between deep bowls. Top with the chicken, white onion, bean sprouts, spring onions, coriander and basil. Pour in enough boiling broth to cover.
-time: 4
-9. Put the hoisin sauce, limes, jalapeños, sriracha and more fish sauce on the table. Everyone squeezes lime into the bowl and seasons it.
-time: 1
+9. Divide the noodles between deep bowls. Top with the chicken, white onion, bean sprouts, spring onions, coriander and basil. Pour in boiling broth to cover. Serve with the hoisin sauce, limes, jalapeños, sriracha and more fish sauce.
+time: 5
 keep: Broth and chicken 3 days in the fridge, broth 3 months in the freezer. Cool them fast. Store the noodles apart.
-tip: For a darker, sweeter broth, brown the whole onion and the ginger in a dry pan until black in spots before step 2.
+tip: The bowls cool fast. Have everything cut and on the table before the noodles go into the water.
 
 # Miso soup
 kind: soup
 from: Japan
 diet: vegan
 serves: 2
-total: 15
+total: 45
 active: 15
 level: easy
 source: W | Miso_Soup
-also: tofu, mushrooms, wakame, seaweed, breakfast
-about: Light soup of miso with tofu, mushrooms, spring onions and seaweed.
+ref: Vegan miso soup, Just One Cookbook | https://www.justonecookbook.com/vegan-miso-soup/
+ref: Homemade miso soup, Just One Cookbook | https://www.justonecookbook.com/homemade-miso-soup/
+ref: Traditional miso soup, Sudachi | https://sudachirecipes.com/homemade-miso-soup/
+made: Miso, mushrooms, tofu, seaweed and spring onion follow Wikibooks.
+made: Wikibooks fries the spring onion in sesame oil and uses plain water. Kombu stock, as at Just One Cookbook and Sudachi, gives the soup its depth.
+made: Wikibooks stirs 2 tbsp of miso into 700 ml. Just One Cookbook counts 1 tbsp for 240 ml, so the water here is 500 ml.
+also: dashi, kombu, tofu, mushrooms, wakame, seaweed, breakfast
+about: Light soup of miso in kombu stock with tofu, mushrooms, wakame and spring onion.
 taste: Delicate, salty, fermented broth with silky curd and slick sea greens
 feel: savoury, salty, light
 family: Clear soups
-tools: saucepan; chef; board; Small bowl
-- ½ tsp | sesame oil
-- 2 | spring onions | finely chopped
-- 700 ml | water
+tools: saucepan; chef; board; Ladle; Small sieve
+- 500 ml | water
+- 5 g | kombu | dried kelp, a piece about 7 cm square
 - 3 | fresh mushrooms | shiitake or button, thinly sliced
-- 1 tbsp | dried wakame seaweed
-- 150 g | tofu | in 1 cm cubes
-- 2 tbsp | miso paste | read the label: some contain fish stock
-1. Heat the sesame oil in a saucepan. Fry the spring onions gently, stirring often.
-time: 2
-heat: medium
-done: They are soft and bright green, not brown.
-2. Pour in 600 ml of the water and bring it to the boil.
-time: 5
-heat: high
-planb: You want a deeper broth | Soak a 10 cm piece of kombu seaweed in the cold water for 30 minutes first, heat it slowly and take it out just before the boil.
-3. Turn the heat down. Add the mushrooms, seaweed and tofu and simmer gently for 3 minutes.
+- 2 tbsp | miso paste | about 36 g; read the label, some contain fish stock
+- 150 g | silken tofu | in 1 cm cubes
+- 1½ tsp | dried wakame seaweed
+- 1 | spring onion | in thin rings
+1. Put the kombu in a saucepan with the cold water and let it soak for 30 minutes. Do not wash off the white dust, it carries the taste.
+time: 30 wait
+planb: No time to soak | Skip the soaking and heat the kombu as slowly as you can in step 2. The stock is a little weaker.
+2. Heat the water slowly, for about 10 minutes. Take out the kombu when small bubbles rise, just before the boil. If it boils, the stock turns bitter and slimy.
+time: 10 wait
+heat: medium-low
+planb: No kombu | Soak 5 g of dried shiitake in 500 ml of hot water for 30 minutes and use that water. Slice the mushrooms into the soup.
+planb: You eat fish | Add 5 g of bonito flakes, simmer for 30 seconds, wait 10 minutes and strain. This is the usual Japanese stock.
+3. Add the mushrooms and simmer for 3 minutes, until they are soft.
 time: 3
-heat: low
-done: The mushrooms are soft and the seaweed has opened out.
-planb: No wakame | Drop in a handful of baby spinach, or tear half a sheet of nori over each bowl when you serve.
-4. In a small bowl, stir the miso paste into the last 100 ml of water until smooth.
+heat: medium
+4. Turn off the heat. Hold the miso paste in a ladle or a small sieve in the stock and stir it with chopsticks until it has dissolved.
 time: 1
 planb: The miso stays lumpy | Press it through a small sieve straight into the soup with the back of a spoon.
-5. Stir the miso into the soup and heat until it steams. Do not let it boil. Serve at once.
-time: 1
+5. Add the tofu and wakame and warm them for 2 minutes over low heat. Do not let the soup boil. Scatter the spring onion on top and serve at once.
+time: 2
 heat: low
-keep: 1 day in the fridge. Reheat it until it steams, but do not boil it.
-tip: For the version with prawns, add 6 peeled prawns with the mushrooms and cook until pink and opaque. It is then no longer vegan.
+done: The wakame has opened out and the soup steams.
+planb: No wakame | Drop in a handful of baby spinach, or tear half a sheet of nori over each bowl when you serve.
+keep: The kombu stock keeps 3 days in the fridge. The finished soup is best at once; reheat it only until it steams.
+tip: Miso pastes differ in salt. Stir in 1½ tbsp first, taste, then add the rest.
 
 # Hot and sour soup (Suan la tang)
 kind: soup
@@ -7527,6 +7766,9 @@ total: 30
 active: 25
 level: easy
 source: W | Hot_and_Sour_Soup
+made: Amounts and order follow Wikibooks, which describes the soup of Chinese restaurants in California.
+made: Only half the vinegar goes in at first. Wikibooks warns that vinegars differ in strength, so you add the rest by taste.
+made: The cornflour is mixed with 4 tbsp of water instead of 2, so that it pours without lumps.
 also: tofu, bamboo shoots, vinegar, mushrooms, egg drop
 about: Thickened chicken broth, sharp with vinegar and pepper, with tofu and ribbons of egg.
 taste: Slippery, gloopy-thick soup where vinegar tang meets peppery throat heat
@@ -7577,50 +7819,69 @@ kind: soup
 from: Mexico
 diet: none
 serves: 6
-total: 45
-active: 20
-level: easy
+total: 85
+active: 50
+level: medium
 source: W | Tortilla_Soup
-also: chicken, tomato, jalapeño, tortilla chips, slow cooker, Tex-Mex
-about: Chicken and tomato soup with jalapeño, served over tortilla chips, cheese and black olives.
-taste: Tangy tomato broth where crunchy chips slowly soften under melting cheese
-feel: savoury, spicy
+ref: Tortilla soup, Pati Jinich | https://patijinich.com/tortilla-soup/
+ref: Sopa azteca, 196 flavors | https://www.196flavors.com/mexico-sopa-azteca/
+made: Wikibooks gives the soup of the American southwest, with tomato paste, tortilla chips, Monterey Jack and olives. This is the Mexican one.
+made: Chillies, tomatoes, tortillas, cheese, cream, avocado and the 12 minutes of frying follow the Mexican cook Pati Jinich.
+made: Her soup has no chicken. Wikibooks and 196 flavors both put it in; the 500 g and the lime are Claude's.
+also: sopa azteca, chicken, tomato, guajillo chilli, corn tortillas, avocado
+about: Tomato and dried chilli broth with chicken, fried tortilla strips, fresh cheese, cream and avocado.
+taste: Deep red, toasty, mildly hot broth with crisp corn strips and cool cream
+feel: savoury, spicy, crisp
 family: Clear soups
-tools: dutch; chef; board; tongs; Box grater; Ladle
-- 3 tbsp | olive oil
-- 1 | onion | chopped
-- 1 clove | garlic | finely chopped
-- 170 g | tomato paste
-- 1 can (400 g) | chopped tomatoes
-- 1.4 l | chicken stock
-- 1 | jalapeño chilli | seeded and diced, or ½ tsp cayenne pepper
-- 1 tbsp | fresh coriander | chopped, or 1 tsp dried
-- ½ tsp | salt | none if the stock is salted
-- ½ tsp | ground black pepper
+tools: dutch; saucepan; frying; blender; slotted; tongs; thermo; chef; board; Ladle; Kitchen paper
 - 500 g | boneless, skinless chicken | breast or thigh, 2 to 3 pieces
+- 1.4 l | chicken stock
+- 3 | dried guajillo chillies | stems and seeds removed
+- 450 g | ripe tomatoes | left whole
+- 1 clove | garlic | peeled
+- 60 g | white onion | roughly chopped
+- ½ tsp | salt | none if the stock is salted
+- 250 ml | vegetable oil | 2 tbsp for the soup, the rest for frying
+- 1 sprig | parsley
+- 12 | corn tortillas | best a day old, in 2 cm strips
 == To serve
-- 150 g | tortilla chips
-- 100 g | Monterey Jack cheese | grated, or mild Cheddar
-- 50 g | black olives | sliced
-1. Heat the olive oil in a heavy pot. Soften the onion for 5 minutes, then stir in the garlic for 1 minute.
-time: 6
-heat: medium
-done: The onion is soft and see-through, not brown.
-2. Stir in the tomato paste, then add the tomatoes, stock, jalapeño, coriander, salt and pepper. Bring to the boil.
-time: 8
-heat: high
-3. Add the chicken in whole pieces. Lower the heat and simmer with the lid ajar for 20 minutes.
-time: 20 wait
+- 225 g | queso fresco | in small cubes, or a mild feta
+- 120 ml | crème fraîche
+- 1 | avocado | in cubes
+- 1 | lime | in wedges
+1. Put the chicken in the cold stock, bring it to a simmer and cook it gently. Lift it out, keep the stock, and shred the meat.
+time: 25 wait
 heat: low
-done: The thickest part of the chicken is white right through and reads 74 °C.
-planb: You will be out all day | Put everything except the toppings in a slow cooker and cook on low for 6 to 8 hours. Use thawed chicken, never frozen.
-4. Lift the chicken onto a clean board, chop or shred it, and put it back in the soup. Taste for salt.
-time: 5
-5. Put a handful of tortilla chips in each bowl and ladle the soup over. Top with the cheese and olives and serve at once, while the chips still crunch.
+done: The thickest part is white right through and reads 74 °C.
+2. Toast the guajillo chillies in a dry frying pan for 1 minute a side.
+time: 2
+heat: medium
+done: They smell toasty and bend easily. Black chillies are bitter: throw those away.
+planb: No guajillo chillies | Use 2 ancho chillies, or 1 tbsp of sweet paprika and 1 chipotle in adobo, straight into the blender.
+3. Put the chillies, tomatoes and garlic in a saucepan and cover with water. Bring to the boil and simmer for 12 to 15 minutes, until the tomatoes are mushy.
+time: 18 wait
+heat: medium
+4. Blend them with the onion, the salt and 240 ml of their cooking water until smooth. Fill a jug blender only halfway and hold the lid down with a cloth.
+time: 4
+planb: Bits of chilli skin stay in the purée | Press it through a sieve before you fry it.
+5. Heat 2 tbsp of the oil in a heavy pot and pour in the purée. Stand back, it spits. Fry it for 12 minutes, stirring often.
+time: 12
+heat: medium-high
+done: It is thick and has turned from bright to dark red.
+6. Pour in the stock, add the parsley and simmer for 10 minutes. Take out the parsley, put the chicken back and taste for salt.
+time: 12 wait
+heat: medium
+7. Heat the rest of the oil in the frying pan to 180 °C. Fry the tortilla strips in 3 or 4 batches, 1 to 2 minutes each, and drain them on kitchen paper.
+time: 9
+heat: medium-high
+done: The strips are golden and stiff, and the bubbling slows down.
+planb: You would rather not fry | Toss the strips with 1 tbsp of oil and bake at 190 °C for 10 to 12 minutes.
+planb: No corn tortillas | Use 150 g of plain tortilla chips, as Wikibooks does.
+8. Put a handful of strips in each bowl and ladle the soup over. Top with the queso fresco, crème fraîche and avocado, and serve with the lime.
 time: 3
-planb: You have stale tortillas | Cut 6 into strips, toss with 1 tbsp of oil and bake at 190 °C for 10 to 12 minutes, until crisp and golden.
 veggie: Use vegetable stock, and 2 cans (400 g each) of black beans, drained, for the chicken.
-keep: 3 days in the fridge or 3 months in the freezer, without the toppings.
+keep: 3 days in the fridge or 3 months in the freezer, without the strips and toppings.
+tip: Frying the purée until it is dark is what gives this soup its taste. Do not cut that step short.
 
 # Egyptian lentil soup (Shorbat ads)
 kind: soup
@@ -7631,6 +7892,8 @@ total: 50
 active: 20
 level: easy
 source: W | Egyptian_Lentil_Soup
+made: Lentils, onion, garlic, spices, stock, lemon juice and 20 to 25 minutes of simmering follow Wikibooks.
+made: Claude added what to do with brown or green lentils, which need 40 to 45 minutes, and how to do without a blender.
 also: red lentils, cumin, lemon, turmeric, Ramadan
 about: Smooth red lentil soup with cumin, coriander, turmeric and a little lemon.
 taste: Earthy, silken golden puree, mellow with cumin and a lemony finish
@@ -7684,6 +7947,8 @@ total: 40
 active: 20
 level: easy
 source: W | Carrot_and_Coriander_Soup
+made: Carrots, onion, stock, ground and fresh coriander, and 15 minutes of simmering follow Wikibooks.
+made: Wikibooks says a large bunch of coriander and salt to taste. The 60 g and the ½ tsp are Claude's.
 also: vegetable soup, cilantro, blended soup, carottes
 about: Blended carrot soup with ground coriander, and a bunch of fresh coriander at the end.
 taste: Sweet, smooth orange soup with a citrusy, leafy, green fragrance
@@ -7729,6 +7994,9 @@ total: 115
 active: 60
 level: medium
 source: W | Soto_Ayam_(Indonesian_Chicken_Noodle_Soup)
+made: The spice paste, the herbs, the stock and the layers in the bowl follow Wikibooks.
+made: Wikibooks steams and deep-fries the potatoes. Here they boil in one pot with the eggs, and the slices fry in 1 cm of oil.
+made: Wikibooks cooks the chicken for at least 30 minutes; this says 35 to 40, checked at 74 °C. The 400 g of rice are Claude's.
 also: turmeric, galangal, candlenut, glass noodles, bean sprouts
 about: Yellow turmeric chicken broth poured over noodles, cabbage, egg and fried potatoes.
 taste: Golden, gingery broth with layers of slippery, soft, crunchy and fried
@@ -7805,6 +8073,9 @@ total: 80
 active: 45
 level: medium
 source: W | Ghanaian_Peanut_Soup_(Nkatenkwan)
+made: Chicken, whole onions and tomatoes, chillies, ginger, stock, okra and a separate peanut sauce, cooked until its oil rises, follow Wikibooks.
+made: Wikibooks cooks the peanut sauce on high heat. Here it is medium, because it burns so easily.
+made: 1 tsp of salt and 600 g of fufu are Claude's amounts.
 also: groundnut soup, chicken, peanut butter, okra, arachide
 about: Chicken in a thick, hot soup of peanut butter, tomatoes, ginger and chilli, with okra.
 taste: Velvety, nutty and hot, coating the lips, with dough to scoop it
@@ -7865,6 +8136,9 @@ total: 100
 active: 30
 level: easy
 source: H | soup/玉米排骨汤/玉米排骨汤
+made: Ribs, corn, carrot, pepper, vinegar, and 20 and then 40 minutes of simmering follow HowToCook.
+made: HowToCook gives 500 to 800 g of ribs and 10 to 15 g of salt. This takes 650 g, and the smaller amount of salt.
+made: The 1 litre of boiling water, poured in all at once, is HowToCook's too. It gives no amount for the ginger; the 20 g are Claude's.
 also: spare ribs, sweetcorn, carrot, ginger, clay pot
 about: Pork ribs simmered for an hour with sweetcorn, carrot and ginger in a clear broth.
 taste: Clean, sweet-savoury liquor with gnawable tender meat and juicy kernels
@@ -7919,6 +8193,11 @@ total: 15
 active: 15
 level: easy
 source: H | soup/西红柿鸡蛋汤
+ref: Tomato egg drop soup, The Woks of Life | https://thewoksoflife.com/tomato-egg-drop-soup/
+ref: Tomato egg vermicelli soup, Just One Cookbook | https://www.justonecookbook.com/tomato-egg-vermicelli-soup/
+made: Tomato, eggs, ginger, garlic and spring onion, and the frying at the start, follow HowToCook.
+made: HowToCook puts in 15 g of salt and 5 g of MSG. For 500 ml that is far too salty; this takes ½ tsp of salt.
+made: 500 ml of water for one tomato is close to Just One Cookbook's 480 ml. Frying the tomato until it collapses follows The Woks of Life.
 also: egg ribbons, quick soup, ginger, spring onion
 about: Fried tomato simmered in water, with ribbons of egg and a few drops of sesame oil.
 taste: Thin, sweet-tart, homely broth with soft wisps like silk ribbons
@@ -7942,9 +8221,10 @@ time: 1
 heat: high
 done: They smell strong and have not browned.
 planb: No wok | Use a saucepan over medium-high heat. The soup then stays in the same pan.
-3. Add the tomato and stir-fry until it starts to give juice.
-time: 2
-heat: high
+3. Add the tomato and stir-fry it, pressing it with the spatula.
+time: 4
+heat: medium-high
+done: The pieces have collapsed into a thick, red, juicy sauce.
 planb: The tomato is pale and hard | Add 1 tsp of tomato paste and a pinch of sugar, and fry it 2 minutes longer.
 4. Pour in the water, add the salt and bring to the boil. Let it bubble for 2 minutes.
 time: 2
@@ -7967,6 +8247,9 @@ total: 620
 active: 40
 level: easy
 source: W | Black_Bean_Soup
+made: Beans, peppers, garlic, spices, sour cream, times and the 12 servings follow Wikibooks.
+made: Wikibooks adds the vinegar with the vegetables. Here it comes at the end, because acid keeps beans hard.
+made: Wikibooks leaves the salt open; 2 tbsp for this very big pot are Claude's. So is the hard boil of 10 minutes at the start.
 also: Tex-Mex, beans, cumin, jalapeño, batch cooking, frijoles
 about: Big pot of black beans simmered with peppers, cumin and bay, served with sour cream.
 taste: Dense, dark, earthy and smoky-spiced, cooled by tangy white dollops
@@ -7982,7 +8265,7 @@ tools: Very large pot (8 l); colander; chef; board; Ladle
 - 5 | bay leaves
 - 1 tsp | chilli powder
 - 1 tsp | ground cumin
-- 1 tbsp | salt | to taste
+- 2 tbsp | salt | to taste
 - ½ tsp | black pepper
 - 1 tbsp | red wine vinegar
 - 20 g | fresh coriander | chopped
@@ -8020,6 +8303,8 @@ total: 250
 active: 100
 level: hard
 source: W | Chicken_Soup_with_Dumplings
+made: Follows Wikibooks, which took the soup from Thomas Keller's book Ad Hoc at Home: stock with ice, choux dumplings, roux, vinegar at the end.
+made: 1½ tsp of coarse kosher salt in the dumplings became ¾ tsp of fine salt. The 250 minutes and the plan Bs are Claude's.
 also: homemade stock, choux dumplings, roux, leek, chives, Sunday lunch
 about: Homemade chicken stock thickened with roux, with chive dumplings, carrots, celery and chicken.
 taste: Fluffy, tender herbed puffs in a silky, deeply meaty, creamy broth
@@ -8104,57 +8389,68 @@ tip: Make the stock a day ahead. The fat sets in the fridge and lifts off in one
 # Caesar salad
 kind: side
 from: Mexico
+region: Baja California
 diet: none
 serves: 4
-total: 25
-active: 25
+total: 30
+active: 30
 level: easy
 source: W | Caesar_Salad
-also: romaine, croutons, egg, Worcestershire, starter, laitue
-about: Romaine tossed with olive oil, Worcestershire sauce and soft-boiled egg, with garlic croutons.
-taste: Cold crunchy leaves slicked in soft yolk, salty-tangy, with garlicky toast
+ref: Caesar salad, Rick Bayless | https://www.rickbayless.com/recipe/caesar-salad/
+ref: Caesar salad, RecipeTin Eats | https://www.recipetineats.com/chicken-caesar-salad/
+made: Wikibooks dresses the leaves with oil, a little vinegar, Worcestershire sauce and soft-boiled eggs, without cheese or lime. Its version is replaced here.
+made: This is the salad of Caesar's restaurant in Tijuana as Rick Bayless gives it. He uses half his dressing; here that half has a whole yolk.
+made: RecipeTin Eats has the same anchovy, mustard, Worcestershire sauce and Parmesan, but starts from mayonnaise.
+also: romaine, croutons, anchovies, Parmesan, egg yolk, Worcestershire, starter, laitue
+about: Romaine in a dressing of anchovy, lime, mustard and egg yolk, with Parmesan and toasted bread.
+taste: Cold crunchy leaves in a salty, tangy, garlicky cream, with crisp toast
 feel: crisp, savoury, fresh
 family: Green salads
-tools: saucepan; frying; Large bowl; Salad spinner; tongs; chef; board; bread
-- 2 | eggs
-- 50 ml | extra-virgin olive oil
-- 1 clove | garlic | crushed
-- 100 g | crusty bread | in 2 cm cubes
-- 1 | romaine lettuce | large
-- ¼ tsp | sea salt
+tools: oven; Baking tray; Large bowl; whisk; Pastry brush; Salad spinner; tongs; grater; chef; board; bread
+- 100 g | baguette | in slices 5 mm thick
+- 100 ml | extra-virgin olive oil
+- 400 g | romaine lettuce | 2 to 3 hearts, leaves separated
+- 1 clove | garlic | finely chopped
+- 3 | anchovy fillets | in oil, drained
+- 1 tbsp | lime juice
+- 1½ tsp | Dijon mustard
+- 1 tbsp | Worcestershire sauce
+- 1 | egg yolk | very fresh
+- 35 g | Parmesan | finely grated
 - | black pepper
-- 1 tsp | red wine vinegar
-- 3 dashes | Worcestershire sauce
-1. Lower the eggs into boiling water and boil for 6 minutes. Cool them in cold water and peel them carefully.
-time: 6
-heat: medium-high
-done: The white is set and the yolk is still runny.
-planb: Someone should not eat runny egg | For small children, pregnant women and frail people, boil the eggs for 10 minutes and chop them.
-2. Heat 20 ml of the olive oil in a frying pan with the garlic. Fry the bread for about 5 minutes, turning it often. Throw away the garlic.
+1. Heat the oven to 220 °C. Brush the baguette slices with 2 tsp of the olive oil, lay them on a tray and bake for about 10 minutes.
+time: 12
+heat: oven 220 °C
+done: The slices are well browned and crisp all through.
+planb: No oven | Fry the slices in a pan over medium heat for 5 minutes and turn them often.
+2. Wash the lettuce in cold water and dry it very well. Leave small leaves whole and tear the big ones.
 time: 5
-heat: medium
-done: The cubes are golden and crisp outside.
-planb: The bread browns unevenly | Finish it in the oven at 190 °C for 8 to 10 minutes, shaking the tray once.
-3. Wash the lettuce and dry it very well. Chop it into bite-size pieces and put it in a large bowl.
-time: 5
-planb: No salad spinner | Roll the leaves loosely in a clean tea towel and shake. Oil slides off wet leaves.
-4. Pour over the rest of the olive oil and toss until every leaf shines. Add the salt and pepper and toss. Add the vinegar and Worcestershire sauce and toss again.
-time: 2
-planb: No Worcestershire sauce | Mash 2 anchovy fillets to a paste with 1 tsp of lemon juice.
-5. Break the eggs over the salad with a spoon. Toss gently, so that the yolk coats the leaves. Scatter over the croutons and serve at once.
-time: 2
-veggie: Use a Worcestershire sauce made without anchovy.
-tip: Many versions add 30 g of grated Parmesan and a squeeze of lemon at the end.
+planb: No salad spinner | Roll the leaves loosely in a clean tea towel and shake. Dressing slides off wet leaves.
+3. In a large bowl, mash the garlic, anchovies and lime juice to a paste with a fork.
+time: 3
+4. Whisk in the mustard, the Worcestershire sauce and the egg yolk. Add the rest of the olive oil in a thin stream, whisking all the time.
+time: 4
+done: The dressing is thick and pale, like thin cream.
+planb: Someone should not eat raw egg | Use the yolk of an egg boiled for 10 minutes, mashed smooth, or 2 tbsp of bought mayonnaise.
+planb: The dressing splits | Whisk 1 tsp of mustard with 1 tsp of water in a clean bowl and beat in the split dressing drop by drop.
+5. Add the lettuce and turn it with tongs until every leaf is coated. Scatter over the Parmesan and some black pepper, put the baguette slices on top and serve at once.
+time: 3
+veggie: Use 1 tbsp of capers for the anchovies, a Worcestershire sauce without anchovy and a rennet-free hard cheese.
+tip: The yolk stays raw. Small children, pregnant women, and old or ill people should get the version with cooked egg.
 
 # Niçoise salad (Salade niçoise)
 kind: side
 from: France
+region: Nice
 diet: none
 serves: 6
 total: 75
 active: 45
 level: medium
 source: W | Ni%C3%A7oise_Salad
+made: Tomatoes, broad beans, artichokes, eggs, anchovies and 6 spoons of oil for 6 people follow Wikibooks, which also keeps potatoes, rice and cooked vegetables out.
+made: Wikibooks allows green beans for the broad beans and 300 g of tuna steak for the anchovies; here both are plan Bs. Its handful of capers became 2 tablespoons.
+made: Added by Claude: lemon water, so that the artichokes stay pale, and 25 minutes of chilling. Wikibooks says to chill the salad, but not how long.
 also: anchovies, artichokes, olives, tomatoes, Nice, tuna
 about: Tomatoes, broad beans, raw artichokes, peppers, eggs, anchovies and olives, without potato or rice.
 taste: Raw, crunchy and juicy, punctuated by salty fish and briny olives
@@ -8209,115 +8505,122 @@ total: 15
 active: 15
 level: easy
 source: P | greek-salad
+ref: Traditional Greek salad (horiatiki), My Greek Dish | https://www.mygreekdish.com/recipe/greek-feta-salad/
+ref: Greek salad, traditional horiatiki, The Mediterranean Dish | https://www.themediterraneandish.com/traditional-greek-salad-recipe/
+made: Public Domain Recipes adds lettuce, parsley, dill, garlic and lemon juice. Neither of the two published Greek recipes has them, so they were taken out.
+made: Feta went from 90 g of crumbs to a 200 g block, and the olive oil from 6 to 4 tablespoons, as on both pages.
+made: Tomatoes, cucumber, pepper, onion and 75 g of olives are still those of Public Domain Recipes.
 also: feta, cucumber, tomato, olives, oregano, horiatiki
-about: Tomato, cucumber, pepper, lettuce and olives with feta and a lemon and herb dressing.
-taste: Cool, crisp and juicy with sharp lemon and crumbly salty cheese
+about: Tomatoes, cucumber, green pepper, onion and olives under a block of feta with oregano.
+taste: Cool, crisp and juicy with sharp vinegar, peppery oil and salty, crumbly cheese
 feel: fresh, salty, sour
 family: Green salads
-tools: Large bowl; Small bowl; whisk; chef; board
-- 100 g | lettuce | torn
-- 4 | tomatoes | in wedges
-- 1 | cucumber | seeds scooped out, sliced
-- 1 | green pepper | seeded and sliced
-- 1 | small onion | thinly sliced
-- 75 g | black olives | pitted, roughly chopped
-- 90 g | feta | crumbled
-== Dressing
-- 6 tbsp | olive oil
-- 2 tbsp | lemon juice
-- 1 tsp | red wine vinegar
-- ½ tsp | garlic | very finely chopped
-- ½ tsp | dried oregano
-- ½ tsp | dried dill
-- 4 tbsp | parsley | chopped
-- | salt
-- | black pepper
-1. Put the lettuce, tomatoes, cucumber, green pepper, onion and olives in a large bowl.
-time: 9
-planb: The onion is too sharp | Soak the slices in cold water with a pinch of salt for 10 minutes, then drain them.
-planb: Watery tomatoes and cucumber | Salt them, leave them in a colander for 15 minutes and pat them dry.
-2. In a small bowl, whisk the olive oil, lemon juice, vinegar, garlic, oregano, dill and parsley. Season with black pepper and only a little salt: the feta and olives bring plenty.
-time: 3
-planb: No dried herbs | Use three times as much of the fresh herb: 1.5 tsp of each, chopped.
-3. Pour the dressing over the salad and toss.
+tools: Large bowl; chef; board
+- 4 | tomatoes | ripe, in wedges
+- 1 | cucumber | in thick half-moons
+- 1 | green pepper | seeded, in rings
+- 1 | small red onion | in thin rings
+- 75 g | black olives | Kalamata if you can get them
+- ¼ tsp | salt
+- 4 tbsp | olive oil | extra virgin
+- 1 tbsp | red wine vinegar
+- 200 g | feta | in one block
+- 1 tsp | dried oregano
+1. Cut the tomatoes, cucumber, green pepper and onion and put them in a wide bowl with the olives.
+time: 10
+planb: The onion is too sharp | Leave the rings in iced water with 1 tsp of vinegar for 10 minutes, then drain them.
+planb: Only pale, hard tomatoes | Use 400 g of ripe cherry tomatoes, cut in half.
+2. Sprinkle with the salt. Take no more than this: the feta and olives bring plenty.
 time: 1
-4. Scatter the feta on top and serve at once.
+3. Pour over the olive oil and vinegar and turn everything gently two or three times.
 time: 1
-keep: Without the dressing, 1 day in the fridge. Dressed, eat it within an hour or two.
-tip: Dress it at the last moment. The salt draws water out of the tomatoes and wilts the lettuce.
+4. Lay the feta on top, whole or in thick slabs. Scatter the oregano over it with a last thread of oil. Serve at once.
+time: 2
+planb: No feta | Use 200 g of another white cheese in brine, such as sirene. Fresh goat's cheese works too, with a pinch more salt.
+keep: Without salt, oil and feta, 1 day in the fridge. Dressed, eat it within an hour or two.
+tip: Serve bread with it. The oil, vinegar and tomato juice at the bottom of the bowl are the best part.
 
 # Tabbouleh
 kind: side
 from: Lebanon
 diet: vegan
-serves: 8
-total: 280
-active: 35
+serves: 6
+total: 65
+active: 30
 level: easy
 source: W | Tabbouleh_I
-also: bulgur, parsley, lemon, mezze, taboulé
-about: Bulgur soaked in lemon juice and olive oil, mixed with parsley, tomatoes and peppers.
-taste: Very lemony, grassy and chewy, moist grains among heaps of green herb
+ref: Tabbouleh, 196 flavors | https://www.196flavors.com/tabbouleh/
+ref: Tabouli salad, The Mediterranean Dish | https://www.themediterraneandish.com/tabouli-salad/
+made: Wikibooks makes a bulgur salad: 180 g of bulgur to one bunch of parsley, with sweet peppers and olives, without mint. Two published recipes turn that round; so does this.
+made: Three bunches of parsley, one of mint, two lemons and 5 spoons of oil for 6 follow 196 flavors. The four tomatoes and four spring onions are The Mediterranean Dish's.
+made: 60 g of bulgur lies between 196 flavors (4 spoons) and The Mediterranean Dish (half a cup). Half an hour of chilling is from the second; Wikibooks takes four hours.
+also: bulgur, parsley, mint, lemon, mezze, taboulé
+about: Finely chopped parsley and mint with tomatoes, a little bulgur, lemon juice and olive oil.
+taste: Very lemony and grassy, juicy tomato and a few chewy grains among heaps of green herb
 feel: fresh, herby, sour
 family: Grain and bean salads
-tools: sieve; Large bowl; saucepan; slotted; juicer; chef; board
-- 180 g | medium bulgur wheat
-- 120 ml | lemon juice | from 3 to 4 lemons
-- 120 ml | olive oil
-- 2 tsp | salt | start with half
+tools: Small bowl; sieve; colander; Large bowl; juicer; chef; board; Clean tea towel
+- 60 g | fine bulgur wheat
+- 4 | tomatoes | ripe and firm, about 450 g
+- 3 bunches | flat-leaf parsley | about 200 g with the stems
+- 1 bunch | fresh mint | small, about 25 g
+- 4 | spring onions
+- 75 ml | lemon juice | from 2 lemons
+- 75 ml | olive oil | extra virgin
+- 1 tsp | salt
 - ¼ tsp | black pepper
-- 3 | ripe tomatoes
-- 1 bunch | parsley | large, about 100 g
-- ½ | green pepper | optional
-- ½ | red pepper | optional
-- 40 g | black olives | sliced, optional
-- 1 pinch | ground nutmeg | optional
-1. Put the bulgur in a large bowl, cover it well with boiling water and leave it for 5 minutes. Drain it in a sieve and press out the water.
-time: 5 wait
-done: The grains are swollen but still firm in the middle. They finish softening in the lemon juice.
-planb: Your bulgur is coarse | Leave it in the boiling water for 20 minutes before you drain it.
-planb: No bulgur, or no wheat | Use 450 g of cooked, cooled quinoa and only 80 ml each of lemon juice and oil.
-2. Stir the lemon juice, olive oil, half the salt and the black pepper into the bulgur. Put it in the fridge while you prepare the rest.
-time: 5
-3. Dip the tomatoes in boiling water for 20 seconds, then in cold water. Slip off the skins, throw away the seeds and chop the flesh finely.
+1. Cover the bulgur with warm water in a small bowl and leave it to swell. Drain it in a sieve and squeeze it out hard with your hand.
+time: 15 wait
+done: The grains are soft with a little bite, and no water runs out any more.
+planb: Your bulgur is coarse | Pour boiling water over it, wait 20 to 25 minutes, then drain and squeeze it.
+planb: No bulgur, or no wheat | Use 150 g of cooked, cooled quinoa.
+2. Meanwhile cut the tomatoes into 5 mm dice and let them drip in a colander.
 time: 8
-heat: high
-4. Wash the parsley and dry it very well. Cut off the thick stems and chop the leaves finely with a sharp knife.
-time: 8
-planb: The parsley turns to mush | It is wet or the knife is blunt. Dry it in a towel, gather it tightly and slice it once, without going back over it.
-5. Chop the green and red pepper finely. Mix the peppers, parsley, tomatoes, olives and nutmeg into the bulgur.
-time: 6
-6. Cover and chill for at least 4 hours. Stir, taste, and add the rest of the salt if it needs it.
-time: 240 wait
-planb: You have only an hour | Soak the bulgur for 15 minutes in step 1 so that it is already soft, then chill the salad for 30 minutes.
-keep: 2 days in the fridge. Stir it before serving.
-tip: Fresh mint is not in this version, but a small handful, chopped, suits it.
+3. Wash the parsley and mint and dry them very well in a towel. Cut off the thick stems and chop the leaves finely with a sharp knife.
+time: 15
+planb: The parsley turns to mush | It is wet or the knife is blunt. Dry it again, gather it tightly and slice it once, without going back over it.
+4. Slice the spring onions finely. Mix the parsley, mint, tomatoes, spring onions and bulgur in a large bowl.
+time: 4
+5. Pour over the lemon juice and olive oil, add the salt and pepper, and turn everything gently.
+time: 2
+6. Cover and chill for 30 minutes. Stir and taste: it should be clearly sour.
+time: 30 wait
+planb: Water gathers in the bowl | Tip it off, and add 1 tbsp each of lemon juice and oil before you serve.
+keep: 1 day in the fridge. It gives water and turns darker after that.
+tip: Serve it with leaves of romaine lettuce to scoop it up.
 
 # Fattoush
 kind: side
 from: Lebanon
 diet: vegan
 serves: 6
-total: 45
-active: 30
+total: 35
+active: 27
 level: easy
 source: W | Fattoush
+ref: Lebanese fattoush salad, RecipeTin Eats | https://www.recipetineats.com/lebanese-fattoush-salad/
+ref: Fattoush salad, 196 flavors | https://www.196flavors.com/lebanon-fattoush-salad/
+ref: Fattoush salad with crispy sumac pita, The Mediterranean Dish | https://www.themediterraneandish.com/fattoush-salad/
+made: Wikibooks thickens water with cornflour for a dressing without oil. All three published recipes use olive oil; 80 ml with 1 tbsp of pomegranate molasses is The Mediterranean Dish's.
+made: Lettuce, cucumber, tomatoes, spring onions, pepper, purslane, rocket, herbs, sumac and four pitas follow Wikibooks.
+made: Wikibooks only says to toast the bread. Oiling the pieces and baking them follow RecipeTin Eats, at the 200 °C of 196 flavors.
 also: sumac, pita, purslane, lemon, mezze, bread salad
-about: Lettuce, cucumber, tomato and herbs in a lemon and sumac dressing, with crisp pita.
+about: Lettuce, cucumber, tomato and herbs in lemon, sumac and olive oil, with crisp pita.
 taste: Crackling bread shards among cool greens, tart like sour plum and mint
 feel: fresh, sour, crisp
 family: Green salads
-tools: Small saucepan; whisk; sheet; Large bowl; Salad spinner; chef; board
-== Dressing
-- 120 ml | water
-- 1 tsp | cornflour
-- 80 ml | lemon juice | from 2 to 3 lemons
-- 2 cloves | garlic | finely chopped
-- 2 tsp | ground sumac
-- ½ tsp | salt
-- ¼ tsp | black pepper
-== Salad
+tools: sheet; Small bowl; whisk; Large bowl; Salad spinner; juicer; chef; board
 - 4 | pita breads
+- 3 tbsp | olive oil | for the bread
+== Dressing
+- 60 ml | lemon juice | from 1 to 2 lemons
+- 1 tbsp | pomegranate molasses
+- 2 cloves | garlic | crushed
+- 2 tsp | ground sumac
+- 1 tsp | salt
+- ¼ tsp | black pepper
+- 80 ml | olive oil | extra virgin
+== Salad
 - 1 | romaine lettuce | in bite-size pieces
 - 1 | cucumber | diced
 - 2 | large tomatoes | diced
@@ -8327,26 +8630,25 @@ tools: Small saucepan; whisk; sheet; Large bowl; Salad spinner; chef; board
 - 140 g | rocket
 - 4 tbsp | flat parsley | chopped
 - 4 tbsp | fresh mint | chopped
-1. Whisk the water and cornflour in a small saucepan while cold, then heat, whisking all the time, until it thickens.
-time: 4
-heat: medium-high
-done: The liquid turns from cloudy to clear and is slightly syrupy.
-planb: It has lumps | Pour it through a small sieve while it is hot. Next time mix the cornflour in while the water is cold.
-2. Take the pan off the heat. Stir in the lemon juice, garlic, sumac, salt and pepper. Chill the dressing for at least 20 minutes. Meanwhile, heat the oven to 200 °C.
-time: 20 wait
-planb: No sumac | Use the grated zest of 1 lemon and 1 tbsp more lemon juice. You lose the red colour, not the sourness.
-3. Split the pita breads, lay them on a baking sheet and bake until crisp. Let them cool, then break them into pieces.
-time: 9 wait
+1. Heat the oven to 200 °C. Split the pita breads, cut them into 3 cm pieces and toss them on a baking sheet with the 3 tbsp of olive oil and a pinch of salt.
+time: 5
 heat: oven 200 °C
-done: They are golden and snap when you bend them.
-planb: No oven | Toast the pita in a toaster or a dry frying pan over medium heat, 2 to 3 minutes on each side.
+2. Bake the pita until crisp and let it cool on the sheet.
+time: 8 wait
+heat: oven 200 °C
+done: The pieces are golden and snap when you bend them.
+planb: No oven | Fry the pieces with the oil in a wide pan over medium heat for 4 minutes, tossing them all the time.
+3. Whisk the lemon juice, pomegranate molasses, garlic, sumac, salt and pepper in a small bowl. Whisk in the olive oil.
+time: 4
+planb: No pomegranate molasses | Use 1 tbsp more lemon juice and 1 tsp of sugar.
+planb: No sumac | Use the grated zest of 1 lemon and 1 tbsp more lemon juice. You lose the red colour, not the sourness.
 4. Put the lettuce, cucumber, tomatoes, spring onions, green pepper, purslane, rocket, parsley and mint in a large bowl.
 time: 15
 planb: No purslane | Use 40 g of watercress, or more rocket and parsley.
 5. Pour the dressing over and toss well. Add the pita, toss once more and serve at once.
 time: 2
 keep: Dressing 3 days in the fridge, pita 3 days in a closed box. Once mixed, eat it straight away.
-tip: Dry the leaves well. This dressing has no oil, so any water left on them thins it.
+tip: Dry the leaves well, or the dressing slides off. A few thin slices of radish are good in it.
 
 # Coleslaw
 kind: side
@@ -8357,6 +8659,9 @@ total: 35
 active: 15
 level: easy
 source: W | Coleslaw_I
+made: Cabbage, red onion, 4 spoons of mayonnaise and the wait of 20 minutes, better 2 hours, follow Wikibooks. Of its 50 to 100 ml of vinegar this takes the least.
+made: Wikibooks has no salt. The teaspoon, and squeezing it into the cabbage, are Claude's; for 1 kg of raw cabbage less would taste flat.
+made: As a dressing without mayonnaise Wikibooks pours on 200 ml of oil. The plan B has 80 ml and mustard.
 also: cabbage, mayonnaise, barbecue, raw, chou
 about: Shredded white cabbage and red onion in mayonnaise and cider vinegar.
 taste: Squeaky-crisp shreds in a light, creamy, vinegary coat, mildly sweet
@@ -8365,7 +8670,7 @@ family: Slaws
 tools: Large bowl; Small bowl; mandoline; chef; board
 - 1 | white cabbage | small, about 900 g
 - 1 | red onion | thinly sliced
-- ½ tsp | salt
+- 1 tsp | salt
 - 4 tbsp | mayonnaise
 - 50 ml | cider vinegar
 - | black pepper
@@ -8395,6 +8700,9 @@ total: 60
 active: 40
 level: easy
 source: W | German_Potato_Salad
+made: Potatoes, bacon, stock, vinegar, oil, Riesling, mustard, sugar and the 20 minutes on low heat follow Wikibooks.
+made: Wikibooks boils the slices for 17 minutes. Slices of 5 mm are tender after 8 to 10, and fall apart after that.
+made: Wikibooks cooks the bacon and mayonnaise in the sauce. Here both go in at the end, so that the bacon stays crisp and the mayonnaise does not split.
 also: bacon, mustard, cider vinegar, warm salad, potatoes
 about: Warm sliced potatoes in a sweet and sour sauce with bacon, mustard and vinegar.
 taste: Warm, soft slices soaked in smoky, mustardy, sweet-sour dressing
@@ -8449,6 +8757,8 @@ total: 50
 active: 15
 level: easy
 source: W | Waldorf_Salad
+made: All amounts, the 5 minutes for the raisins and the half hour in the fridge are those of Wikibooks, and so is the version with grapes.
+made: Added by Claude: toasting the walnuts, the swaps for lemon, and yoghurt in place of half the mayonnaise.
 also: apple, walnuts, celery, raisins, mayonnaise
 about: Apples, celery, walnuts and raisins in a light mayonnaise, on lettuce leaves with cherries.
 taste: Sweet, juicy crunch with waxy-bitter nuts and a soft creamy coating
@@ -8493,6 +8803,9 @@ total: 60
 active: 20
 level: easy
 source: W | Shopska_Salata_(Tomato,_Cucumber,_and_Bell_Pepper_Salad)
+made: Tomatoes, cucumbers, peppers, parsley, onion and 225 g of white cheese follow Wikibooks, which takes the peppers roasted or raw.
+made: Wikibooks gives oil, vinegar and salt without amounts: 3 tablespoons, 1 tablespoon and ½ teaspoon are Claude's.
+made: Roasting at 230 °C for 25 minutes and loosening the skins under a plate were added by Claude, as Wikibooks does not say how.
 also: tomato, cucumber, sirene, feta, roasted peppers
 about: Diced tomatoes, cucumbers and roasted peppers under a layer of grated white cheese.
 taste: Cool, sweet charred peppers and juicy chunks under snowy, tangy salt
@@ -8536,6 +8849,9 @@ total: 90
 active: 35
 level: easy
 source: W | Potato_Gratin
+made: Potatoes in 3 mm slices, garlic, lemon zest, 85 g of Gruyère, 200 °C and nutmeg grated over at the table follow Wikibooks.
+made: Wikibooks also allows low-fat crème fraîche. It is left out here, because it splits in the oven.
+made: The teaspoon of salt, up to 10 minutes more than Wikibooks's 40 in the oven and the 10 minutes of rest are Claude's.
 also: dauphinois, cream, Gruyère, garlic, pommes de terre
 about: Thin potato slices baked in garlic cream with lemon zest under a Gruyère crust.
 taste: Molten, garlicky cream between tender slices, nutty brown cheese on top
@@ -8584,6 +8900,9 @@ total: 45
 active: 30
 level: easy
 source: P | creamy-mashed-potatoes
+made: 1 kg of potatoes, 200 ml each of milk and mayonnaise, 100 g of cheese and 12 slices of bacon follow Public Domain Recipes.
+made: Butter, garlic powder and pepper have no amounts there: 30 g, ½ and ¼ teaspoon are Claude's.
+made: Pieces of 4 cm are soft after 15 to 20 minutes; Public Domain Recipes boils for 20 to 30. It also allows a blender, which makes mash gluey.
 also: bacon, cheese, mayonnaise, spring onions, purée, creamy
 about: Potatoes mashed with warm milk and mayonnaise, then mixed with cheese and fried bacon.
 taste: Lumpy, fluffy and indulgent, with smoky crisp bits and sharp cheese
@@ -8636,6 +8955,9 @@ total: 115
 active: 30
 level: easy
 source: W | Crispy_Roast_Potatoes
+made: Parboiled cubes, 180 ml of olive oil, the herbs, garlic powder, the coat of flour and the hour of drying follow Wikibooks.
+made: Wikibooks roasts at 260 °C for 15 to 20 minutes. This takes 240 °C and 20 to 25, since many ovens stop there and olive oil smokes less.
+made: Wikibooks gives flour and salt without amounts. 60 g and 1½ teaspoons are Claude's.
 also: oven, garlic, Italian herbs, roasted, pommes de terre
 about: Parboiled potato cubes, floured, dried, then roasted very hot with garlic and herbs.
 taste: Shatteringly crunchy cubes with floury centres and a garlicky herb crust
@@ -8684,6 +9006,9 @@ total: 65
 active: 40
 level: easy
 source: W | Colcannon
+made: Potatoes, cabbage, leeks, cream, 125 g of butter and Gouda are the amounts of Wikibooks, which calls the Gouda an innovation you may leave out.
+made: Wikibooks heats the oven to two thirds of its power. The 180 °C is Claude's reading of that.
+made: Mace and paprika have no amounts in Wikibooks; ¼ teaspoon of each is Claude's.
 also: mashed potatoes, cabbage, leek, Gouda, St Patrick's Day
 about: Mashed potato with cabbage, leeks, cream and plenty of butter, baked under Gouda.
 taste: Buttery, soft mash with sweet greens beneath a chewy, nutty cheese lid
@@ -8737,6 +9062,8 @@ total: 175
 active: 30
 level: easy
 source: W | Danish_Braised_Cabbage_(R%C3%B8dk%C3%A5l)
+made: Cabbage, butter, vinegar, sugar and salt follow Wikibooks. So do the quick version of 20 minutes and the covered pot in the oven at 160 °C.
+made: Wikibooks simmers for 2 to 3 hours without a word about the lid. The closed lid, stirring every 20 minutes and the splash of water are Claude's.
 also: Christmas, sweet and sour, chou rouge, vinegar, make ahead
 about: Red cabbage cooked slowly with butter, vinegar and sugar until soft, sweet and sour.
 taste: Silky-soft purple shreds, tangy like pickle and sweet like jam
@@ -8783,6 +9110,8 @@ total: 20
 active: 10
 level: easy
 source: H | vegetable_dish/凉拌黄瓜
+made: Cucumber, vinegar, soy sauce, sesame oil and the 15 minutes in sugar are HowToCook's amounts for two people.
+made: HowToCook takes 6 cloves of raw garlic for two. Here it is 4 to 6, as they differ a lot in size and bite.
 also: cold dish, garlic, vinegar, sesame oil, concombre
 about: Crushed cucumber with garlic, vinegar, soy sauce and sesame oil, served cold.
 taste: Cold, snappy, split chunks in a biting garlic and vinegar slick
@@ -8824,6 +9153,8 @@ total: 20
 active: 20
 level: medium
 source: H | vegetable_dish/酸辣土豆丝
+made: Potatoes, peppers, garlic, chillies, soy sauce, vinegar, salt and the 10 seconds in boiling water follow HowToCook. Its one portion is a side for two here.
+made: HowToCook stir-fries until the potatoes change colour, without a time. The 2 minutes and the 2 mm thickness are Claude's.
 also: stir-fry, vinegar, dried chilli, julienne, potato
 about: Fine potato matchsticks stir-fried fast with peppers, dried chillies and black vinegar, still crunchy.
 taste: Crunchy threads, nothing like soft potato, tart and tingling with chilli
@@ -8874,6 +9205,8 @@ total: 15
 active: 15
 level: easy
 source: H | vegetable_dish/蒜蓉西兰花
+made: All amounts, the litre of water, the 2 to 3 minutes of boiling and the garlic fried on low heat follow HowToCook.
+made: Added by Claude: using the peeled stem, steaming as another way, and cornflour to thicken the sauce when there is no oyster sauce.
 also: oyster sauce, stir-fry, quick, greens, brocoli
 about: Blanched broccoli under a hot sauce of fried garlic, soy sauce and oyster sauce.
 taste: Juicy green bite under mellow fried garlic and a salty-sweet drizzle
@@ -8917,6 +9250,10 @@ total: 25
 active: 25
 level: easy
 source: P | refried-beans
+ref: Refried beans, Pati Jinich | https://patijinich.com/refried_beans/
+ref: Classic Mexican fried beans, Rick Bayless | https://www.rickbayless.com/recipe/classic-mexican-fried-beans/
+made: Beans, onion, garlic, butter and the frying times follow Public Domain Recipes. It names cumin, paprika and salt without amounts; those are Claude's.
+made: Pati Jinich and Rick Bayless use no butter, cumin or paprika, only oil, or lard for Bayless. Their plainer way is the plan B in step 2.
 also: pinto beans, tortilla chips, totopos, cumin, dip, tacos
 about: Canned beans mashed and fried in butter with onion, garlic, cumin and paprika.
 taste: Smooth, buttery, earthy paste with a warm cumin note, scooped on crunch
@@ -8938,6 +9275,7 @@ time: 1
 time: 3
 heat: medium
 done: The onion is soft and see-through.
+planb: Plainer, without the spices | Fry ½ onion in 2 tbsp of oil or lard for 10 minutes until deep golden, then the garlic for 1 minute. Leave out butter, cumin and paprika and go on with step 4.
 3. Stir in the cumin, paprika and salt. Fry gently for 3 to 5 minutes, stirring.
 time: 4
 heat: low
@@ -8967,32 +9305,37 @@ total: 25
 active: 25
 level: medium
 source: W | Tostones_(Fried_Plantains)
+ref: Tostones, Dominican Cooking | https://www.dominicancooking.com/tostones
+ref: Patacones or tostones, Laylita | https://www.laylita.com/recipes/patacones-or-tostones/
+made: Wikibooks fries slices of ripe plantain once, for a minute on each side. That gives soft, sweet slices, not tostones, so two published recipes lead here.
+made: Slices of 2.5 cm, 5 minutes in oil, pressing to 5 mm and a second frying follow Dominican Cooking.
+made: 175 °C for the first frying, 190 °C and 1 to 2 minutes a side for the second are Laylita's.
 also: patacones, banane plantain, Caribbean, twice fried, snack
 about: Green plantain slices fried, pressed flat, then fried again until crisp.
 taste: Starchy, barely sweet golden coins, crunchy and salted, dense inside
 feel: crisp, salty
-family: Fried fish
-tools: frying; tongs; spatula; paring; board; Kitchen paper; Baking paper
+family: Chaat and fritters
+tools: frying; tongs; thermo; paring; board; Kitchen paper; Baking paper
 - 1 | large green plantain
-- 150 ml | olive oil | or any frying oil, about 5 mm deep in a small pan
+- 150 ml | vegetable oil | groundnut or sunflower, about 5 mm deep in a small pan
 - ¼ tsp | salt
-1. Cut off the ends of the plantain. Slit the skin from end to end, only skin-deep, and lever it off with your thumb. Cut the plantain into slices 2 to 3 cm thick.
+1. Cut off the ends of the plantain. Slit the skin from end to end, only skin-deep, and lever it off with your thumb. Cut the plantain into slices 2.5 cm thick.
 time: 5
 planb: The skin will not come off | Soak the slit plantain in warm water for 5 minutes, then push the skin off under water. Dry it well.
 planb: Only a ripe, yellow plantain | Slice it 1 cm thick and fry it once, over medium-low heat, 2 minutes on each side. This gives soft, sweet maduros.
-2. Heat the olive oil in a small, heavy frying pan. Never leave it alone. If it smokes, take it off the heat.
+2. Heat the oil to 175 °C in a small, heavy frying pan. Never leave it alone. If it smokes, take it off the heat.
 time: 4
 heat: medium
-done: A crumb of plantain sizzles at once, without browning straight away (about 165 °C).
-3. Lay the slices in the oil without crowding. Fry them for about 3 minutes on each side, then drain them on kitchen paper.
-time: 6
+planb: No thermometer | Dip in the end of a slice. It should sizzle at once, but not brown within 30 seconds.
+3. Lay in the slices without crowding and turn them once. Then drain them on kitchen paper.
+time: 5
 heat: medium
-done: They are pale gold and a fork goes in.
-4. Lay each slice between two pieces of baking paper and press it with the bottom of a small pan until about 7 mm thick.
+done: They are yellow, not brown, and a fork goes in.
+4. Lay each slice between two pieces of baking paper while it is warm, and press it with the bottom of a small pan until 5 mm thick.
 time: 3
 planb: The slices crack and crumble | They are undercooked or too cold. Fry them for 1 minute more and press them while they are hot.
-5. Fry the flattened slices again for 1 to 2 minutes on each side. Lower them away from you, as the oil spits.
-time: 3
+5. Heat the oil to 190 °C. Fry the flattened slices for 1 to 2 minutes on each side. Lower them away from you, as the oil spits.
+time: 4
 heat: medium-high
 done: They are golden, crisp, and sound dry when you tap them.
 6. Drain on fresh kitchen paper, sprinkle with the salt and serve at once.
@@ -9010,6 +9353,9 @@ total: 65
 active: 30
 level: easy
 source: W | Huancayo_Potatoes_in_Cream_Sauce_(Papas_a_la_Huanca%C3%ADna)
+made: The sauce is that of Wikibooks: 450 g of cheese, 4 ají amarillo, 240 ml of evaporated milk, 120 ml of oil, garlic, 8 crackers and mustard.
+made: Wikibooks peels the potatoes before boiling. Here they cook in their skins, so that they stay dry and firm. The 1.5 kg for its 10 potatoes is Claude's.
+made: Softening the chillies in oil first, in the tip, is not in Wikibooks, which blends them raw.
 also: aji amarillo, yellow chilli, feta, cold starter, eggs, pommes de terre
 about: Cooled boiled potatoes under a blended sauce of cheese, yellow chilli and evaporated milk.
 taste: Cool, waxy slices under a tangy, yellow, gently hot cheese cream
@@ -9053,12 +9399,18 @@ tip: For a rounder, less raw taste, soften the chillies and garlic in 1 tbsp of 
 # Spaghetti alla carbonara
 kind: pasta-rice
 from: Italy
+region: Lazio
 diet: none
 serves: 6
 total: 35
 active: 25
 level: medium
 source: W | Spaghetti_alla_Carbonara
+ref: Spaghetti alla carbonara, Cucchiaio d'Argento | https://www.cucchiaio.it/ricetta/ricetta-spaghetti-carbonara/
+ref: Traditional carbonara, GialloZafferano | https://www.giallozafferano.com/recipes/Traditional-carbonara.html
+made: Spaghetti, guanciale, both cheeses, pepper and yolks thinned with 120 ml of pasta water follow Wikibooks.
+made: Wikibooks fries the guanciale in 3 spoons of olive oil. Both Italian pages add none, since it swims in its own fat, so the oil is gone.
+made: Wikibooks has 5 yolks for 450 g of spaghetti. 7 is the proportion of Cucchiaio d'Argento, 5 for 320 g.
 also: pasta, pancetta, bacon, eggs, Rome
 about: Spaghetti in a glossy sauce of egg yolk, hard cheese and pepper, with cured pork.
 taste: Silky, eggy coating on chewy strands, salty pork crunch and black pepper
@@ -9069,20 +9421,20 @@ tools: pot; frying; bowl; whisk; grater; tongs; colander; chef; board
 - 250 g | guanciale | or pancetta
 - 70 g | pecorino romano | finely grated
 - 70 g | parmesan | finely grated
-- 3 tbsp | olive oil
 - 450 g | spaghetti
-- 5 | egg yolks
-- 2 tsp | black pepper | freshly ground
+- 7 | egg yolks
+- 1.5 tsp | black pepper | freshly ground
 1. Bring 5 litres of water to a boil in the large pot with the salt.
 time: 12 wait
 heat: high
 2. Cut the guanciale into strips 1 cm thick and 2 to 3 cm long. Grate the pecorino and the parmesan.
 time: 8
 planb: No guanciale or pancetta | Use the same weight of thick unsmoked bacon. If only smoked bacon is on sale, boil it for 1 minute first and dry it.
-3. Fry the guanciale in the olive oil in your widest frying pan. Stir now and then, and turn the heat down if it browns fast.
+3. Put the guanciale in your widest frying pan, cold and without oil, and let it melt slowly. Stir now and then, and turn the heat down if it browns fast.
 time: 10
 heat: medium
 done: Most of the white fat has melted, and the pieces are pale gold and still chewy.
+planb: Lean pancetta or bacon | It gives little fat. Start it in 1 tbsp of olive oil.
 4. Meanwhile boil the spaghetti for 1 minute less than the packet says, about 9 minutes. Scoop out 300 ml of the cooking water, then drain.
 time: 9 wait
 heat: high
@@ -9162,6 +9514,9 @@ total: 25
 active: 15
 level: easy
 source: P | aglio-e-olio
+made: Spaghetti, 120 ml of olive oil, garlic, ¼ teaspoon of chilli and tossing hard with pasta water follow Public Domain Recipes.
+made: Public Domain Recipes heats the pan before the garlic goes in. Here garlic and oil start cold, which gives you minutes instead of seconds before it burns.
+made: Its bunch of parsley was set at 30 g, and the salt for the water was added, by Claude.
 also: garlic, olive oil, chilli, parsley, quick
 about: Spaghetti with garlic slowly fried in olive oil, chilli flakes and parsley.
 taste: Slippery, firm strands with mellow golden garlic, fruity oil and a nip
@@ -9203,12 +9558,15 @@ tip: Take the garlic no further than pale gold. It goes on cooking in the hot oi
 # Spaghetti all'amatriciana
 kind: pasta-rice
 from: Italy
+region: Lazio
 diet: none
 serves: 4
 total: 35
 active: 20
 level: easy
 source: P | spaghetti-all-amatriciana
+made: All amounts, chilli fried with the guanciale, wine boiled off and 15 minutes for the sauce follow Public Domain Recipes.
+made: Added by Claude: one red chilli where the collection leaves the number open, and spaghetti that finishes its last minute in the sauce with pasta water.
 also: tomato, bacon, pecorino, chilli, Rome
 about: Spaghetti in a tomato sauce with cured pork, chilli, white wine and pecorino.
 taste: Bright, porky tomato with a salty cheese edge and lively heat
@@ -9260,6 +9618,9 @@ total: 45
 active: 30
 level: easy
 source: W | Spaghetti_alla_Puttanesca
+made: Tomatoes, garlic, olives, capers, butter, oil and spaghetti follow Wikibooks, which calls this the version from Lazio, with anchovies. In Naples they are left out, it says.
+made: Wikibooks takes 115 g of unsalted anchovies. Fillets from a tin are salted, so 60 g are enough, and the sauce is salted only after tasting.
+made: Wikibooks gives no time for the sauce. The 15 minutes are Claude's.
 also: tomato, olives, capers, anchovy, chilli
 about: Spaghetti in a sharp tomato sauce with anchovies, black olives and capers.
 taste: Briny, punchy and tart, with salty fish melted into red sauce
@@ -9305,12 +9666,16 @@ tip: Italians serve this without grated cheese.
 # Pasta alla Norma
 kind: pasta-rice
 from: Italy
+region: Sicilia
 diet: vegan
 serves: 4
 total: 60
 active: 25
 level: easy
 source: P | pasta-alla-norma
+made: Aubergines cut like zebras, 100 ml of oil, tomatoes, garlic, chilli, oregano and roasting until dark brown follow Public Domain Recipes.
+made: It gives the oven as 220 °C fan and as gas mark 7, which do not agree. This takes 220 °C without fan and its longer time, 35 minutes.
+made: The 22 minutes for the sauce are Claude's; the collection only says until thick.
 also: aubergine, eggplant, tomato, basil, Sicily, spaghetti
 about: Spaghetti with dark roasted aubergine in a garlic and chilli tomato sauce.
 taste: Creamy roasted eggplant, sweet-tart tomato and a peppery-leaf, chilli lift
@@ -9364,6 +9729,11 @@ total: 140
 active: 65
 level: medium
 source: W | Traditional_Lasagne
+ref: Lasagna, RecipeTin Eats | https://www.recipetineats.com/lasagna/
+ref: Béchamel sauce, GialloZafferano | https://www.giallozafferano.com/recipes/bechamel-sauce.html
+made: Beef, vegetables, wine, tomatoes, herbs, 190 °C and 45 minutes in the oven follow Wikibooks.
+made: Wikibooks asks for 850 ml of béchamel without a recipe. 60 g each of butter and flour are close to RecipeTin Eats; GialloZafferano makes it thicker.
+made: Wikibooks has 1 tsp of salt for the whole dish; ½ tsp more now goes into the béchamel. The 50 g of parmesan and 15 minutes of rest are Claude's.
 also: beef, bechamel, tomato, pasta bake, lasagna
 about: Pasta sheets layered with beef and red wine sauce, bechamel and parmesan, then baked.
 taste: Thick, soft layers of meaty tomato and white sauce with browned corners
@@ -9381,7 +9751,7 @@ tools: dutch; saucepan; dish; whisk; chef; board; grater; spatula
 - ½ tsp | sugar
 - 12 leaves | basil | torn
 - ½ tsp | dried oregano
-- 1 tsp | salt
+- 1.5 tsp | salt
 - ¼ tsp | black pepper
 - 12 to 15 | dried lasagne sheets | the kind that needs no boiling
 - 50 g | parmesan | finely grated
@@ -9403,12 +9773,12 @@ planb: No red wine | Use 200 ml of beef stock and 1 tbsp of red wine vinegar.
 4. Stir in the tomatoes and the sugar. Cover and simmer.
 time: 20 wait
 heat: low
-5. Meanwhile make the bechamel. Melt the butter, stir in the flour for 2 minutes, then whisk in the milk little by little. Simmer, whisking, until it thickens. Add a pinch of salt.
+5. Meanwhile make the bechamel. Melt the butter, stir in the flour for 2 minutes, then whisk in the milk little by little. Simmer, whisking, until it thickens. Add ½ tsp of the salt.
 time: 12
 heat: medium
 done: It coats a spoon, and a finger leaves a clear line.
 planb: Bechamel goes lumpy | Take it off the heat and whisk hard, or push it through a sieve. Then warm it again.
-6. Heat the oven to 190 °C. Stir the basil, oregano, salt and pepper into the meat sauce.
+6. Heat the oven to 190 °C. Stir the basil, oregano, pepper and the rest of the salt into the meat sauce.
 time: 1
 7. In a deep dish of about 30 x 20 cm, layer a little meat sauce, pasta sheets, more meat sauce, then bechamel. Repeat until the meat is used up. Finish with sheets, bechamel and parmesan.
 time: 10
@@ -9499,6 +9869,8 @@ total: 75
 active: 35
 level: easy
 source: W | Macaroni_and_Cheese_(Baked)
+made: All amounts, the 10 minutes of simmering, 180 °C for 30 minutes and the 10 minutes of rest follow Wikibooks.
+made: Wikibooks boils the macaroni until al dente. Here it is 2 minutes less than on the packet, because it goes on softening in the oven.
 also: mac and cheese, cheddar, pasta bake, comfort food
 about: Macaroni in a cheddar sauce with mustard and paprika, baked under buttered crumbs.
 taste: Gooey, sharp, cheesy tubes under a toasty, crackling crumb
@@ -9560,6 +9932,8 @@ total: 220
 active: 25
 level: easy
 source: W | Pasta_and_Bean_Soup_(Pasta_e_Fagioli)
+made: Beans, 240 ml of olive oil, one clove of garlic, pasta and leaving out tomatoes follow Wikibooks, and so do both ways of soaking.
+made: Added by Claude: 2 teaspoons of salt, where Wikibooks gives no amount, and 10 minutes of hard boiling, which dried beans need to be safe.
 also: white beans, macaroni, stew, chilli, olive oil
 about: White beans simmered soft in olive oil and bay, thickened with small pasta and chilli.
 taste: Stodgy, soothing and porridge-thick, mild beans with a chilli prickle
@@ -9603,12 +9977,18 @@ keep: 3 days in the fridge. The pasta drinks the liquid, so add water when you r
 # Spaghetti with clams (Spaghetti alle vongole)
 kind: pasta-rice
 from: Italy
+region: Campania
 diet: none
 serves: 4
 total: 60
 active: 25
 level: medium
 source: W | Spaghetti_with_Clams_in_White_Wine_Sauce
+ref: Spaghetti alle vongole, Great Italian Chefs | https://www.greatitalianchefs.com/recipes/spaghetti-alle-vongole-recipe
+ref: Spaghetti with clams, GialloZafferano | https://www.giallozafferano.com/recipes/spaghetti-with-clams.html
+made: Wikibooks has 225 g of clams for 6 people and no amount of spaghetti. 1 kg of clams and 350 g of spaghetti are from Great Italian Chefs.
+made: Garlic, chilli, parsley, wine, lemon and lime zest and butter are from Wikibooks, which calls this an Americanized version. The one from Naples has no butter or wine, it says.
+made: Wikibooks uses half of the clam liquid. GialloZafferano finishes the spaghetti in all of it, and so does this.
 also: seafood, white wine, garlic, Naples, linguine
 about: Clams steamed open in white wine, tossed with spaghetti, garlic, chilli, lemon and butter.
 taste: Sea-sweet, garlicky juices on firm strands, zippy with lemon and wine
@@ -9621,7 +10001,7 @@ tools: pot; saucepan; frying; sieve; colander; grater; chef; board; Large bowl
 - 20 g | flat-leaf parsley | chopped
 - 1 | lemon | finely grated zest
 - ½ | lime | finely grated zest
-- 400 g | spaghetti
+- 350 g | spaghetti
 - 120 ml | dry white wine
 - 4 tbsp | olive oil
 - ¼ tsp | chilli flakes
@@ -9640,20 +10020,21 @@ planb: Some clams stay shut | Give them 2 minutes more on their own. Throw away 
 4. Lift the clams into a bowl. Pour the wine through a fine sieve to catch the sand, and keep it.
 time: 2
 planb: No fine sieve | Let the liquid stand for 5 minutes, then pour it off slowly and leave the last spoonful with the sand.
-5. Boil the spaghetti for 1 minute less than the packet says, about 9 minutes, and drain.
-time: 9 wait
+5. Boil the spaghetti for 2 minutes less than the packet says, about 8 minutes. Keep 150 ml of the water and drain.
+time: 8 wait
 heat: high
 6. Meanwhile warm the olive oil in a wide frying pan. Fry the garlic, chilli flakes, half of the parsley and the lemon and lime zest.
 time: 2
 heat: low
 done: The garlic smells sweet and is still pale.
-7. Add half of the strained wine and boil it down hard. Add more of it if the sauce looks dry.
+7. Add all of the strained wine and boil it down hard.
 time: 3
 heat: high
 done: The liquid is reduced by half and slightly cloudy.
-8. Toss the spaghetti in the pan with the butter until it shines. Fold in the clams gently, warm for 1 minute, and scatter with the rest of the parsley.
-time: 2
+8. Toss the spaghetti in the pan until it has drunk most of the liquid. Stir in the butter, fold in the clams gently, warm for 1 minute, and scatter with the rest of the parsley.
+time: 3
 heat: medium
+done: The strands are just firm and shiny. If they look dry, add a splash of the kept water.
 tip: Taste before you add salt. The clam liquid is as salty as the sea.
 
 # Fresh egg pasta (Pasta all'uovo)
@@ -9665,6 +10046,9 @@ total: 100
 active: 55
 level: medium
 source: W | Fresh_Egg_Pasta_(Pasta_Fresca_All%27uovo)
+made: 300 g of flour, 3 eggs, salt, oil, 10 minutes of kneading, 30 minutes in the fridge and rolling by hand follow Wikibooks.
+made: Wikibooks boils fresh pasta for 5 to 10 minutes. Strips of 1 mm are done after 2 to 3.
+made: The weight of the eggs in the tip is Claude's: 160 g for 300 g of flour gives a dough that neither sticks nor crumbles.
 also: tagliatelle, fettuccine, homemade, dough, lasagne sheets
 about: Flour and egg dough, rolled thin and cut into tagliatelle or lasagne sheets.
 taste: Golden, springy ribbons with an eggy taste and a slightly rough chew
@@ -9705,12 +10089,16 @@ tip: Weigh the eggs: 3 of them without shells should be about 160 g. Bigger eggs
 # Risotto alla milanese
 kind: pasta-rice
 from: Italy
+region: Lombardia
 diet: none
 serves: 4
 total: 45
 active: 40
 level: medium
 source: W | Risotto_alla_Milanese
+made: Saffron, 300 g of rice, wine, 100 g of butter, parmesan and the order of the ladles follow Wikibooks.
+made: Wikibooks counts 6 to 8 people, as a side to osso buco. As a dish of its own this is for 4.
+made: Its 830 to 950 ml of broth became 1 litre, so that the pot does not run dry before the rice is done.
 also: saffron, arborio, parmesan, Milan, rice
 about: Creamy yellow rice with saffron, white wine, butter and parmesan.
 taste: Loose, buttery, saffron-scented grains, honeyed aroma with a firm centre
@@ -9768,6 +10156,9 @@ total: 50
 active: 35
 level: medium
 source: W | Risotto_ai_Funghi
+made: 250 g of rice, 50 g of dried porcini, 240 ml of wine, 500 ml of stock, butter and 100 g of parmesan follow Wikibooks.
+made: Wikibooks soaks the porcini in 200 ml of water. This takes 300 ml, because the rice needs the extra liquid to get done.
+made: Wikibooks stirs in only 2 tablespoons of the parmesan. Here half of it goes into the rice and half on top.
 also: porcini, arborio, parmesan, rice, white wine
 about: Creamy rice cooked in white wine, stock and the soaking water of dried porcini.
 taste: Woodsy, deep, oozing rice with chewy mushroom pieces and salty cheese
@@ -9817,19 +10208,26 @@ keep: 1 day in the fridge, cooled within an hour.
 kind: pasta-rice
 more: starter
 from: Italy
+region: Sicilia
 diet: none
 serves: makes 20
 total: 150
 active: 80
 level: hard
 source: W | Arancini_(Italian_Fried_Rice_Balls)
+ref: Arancini di riso (arancine siciliane), Cucchiaio d'Argento | https://www.cucchiaio.it/ricetta/ricetta-arancini-riso/
+ref: Arancini, GialloZafferano | https://www.giallozafferano.com/recipes/Arancini.html
+made: Rice, mozzarella, parmesan, ham with butter, flour, eggs, crumbs and the tomato sauce follow Wikibooks.
+made: Wikibooks boils the rice and drains it. Both Italian pages let it drink all its liquid, so that it sticks; 1 l for 450 g is Cucchiaio d'Argento's proportion.
+made: Wikibooks gives no oil temperature. GialloZafferano fries at 160 to 170 °C, Cucchiaio d'Argento at 180 to 190; 175 °C lies between.
 also: Sicily, mozzarella, ham, tomato sauce, deep-fried, snack
 about: Crisp breaded rice balls with cheese in the rice and buttery ham in the middle.
 taste: Crackly shell, sticky rice, then a stringy, salty, molten heart
 feel: crisp, savoury, rich
 family: Chaat and fritters
-tools: pot; colander; sheet; deep; slotted; thermo; saucepan; chef; board; Three shallow plates; Kitchen paper
+tools: dutch; sheet; deep; slotted; thermo; saucepan; chef; board; Three shallow plates; Kitchen paper
 - 450 g | arborio rice
+- 1.5 tsp | salt
 - 115 g | mozzarella | chopped small and patted dry
 - 25 g | parmesan | finely grated
 - | black pepper
@@ -9841,17 +10239,18 @@ tools: pot; colander; sheet; deep; slotted; thermo; saucepan; chef; board; Three
 - 160 g | dry breadcrumbs
 - 1.5 l | vegetable oil | for frying
 - 500 ml | tomato sauce (marinara)
-1. Boil the rice in plenty of salted water until soft, and drain it well.
+1. Bring 1 litre of water with the salt to a boil in a heavy pot. Stir in the rice, cover and cook gently until it has drunk all the water. Stir now and then.
 time: 18 wait
-heat: medium-high
-done: No hard heart is left, and the grains stick together.
+heat: low
+done: The pot is dry, no hard heart is left, and the grains stick together.
+planb: Water gone, rice still hard | Add 100 ml of boiling water, cover and wait 4 minutes more.
 2. Mix the mozzarella, parmesan and pepper into the hot rice. Spread it on a baking sheet, no more than 3 cm deep, let it steam off for 15 minutes, then chill it.
 time: 45 wait
 done: Cold, firm and sticky.
 planb: Rice does not hold together | Mix in 1 beaten egg and 2 tbsp of breadcrumbs, and chill it for 20 minutes more.
 3. Mix the ham with the butter for the filling.
 time: 3
-4. Rub your hands with olive oil. Flatten 2 tbsp of rice in your palm, put 1 tsp of ham filling in the middle and close the rice over it. Shape balls the size of a small lemon.
+4. Rub your hands with olive oil. Flatten 3 tbsp of rice, about 75 g, in your palm, put 1 tsp of ham filling in the middle and close the rice over it. Shape balls the size of a small lemon.
 time: 30
 planb: Rice sticks to your hands | Work with wet hands, and rinse them after every third ball.
 5. Put the flour, the beaten eggs and the breadcrumbs on three plates. Roll each ball in flour, then egg, then breadcrumbs.
@@ -9871,17 +10270,21 @@ heat: low
 planb: No tomato sauce | Simmer 1 can (400 g) of chopped tomatoes with 1 crushed clove of garlic and 2 tbsp of olive oil for 15 minutes.
 veggie: Fill them with peas and small cubes of mozzarella, and use a rennet-free hard cheese.
 keep: 2 days in the fridge. Crisp them again for 12 minutes at 200 °C.
-tip: Leftover risotto works even better than boiled rice. Use about 1.2 kg.
+tip: A pinch of saffron in the rice water makes them yellow, as in Sicily. Leftover risotto works too: take about 1.4 kg.
 
 # Paella valenciana
 kind: pasta-rice
 from: Spain
+region: Comunidad Valenciana
 diet: none
 serves: 6
 total: 95
 active: 65
 level: hard
 source: W | Paella_Valenciana
+made: Meat, rice, 2 litres of water, beans, snails, saffron, 20 g of salt and the 18 minutes for the rice follow Wikibooks, which built on the Wikipaella site.
+made: Large haricot beans are hard to find, so butter beans stand in for them. The green peppers and garlic are optional in Wikibooks.
+made: Added by Claude: times for browning and for the tomatoes, and turning a pan that is wider than the ring.
 also: rice, chicken, rabbit, saffron, beans, Valencia
 about: Rice cooked thin and dry in a wide pan with chicken, rabbit, beans and saffron.
 taste: Dry, separate, smoky grains with a toasted bottom and meaty depth
@@ -9943,55 +10346,69 @@ keep: 1 day in the fridge, cooled within an hour. Reheat once, until steaming.
 # Creole jambalaya with chicken
 kind: pasta-rice
 from: United States
+region: Louisiana
 diet: none
-serves: 3
-total: 45
-active: 20
+serves: 4
+total: 65
+active: 30
 level: easy
 source: W | Jambalaya_I
-also: rice, tomato, New Orleans, Louisiana, one-pot, turkey
-about: Rice cooked in one pan with tomatoes, stock, cooked chicken, thyme and cumin.
-taste: Tomatoey, herby rice, moist and loose-knit, with tender bits throughout
-feel: savoury, herby
+ref: Authentic jambalaya, The Daring Gourmet | https://www.daringgourmet.com/jambalaya/
+ref: Jambalaya, RecipeTin Eats | https://www.recipetineats.com/jambalaya-recipe/
+ref: Easy jambalaya, African Bites | https://www.africanbites.com/easy-jambalaya/
+made: Wikibooks stews cooked chicken with celery, tomato and cumin, without onion, green pepper or sausage. All three published recipes have these, so it was rebuilt after them.
+made: Rice, stock, tomatoes, chicken, sausage, vegetables and 25 minutes under the lid follow The Daring Gourmet, with thighs in place of breast.
+made: Tomatoes, celery, thyme, basil and bay leaf are in Wikibooks too. Paprika, cayenne and pepper are measured after RecipeTin Eats.
+also: rice, tomato, smoked sausage, andouille, New Orleans, one-pot
+about: Rice cooked in one pot with chicken, smoked sausage, tomatoes, onion, celery and green pepper.
+taste: Tomatoey, smoky, herby rice, moist and loose, with browned chicken and a warm bite
+feel: savoury, spicy, smoky
 family: Pilaf and biryani
-tools: frying; Lid for the pan; mortar; chef; board
-- ½ tsp | dried savory
-- 1 tsp | dried basil
+tools: dutch; Small bowl; thermo; chef; board
+- 1 tbsp | sweet paprika
 - 1 tsp | dried thyme
-- 1.5 tsp | ground cumin
-- ½ tsp | salt
-- 10 g | butter
-- 1 stalk | celery | finely chopped, about 40 g
-- 1 can (400 g) | tomatoes | chopped, with their juice
-- 125 g | long-grain rice
-- 360 ml | chicken stock
-- 1 | bay leaf
-- 280 g | cooked chicken | or turkey, in bite-size pieces
-- 100 g | canned sliced mushrooms | drained, optional
-1. Grind the savory, basil, thyme, cumin and salt to a fine powder in the mortar.
-time: 3
-planb: No dried savory | Use another ½ tsp of thyme and a small pinch of sage.
-planb: No mortar | Rub the herbs hard between your palms into a bowl, then stir in the cumin and salt.
-2. Melt the butter in a wide pan and soften the celery without letting it brown.
+- 1 tsp | dried basil
+- ¼ to ½ tsp | cayenne pepper
+- ½ tsp | black pepper
+- ¾ tsp | salt
+- 450 g | boneless chicken thighs | in 2.5 cm pieces
+- 30 g | butter
+- 225 g | smoked sausage | andouille, or another firm smoked one, in 6 mm slices
+- 1 | onion | chopped
+- 1 stalk | celery | chopped
+- 1 | green pepper | seeded and diced
+- 3 cloves | garlic | finely chopped
+- 190 g | long-grain rice
+- 1 can (400 g) | chopped tomatoes
+- 480 ml | chicken stock
+- 2 | bay leaves
+- 4 | spring onions | sliced, to serve
+1. Mix the paprika, thyme, basil, cayenne, black pepper and salt in a small bowl. Turn the chicken in half of it.
+time: 5
+2. Melt the butter in a heavy pot and brown the chicken on all sides. Add the sausage and fry until its edges brown.
+time: 9
+heat: medium-high
+done: The chicken is golden outside, and brown bits stick to the bottom.
+planb: No smoked sausage | Use 150 g of smoked bacon in thick strips and ½ tsp of smoked paprika.
+planb: Only cooked chicken | Start with the sausage. Stir 300 g of cooked chicken in for the last 5 minutes of step 5.
+3. Add the onion, celery, green pepper and garlic, and scrape the brown bits loose.
 time: 5
 heat: medium
-3. Stir in the spice powder for 30 seconds. Add the tomatoes with their juice, the rice, stock and bay leaf, and bring to a boil.
+done: The onion is soft and see-through.
+4. Stir in the rest of the spice mix and the rice for 1 minute. Add the tomatoes, stock and bay leaves and bring to a boil.
 time: 5
 heat: medium-high
-4. Stir once, cover and simmer gently. Do not lift the lid.
-time: 17 wait
+5. Cover and simmer gently. Stir once, halfway through.
+time: 25 wait
 heat: low
-5. Stir in the chicken and mushrooms, cover again and heat them through.
-time: 5 wait
-heat: low
-done: The rice is tender, and the chicken is steaming hot, 74 °C in the centre.
-planb: No cooked chicken | Fry 350 g of raw chicken thigh, in 2 cm pieces, for 6 minutes before the celery. Leave it in the pan from then on.
+done: The rice is tender, the liquid is taken up, and the chicken is at 74 °C.
 planb: Rice is done but soupy | Take off the lid and simmer for 3 to 5 minutes, stirring once or twice.
-6. Take it off the heat and let it stand with the lid on. Take out the bay leaf and loosen the rice with a fork.
+planb: Liquid gone, rice still hard | Add 100 ml of hot stock, cover again and give it 5 minutes.
+6. Take it off the heat and let it stand with the lid on. Take out the bay leaves, loosen the rice with a fork and scatter over the spring onions.
 time: 5 wait
-veggie: Use vegetable stock and 1 can (400 g) of kidney beans instead of the chicken.
+veggie: Use vegetable stock, 1 can (400 g) of kidney beans for the chicken and 200 g of smoked tofu for the sausage.
 keep: 2 days in the fridge, cooled within an hour. Reheat once, until steaming.
-tip: For more New Orleans taste, soften half an onion and half a green pepper with the celery.
+tip: With prawns: lay 225 g of peeled raw ones on the rice for the last 10 minutes.
 
 # Nigerian jollof rice with chicken
 kind: pasta-rice
@@ -10002,6 +10419,11 @@ total: 120
 active: 65
 level: medium
 source: W | Nigerian_Jollof_Rice
+ref: Nigerian jollof rice, Chef Lola's Kitchen | https://cheflolaskitchen.com/jollof-rice/
+ref: Jollof rice and chicken, African Bites | https://www.africanbites.com/chicken-jollof-rice/
+made: Tomatoes, peppers, onions, tomato paste, thyme and curry powder follow Wikibooks. Its other spices have no amounts: the ginger is measured after Chef Lola, garlic, crayfish and cinnamon by Claude.
+made: Wikibooks stirs 500 g of rice in 1.4 l of liquid. Chef Lola steams 4 cups in 3 to 4 cups of stock; 600 ml here is in that range.
+made: The chicken is fried in Wikibooks's 300 ml of oil. Only 100 ml stay in the sauce, close to what Chef Lola takes.
 also: tomato, red pepper, Scotch bonnet, one-pot, West Africa, party
 about: Rice cooked in a fried-down purée of tomato, red pepper and chilli, with fried chicken.
 taste: Red-orange, smoky-sweet grains with fierce fruity chilli and crisp-skinned bird
@@ -10047,7 +10469,7 @@ done: The paste has turned from bright red to brick red.
 time: 20
 heat: medium
 done: The sauce is thick and the oil shows on top.
-6. Add 600 ml of the stock, the stock cubes, bay leaves, curry powder, thyme, cinnamon, ginger, garlic and crayfish. Bring to a boil. It should taste a little too salty.
+6. Add 600 ml of the stock, the stock cubes, bay leaves, curry powder, thyme, cinnamon, ginger, garlic, crayfish and the rest of the salt. Bring to a boil. It should taste a little too salty.
 time: 5
 heat: medium-high
 planb: No ground crayfish | Use 1 tbsp of ground dried shrimp, or 1 tbsp of fish sauce.
@@ -10071,6 +10493,11 @@ total: 175
 active: 60
 level: medium
 source: W | Chicken_Biryani
+ref: Chicken biryani, RecipeTin Eats | https://www.recipetineats.com/biryani/
+ref: Chicken biryani, Swasthi's Recipes | https://www.indianhealthyrecipes.com/chicken-biryani-recipe/
+made: Chicken, yoghurt, garlic, ginger, tomato, whole spices, saffron and more than an hour at 150 °C follow Wikibooks.
+made: Wikibooks bakes rice that is already cooked, which turns it to mush. Here it boils for 5 minutes; RecipeTin Eats takes 4, in equally salty water.
+made: Wikibooks counts 2 people for 500 g of chicken and 2 cups of rice. Swasthi's Recipes serves 4 with the same, and so does this.
 also: basmati, saffron, yoghurt, layered rice, spices, Pakistan
 about: Chicken in spiced yoghurt and fried onions, baked under a layer of basmati and saffron.
 taste: Fragrant, separate long grains over juicy, tangy, spiced meat
@@ -10109,7 +10536,7 @@ time: 25
 heat: medium
 done: Even golden brown and sweet, not dark.
 planb: Onions brown unevenly | Add 2 tbsp of water, scrape the pan, and go on over a lower heat.
-5. Heat the oven to 150 °C. Boil the rice in 3 litres of salted water for 5 minutes and drain it. Put the saffron in 2 tbsp of hot water.
+5. Heat the oven to 150 °C. Boil the rice for 5 minutes in 3 litres of water with 2 tbsp of salt, and drain it. Put the saffron in 2 tbsp of hot water.
 time: 15
 heat: high
 done: The grains are soft outside and still hard in the middle.
@@ -10136,6 +10563,9 @@ total: 45
 active: 10
 level: easy
 source: W | Khichdi_(South_Asian_Rice_and_Lentils)
+made: Rice and dal in equal parts, turmeric, 15 minutes of soaking and 5 minutes on low heat after the first whistle follow Wikibooks.
+made: Wikibooks measures with a teacup, taken as 100 g here. The 800 ml of water are within its 3 to 4 cups.
+made: The teaspoon of salt, the version without a pressure cooker and the cumin fried in ghee are Claude's.
 also: rice, lentils, moong dal, turmeric, pressure cooker, Gujarat
 about: Rice and split lentils cooked to a soft, golden porridge with turmeric.
 taste: Soft, plain, buttery mush that is mild, warm and easy to swallow
@@ -10176,6 +10606,11 @@ total: 30
 active: 30
 level: easy
 source: W | Nasi_Goreng_(Indonesian_Fried_Rice)
+ref: Nasi goreng, RecipeTin Eats | https://www.recipetineats.com/nasi-goreng-indonesian-fried-rice/
+ref: Nasi goreng, The Daring Gourmet | https://www.daringgourmet.com/nasi-goreng-indonesian-fried-rice/
+made: Chicken, prawns, shallots, chilli, garlic, eggs, beans and the order of frying follow Wikibooks.
+made: Wikibooks gives sweet soy sauce without an amount. 2 tablespoons to 400 g of rice are close to RecipeTin Eats, with 3 to 3 cups.
+made: Wikibooks lists a spoon of fish oil. That is read as fish sauce here, which The Daring Gourmet uses too.
 also: fried rice, prawns, chicken, sweet soy sauce, wok, kecap manis
 about: Cold rice fried with chicken, prawns, egg, shallot and chilli in sweet soy sauce.
 taste: Sticky-sweet, smoky fried grains with chewy morsels and a chilli kick
@@ -10195,7 +10630,7 @@ tools: wok; spatula; chef; board; Small bowl
 - 2 | eggs
 - 2 tbsp | sweet soy sauce (kecap manis)
 - 2 tsp | light soy sauce
-- 2 tsp | fish sauce
+- 2 tsp | fish sauce | or 1 tsp of shrimp paste (terasi), fried with the shallots
 - | black pepper
 1. Cut the chicken, shallots, chilli, garlic, green beans, spring onions and cucumber. Break up the rice with wet hands until no lump is left.
 time: 12
@@ -10222,7 +10657,7 @@ heat: high
 planb: No sweet soy sauce | Stir 1 tbsp of soy sauce with 1.5 tbsp of dark brown sugar and 1 tsp of water.
 7. Serve at once with the cucumber.
 veggie: Use 200 g of firm tofu, and 2 tsp more light soy sauce for the fish sauce.
-tip: Sausage, fish balls or cauliflower can replace the chicken, weight for weight. With corned beef or salted fish, leave out the sweet soy sauce.
+tip: In Indonesia it often comes with a fried egg on top, so you can fry the eggs apart. Sausage, fish balls or cauliflower can replace the chicken, weight for weight. With corned beef or salted fish, leave out the sweet soy sauce.
 
 # Yangzhou fried rice (Yeung Chow)
 kind: pasta-rice
@@ -10233,6 +10668,9 @@ total: 25
 active: 25
 level: easy
 source: W | Yeung_Chow_Fried_Rice
+made: 600 g of rice, bacon, prawns, char siu, egg, peas, spring onions, garlic and oil follow Wikibooks, which cuts this into 7 small portions; here it feeds 4.
+made: Wikibooks writes a tablespoon each of salt and pepper, far too much for 600 g of rice. ½ teaspoon each is enough, as bacon and char siu are salty.
+made: The egg goes in just before the rice as in Wikibooks, but sets only for seconds, so that it stays soft.
 also: egg fried rice, prawns, char siu, bacon, peas, wok
 about: Fried rice with egg, prawns, bacon, roast pork, peas and spring onion.
 taste: Fluffy, lightly salty grains studded with sweet, smoky, juicy little pieces
@@ -10281,12 +10719,16 @@ tip: Cool cooked rice within an hour and use it within a day. Rice left warm can
 # Shanghai scallion oil noodles (Cong you ban mian)
 kind: pasta-rice
 from: China
+region: Shanghai
 diet: vegan
 serves: 4
 total: 45
 active: 30
 level: easy
 source: H | staple/葱油拌面
+made: Spring onions, oil, both soy sauces, sugar, 80 g of dried noodles each and 15 to 20 minutes on low heat follow HowToCook.
+made: HowToCook stirs only 15 ml of sauce into each bowl, though its batch is for 3 to 4. Here it is 2 tablespoons, then more to taste.
+made: The 2 minutes off the heat before the soy sauce goes in are Claude's: it splashes badly in hot oil.
 also: spring onions, soy sauce, wheat noodles, quick
 about: Wheat noodles tossed with soy sauce and oil in which spring onions slowly browned.
 taste: Slick, chewy strands tasting of sweet charred onion and salty soy
@@ -10330,12 +10772,16 @@ tip: Be patient with the low heat. The slow browning gives all the taste.
 # Beijing noodles with pork sauce (Zhajiangmian)
 kind: pasta-rice
 from: China
+region: Beijing
 diet: none
 serves: 2
 total: 35
 active: 30
 level: easy
 source: H | staple/炸酱面
+made: Pork, both bean pastes, noodles, spring onion, oil and raw vegetables are HowToCook's amounts for one person, doubled.
+made: HowToCook fries the pastes until slightly sticky. The 100 ml of water and 5 minutes of simmering are Claude's, so that the paste does not burn.
+made: Garlic has no amount in HowToCook; 2 cloves are Claude's.
 also: minced pork, bean paste, wheat noodles, cucumber
 about: Thick wheat noodles with a dark sauce of pork and bean paste, and raw vegetables.
 taste: Salty, funky, thick brown sauce on bouncy strands, cut by raw crunch
@@ -10382,12 +10828,18 @@ keep: The sauce alone, 3 days in the fridge or 2 months in the freezer.
 # Pork chow fun (Chao he fen)
 kind: pasta-rice
 from: China
+region: Guangdong
 diet: none
 serves: 2
 total: 40
 active: 40
 level: medium
 source: H | staple/炒河粉
+ref: Beef chow fun, The Woks of Life | https://thewoksoflife.com/beef-chow-fun-noodles/
+ref: Beef chow fun, SBS Food | https://www.sbs.com.au/food/recipes/beef-chow-fun
+made: Noodles, eggs, gluten, cucumber, sprouts, garlic, cumin and both soy sauces are HowToCook's amounts for one person, doubled.
+made: HowToCook does not say how much meat. 250 g for two is Claude's choice, less than the 350 g of beef at SBS Food, because eggs and gluten come along.
+made: HowToCook's 10 g of salt per person are left out, because the soy sauce is salty enough. The Woks of Life also salts only after tasting.
 also: ho fun, wide rice noodles, beef, stir-fry, Canton, bean sprouts
 about: Wide rice noodles fried hot with pork strips, egg, bean sprouts, soy sauce and cumin.
 taste: Seared, slippery, broad ribbons with smoky edges and a cumin whiff
@@ -10398,15 +10850,15 @@ tools: wok; saucepan; colander; bowl; spatula; chef; board
 - 4 cloves | garlic
 - 60 g | cucumber
 - 60 g | wheat gluten pieces (seitan)
-- 200 g | pork loin | or beef rump
+- 250 g | pork loin | or beef rump
 - 2 | eggs
-- 10 g | cornflour
+- 12 g | cornflour
 - | white pepper
 - 60 g | mung bean sprouts
 - 500 g | fresh wide rice noodles (he fen)
 - 4 tbsp | oil
 - 20 ml | dark soy sauce
-- 2 tsp | ground cumin
+- 2.5 tsp | ground cumin
 - ½ tsp | MSG | optional
 - 30 ml | light soy sauce
 1. Slice the spring onions, white and green apart. Crush the garlic. Cut the cucumber into matchsticks. Rinse the gluten, squeeze out the water and cut it small.
@@ -10436,7 +10888,7 @@ planb: Noodles stick to the wok | Pour 1 tbsp of oil down the side of the wok, w
 time: 2
 heat: high
 8. Taste before you add any salt. Scatter with the green spring onion and serve at once.
-veggie: Use 200 g of firm tofu, fried until golden, instead of the pork.
+veggie: Use 250 g of firm tofu, fried until golden, instead of the pork.
 tip: Fry one portion at a time. A full wok cools down, and then the noodles steam and break.
 
 # Pad Thai
@@ -10448,6 +10900,9 @@ total: 45
 active: 30
 level: medium
 source: W | Pad_Thai
+made: Noodles, sauce, peanuts, eggs, sprouts and both ways of soaking follow Wikibooks.
+made: Its 2 tablespoons of chilli flakes became 2 teaspoons. Its 6 to 8 minutes of frying are kept for meat and tofu; prawns are done in 2.
+made: Wikibooks only says assorted vegetables. One carrot, half a red pepper and toasting the peanuts are Claude's.
 also: rice noodles, prawns, peanuts, tamarind, stir-fry, tofu
 about: Rice noodles fried with prawns, egg and bean sprouts in a sour, sweet tamarind sauce.
 taste: Tangy, sweet, salty strands with nut crunch and a squeeze of sourness
@@ -10518,6 +10973,8 @@ total: 35
 active: 20
 level: easy
 source: W | Gyudon_(Japanese_Beef_and_Rice_Bowl)
+made: Beef, onion, ginger, soy sauce, mirin, sake, sugar and dashi follow Wikibooks, as do scalding the beef first and leaving the eggs 20 minutes in boiling water.
+made: Wikibooks gives no time for the onion and the beef, and no weight for the rice. 7 and 2 minutes and 200 g of cooked rice each are Claude's.
 also: donburi, rice bowl, soy sauce, mirin, onion, soft egg
 about: Thin beef and onion simmered in soy sauce, mirin and dashi, over rice.
 taste: Sweet, soupy meat and onion soaking into sticky grains, gently gingery
@@ -10576,6 +11033,9 @@ total: 70
 active: 60
 level: medium
 source: W | Bibimbap
+made: Each vegetable dressed apart with sesame oil, ground sesame and garlic, 450 g of steak and 60 ml of soy sauce follow Wikibooks.
+made: Wikibooks gives gochujang without an amount and rice as ¾ to 1½ cups. One spoon and 100 g of raw rice for each person are Claude's.
+made: The spinach gets 45 seconds in boiling water, where Wikibooks cooks it until it collapses.
 also: rice bowl, gochujang, beef, spinach, kimchi, fried egg
 about: Rice bowls with sesame vegetables, fried beef, egg, kimchi and Korean chilli paste.
 taste: Crisp-bottomed rice, sesame greens and sour ferment, mixed with sweet-hot paste
@@ -10638,6 +11098,9 @@ total: 75
 active: 25
 level: medium
 source: W | Tahdiq_(Crisped_Persian_Rice)
+made: Rice, potato slices, 60 ml of oil under and 30 ml on top, 5 spoons of water and about half an hour of steaming follow Wikibooks.
+made: Wikibooks boils the rice for about 10 minutes, but wants it half cooked. 6 minutes are enough for that.
+made: The cloth around the lid, which keeps drops off the rice, and the cold water that loosens the crust were added by Claude.
 also: basmati, potatoes, crispy rice, tahdiq, side dish
 about: Steamed basmati with a golden crust of potato slices at the bottom of the pot.
 taste: Buttery-crunchy golden slab with steamy, plain, feather-light grains beneath
@@ -10684,17 +11147,23 @@ total: 70
 active: 40
 level: easy
 source: W | Koshari_(Egyptian_Rice_with_Pasta_and_Lentils)
-also: lentils, rice, macaroni, fried onions, tomato sauce, street food
-about: Rice, lentils and macaroni in layers, with a cumin tomato sauce and fried onions.
+ref: Egyptian koshari, The Mediterranean Dish | https://www.themediterraneandish.com/egyptian-koshari-recipe/
+ref: Koshari, Saveur | https://www.saveur.com/recipes/egyptian-koshari/
+made: Rice, lentils, macaroni, tomatoes, garlic, cumin, cinnamon and 15 minutes for the sauce follow Wikibooks.
+made: Wikibooks has no chickpeas and no vinegar. Both published recipes have a can of chickpeas and vinegar in the sauce, so these were added.
+made: Wikibooks fries the onion in 2 spoons of oil, where it turns soft. 120 ml of oil are from the two published recipes.
+also: lentils, rice, macaroni, chickpeas, fried onions, tomato sauce, street food
+about: Rice, lentils, chickpeas and macaroni in layers, with a sharp tomato sauce and fried onions.
 taste: Hearty, soft and starchy, with sharp tomato and sweet brown crisps
 feel: savoury, sour
 family: Lentils and dal
 tools: saucepan; pot; frying; colander; slotted; chef; board; Kitchen paper
 - 200 g | brown lentils
+- 1 can (400 g) | chickpeas | drained and rinsed
 - 200 g | white rice
 - 110 g | small macaroni
 - | salt
-- 2 tbsp | vegetable oil
+- 120 ml | vegetable oil
 - 1 | large onion | thinly sliced
 - 4 cloves | garlic | finely chopped
 - 1 can (400 g) | chopped tomatoes
@@ -10703,8 +11172,9 @@ tools: saucepan; pot; frying; colander; slotted; chef; board; Kitchen paper
 - 1 tsp | ground cinnamon
 - ¼ tsp | chilli powder | more if you like it hot
 - | black pepper
+- 2 tbsp | white vinegar
 - 15 g | parsley | or coriander, chopped
-1. Rinse the lentils and put them in a pot with 1.5 litres of water. Simmer, then salt and drain them.
+1. Rinse the lentils and put them in a pot with 1.5 litres of water. Simmer, and add the chickpeas for the last 5 minutes. Then salt and drain them.
 time: 30 wait
 heat: low
 done: Tender, but whole.
@@ -10712,24 +11182,24 @@ planb: No time for dried lentils | Use 2 cans (400 g each) of brown lentils. Rin
 2. Rinse the rice. Put it in a saucepan with 350 ml of water and ½ tsp of salt, bring to a boil and cover. Cook for 12 minutes on the lowest heat, then leave it closed for 10 minutes.
 time: 25 wait
 heat: low
-3. Meanwhile fry the onion in the oil in a wide frying pan. Stir often. Lift it onto kitchen paper with a slotted spoon and leave the oil in the pan.
+3. Meanwhile fry the onion in the oil in a wide frying pan. Stir often. Lift it onto kitchen paper with a slotted spoon. Pour off all but 2 tbsp of the oil.
 time: 15
 heat: medium
 done: Deep brown and crisp at the edges. It gets crisper as it cools.
-planb: Onion stays soft | Toss the raw slices in 2 tbsp of cornflour, and fry them in 100 ml of hot oil for 8 minutes.
+planb: Onion stays soft | Toss the raw slices in 2 tbsp of cornflour and fry them in the hot oil for 8 minutes.
 4. Fry the garlic in the same oil, stirring.
 time: 1
 heat: medium
-5. Add the tomatoes, tomato paste, cumin, cinnamon, chilli powder, black pepper and ½ tsp of salt. Stir in 100 ml of water and simmer.
+5. Add the tomatoes, tomato paste, cumin, cinnamon, chilli powder, black pepper and ½ tsp of salt. Stir in 100 ml of water and simmer. Add the vinegar at the end.
 time: 15 wait
 heat: low
 done: Thick, but it still runs off a spoon.
-planb: Sauce is sharp or flat | Stir in ½ tsp of sugar against the sharpness, or 1 tsp of vinegar to wake it up.
+planb: Sauce is sharp or flat | Stir in ½ tsp of sugar against the sharpness, or 1 tsp more vinegar to wake it up.
 6. Boil the macaroni in salted water until just firm, about 8 minutes, and drain.
 time: 8 wait
 heat: high
 planb: Not enough pots | Drop the macaroni into the lentil pot 9 minutes before the lentils are done, and drain both together.
-7. Layer the rice, lentils and macaroni in a deep dish. Pour over the tomato sauce and finish with the fried onion and the parsley.
+7. Layer the rice, lentils with chickpeas and macaroni in a deep dish. Pour over the tomato sauce and finish with the fried onion and the parsley.
 time: 3
 keep: 3 days in the fridge, cooled within an hour. Keep the onions apart, in a dry box.
 
@@ -10742,6 +11212,9 @@ total: 20
 active: 10
 level: easy
 source: W | Moroccan_Couscous
+made: Couscous, lemon juice, chilli paste, preserved lemon, spices and toasting the dry grains first follow Wikibooks.
+made: Wikibooks pours 650 ml of stock and 60 ml of lemon juice on 280 g of couscous, which turns it to porridge. Here the stock is 450 ml.
+made: Salt went from 1½ to ½ teaspoon, as stock, harissa and preserved lemon all bring their own.
 also: preserved lemon, side dish, quick, grain, coriander
 about: Toasted couscous steeped in stock with lemon juice, harissa and preserved lemon.
 taste: Tiny fluffy grains, zingy with sour, salty citrus rind and red heat
@@ -10789,6 +11262,12 @@ total: 155
 active: 110
 level: hard
 source: H | staple/手工水饺
+ref: Pork and chive dumplings, The Woks of Life | https://thewoksoflife.com/pork-chive-dumplings/
+ref: Dumpling wrappers, The Woks of Life | https://thewoksoflife.com/dumpling-wrapper-recipe/
+ref: Classic pork and chive dumplings, Saveur | https://www.saveur.com/chinese-pork-chive-dumpling-recipe/
+made: Pork, ginger, spring onion, sauces, egg white, 45 minutes of rest and three splashes of cold water in the pot follow HowToCook, its amounts for one doubled.
+made: HowToCook names the chives without an amount. 150 g is Claude's weight for the 2 packed cups that The Woks of Life mixes into 450 g of pork.
+made: HowToCook has 300 ml of water for this flour, but stops at dry crumbs. 220 ml get there, about the proportion of The Woks of Life.
 also: potstickers, shuijiao, gyoza, boiled dumplings, homemade dough
 about: Handmade wheat wrappers filled with pork, garlic chives and ginger, then boiled.
 taste: Slippery, chewy skins around juicy, gingery, garlicky-green meat, dipped sharp
@@ -10854,6 +11333,11 @@ total: 180
 active: 110
 level: medium
 source: W | Pierogi_I
+ref: Pierogi ruskie (in Polish), Kwestia Smaku | https://www.kwestiasmaku.com/kuchnia_polska/pierogi/pierogi_ruskie/przepis.html
+ref: Potato and cheese pierogi, Saveur | https://www.saveur.com/recipes/potato-pierogi-recipe/
+made: The dough of flour, egg, cold water and butter, its rest in the fridge and the freezing follow Wikibooks, with 1½ teaspoons of salt for its tablespoon.
+made: Wikibooks only says cheese filling. Equal weights of potato and curd cheese, the salt and the pepper follow Kwestia Smaku.
+made: Wikibooks boils them for 5 to 10 minutes. Kwestia Smaku counts 1½ minutes from the moment they float; here it is 2.
 also: dumplings, sauerkraut, ruskie, Polish, curd cheese
 about: Half-moon dumplings filled with mashed potato, curd cheese and onion, boiled or fried in butter.
 taste: Tender chewy dough around soft, tangy potato and curd, with sweet onion.
@@ -10867,12 +11351,12 @@ tools: Large bowl; pot; frying; masher; pin; slotted; colander; chef; board; Gla
 - 220 ml | cold water
 - 20 g | butter | melted
 == Filling
-- 500 g | floury potatoes | peeled, in chunks
+- 350 g | floury potatoes | peeled, in chunks
 - 50 g | butter
-- 1 | onion | finely chopped
-- 200 g | dry curd cheese (twaróg) | or drained ricotta
-- | salt
-- | black pepper
+- 1 | onion | small, finely chopped
+- 350 g | dry curd cheese (twaróg) | crumbled
+- 1.5 tsp | salt
+- ⅓ tsp | black pepper
 1. Beat the salt, egg and 120 ml of the water with a fork. Stir this into the flour. Work in the rest of the water a little at a time and stop when the dough feels soft and moist.
 time: 6
 planb: Dough is too wet | Add flour, 1 tbsp at a time. It should be soft but not stick to a dry finger.
@@ -10884,15 +11368,15 @@ time: 60 wait
 4. Meanwhile boil the potatoes in salted water until soft. Drain them, let them steam dry and mash them.
 time: 28 wait
 heat: medium
-5. Fry the onion in half of the butter for the filling until golden. Mix it with the potatoes, curd cheese, black pepper and 1 tsp of salt. Let the filling cool.
+5. Fry the onion in half of the butter for the filling until golden. Mix it with the potatoes, curd cheese, black pepper and salt. Let the filling cool.
 time: 10
 heat: medium
-planb: No curd cheese | Use 150 g of feta, crumbled, and leave out the salt.
+planb: No curd cheese | Use 250 g of ricotta, drained overnight in a cloth, and 100 g of feta. Take only ½ tsp of salt.
 planb: Sauerkraut filling instead | Rinse and squeeze 600 g of sauerkraut, chop it, and fry it with the onion and butter for 15 minutes, until dry.
 6. Divide the dough into 3. Roll one part 3 mm thick on a floured table and keep the rest covered. Cut out rounds of 7 cm. Knead the scraps and roll them again.
 time: 25
 planb: Dough springs back | Cover it and let it rest for 10 minutes, then roll on.
-7. Put 1 heaped tsp of filling on each round. Fold it into a half-moon, press out the air and pinch the edge firmly closed.
+7. Put 1 tbsp of filling, about 15 g, on each round. Fold it into a half-moon, press out the air and pinch the edge firmly closed.
 time: 30
 8. Boil the pierogi in salted water, a third at a time. Lift them out and rinse them briefly with cold water, so that they do not stick together.
 time: 18
@@ -10907,12 +11391,15 @@ keep: Freeze them raw on a floured tray, then in a bag, up to 6 weeks. Boil them
 # Spaetzle
 kind: pasta-rice
 from: Germany
+region: Schwaben
 diet: vegetarian
 serves: 4
 total: 45
 active: 30
 level: easy
 source: W | Spaetzle
+made: 500 g of flour, 5 eggs, beating until the batter shows bubbles and the oiled bowl follow Wikibooks. Its 150 to 200 ml of water became 175.
+made: The 1½ teaspoons of salt, 15 minutes of rest and 30 seconds after they float are Claude's; Wikibooks takes them out as soon as they float.
 also: Spätzle, egg noodles, Swabia, side dish, dumplings
 about: Small, soft egg noodles, pressed from a thick batter straight into boiling water.
 taste: Plain, eggy little noodles, soft with a slight springy chew.
@@ -10954,6 +11441,9 @@ total: 45
 active: 25
 level: easy
 source: W | Shakshuka_I
+made: Oil, paprika, 6 cloves of garlic, peppers, 6 tomatoes, 6 eggs and 10 minutes on low heat for the peppers follow Wikibooks.
+made: Wikibooks stirs the paprika into oil over high heat. Here the pan is off the heat, because paprika burns in seconds and turns bitter.
+made: Wikibooks gives no time for the tomatoes or eggs. 12 minutes, the lid and 7 minutes under it are Claude's, and so is the salt.
 also: tomato, red pepper, paprika, poached eggs, one pan
 about: Eggs set in a thick pan sauce of tomatoes, red pepper, garlic and paprika.
 taste: Sweet-tangy, garlicky red sauce with gentle heat around soft yolks.
@@ -11005,13 +11495,18 @@ total: 70
 active: 45
 level: medium
 source: W | Tortilla_Espa%C3%B1ola
+ref: Spanish tortilla, The Mediterranean Dish | https://www.themediterraneandish.com/spanish-tortilla-recipe/
+ref: Tortilla de patatas con cebolla (in Spanish), Directo al Paladar | https://www.directoalpaladar.com/recetas-de-huevos-y-tortillas/empezando-en-la-cocina-receta-de-tortilla-de-patatas-con-cebolla
+made: 6 potatoes, 6 eggs, onion, garlic, 90 ml of oil and 15 minutes of soaking in the egg follow Wikibooks. The 800 g for the potatoes is Claude's.
+made: Wikibooks browns the potatoes in very hot oil. Here they soften gently for 20 minutes, as at The Mediterranean Dish.
+made: Wikibooks cooks one side only. Both published recipes turn the tortilla over; the plate and the teaspoon of salt are from The Mediterranean Dish.
 also: omelette, potatoes, onion, tapas
 about: A thick, round omelette of fried potatoes and onion, eaten hot or cold.
 taste: Dense and moist, with soft oily potato, sweet onion and mellow egg.
 feel: savoury,rich
 family: Omelettes
 tools: chef; board; peeler; bowl; colander; spatula; 25 cm non-stick frying pan; Large flat plate
-- 6 | medium potatoes | about 900 g, peeled
+- 6 | medium potatoes | about 800 g, peeled
 - 1 | white onion
 - 90 ml | olive oil | or vegetable oil
 - 1 tbsp | garlic | finely chopped
@@ -11055,6 +11550,9 @@ total: 35
 active: 30
 level: medium
 source: P | eggs-benedict
+made: Yolks, lemon, butter, muffins, ham, vinegar in 10 cm of water and 3 to 4 minutes of poaching follow Public Domain Recipes, as does making the hollandaise in a blender.
+made: It also stirs a whirlpool into the water. That is left out, because it only works for one egg at a time.
+made: The rescue for a split sauce and the eggs boiled 6 minutes in their shells are Claude's.
 also: brunch, hollandaise, poached eggs, ham, English muffin
 about: Poached eggs and ham on toasted muffins, under a lemon and butter sauce.
 taste: Runny yolk and lemony butter sauce over salty ham and crunchy muffin.
@@ -11108,6 +11606,9 @@ total: 15
 active: 15
 level: easy
 source: W | Cheese_Omelette
+made: The four cheeses at room temperature, browning one side and folding follow Wikibooks.
+made: Wikibooks puts about 250 g of cheese on two eggs, more than they can hold. It is 85 g here, in nearly the same proportions.
+made: Wikibooks gives butter without an amount; 10 g is Claude's.
 also: omelet, Monterey Jack, cheddar, mozzarella, quick breakfast
 about: Two eggs browned underneath and folded over four melting cheeses.
 taste: Browned egg outside, stretchy molten cheese inside, salty with a faint chile tingle.
@@ -11153,6 +11654,8 @@ total: 8
 active: 8
 level: easy
 source: W | Basic_Scrambled_Eggs
+made: Eggs, milk, 30 g of butter, ¼ teaspoon of salt, stopping before the shine goes and pepper only at the end follow Wikibooks.
+made: The rescue for dry eggs and the 71 °C for people who need firm eggs were added by Claude.
 also: œufs brouillés, butter, quick breakfast, toast
 about: Three eggs stirred in butter and taken off the heat while still shiny.
 taste: Loose, glossy, buttery curds that are mild and barely set.
@@ -11191,6 +11694,8 @@ total: 35
 active: 25
 level: easy
 source: W | Huevos_Rancheros
+made: Sauce, 3 tablespoons of oil, one tortilla and one egg each and 10 minutes of simmering follow Wikibooks.
+made: Wikibooks leaves chillies and salt to taste. One jalapeño and ½ teaspoon are Claude's, and so are 30 to 40 seconds a side for the tortillas.
 also: fried eggs, tortillas, tomato sauce, chile, Mexican breakfast
 about: Fried eggs on crisp corn tortillas under a warm tomato and chile sauce.
 taste: Runny yolk and a bright, mildly hot tomato sauce on crunchy corn.
@@ -11245,6 +11750,9 @@ total: 20
 active: 15
 level: easy
 source: W | Cilbir_(Turkish_Eggs_with_Yogurt)
+made: Eggs, 240 g of yogurt, garlic, 30 g of butter, hot paprika and the yogurt spooned over the eggs follow Wikibooks.
+made: Wikibooks gives no poaching time. The 4 minutes, ½ teaspoon of salt and yogurt at room temperature are Claude's.
+made: The paprika goes in off the heat; Wikibooks stirs it into the hot pan, where it burns easily.
 also: poached eggs, garlic yogurt, paprika butter
 about: Poached eggs with garlic yogurt and hot paprika butter, one egg each as a starter.
 taste: Cool sharp garlic yogurt against warm yolk and peppery red butter.
@@ -11288,6 +11796,8 @@ total: 20
 active: 20
 level: easy
 source: W | Croque_Monsieur
+made: The béchamel of 12 g butter, 12 g flour and 125 ml milk, the mustard in it and two open slices follow Wikibooks exactly.
+made: Wikibooks gives no time for the grill. The 4 minutes, the 10 cm of distance and the way without a grill are Claude's.
 also: ham and cheese toast, béchamel, Gruyère, croque-madame, sandwich
 about: Two open toasts with ham, Gruyère and mustard béchamel, browned under the grill.
 taste: Crunchy toast under bubbling nutty cheese, salty ham and a mustard tang.
@@ -11340,6 +11850,8 @@ total: 15
 active: 15
 level: easy
 source: W | Welsh_Rarebit
+made: Butter, flour, dark beer, cream, 170 g of cheddar and sauce poured over the toast without grilling follow Wikibooks.
+made: Salt was halved to ¼ teaspoon, because so much cheddar and the Worcestershire sauce are salty already.
 also: cheese on toast, cheddar, beer, Welsh rabbit, quick supper
 about: Hot sauce of cheddar, dark beer, cream and mustard poured over toast.
 taste: Thick, sharp cheese sauce with malty bitterness and mustard bite on toast.
@@ -11381,24 +11893,28 @@ keep: The sauce keeps 3 days in the fridge. Spread it cold on toast and brown it
 kind: eggs
 from: France
 diet: vegetarian
-serves: makes 20
-total: 85
-active: 55
+serves: makes 12
+total: 65
+active: 35
 level: easy
 source: W | Cr%C3%AApes_II
+ref: Pâte à crêpes de chef (in French), 750g | https://www.750g.com/pate-a-crepes-r5436.htm
+ref: La pâte à crêpes (in French), Chef Simon | https://chefsimon.com/gourmets/cuisine-et-creation/recettes/la-pate-a-crepes-b737b368-70b9-4a24-9ed8-27e46923ff6f
+made: Wikibooks has one egg for 1 litre of milk; such crêpes tear easily. Flour, eggs, milk and butter now follow both French recipes, for half the batch.
+made: Whole milk, beating in little air, 30 minutes of rest and wiping the pan with oil before every crêpe follow Wikibooks.
 also: pancakes, batter, galettes, Chandeleur, sweet or savoury
 about: Thin, soft pancakes for sweet or savoury fillings, made from a rested milk batter.
 taste: Paper-thin and pliant, mildly milky and buttery, with lacy browned edges.
 feel: rich,light
 family: Pancakes
 tools: Large bowl; whisk; Ladle; Crêpe pan or 24 cm non-stick frying pan; Long thin spatula; Kitchen paper
-- 500 g | plain flour | sifted
+- 250 g | plain flour | sifted
 - 1 pinch | salt
-- 1 | egg
-- 1 l | whole milk
+- 3 | eggs
+- 500 ml | whole milk
 - 50 g | butter | melted
 - | vegetable oil | for the pan
-1. Put the flour and salt in a large bowl and make a well. Add the egg and a third of the milk and stir from the middle to a thick, smooth paste.
+1. Put the flour and salt in a large bowl and make a well. Add the eggs and a third of the milk and stir from the middle to a thick, smooth paste.
 time: 4
 planb: The batter has lumps | Blend it for 10 seconds, or press it through a sieve.
 2. Stir in the rest of the milk slowly, then the melted butter. Beat in as little air as you can.
@@ -11413,14 +11929,14 @@ heat: medium-high
 done: A drop of batter sizzles and sets in a few seconds.
 5. Lift the pan, pour in about 70 ml of batter and tilt it round at once so that it covers the base in a thin layer.
 time: 0.5
-planb: Batter sets before it spreads | Turn the heat down a little and thin the batter with 50 ml of milk.
-planb: You have a crêpe plate | Set it to about 200 °C and spread the batter with a wooden T-shaped spreader in light circles from the wrist.
+planb: Batter sets before it spreads | Turn the heat down a little and thin the batter with 3 tbsp of milk.
+planb: You have a crêpe plate | Start at 160 °C, go up to 200 °C if the crêpes stay pale, and spread the batter with a wooden T-shaped spreader in light circles from the wrist.
 6. Cook until the edge lifts, slide a spatula under, turn it and cook the other side.
 time: 1.5
 heat: medium-high
 done: Brown spots underneath, still soft enough to fold.
 7. Stack the crêpes on a plate under a cloth and go on with the rest. Fill, then roll or fold in four.
-time: 40
+time: 24
 keep: 2 days in the fridge, wrapped, or 2 months in the freezer with paper between them. The batter keeps 1 day in the fridge.
 tip: The first crêpe is a test of the heat and of the amount of batter. Correct both after it.
 
@@ -11433,12 +11949,14 @@ total: 30
 active: 25
 level: easy
 source: W | Light_Fluffy_Pancakes
+made: All amounts, warming the pan on low heat while you mix, and the thick batter with a few lumps follow Wikibooks.
+made: Wikibooks warms the milk in a microwave; a small pan does it as well. The count of 8 pancakes and the oven for dark, raw ones are Claude's.
 also: buttermilk, breakfast, American pancakes, griddle
 about: Thick, soft buttermilk pancakes, golden on both sides.
 taste: Pillowy and moist with a slight buttermilk tang and browned butter edges.
 feel: sweet,light
 family: Pancakes
-tools: bowl; whisk; Ladle; spatula; Large non-stick frying pan; Measuring jug
+tools: bowl; saucepan; whisk; Ladle; spatula; Large non-stick frying pan; Measuring jug
 - 125 g | plain flour
 - 2 tsp | sugar
 - ½ tsp | salt
@@ -11453,7 +11971,7 @@ tools: bowl; whisk; Ladle; spatula; Large non-stick frying pan; Measuring jug
 1. Put a large pan on low heat, so that it is evenly hot later. Mix the flour, sugar, salt, baking powder and baking soda in a bowl.
 time: 3
 heat: low
-2. Warm the buttermilk and milk together until no longer cold. Whisk in the egg, melted butter and vanilla.
+2. Warm the buttermilk and milk together in a small saucepan until no longer cold. Whisk in the egg, melted butter and vanilla.
 time: 3
 planb: No buttermilk | Stir 2 tsp of lemon juice into 180 ml of milk and wait 5 minutes, or use 120 g of plain yogurt with 60 ml of milk.
 3. Pour the liquid into the flour and whisk only until no dry flour shows. Small lumps may stay.
@@ -11487,6 +12005,8 @@ total: 35
 active: 25
 level: easy
 source: W | Waffles
+made: All amounts, whites beaten stiff and folded in last, 5 minutes for a waffle and the version with apple slices follow Wikibooks.
+made: Wikibooks beats the batter until smooth. Here the flour is only just stirred in, because long beating makes waffles tough.
 also: gaufres, breakfast, waffle iron, egg whites
 about: Crisp waffles kept light by beaten egg whites, cooked in a waffle iron.
 taste: Shattering crisp outside, airy within, mild and a little salty.
@@ -11532,6 +12052,8 @@ total: 25
 active: 25
 level: easy
 source: P | french-toast
+made: 2 eggs, 120 ml of milk and 5 slices of bread follow Public Domain Recipes, as does half the milk for a firmer result. It serves one, this serves two.
+made: Added by Claude: 20 g of butter, where the collection gives no amount, 10 seconds of dipping a side, and the oven for slices that stay wet inside.
 also: stale bread, eggs, breakfast, maple syrup
 about: Slices of bread dipped in egg and milk, then fried in butter.
 taste: Custardy soft centre, buttery browned crust, drenched in sticky maple sweetness.
@@ -11573,6 +12095,11 @@ total: 110
 active: 20
 level: easy
 source: W | Granola
+ref: Healthy homemade granola, RecipeTin Eats | https://www.recipetineats.com/homemade-granola-muesli/
+ref: Homemade granola, Natasha's Kitchen | https://natashaskitchen.com/homemade-granola/
+made: Oats, nuts, wheat germ, sugar, salt, raisins and an hour at 120 °C with stirring every 10 minutes follow Wikibooks.
+made: Wikibooks pours 510 g of honey and 180 ml of oil on 360 g of oats, more like toffee. Honey was cut to a third, oil to two thirds.
+made: That is still sweeter than RecipeTin Eats, with ⅓ cup of each for 360 g of oats. The blueberries are dried, as fresh ones would go mouldy in the jar.
 also: muesli, oats, nuts, honey, breakfast cereal
 about: Oats and nuts baked slowly with honey and olive oil, mixed with dried fruit.
 taste: Crunchy toasted clusters, honey-sweet with a little salt and chewy fruit.
@@ -11617,10 +12144,15 @@ kind: bread
 from: India
 diet: vegetarian
 serves: makes 12
-total: 1200
+total: 1140
 active: 95
 level: hard
 source: W | Masala_Dosa
+ref: Masala dosa, Swasthi's Recipes | https://www.indianhealthyrecipes.com/masala-dosa-recipe/
+ref: Masala dosa, Saveur | https://www.saveur.com/masala-dosa-recipe/
+made: Both kinds of rice, urad dal, potatoes, spices, onion chutney and turning the dosa twice follow Wikibooks.
+made: Wikibooks forgets to soak the grains and does not measure the water. 5 hours and 550 ml are close to Swasthi's Recipes, 12 hours of fermenting within her range.
+made: Wikibooks salts to taste. 1¼ teaspoons for the filling are measured after Swasthi's Recipes and Saveur. Ghee alone replaces its ghee and shortening.
 also: South Indian pancake, fermented batter, potato filling, rice, urad dal
 about: Crisp pancakes of fermented rice and lentil batter around spiced potatoes with mustard seeds.
 taste: Tangy, lacy shell snapping around soft turmeric potatoes with green chile warmth.
@@ -11645,12 +12177,13 @@ tools: Large bowl; blender; Very large bowl; pot; masher; chef; board; grater; f
 - 1 tsp | garlic | finely grated
 - 1 tbsp | lemon juice
 - 1 tbsp | fresh coriander | finely chopped
+- 1¼ tsp | salt
 == To cook and serve
 - 80 g | ghee | melted
 - 60 g | onion chutney
 - 250 g | coconut chutney
 1. Rinse both kinds of rice together, and the urad dal in another bowl. Cover each with plenty of cold water and let them soak.
-time: 360 wait
+time: 300 wait
 planb: No parboiled rice | Use 400 g of raw rice in all and soak a handful of flattened rice (poha) or 3 tbsp of cooked rice with it.
 2. Drain them. Blend the urad dal with 250 ml of cold water until white and fluffy. Then blend the rice with about 300 ml of water until almost smooth. Mix both with the salt.
 time: 20
@@ -11672,7 +12205,7 @@ planb: No curry leaves | Leave them out and add a strip of lime zest and double 
 6. Add the onions and fry until golden. Stir in the turmeric for 1 minute, then the ginger and garlic for 30 seconds.
 time: 12
 heat: medium
-7. Mix in the potatoes, take the pan off the heat and add the lemon juice, coriander and salt to taste.
+7. Mix in the potatoes, take the pan off the heat and add the lemon juice, coriander and salt.
 time: 3
 8. Heat a flat pan until a drop of water dances and dries at once. Stir the batter, pour in about 110 ml and spread it in a spiral from the middle, very thin.
 time: 2
