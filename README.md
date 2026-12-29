@@ -42,7 +42,7 @@ It is a static site with no build step: serve this folder with any web server, f
 | `find.js` | Families and ingredient pages |
 | `recipes.js` | The Recipes screen, and the page of one |
 | `swipe.js` | Pushing a recipe aside to delete it, and a message away |
-| `shelf.js` | A category: four ways to show it, and its filters |
+| `shelf.js` | A set of recipes: the one card, the groups, the box for ingredients and the filters |
 | `sandbox.js` | Writing or changing a recipe |
 | `know.js` | Knowledge: folders, techniques, tools, and adding or correcting by hand |
 | `cook.js` | One step at a time, and the timers |

@@ -64,7 +64,7 @@ const Slide = (() => {
   const sideways = (n, x) => { for (; n && n !== document.body; n = n.parentElement) if (n.scrollWidth > n.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(n).overflowX)) return x > 28; return false; };
   document.addEventListener('touchstart', e => {
     if (s?.l) return end(false); s = null; if (Swipe.open) return; const t = e.touches[0]; if (busy || !K || e.touches.length > 1 || (window.visualViewport?.scale || 1) > 1.02) return;
-    if (e.target === document.activeElement && /^(INPUT|TEXTAREA)$/.test(e.target.tagName) || sideways(e.target, t.clientX)) return; s = { x: t.clientX, y: t.clientY, pts: [[e.timeStamp, t.clientX]] }; ctl?.abort(); ctl = new AbortController();
+    if (e.target === document.activeElement && /^(INPUT|TEXTAREA)$/.test(e.target.tagName) || sideways(e.target, t.clientX) || e.target.type === 'range') return; s = { x: t.clientX, y: t.clientY, pts: [[e.timeStamp, t.clientX]] }; ctl?.abort(); ctl = new AbortController();
     for (const [type, f] of ON) e.target.addEventListener(type, x => { if (!x.target.isConnected) f(x); }, { passive: false, signal: ctl.signal }); // a redraw can take the touched element away: its events then stop here
   }, { passive: true });
   const move1 = e => {

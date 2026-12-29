@@ -48,7 +48,15 @@ function forMix(E) {
 const useWords = (x, E) => { E = E.filter(isFood); const no = E.filter(e => !x.use.includes(e)), N = L => L.map(e => e.label); return E.length > 3 ? `Uses ${x.n} of ${E.length}: ${nameMany(N(x.use), 4)}` : `Uses ${listNames(N(x.use))}${no.length ? `, no ${listNames(N(no))}` : ''}`; };
 
 /* ---------- small parts ---------- */
-const LEVEL = { easy: 'easy', medium: 'some practice', hard: 'takes practice' }, hueOf = r => { const e = mainsOf(r)[0]; return e ? e.group : Cookbook.KINDS[r.kind]?.[1] || 'dish'; }, kindHue = r => `--c:var(--g-${hueOf(r)})`;
+/* how hard a recipe is, in the same three words everywhere, and what they mean */
+const LEVELS = { easy: ['Easy', 'Simple moves. A small mistake does not spoil it.'], medium: ['Medium', 'One or two moments need care: the heat, the timing, or two things at once.'], hard: ['Hard', 'Takes precision or practice, and a mistake is hard to repair.'] };
+const dots = v => `<span class="dots" aria-hidden="true">${['easy', 'medium', 'hard'].map((k, i) => `<i${i <= ['easy', 'medium', 'hard'].indexOf(v) ? ' class="on"' : ''}></i>`).join('')}</span>`;
+/* what the level means for this recipe: its own steps, work and techniques */
+function levelSheet(r) {
+  const T = [...new Set(r.steps.flatMap(s => Hows.inText(s.text).map(x => x.id)))].map(Hows.get).filter(Boolean), waits = r.steps.filter(s => s.wait).length;
+  openSheet(`<h2>${LEVELS[r.level][0]}</h2>${dots(r.level)}<p class="lead">${LEVELS[r.level][1]}</p><h3>In this recipe</h3><ul class="plainlist"><li>${count(r.steps.length, 'step')}${waits ? `, ${waits} of them hands free` : ''}</li>${r.active ? `<li>${Cookbook.clock(r.active)} of your own work</li>` : ''}<li>${count(r.items.length, 'ingredient')}</li></ul>${T.length ? `<h3>Techniques it uses</h3><div class="chips">${T.map(h => `<a class="tag plaintag" href="#how-${h.id}">${esc(h.name)}</a>`).join('')}</div>` : ''}<h3>The three levels</h3><ul class="lvls still1">${Object.entries(LEVELS).map(([k, [a, b]]) => `<li><div>${dots(k)}<span><b>${a}</b><small>${b}</small></span></div></li>`).join('')}</ul>`);
+}
+const hueOf = r => { const e = mainsOf(r)[0]; return e ? e.group : Cookbook.KINDS[r.kind]?.[1] || 'dish'; }, kindHue = r => `--c:var(--g-${hueOf(r)})`;
 /* what a dish is about, the telling ingredients first: the one in its name, then meat and fish, then what fills, then what flavours */
 const PLAIN = new Set(['flour', 'helper', 'stock']), isMain = e => isFood(e) && !isStaple(e) && !isVague(e) && !PLAIN.has(e.sub) && !/^(oils?|sugar|eggs?|milk|water)$/i.test(e.label);
 function mainsOf(r) {
@@ -77,16 +85,22 @@ function recipesView() {
 }
 function recipesOut() {
   const out = $('#rout'); if (!out) return; const s = rq.trim();
-  if (s.length > 1) { const L = Shelf.search(s); out.innerHTML = '<div></div>'; if (L.length) recRows(out.firstChild, L, 12); else { out.innerHTML = '<p class="none">No recipe by that name yet. Try one ingredient, a country or a taste, or write your own.</p><button class="main" id="rown">Write your own</button>'; $('#rown').onclick = writeOwn; } return; }
+  if (s.length > 1) return found(out, Shelf.search(s));
   const L = Shelf.all(), mine = shelfOfYours(), n = {}, p = {}; for (const r of L) { for (const k of r.kinds) n[k] = (n[k] || 0) + 1; p[r.place] = (p[r.place] || 0) + 1; }
   const tiles = shelf => Object.entries(Cookbook.KINDS).filter(([, k]) => k[2] === shelf).map(([id, [name, g]]) => `<a class="tile${n[id] ? '' : ' none'}" style="--c:var(--g-${g})" ${n[id] ? `href="#kind-${id}"` : 'aria-disabled="true"'}>${kindIcon(id)}<b>${name}</b><small>${n[id] || 'none'}</small></a>`).join('');
-  out.innerHTML = `<div class="strip">${[['', 'All'], ['diet:vegetarian', 'Vegetarian'], ['diet:vegan', 'Vegan'], ['time:30', 'In 30 min'], ['feel:spicy', 'Spicy'], ['feel:fresh', 'Fresh'], ['feel:creamy', 'Creamy']].map(([k, t]) => `<button class="tag plaintag" data-all="${k}">${t}</button>`).join('')}</div>
-  ${mine.length ? `<div class="lh gap"><h2>Yours</h2></div><div id="mine"></div>` : ''}
+  out.innerHTML = `${mine.length ? `<div class="lh gap"><h2>Yours</h2></div><div id="mine"></div>` : ''}
   ${['Meals', 'Basics', 'Drinks'].map(s => `<h2>${s}</h2><div class="tiles">${tiles(s)}</div>`).join('')}
   <h2>By kitchen</h2><ul class="names kitchens">${Object.entries(Cookbook.PLACES).filter(([k]) => p[k] > 2).map(([k, [name]]) => `<li><a href="#from-${k}"><span>${name}</span><small>${p[k]}</small></a></li>`).join('')}</ul>
-  <p class="fine foot">${count(L.length, 'recipe')}. <button class="lnk" id="rsrc">Where they come from</button></p>`;
-  $$('[data-all]').forEach(b => b.onclick = () => { Shelf.set('all', b.dataset.all ? [b.dataset.all] : []); go('all'); }); $('#rsrc').onclick = sourceSheet;
+  <p class="fine foot"><a href="#all">All ${count(L.length, 'recipe')}</a>. <button class="lnk" id="rsrc">Where they come from</button></p>`;
+  $('#rsrc').onclick = sourceSheet;
   if (mine.length) recRows($('#mine'), mine, 3);
+}
+/* what a search finds. The categories it falls into stand above it, to keep only the soups, say */
+let rkind = ''; function found(out, L, n = 18) {
+  if (!L.length) { out.innerHTML = '<p class="none">No recipe by that name yet. Try one ingredient, a country or a taste, or write your own.</p><button class="main" id="rown">Write your own</button>'; $('#rown').onclick = writeOwn; return; }
+  const N = {}; L.forEach(r => r.kinds.forEach(k => { N[k] = (N[k] || 0) + 1; })); const V = Object.keys(N).filter(k => Cookbook.KINDS[k]).sort((a, b) => N[b] - N[a]); if (!N[rkind]) rkind = ''; const R = rkind ? L.filter(r => r.kinds.includes(rkind)) : L;
+  out.innerHTML = `${V.length > 1 ? `<div class="strip kinds1">${V.map(k => `<button class="tag" data-rk="${k}" aria-pressed="${k === rkind}"><i class="ball" style="--c:var(--g-${Cookbook.KINDS[k][1]})">${kindIcon(k)}</i>${Cookbook.KINDS[k][0]} <small>${N[k]}</small></button>`).join('')}</div>` : ''}<p class="cnt">${count(R.length, 'recipe')}</p>${Shelf.stack(R.slice(0, n))}${R.length > n ? `<button class="more">Show ${Math.min(30, R.length - n)} more</button>` : ''}`;
+  $$('[data-rk]', out).forEach(b => b.onclick = () => { const x = $('.kinds1', out).scrollLeft; rkind = rkind === b.dataset.rk ? '' : b.dataset.rk; found(out, L); $('.kinds1', out).scrollLeft = x; }); $('.more', out)?.addEventListener('click', () => found(out, L, n + 30));
 }
 const binIcon = '<svg viewBox="0 0 24 24" class="ico"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13M10.500 11v5M13.500 11v5"/></svg>';
 const sourceSheet = () => { const n = {}; Cookbook.all().forEach(r => { n[r.src[0]] = (n[r.src[0]] || 0) + 1; }); openSheet(`<h2>Where they come from</h2><ul class="menu">${[['W', 'Written by many cooks. Shared under CC BY-SA 4.0, which also covers the changed versions here.', 'https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents'], ['P', 'Given away by their authors, free of any rights.', 'https://github.com/ronaldl29/public-domain-recipes'], ['H', 'Home cooking from China, translated from Chinese. Free of any rights.', 'https://github.com/Anduin2017/HowToCook'], ['I', 'The official measures of the classic cocktails. The steps are written for this app.', 'https://iba-world.com/cocktails/all-cocktails/'], ['A', 'Written by Claude and compared with other recipes for the same dish. Each one says with which.', '']].filter(x => n[x[0]]).map(([k, t, u]) => `<li><${u ? `a href="${u}" target="_blank" rel="noopener"` : 'div'}><b>${Cookbook.SOURCES[k][0]}, ${n[k]}</b><small>${t}</small></${u ? 'a' : 'div'}></li>`).join('')}</ul>
@@ -147,7 +161,7 @@ function changesOf(r) {
 let plainOne = ''; // the changed recipe whose original is on show
 function recipeView(id) {
   tidy(id); const own0 = Notes.get('pages', id); if (own0?.of && Cookbook.get(own0.of)) return go(own0.of, 1); if (plainOne !== id) plainOne = ''; const r = dish(id, plainOne === id); if (!r) return go('recipes', 1); const [name, second] = twoNames(r.name), on = Cooking.at(id), mine = r.changed || plainOne === id;
-  const nums = [r.total && [Cookbook.clock(r.total), 'in all'], r.active && r.active < r.total && [Cookbook.clock(r.active), 'of work'], r.level && [M.cap(r.level), 'level']].filter(Boolean), use = Cooking.usesOf(r), seen = new Set(), text = r.steps.map((s, n) => Marks.html(r, n, use[n], seen));
+  const nums = [r.total && [Cookbook.clock(r.total), 'in all'], r.active && r.active < r.total && [Cookbook.clock(r.active), 'of work'], r.level && [`<button class="lvl" id="rlevel">${LEVELS[r.level][0]}</button>`, dots(r.level)]].filter(Boolean), use = Cooking.usesOf(r), seen = new Set(), text = r.steps.map((s, n) => Marks.html(r, n, use[n], seen));
   app.innerHTML = `<article class="screen rec tint" style="${kindHue(r)}">${bar(r.own ? '' : `<button class="round" id="rheart" aria-pressed="${kept(id)}" aria-label="Keep it under Yours">${heart}</button>`)}
   <h1${name.length > 26 ? ' class="long"' : ''}>${esc(name)}</h1>${second ? `<p class="second">${esc(second)}</p>` : ''}${r.taste ? `<p class="taste">${esc(r.taste)}</p>` : ''}${r.about ? `<p class="lead">${esc(r.about)}</p>` : ''}
   ${r.pic ? `<span class="photo" data-pic="${esc(r.pic)}"></span>` : ''}
@@ -171,7 +185,7 @@ function recipeView(id) {
     $$('[data-say]').forEach(b => b.onclick = () => saySheet(id, r, +b.dataset.say, says)); $$('[data-unsay]').forEach(b => b.onclick = () => { const x = b.dataset.unsay, was = Notes.get('log', x); if (was?.pic || was?.v) Notes.patch('log', x, { n: '' }); else Notes.drop('log', x); says(); toast('Comment deleted.', ['Undo', () => { Notes.restore('log', x, was); says(); }]); });
   };
   $$('[data-fold]').forEach(d => d.addEventListener('toggle', () => folds.set(d.dataset.fold, d.open))); list(); says(); showPics(app); bindPairs(app); if ($('.mk')) Marks.bind($('.steps'), r, () => factor(r)); $$('[data-tool]').forEach(b => b.onclick = () => { const t = r.tools[+b.dataset.tool]; Know.toolSheet(t, toolName(t)); }); $$('[data-fit]').forEach(b => b.onclick = () => fitSheet(M.ents[+b.dataset.fit], fitOf(r).E));
-  $('#rcook')?.addEventListener('click', () => go('cook-' + toR(id))); $('#rchange').onclick = () => { plainOne = ''; changeIt(id); }; $('#rsay').onclick = () => saySheet(id, r, -1, says); $('#rdel')?.addEventListener('click', () => dropRecipe(id, () => goBack()));
+  $('#rlevel')?.addEventListener('click', () => levelSheet(r)); $('#rcook')?.addEventListener('click', () => go('cook-' + toR(id))); $('#rchange').onclick = () => { plainOne = ''; changeIt(id); }; $('#rsay').onclick = () => saySheet(id, r, -1, says); $('#rdel')?.addEventListener('click', () => dropRecipe(id, () => goBack()));
   $('#rheart')?.addEventListener('click', e => { const v = !kept(id); Notes.patch('marks', id, { star: v }); e.currentTarget.setAttribute('aria-pressed', v); toast(v ? 'Kept under Yours.' : 'No longer under Yours.'); });
   $('#rorig')?.addEventListener('click', () => { plainOne = plainOne === id ? '' : id; recipeView(id); scrollTo(0, 0); }); $('#rundo')?.addEventListener('click', () => { const v = r.page, was = Notes.drop('pages', v); Shelf.forget(); recipeView(id); scrollTo(0, 0); toast('It is as it was.', ['Undo', () => { Notes.restore('pages', v, was); if (here === toR(id)) recipeView(id); }]); });
 }
