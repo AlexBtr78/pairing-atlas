@@ -25,8 +25,8 @@ const isYours = p => !isBlank(p) && !(p.of && Cookbook.get(p.of)), yours = () =>
 const said = id => { const v = id.startsWith('d-') ? versionOf(id) : ''; return Notes.live('log').filter(l => (l.r === id || v && l.r === v) && l.n).sort((a, b) => b.d.localeCompare(a.d) || b.edited - a.edited); }, kept = id => !!Notes.get('marks', id)?.star, stepKey = t => Cookbook.flat(t).slice(0, 60);
 /* the cook's own, and the ones changed, commented on or given a heart. Newest first */
 function shelfOfYours() {
-  const at = new Map(), put = (id, t) => { if (id && (at.get(id) || 0) < t) at.set(id, t); }; for (const p of Notes.live('pages')) if (!isBlank(p)) put(p.of && Cookbook.get(p.of) ? p.of : p.id, p.edited);
-  Notes.live('marks').forEach(m => { if (m.star && Cookbook.get(m.id)) put(m.id, m.edited); }); Notes.live('log').forEach(l => { if (l.n && Cookbook.get(l.r)) put(l.r, l.edited); }); return [...at].sort((a, b) => b[1] - a[1]).map(x => dish(x[0])).filter(Boolean);
+  const H = hiddenIds(), at = new Map(), put = (id, t) => { if (id && (at.get(id) || 0) < t) at.set(id, t); }; for (const p of Notes.live('pages')) if (!isBlank(p)) put(p.of && Cookbook.get(p.of) ? p.of : p.id, p.edited);
+  Notes.live('marks').forEach(m => { if (m.star && Cookbook.get(m.id)) put(m.id, m.edited); }); Notes.live('log').forEach(l => { if (l.n && Cookbook.get(l.r)) put(l.r, l.edited); }); return [...at].sort((a, b) => b[1] - a[1]).map(x => dish(x[0])).filter(r => r && !H.has(r.id));
 }
 
 /* ---------- which recipes have this in them ---------- */
@@ -60,7 +60,7 @@ const kinOf = e => e.kin ||= (() => { if (e.charts.length || e.x) return e; cons
 /* how the main ingredients of a recipe get on. The eight most telling ones: more would say little about more */
 const fitOf = r => { if (r.fit) return r.fit; const E = [...new Set(mainsOf(r).filter(isMain).map(kinOf))].slice(0, 8); return r.fit = { E, ...getOn(E) }; };
 const tasteOf = r => r.taste || r.about || '', timeOf = r => r.total ? Cookbook.clock(r.total) : '';
-const recRow = (r, more) => { const [a, b] = twoNames(r.name), t = tasteOf(r); return `<li${r.own ? ` data-own="${r.id}"` : ''}><a href="#${toR(r.id)}"><i class="ball" style="${kindHue(r)}">${kindIcon(r.kind)}</i><span><b>${esc(a)}</b>${t ? `<span class="tl">${esc(t)}</span>` : b ? `<span class="tl">${esc(b)}</span>` : ''}<small>${esc([timeOf(r), r.own ? 'yours' : r.changed ? 'changed by you' : '', ...(more ? [more] : [nameMany(mainsOf(r).slice(0, 3).map(e => e.label), 3)])].filter(Boolean).join(' · '))}</small></span></a></li>`; };
+const recRow = (r, more) => { const [a, b] = twoNames(r.name), t = tasteOf(r); return `<li data-rid="${r.id}"><a href="#${toR(r.id)}"><i class="ball" style="${kindHue(r)}">${kindIcon(r.kind)}</i><span><b>${esc(a)}</b>${t ? `<span class="tl">${esc(t)}</span>` : b ? `<span class="tl">${esc(b)}</span>` : ''}<small>${esc([timeOf(r), r.own ? 'yours' : r.changed ? 'changed by you' : '', ...(more ? [more] : [nameMany(mainsOf(r).slice(0, 3).map(e => e.label), 3)])].filter(Boolean).join(' · '))}</small></span></a></li>`; };
 /* a few rows and a way to see the rest */
 function recRows(box, L, n = 6, more) { box.innerHTML = `<ul class="res recs">${L.slice(0, n).map(r => recRow(r, more?.(r))).join('')}</ul>${L.length > n ? `<button class="more">Show ${L.length - n > 30 ? '30 more' : `all ${L.length}`}</button>` : ''}`; $('.more', box)?.addEventListener('click', () => recRows(box, L, L.length - n > 30 ? n + 30 : L.length, more)); }
 const writeOwn = () => { setBox(''); go('box'); };
@@ -81,16 +81,13 @@ function recipesOut() {
   const L = Shelf.all(), mine = shelfOfYours(), n = {}, p = {}; for (const r of L) { for (const k of r.kinds) n[k] = (n[k] || 0) + 1; p[r.place] = (p[r.place] || 0) + 1; }
   const tiles = shelf => Object.entries(Cookbook.KINDS).filter(([, k]) => k[2] === shelf).map(([id, [name, g]]) => `<a class="tile${n[id] ? '' : ' none'}" style="--c:var(--g-${g})" ${n[id] ? `href="#kind-${id}"` : 'aria-disabled="true"'}>${kindIcon(id)}<b>${name}</b><small>${n[id] || 'none'}</small></a>`).join('');
   out.innerHTML = `<div class="strip">${[['', 'All'], ['diet:vegetarian', 'Vegetarian'], ['diet:vegan', 'Vegan'], ['time:30', 'In 30 min'], ['feel:spicy', 'Spicy'], ['feel:fresh', 'Fresh'], ['feel:creamy', 'Creamy']].map(([k, t]) => `<button class="tag plaintag" data-all="${k}">${t}</button>`).join('')}</div>
-  ${mine.length ? `<div class="lh gap"><h2>Yours</h2>${yours().length ? '<button class="lnk" id="redit">Erase some</button>' : ''}</div><div id="mine"></div>` : ''}
+  ${mine.length ? `<div class="lh gap"><h2>Yours</h2></div><div id="mine"></div>` : ''}
   ${['Meals', 'Basics', 'Drinks'].map(s => `<h2>${s}</h2><div class="tiles">${tiles(s)}</div>`).join('')}
   <h2>By kitchen</h2><ul class="names kitchens">${Object.entries(Cookbook.PLACES).filter(([k]) => p[k] > 2).map(([k, [name]]) => `<li><a href="#from-${k}"><span>${name}</span><small>${p[k]}</small></a></li>`).join('')}</ul>
   <p class="fine foot">${count(L.length, 'recipe')}. <button class="lnk" id="rsrc">Where they come from</button></p>`;
   $$('[data-all]').forEach(b => b.onclick = () => { Shelf.set('all', b.dataset.all ? [b.dataset.all] : []); go('all'); }); $('#rsrc').onclick = sourceSheet;
-  const draw = () => { recRows($('#mine'), mine, 3); if (wipe) wipes($('#mine')); }; let wipe = false; if (mine.length) draw();
-  /* with "Erase some" on, each recipe the cook wrote has a bin next to it */
-  $('#redit')?.addEventListener('click', e => { wipe = !wipe; e.target.textContent = wipe ? 'Done' : 'Erase some'; if (wipe) { recRows($('#mine'), mine.filter(r => r.own), 99); wipes($('#mine')); } else draw(); });
+  if (mine.length) recRows($('#mine'), mine, 3);
 }
-const wipes = box => $$('[data-own]', box).forEach(li => { const b = document.createElement('button'); b.className = 'round flat'; b.innerHTML = binIcon; b.setAttribute('aria-label', 'Delete this recipe'); b.onclick = () => dropBox(li.dataset.own, () => { if (here === 'recipes') recipesOut(); }); li.append(b); });
 const binIcon = '<svg viewBox="0 0 24 24" class="ico"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13M10.500 11v5M13.500 11v5"/></svg>';
 const sourceSheet = () => { const n = {}; Cookbook.all().forEach(r => { n[r.src[0]] = (n[r.src[0]] || 0) + 1; }); openSheet(`<h2>Where they come from</h2><ul class="menu">${[['W', 'Written by many cooks. Shared under CC BY-SA 4.0, which also covers the changed versions here.', 'https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents'], ['P', 'Given away by their authors, free of any rights.', 'https://github.com/ronaldl29/public-domain-recipes'], ['H', 'Home cooking from China, translated from Chinese. Free of any rights.', 'https://github.com/Anduin2017/HowToCook'], ['I', 'The official measures of the classic cocktails. The steps are written for this app.', 'https://iba-world.com/cocktails/all-cocktails/'], ['A', 'Written by Claude and compared with other recipes for the same dish. Each one says with which.', '']].filter(x => n[x[0]]).map(([k, t, u]) => `<li><${u ? `a href="${u}" target="_blank" rel="noopener"` : 'div'}><b>${Cookbook.SOURCES[k][0]}, ${n[k]}</b><small>${t}</small></${u ? 'a' : 'div'}></li>`).join('')}</ul>
   <p>They were put into metric and into one form, and mistakes in the originals were corrected. Where a source gave no tools, times, signs or plan B, they were added for this app. None of it was cooked again to check it, so trust your eyes and your thermometer.</p><p><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">The CC BY-SA 4.0 licence</a></p>`); };
@@ -156,7 +153,7 @@ function recipeView(id) {
   ${r.pic ? `<span class="photo" data-pic="${esc(r.pic)}"></span>` : ''}
   ${nums.length ? `<dl class="nums">${nums.map(([a, b]) => `<div><dd>${a}</dd><dt>${b}</dt></div>`).join('')}</dl>` : ''}
   <p class="facts1">${[r.own ? 'Yours' : '', Cookbook.veg(r) ? M.cap(r.diet) : '', r.place ? `<a href="#from-${r.place}">${esc(r.from)}</a>` : esc(r.from), ...r.kinds.filter(k => Cookbook.KINDS[k]).map(k => `<a href="#kind-${k}">${Cookbook.KINDS[k][0]}</a>`), ...(r.feel || []).map(esc)].filter(Boolean).join(' · ')}</p>
-  <div class="act">${r.steps.length ? `<button class="main" id="rcook">${on ? `Carry on at step ${on + 1}` : 'Start cooking'}</button>` : ''}<button id="rchange">Change it</button><button id="rsay">Comment</button>${r.own ? '<button id="rdel">Delete</button>' : ''}</div>
+  <div class="act">${r.steps.length ? `<button class="main" id="rcook">${on ? `Carry on at step ${on + 1}` : 'Start cooking'}</button>` : ''}<button id="rchange">Change it</button><button id="rsay">Comment</button></div>
   ${mine ? `<div class="card chg"><span><b>${plainOne === id ? 'This is the original' : 'Changed by you'}</b><small>${plainOne === id ? 'Your changes are kept.' : esc(M.cap(changesOf(r)) || 'In small things')}</small></span><button id="rorig">${plainOne === id ? 'Back to yours' : 'See the original'}</button></div>` : ''}
   <section id="says"></section>
   <div class="under">${r.items.length ? fold(r, 'in', 'Ingredients', `<small>${r.items.length}${baseOf(r) ? `, <span id="fwhom">${esc(forWhom(r))}</span>` : ''}</small>${gist(r)}`, '<section id="rin"></section>') : ''}
@@ -164,7 +161,7 @@ function recipeView(id) {
   ${fitBox(r)}
   ${r.steps.length ? `<h2>Steps</h2><p class="fine">Tap a marked word: an ingredient for its amount, a tool, or an underlined technique.</p><ol class="steps">${r.steps.map((s, n) => `<li><p class="mk">${text[n]}</p>${signs(s)}${planB(s)}<div class="sn" data-sn="${n}"></div></li>`).join('')}</ol>` : `<p class="fine">No steps yet.</p>`}
   ${[['To make it vegetarian', r.veggie], ['Tip', r.tip], ['Keeps', r.keep]].filter(x => x[1]).map(([a, b]) => `<p class="bnote"><b>${a}.</b> ${esc(b)}</p>`).join('')}${r.notes ? `<p class="bnote plainnote">${esc(r.notes)}</p>` : ''}
-  ${originBox(r)}${r.changed ? '<button class="quiet" id="rundo">Take all my changes back</button>' : ''}</div></article>`;
+  ${originBox(r)}<div class="act">${r.changed ? '<button id="rundo">Take all my changes back</button>' : ''}<button id="rdel">${binIcon}Delete this recipe</button></div></div></article>`;
   const list = () => { const k = factor(r); if (!$('#rin')) return; if ($('#fwhom')) $('#fwhom').textContent = forWhom(r); $('#rin').innerHTML = r.items.length ? `<div class="lh">${baseOf(r) ? `<div class="step1"><button data-n="-1" aria-label="Less">−</button><b aria-live="polite">${esc(forWhom(r))}</b><button data-n="1" aria-label="More">+</button></div>` : ''}</div>${byFamily(r, k)}${k !== 1 ? `<p class="bnote">The list is adapted. Amounts and times inside the steps are still written ${writtenFor(r)}.</p>` : ''}` : ''; $$('[data-n]').forEach(b => b.onclick = () => { portions.set(id, nextFor(r, +b.dataset.n)); hold(list); }); };
   /* comments: on the whole dish at the top, on a step right under it */
   const note = l => `<li><p>${esc(l.n)}</p><small>${esc(dayText(l.d))}</small><button data-unsay="${l.id}" aria-label="Delete this comment">${cross}</button></li>`;
@@ -174,7 +171,7 @@ function recipeView(id) {
     $$('[data-say]').forEach(b => b.onclick = () => saySheet(id, r, +b.dataset.say, says)); $$('[data-unsay]').forEach(b => b.onclick = () => { const x = b.dataset.unsay, was = Notes.get('log', x); if (was?.pic || was?.v) Notes.patch('log', x, { n: '' }); else Notes.drop('log', x); says(); toast('Comment deleted.', ['Undo', () => { Notes.restore('log', x, was); says(); }]); });
   };
   $$('[data-fold]').forEach(d => d.addEventListener('toggle', () => folds.set(d.dataset.fold, d.open))); list(); says(); showPics(app); bindPairs(app); if ($('.mk')) Marks.bind($('.steps'), r, () => factor(r)); $$('[data-tool]').forEach(b => b.onclick = () => { const t = r.tools[+b.dataset.tool]; Know.toolSheet(t, toolName(t)); }); $$('[data-fit]').forEach(b => b.onclick = () => fitSheet(M.ents[+b.dataset.fit], fitOf(r).E));
-  $('#rcook')?.addEventListener('click', () => go('cook-' + toR(id))); $('#rchange').onclick = () => { plainOne = ''; changeIt(id); }; $('#rsay').onclick = () => saySheet(id, r, -1, says); $('#rdel')?.addEventListener('click', () => dropBox(id, () => go('recipes', 1)));
+  $('#rcook')?.addEventListener('click', () => go('cook-' + toR(id))); $('#rchange').onclick = () => { plainOne = ''; changeIt(id); }; $('#rsay').onclick = () => saySheet(id, r, -1, says); $('#rdel')?.addEventListener('click', () => dropRecipe(id, () => goBack()));
   $('#rheart')?.addEventListener('click', e => { const v = !kept(id); Notes.patch('marks', id, { star: v }); e.currentTarget.setAttribute('aria-pressed', v); toast(v ? 'Kept under Yours.' : 'No longer under Yours.'); });
   $('#rorig')?.addEventListener('click', () => { plainOne = plainOne === id ? '' : id; recipeView(id); scrollTo(0, 0); }); $('#rundo')?.addEventListener('click', () => { const v = r.page, was = Notes.drop('pages', v); Shelf.forget(); recipeView(id); scrollTo(0, 0); toast('It is as it was.', ['Undo', () => { Notes.restore('pages', v, was); if (here === toR(id)) recipeView(id); }]); });
 }

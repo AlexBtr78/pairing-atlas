@@ -3,11 +3,11 @@ const Shelf = (() => {
   'use strict';
   /* every recipe there is: the app's, with the cook's changes in place, and the cook's own */
   let L = null, rev = -1; const forget = () => { L = null; Cookbook.all().forEach(r => { r.mains = r.fit = r.kins = null; r.tied = false; }); };
-  function all() { if (L && rev === Notes.rev) return L; rev = Notes.rev; const V = new Set(Notes.live('pages').filter(p => p.of && !isBlank(p)).map(p => p.of)); return L = [...yours().map(id => dish(id)), ...Cookbook.all().map(r => V.has(r.id) ? dish(r.id) : r)].filter(Boolean); }
+  function all() { if (L && rev === Notes.rev) return L; rev = Notes.rev; const H = hiddenIds(), V = new Set(Notes.live('pages').filter(p => p.of && !isBlank(p)).map(p => p.of)); return L = [...yours().map(id => dish(id)), ...Cookbook.all().map(r => V.has(r.id) ? dish(r.id) : r)].filter(r => r && !H.has(r.id)); }
   /* by name, country, kind and taste first, then by what is in it. A word in French or in British English finds the ingredient too */
   function search(s) {
     const w = Cookbook.flat(s).split(' ').filter(Boolean); if (!w.length) return []; const byId = new Map(all().map(r => [r.id, r])), own = all().filter(r => r.own && w.every(x => (' ' + Cookbook.flat([r.name, r.from, ...r.items.map(i => i.t)].join(' '))).includes(' ' + x)));
-    const A = Cookbook.search(s).map(r => byId.get(r.id)), hit = s.length > 2 && findHits(s, 1, e => isFood(e))[0], also = hit && (hit.as || Cookbook.flat(hit.e.label).includes(w[0])) ? withEnt(hit.e) : []; return [...new Set([...own, ...A, ...also])];
+    const A = Cookbook.search(s).map(r => byId.get(r.id)).filter(Boolean), hit = s.length > 2 && findHits(s, 1, e => isFood(e))[0], also = hit && (hit.as || Cookbook.flat(hit.e.label).includes(w[0])) ? withEnt(hit.e) : []; return [...new Set([...own, ...A, ...also])];
   }
   /* the recipes whose steps mention a technique */
   let howMemo = null, howRev = -1; function withHow(id) { if (howRev !== Notes.rev || !howMemo) { howRev = Notes.rev; howMemo = new Map(); for (const r of all()) for (const h of new Set(r.steps.flatMap(s => Hows.inText(s.text).map(x => x.id)))) { if (!howMemo.has(h)) howMemo.set(h, []); howMemo.get(h).push(r); } } return howMemo.get(id) || []; }

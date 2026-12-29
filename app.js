@@ -63,7 +63,7 @@ const Slide = (() => {
   function done() { clearTimeout(wait); if (!busy || busy.el !== app) return false; clear(busy); busy = 0; return true; }
   const sideways = (n, x) => { for (; n && n !== document.body; n = n.parentElement) if (n.scrollWidth > n.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(n).overflowX)) return x > 28; return false; };
   document.addEventListener('touchstart', e => {
-    if (s?.l) return end(false); s = null; const t = e.touches[0]; if (busy || !K || e.touches.length > 1 || (window.visualViewport?.scale || 1) > 1.02) return;
+    if (s?.l) return end(false); s = null; if (Swipe.open) return; const t = e.touches[0]; if (busy || !K || e.touches.length > 1 || (window.visualViewport?.scale || 1) > 1.02) return;
     if (e.target === document.activeElement && /^(INPUT|TEXTAREA)$/.test(e.target.tagName) || sideways(e.target, t.clientX)) return; s = { x: t.clientX, y: t.clientY, pts: [[e.timeStamp, t.clientX]] }; ctl?.abort(); ctl = new AbortController();
     for (const [type, f] of ON) e.target.addEventListener(type, x => { if (!x.target.isConnected) f(x); }, { passive: false, signal: ctl.signal }); // a redraw can take the touched element away: its events then stop here
   }, { passive: true });

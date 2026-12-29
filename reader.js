@@ -15,7 +15,7 @@ const U = (() => {
   let tt;
   /* link: [address, words], or [words, function] for something to undo */
   const toast = (m, link) => {
-    const t = $('#toast'), act = link && typeof link[1] === 'function'; t.innerHTML = `<span>${esc(m)}</span>` + (act ? `<button>${esc(link[0])}</button>` : link ? `<a href="${link[0]}">${esc(link[1])}</a>` : ''); t.hidden = false; if (act) $('button', t).onclick = () => { t.hidden = true; link[1](); };
+    const t = $('#toast'), act = link && typeof link[1] === 'function'; t.style.transform = t.style.opacity = t.style.transition = t.style.animation = ''; t.innerHTML = `<span>${esc(m)}</span>` + (act ? `<button>${esc(link[0])}</button>` : link ? `<a href="${link[0]}">${esc(link[1])}</a>` : ''); t.hidden = false; if (act) $('button', t).onclick = () => { t.hidden = true; link[1](); };
     clearTimeout(tt); tt = setTimeout(() => t.hidden = true, act ? 6000 : 3200);
   };
   /* bottom sheet */
