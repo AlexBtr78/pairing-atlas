@@ -4,7 +4,7 @@
 const Shelf = (() => {
   'use strict';
   /* every recipe there is: the app's, with the cook's changes in place, and the cook's own. Not the deleted ones */
-  let L = null, rev = -1; const forget = () => { L = null; Cookbook.all().forEach(r => { r.mains = r.fit = r.kins = null; r.tied = false; }); };
+  let L = null, rev = -1; const forget = () => { L = null; Cookbook.all().forEach(r => { r.mains = r.fit = r.kins = r.needs = null; r.tied = false; }); };
   function all() { if (L && rev === Notes.rev) return L; rev = Notes.rev; const H = hiddenIds(), V = new Set(Notes.live('pages').filter(p => p.of && !isBlank(p)).map(p => p.of)); return L = [...yours().map(id => dish(id)), ...Cookbook.all().map(r => V.has(r.id) ? dish(r.id) : r)].filter(r => r && !H.has(r.id)); }
   /* by name, country, kind and taste first, then by what is in it. A word in French or in British English finds the ingredient too */
   function search(s) {
@@ -19,7 +19,7 @@ const Shelf = (() => {
 
   /* ---------- filters ---------- */
   /* what a set is narrowed down to. Kept while the app is open, for each category apart */
-  const states = new Map(), blank = () => ({ yes: [], no: [], words: [], max: 0, work: 0, diet: '', feel: [], family: [], from: [], kind: [], level: [], mine: [], by: '' }), state = h => { if (!states.has(h)) states.set(h, blank()); return states.get(h); };
+  const states = new Map(), blank = () => ({ yes: [], no: [], words: [], max: 0, work: 0, diet: '', feel: [], family: [], from: [], kind: [], level: [], mine: [], own: false, by: '' }), state = h => { if (!states.has(h)) states.set(h, blank()); return states.get(h); };
   const uses = (r, e) => foodsOf(r).has(e) || holds(r, e), hasWord = (r, w) => (' ' + Cookbook.flat([r.name, r.from, r.region || '', r.family || '', tasteOf(r), r.about || '', ...(r.also || []), ...r.items.map(i => i.t)].join(' '))).includes(' ' + w);
   const FACETS = {
     feel: { name: 'Taste', of: r => r.feel || [], say: v => M.cap(v), fixed: Cookbook.FEELS },
@@ -29,12 +29,12 @@ const Shelf = (() => {
   /* two tastes: both. Two countries or two types of dish: either */
   const TESTS = {
     yes: (r, V) => V.every(s => uses(r, M.bySlug.get(s))), no: (r, V) => !V.some(s => uses(r, M.bySlug.get(s))), words: (r, V) => V.every(w => hasWord(r, w)), max: (r, v) => r.total && r.total <= v, work: (r, v) => (r.active || r.total) && (r.active || r.total) <= v,
-    diet: (r, v) => v === 'vegan' ? r.diet === 'vegan' : Cookbook.veg(r), feel: (r, V) => V.every(v => (r.feel || []).includes(v)), family: (r, V) => V.includes(r.family), from: (r, V) => V.includes(r.from), kind: (r, V) => r.kinds.some(k => V.includes(k)), level: (r, V) => V.includes(r.level), mine: (r, V) => FACETS.mine.of(r).some(v => V.includes(v))
+    diet: (r, v) => v === 'vegan' ? r.diet === 'vegan' : Cookbook.veg(r), feel: (r, V) => V.every(v => (r.feel || []).includes(v)), family: (r, V) => V.includes(r.family), from: (r, V) => V.includes(r.from), kind: (r, V) => r.kinds.some(k => V.includes(k)), level: (r, V) => V.includes(r.level), own: (r, v, L) => !Own.lacks(r, true, L).length, mine: (r, V) => FACETS.mine.of(r).some(v => V.includes(v))
   };
-  const isOn = v => Array.isArray(v) ? v.length > 0 : !!v, sift = (A, S, but) => { const T = Object.keys(TESTS).filter(k => k !== but && isOn(S[k])); return T.length ? A.filter(r => T.every(k => TESTS[k](r, S[k]))) : A; }, sizeOf = S => Object.keys(TESTS).reduce((n, k) => n + (Array.isArray(S[k]) ? S[k].length : S[k] ? 1 : 0), 0);
+  const isOn = v => Array.isArray(v) ? v.length > 0 : !!v, sift = (A, S, but) => { const T = Object.keys(TESTS).filter(k => k !== but && isOn(S[k])); if (!T.length) return A; const have = T.includes('own') && Own.list(); return A.filter(r => T.every(k => TESTS[k](r, S[k], have))); }, sizeOf = S => Object.keys(TESTS).reduce((n, k) => n + (Array.isArray(S[k]) ? S[k].length : S[k] ? 1 : 0), 0);
   const flip = (S, k, v) => { S[k] = S[k].includes(v) ? S[k].filter(x => x !== v) : [...S[k], v]; }, label = s => M.bySlug.get(s)?.label || s;
   /* every filter that is on, as [words, how to take it off] */
-  const active = S => [...S.yes.map(s => ['With ' + label(s), () => flip(S, 'yes', s), M.bySlug.get(s)]), ...S.no.map(s => ['No ' + label(s), () => flip(S, 'no', s)]), ...S.words.map(w => [`“${w}”`, () => flip(S, 'words', w)]), S.max && [`${Cookbook.clock(S.max)} at most`, () => { S.max = 0; }], S.work && [`${Cookbook.clock(S.work)} of work at most`, () => { S.work = 0; }], S.diet && [M.cap(S.diet), () => { S.diet = ''; }], ...S.level.map(v => [LEVELS[v][0], () => flip(S, 'level', v)]), ...Object.keys(FACETS).flatMap(k => S[k].map(v => [FACETS[k].say(v), () => flip(S, k, v)]))].filter(Boolean);
+  const active = S => [...S.yes.map(s => ['With ' + label(s), () => flip(S, 'yes', s), M.bySlug.get(s)]), ...S.no.map(s => ['No ' + label(s), () => flip(S, 'no', s)]), ...S.words.map(w => [`“${w}”`, () => flip(S, 'words', w)]), S.max && [`${Cookbook.clock(S.max)} at most`, () => { S.max = 0; }], S.work && [`${Cookbook.clock(S.work)} of work at most`, () => { S.work = 0; }], S.diet && [M.cap(S.diet), () => { S.diet = ''; }], S.own && ['With my tools', () => { S.own = false; }], ...S.level.map(v => [LEVELS[v][0], () => flip(S, 'level', v)]), ...Object.keys(FACETS).flatMap(k => S[k].map(v => [FACETS[k].say(v), () => flip(S, k, v)]))].filter(Boolean);
   /* the ingredients that begin like what is typed and that some of these recipes have, with how many */
   const foodsLike = (q, A) => findHits(q, 24, isFood).map(x => ({ ...x, n: A.filter(r => uses(r, x.e)).length })).filter(x => x.n).slice(0, 8);
 
@@ -105,16 +105,17 @@ const Shelf = (() => {
         const y = s.scrollTop, LV1 = sift(A, S, 'level');
         box.innerHTML = `<div class="ask"><h2>Filters</h2></div>${slider('max', 'Time in all', TIMES, r => r.total)}${slider('work', 'Your own work', WORK, r => r.active || r.total)}
         <h3>Ingredients</h3>${seg('m', [['yes', 'With'], ['no', 'Without']], mode)}<form id="ff" class="sadd"><input id="fq" type="search" placeholder="${mode === 'yes' ? 'chicken, lemon' : 'peanuts, coriander'}" aria-label="Ingredient" autocomplete="off" autocapitalize="off" autocorrect="off" enterkeyhint="done"></form><div class="chips" id="fh"></div>${S.yes.length + S.no.length + S.words.length ? `<div class="chips" id="fon">${[...S.yes.map(v => ['yes', v]), ...S.no.map(v => ['no', v]), ...S.words.map(v => ['words', v])].map(([k, v]) => `<button class="tag plaintag" aria-pressed="true" data-k="${k}" data-v="${esc(v)}">${k === 'yes' ? 'With ' + esc(label(v)) : k === 'no' ? 'No ' + esc(label(v)) : `“${esc(v)}”`}${cross}</button>`).join('')}</div>` : ''}
+        <h3>Tools</h3><button class="sw" id="myt" role="switch" aria-checked="${S.own}"><span><b>Only with my tools</b><small>${sift(A, { ...S, own: true }).length} of ${sift(A, S, 'own').length} recipes</small></span><i></i></button><p class="fine"><a href="#know-mytools">${Own.set() ? `Change my tools, ${Own.list().size} ticked` : 'Say which tools you have'}</a></p>
         ${chips('feel')}<h3>Diet</h3>${seg('diet', [['', 'Any'], ['vegetarian', 'Vegetarian'], ['vegan', 'Vegan']], S.diet)}
         <h3>Difficulty</h3><ul class="lvls">${Object.entries(LEVELS).map(([v, [t, d]]) => `<li><button data-k="level" data-v="${v}" aria-pressed="${S.level.includes(v)}">${dots(v)}<span><b>${t}</b><small>${d}</small></span><em>${LV1.filter(r => r.level === v).length}</em></button></li>`).join('')}</ul>
         ${chips('family')}${h.startsWith('kind-') ? '' : chips('kind')}${chips('from')}${chips('mine')}<h3>Sort into groups by</h3>${seg('by', opts, S.by || bestBy(A, h))}
         <div class="act"><button class="main" data-x id="show"></button>${sizeOf(S) ? '<button id="none">Clear</button>' : ''}</div>`; s.scrollTop = y; tell();
         for (const [k, steps] of [['max', TIMES], ['work', WORK]]) { const i = $('#s-' + k, box); i.oninput = () => { S[k] = steps[+i.value]; $('#o-' + k, box).textContent = sayTime(S[k]); i.setAttribute('aria-valuetext', sayTime(S[k])); i.style.setProperty('--at', i.value / (steps.length - 1)); $$(`#h-${k} i`, box).forEach((x, n) => x.classList.toggle('out', n > +i.value)); tell(); }; i.onchange = () => { redrawn(); draw(); $('#s-' + k, box)?.focus({ preventScroll: true }); }; }
-        $$('[data-k]', box).forEach(b => b.onclick = () => { flip(S, b.dataset.k, b.dataset.v); redrawn(); draw(); }); $$('[data-diet]', box).forEach(b => b.onclick = () => { S.diet = b.dataset.diet; redrawn(); draw(); }); $$('[data-by]', box).forEach(b => b.onclick = () => { S.by = b.dataset.by; draw(); }); $$('[data-wide]', box).forEach(b => b.onclick = () => { wide.add(b.dataset.wide); draw(); });
+        $$('[data-k]', box).forEach(b => b.onclick = () => { flip(S, b.dataset.k, b.dataset.v); redrawn(); draw(); }); $('#myt', box).onclick = () => { S.own = !S.own; redrawn(); draw(); $('#myt', box).focus({ preventScroll: true }); }; $$('[data-diet]', box).forEach(b => b.onclick = () => { S.diet = b.dataset.diet; redrawn(); draw(); }); $$('[data-by]', box).forEach(b => b.onclick = () => { S.by = b.dataset.by; draw(); }); $$('[data-wide]', box).forEach(b => b.onclick = () => { wide.add(b.dataset.wide); draw(); });
         $$('[data-m]', box).forEach(b => b.onclick = () => { mode = b.dataset.m; draw(); $('#fq', box).focus(); }); $('#none', box)?.addEventListener('click', () => { Object.assign(S, blank(), { by: S.by }); redrawn(); draw(); });
         askFood($('#ff', box), $('#fq', box), $('#fh', box), () => sift(A, S), (k, v) => { if (!S[k].includes(v)) flip(S, k, v); redrawn(); draw(); }, () => mode);
       }, tell = () => { const n = sift(A, S).length; $('#show', box).textContent = n ? `Show ${count(n, 'recipe')}` : 'No recipe has all of this'; }; draw();
     }, redrawn);
   }
-  return { card, mini: card, stack, groups, all, search, withHow, view, forget, uses };
+  return { card, state, mini: card, stack, groups, all, search, withHow, view, forget, uses };
 })();

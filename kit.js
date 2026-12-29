@@ -60,6 +60,7 @@ const Kit = (() => {
     lid: ['Lid', 'Pots and pans', '=dutch', 'Keeps steam and heat in.', 'Foil pressed over the rim, or a plate that fits.'],
     waffle: ['Waffle iron', 'Pots and pans', '=grill', 'Waffles.', 'A ridged grill pan.'],
     tin: ['Baking tin', 'Oven', '=dish', 'Its size matters: in a wider one the batter is thinner and bakes faster.', 'Any ovenproof dish of about the same area.'],
+    oven: ['Oven', 'Oven', 'M4 3h16v18H4zM4 8h16M7 5.500h.100M10 5.500h.100M7 11h10v6.500H7z', 'Baking, roasting and gratins.', 'A toaster oven for small amounts. Many stews also do well on the lowest heat of the stove, under a lid.'],
     ramekins: ['Ramekins', 'Oven', '=dish', 'Small portions that cook evenly.', 'Ovenproof cups.'],
     rack: ['Wire rack', 'Oven', '=sheet', 'Air all round, so that the bottom stays crisp.', 'The cold shelf of the oven, or chopsticks laid over a plate.'],
     paper: ['Baking paper', 'Oven', '=sheet', 'Keeps dough and sugar from sticking.', 'A thin coat of butter and flour, or a silicone mat.'],

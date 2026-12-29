@@ -30,11 +30,21 @@ const Gear = (() => {
   }
   return { apply, base };
 })();
+/* The tools the cook owns. Until they say so, only what nearly every kitchen has. Small things never stand in the way of a recipe: its page says what to use instead */
+const Own = (() => {
+  const USUAL = 'chef paring board peeler boxgrater bowl whisk colander sieve pot saucepan frying lid dish sheet oven spatula woodspoon slotted ladle scissors plate cutlery glass jug towels teatowel foil paper cling bag jar kettle'.split(' ');
+  const SMALL = new Set('paring bread boning fillet carving board peeler juicer bowl whisk masher colander sieve cracker slotted tongs spatula thermo scissors cutter mallet cloth spinner funnel lid rack paper foil skewers scale jug ladle woodspoon brush scraper chopsticks string gloves piping towels teatowel weight jar bag cling shaker jigger strainer barspoon mixglass muddler glass kettle plate cutlery grater boxgrater pin'.split(' '));
+  const at = () => Notes.get('kb', 's-tools'), set = () => at() !== null, list = () => new Set(at()?.f.have?.split(' ').filter(o => Kit.TOOLS[o]) || (set() ? [] : USUAL)), save = L => Notes.save('kb', 's-tools', { k: 'sift', f: { have: [...L].join(' ') } });
+  const flip = o => { const L = list(); save(L.has(o) ? [...L].filter(x => x !== o) : [...L, o]); };
+  /* what a recipe needs, the oven included, and what of it is not there. big: only what decides whether it can be made */
+  const needs = r => r.needs ||= [...new Set([...r.tools.map(t => Kit.toolOf(t)), r.steps.some(s => /^oven/i.test(s.heat)) && 'oven'].filter(Boolean))], lacks = (r, big, L = list()) => needs(r).filter(o => !L.has(o) && !(big && SMALL.has(o)));
+  return { set, list, flip, needs, lacks, isSmall: o => SMALL.has(o) };
+})();
 /* after a change: ingredients, tools and techniques are put together again */
 function relearn() { const P = picks.map(p => p.slug); Gear.apply(); M = window.BOOK = Larder.apply(M); picks = P.map(s => M.bySlug.get(s)).filter(e => e?.out); states.clear(); badge(); Shelf.forget(); }
 
 /* where a page is, like the path of a file. Each part is a link */
-const CRUMB = { know: 'Knowledge', 'know-food': 'Ingredients', 'know-how': 'Techniques', 'know-tool': 'Tools', 'know-book': 'The book', 'know-mine': 'Yours' };
+const CRUMB = { know: 'Knowledge', 'know-mytools': 'My tools', 'know-food': 'Ingredients', 'know-how': 'Techniques', 'know-tool': 'Tools', 'know-book': 'The book', 'know-mine': 'Yours' };
 const crumbs = L => `<nav class="crumbs" aria-label="Where this is">${L.map(h => `<a href="#${h}">${esc(CRUMB[h] || (h.startsWith('f-') ? gname(h.slice(2)) : h.startsWith('know-how-') ? Hows.SHELVES.find(s => Larder.slugOf(s) === h.slice(9)) : ''))}</a>`).join('')}</nav>`;
 
 const Know = (() => {
@@ -74,7 +84,7 @@ const Know = (() => {
     else screen(`${bar()}${crumbs(['know', 'know-how'])}<h1>${esc(s)}</h1><ul class="folders">${H.filter(h => h.shelf === s).map(h => folder('how-' + h.id, '', h.name, null, h.about)).join('')}</ul>${more('how', 'Add a technique')}`, howHue(s)); bindNew();
   }
   function toolFolder() {
-    screen(`${bar()}${crumbs(['know'])}<h1>Tools</h1>${Kit.SHELVES.map(s => { const L = Kit.O.filter(o => Kit.TOOLS[o][1] === s); return L.length ? `<h2>${s}</h2><div class="chips">${L.map(o => `<a class="tag" href="#tool-${o}"><i class="ball">${Kit.toolIcon(o)}</i>${esc(Kit.TOOLS[o][0])}</a>`).join('')}</div>` : ''; }).join('')}${more('tool', 'Add a tool')}`); bindNew();
+    screen(`${bar()}${crumbs(['know'])}<h1>Tools</h1><a class="card gap" href="#know-mytools"><span><b>My tools</b><small>${Own.set() ? `${Own.list().size} ticked. Recipes can be filtered by them` : 'Tick what you have, then filter the recipes by it'}</small></span>${chev}</a>${Kit.SHELVES.map(s => { const L = Kit.O.filter(o => Kit.TOOLS[o][1] === s); return L.length ? `<h2>${s}</h2><div class="chips">${L.map(o => `<a class="tag" href="#tool-${o}"><i class="ball">${Kit.toolIcon(o)}</i>${esc(Kit.TOOLS[o][0])}</a>`).join('')}</div>` : ''; }).join('')}${more('tool', 'Add a tool')}`); bindNew();
   }
   function bookFolder(k) {
     const A = M.ents.filter(e => e.charts.length).sort((a, b) => a.label.localeCompare(b.label)); let L, n = 30;
@@ -85,6 +95,12 @@ const Know = (() => {
       let tm; $('#bq').oninput = e => { clearTimeout(tm); tm = setTimeout(() => { w = Cookbook.flat(e.target.value); n = 30; draw(); }, 120); }; return draw();
     }
     screen(`${bar()}${crumbs(['know'])}<h1>The book</h1><p class="lead">Everything printed in your copy of The Flavor Bible.</p><ul class="folders">${folder('book', PIC.book, 'Read it page by page', K.pages.length, 'With the pictures')}${folder('know-book-charts', '', 'Charts A to Z', A.length, 'One for each ingredient, cuisine and season')}${folder('know-book-groups', '', 'Groups that work', M.aff.length, 'Three or more that go together')}${folder('know-book-dishes', '', 'Chefs’ dishes', M.menu.length, 'Quoted from their menus')}${folder('check', '', 'Check the app against the book', null, 'Counts every line of the PDF')}</ul>`);
+  }
+  /* what the cook has. A tap ticks a tool or unticks it, and is kept at once */
+  function myTools() {
+    const L = Own.list(), all1 = Shelf.all(), can = () => all1.filter(r => !Own.lacks(r, true).length).length;
+    screen(`${bar()}${crumbs(['know', 'know-tool'])}<h1>My tools</h1><p class="lead">Tap what you have. ${Own.set() ? '' : 'The usual ones are ticked already.'}</p><p class="cancook"><b id="cank">${can()}</b> of ${all1.length} recipes can be made with them. <a href="#all" id="cango">See them</a></p>${Kit.SHELVES.map(s => { const T = Kit.O.filter(o => Kit.TOOLS[o][1] === s); return T.length ? `<h2>${s}</h2><div class="chips have">${T.map(o => `<button class="tag" data-have="${o}" aria-pressed="${L.has(o)}"><i class="ball">${Kit.toolIcon(o)}</i>${esc(Kit.TOOLS[o][0])}</button>`).join('')}</div>` : ''; }).join('')}<p class="fine foot">Small things, such as a peeler or a thermometer, never hide a recipe. Its page says what to use instead.</p>${more('tool', 'Add a tool')}`); bindNew();
+    $$('[data-have]').forEach(b => b.onclick = () => { Own.flip(b.dataset.have); b.setAttribute('aria-pressed', Own.list().has(b.dataset.have)); $('#cank').textContent = can(); }); $('#cango').onclick = () => { Shelf.state('all').own = true; };
   }
   function mine() {
     const E = Notes.live('kb').filter(x => x.k !== 'sift'), name = x => x.f.name || (x.k === 'food' ? M.bySlug.get(x.id.slice(2))?.label : x.k === 'how' ? Hows.get(x.id.slice(2))?.name : Kit.TOOLS[x.id.slice(2)]?.[0]) || 'Unnamed', to = x => x.k === 'food' ? x.id.slice(2) : x.k + '-' + x.id.slice(2), said1 = Notes.live('log').filter(l => l.n), no = Notes.live('marks').filter(m => m.no).map(m => M.bySlug.get(m.id)).filter(Boolean), gone = bin(), hid = [...hiddenIds()].map(id => dish(id)).filter(Boolean);
@@ -147,6 +163,6 @@ const Know = (() => {
     }, null, 'type');
   }
   const again = () => { const y = scrollY; route(); scrollTo(0, y); };
-  const view = h => h === 'know' ? home() : h === 'know-food' ? foodFolder() : h.startsWith('know-how') ? howFolder(h.slice(9)) : h === 'know-tool' ? toolFolder() : h.startsWith('know-book') ? bookFolder(h.slice(10)) : h === 'know-mine' ? mine() : h.startsWith('how-') ? howPage(h.slice(4)) : h.startsWith('tool-') ? toolPage(h.slice(5)) : home();
+  const view = h => h === 'know' ? home() : h === 'know-food' ? foodFolder() : h.startsWith('know-how') ? howFolder(h.slice(9)) : h === 'know-tool' ? toolFolder() : h === 'know-mytools' ? myTools() : h.startsWith('know-book') ? bookFolder(h.slice(10)) : h === 'know-mine' ? mine() : h.startsWith('how-') ? howPage(h.slice(4)) : h.startsWith('tool-') ? toolPage(h.slice(5)) : home();
   return { view, edit, howSheet, toolSheet, fresh: () => { kq = ''; } };
 })();
