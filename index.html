@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Pairing atlas</title>
+<script>
+/* After an update a device can hold old files next to new ones, and they do not work together. When the app cannot start or draw a screen, every file is fetched anew, once, and it opens again.
+   Only the app's own files are touched, nothing the cook saved. */
+window.mend = async function (why) {
+  try { if (!/^https?:$/.test(location.protocol) || window !== top || Date.now() - (+sessionStorage.mended || 0) < 12e4) return false; sessionStorage.mended = Date.now(); } catch (e) { return false; }
+  console.warn('Fetching the app anew:', why); try { var t = await (await fetch(location.pathname, { cache: 'reload' })).text(), F = Array.from(t.matchAll(/(?:src|href)="([\w.\/-]+\.(?:js|css))"/g), function (m) { return m[1]; }); await Promise.all(F.map(function (f) { return fetch(f, { cache: 'reload' }); })); location.reload(); return true; } catch (e) { return false; }
+};
+addEventListener('error', function (e) { if (!window.started && (e.error || e.target && e.target.tagName === 'SCRIPT')) mend(e.message || e.target.src); }, true);
+</script>
 <meta name="claude:search" content="A personal flavor-pairing companion that reads the reader's own PDF of a pairing reference on their device. Each ingredient opens as a flower whose colored petals are families of matches, longer when there are more. Search an ingredient, put several together to see what suits them all, and turn them into a recipe. Also recipes by kind and by kitchen, each with its taste, tools, times, steps to follow one at a time and a plan B, which can be changed or commented on in place, and a knowledge base of ingredients, techniques and tools that can be edited. White or black pages with bright spectrum colors.">
 <meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700;1,800&family=Gabarito:wght@600;700;800&display=swap">

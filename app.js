@@ -13,7 +13,10 @@ const ROUTES = /^(pair|box|recipes|all|map|keep|book|check|know(-[\w-]+)?|f-\w+|
 let tabNow = 'pair'; const tabOf = (h, x) => h === 'pair' ? 'pair' : /^(recipes|box|all|map|[dr]-|(cook|kind|with)-)/.test(h) && !x ? 'recipes' : /^(know|keep|check|(how|tool)-)/.test(h) && !x ? 'know' : tabNow === 'recipes' ? 'pair' : tabNow, homeOf = () => tabNow;
 /* addresses of earlier versions of the app */
 const OLD = { home: 'pair', find: 'pair', mix: 'pair', combine: 'pair', cookbook: 'recipes', settings: 'keep', notes: 'recipes' };
-function route() {
+/* a screen that cannot be drawn may mean that old and new files of the app have met: see mend in index.html. An older index.html has none, so then the page itself is fetched anew */
+const mendNow = why => window.mend ? window.mend(why) : (() => { try { if (Date.now() - (+sessionStorage.mended || 0) < 12e4) return; sessionStorage.mended = Date.now(); } catch { return; } fetch(location.pathname, { cache: 'reload' }).then(() => location.reload()).catch(() => {}); })();
+function route() { try { draw1(); } catch (e) { console.error(e); mendNow(e.message); } }
+function draw1() {
   if (!K) return; let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch {} const swap = instead; instead = false; closeSheet(); if (here !== h) $('#toast').hidden = true; const x = M.bySlug.get(h); redraw = null;
   if (!x && /^[kei]-/.test(h) && Notes.get('pages', 'r' + h.slice(2))) h = 'r-' + h.slice(2); if (!x && !ROUTES.test(h)) h = OLD[h] || 'pair';
   const st = solo ? history.state : null, was = cur; let back = goingBack; goingBack = false;
@@ -98,6 +101,7 @@ $('#file').addEventListener('change', async e => { const f = e.target.files[0]; 
 for (const t of ['dragover', 'dragleave', 'drop']) document.addEventListener(t, async e => { if (K) return; e.preventDefault(); $('#drop').classList.toggle('over', t === 'dragover'); if (t === 'drop' && e.dataTransfer.files[0]) open(await e.dataTransfer.files[0].arrayBuffer()); });
 
 let rs, rw = innerWidth; addEventListener('resize', () => { if (innerWidth === rw) return; rw = innerWidth; clearTimeout(rs); rs = setTimeout(() => redraw?.(), 150); });
+window.started = true;
 /* on its own site the app works offline, and asks the browser not to clear the PDF and recipes */
 if (/\.github\.io$|^localhost$/.test(location.hostname)) { navigator.serviceWorker?.register('sw.js').catch(() => {}); navigator.storage?.persist?.().catch(() => {}); }
 Src.get('pdf').then(b => { if (b && !K) open(b); });
