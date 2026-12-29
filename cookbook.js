@@ -11,14 +11,16 @@ const Cookbook = (() => {
   };
   /* where it comes from. A country that is not listed here is in none of them, and tools/check-recipes.js says so */
   const PLACES = {
-    asia: ['Asian', 'China,Hong Kong,Macau,Taiwan,Japan,Korea,Mongolia,Thailand,Vietnam,Laos,Cambodia,Myanmar,Malaysia,Singapore,Indonesia,Philippines'],
-    south: ['Indian and South Asian', 'India,Pakistan,Bangladesh,Nepal,Sri Lanka,Afghanistan,Uzbekistan,Tibet'],
-    east: ['Middle Eastern', 'Lebanon,Syria,Palestine,Israel,Jordan,Iraq,Iran,Turkey,Yemen,Saudi Arabia,Egypt'],
-    africa: ['African', 'Morocco,Algeria,Tunisia,Libya,Senegal,Gambia,Ghana,Nigeria,Cameroon,Ethiopia,Kenya,Uganda,Tanzania,Rwanda,Zambia,South Africa'],
-    italy: ['Italian', 'Italy'], france: ['French', 'France'], iberia: ['Spanish, Portuguese, Greek', 'Spain,Portugal,Greece'],
-    europe: ['Rest of Europe', 'United Kingdom,Ireland,Germany,Austria,Switzerland,Belgium,Netherlands,Denmark,Sweden,Norway,Finland,Poland,Ukraine,Russia,Hungary,Czechia,Slovakia,Romania,Bulgaria,Serbia,Albania,Croatia,Slovenia,Bosnia,Lithuania,Latvia,Estonia,Belarus,Iceland,Malta,Georgia,Armenia'],
-    latin: ['Latin American and Caribbean', 'Mexico,Cuba,Jamaica,Puerto Rico,Dominican Republic,Haiti,Trinidad and Tobago,Brazil,Peru,Chile,Argentina,Uruguay,Colombia,Venezuela,Ecuador,Bolivia,Paraguay,El Salvador,Guatemala,Honduras,Costa Rica,Panama,Bermuda,Barbados'],
-    north: ['American', 'United States,Canada'], pacific: ['Australian', 'Australia,New Zealand']
+    france: ['French', 'France,Monaco'], italy: ['Italian', 'Italy,San Marino'], iberia: ['Spanish and Portuguese', 'Spain,Portugal,Andorra'], greek: ['Greek, Cypriot, Maltese', 'Greece,Cyprus,Malta'],
+    british: ['British and Irish', 'United Kingdom,Ireland'], german: ['German, Austrian, Swiss', 'Germany,Austria,Switzerland,Liechtenstein'], benelux: ['Belgian and Dutch', 'Belgium,Netherlands,Luxembourg'],
+    nordic: ['Nordic and Baltic', 'Denmark,Sweden,Norway,Finland,Iceland,Faroe Islands,Greenland,Estonia,Latvia,Lithuania'], eastern: ['Central and Eastern European', 'Poland,Czechia,Slovakia,Hungary,Ukraine,Belarus,Moldova,Russia'],
+    balkan: ['Balkan', 'Romania,Bulgaria,Slovenia,Croatia,Bosnia,Serbia,Montenegro,Kosovo,North Macedonia,Albania'], caucasus: ['Caucasus and Central Asian', 'Georgia,Armenia,Azerbaijan,Kazakhstan,Kyrgyzstan,Tajikistan,Turkmenistan,Uzbekistan'],
+    east: ['Middle Eastern', 'Turkey,Lebanon,Syria,Palestine,Israel,Jordan,Iraq,Iran,Egypt,Yemen,Saudi Arabia,Oman,United Arab Emirates,Qatar,Bahrain,Kuwait'], maghreb: ['North African', 'Morocco,Algeria,Tunisia,Libya,Mauritania'],
+    africa: ['African', 'Senegal,Gambia,Guinea,Guinea-Bissau,Cape Verde,Mali,Burkina Faso,Niger,Sierra Leone,Liberia,Ivory Coast,Ghana,Togo,Benin,Nigeria,Cameroon,Chad,Central African Republic,Gabon,Congo,DR Congo,Equatorial Guinea,São Tomé and Príncipe,Sudan,South Sudan,Eritrea,Ethiopia,Djibouti,Somalia,Kenya,Uganda,Tanzania,Rwanda,Burundi,Angola,Zambia,Malawi,Mozambique,Zimbabwe,Botswana,Namibia,South Africa,Lesotho,Eswatini,Madagascar,Mauritius,Seychelles,Comoros'],
+    south: ['Indian and South Asian', 'India,Pakistan,Bangladesh,Nepal,Bhutan,Tibet,Sri Lanka,Maldives,Afghanistan'], asia: ['East and South-East Asian', 'China,Hong Kong,Macau,Taiwan,Japan,Korea,North Korea,Mongolia,Thailand,Vietnam,Laos,Cambodia,Myanmar,Malaysia,Singapore,Brunei,Indonesia,East Timor,Philippines'],
+    mexico: ['Mexican', 'Mexico'], caribbean: ['Caribbean', 'Cuba,Jamaica,Haiti,Dominican Republic,Puerto Rico,Trinidad and Tobago,Barbados,Bahamas,Bermuda,Grenada,Saint Lucia,Saint Vincent,Dominica,Antigua and Barbuda,Saint Kitts and Nevis'],
+    latin: ['Central and South American', 'Guatemala,Belize,El Salvador,Honduras,Nicaragua,Costa Rica,Panama,Colombia,Venezuela,Guyana,Suriname,Ecuador,Peru,Bolivia,Brazil,Paraguay,Uruguay,Argentina,Chile'],
+    north: ['American and Canadian', 'United States,Canada'], pacific: ['Australian and Pacific', 'Australia,New Zealand,Papua New Guinea,Fiji,Samoa,Tonga,Vanuatu,Solomon Islands,Kiribati,Tuvalu,Nauru,Palau,Micronesia,Marshall Islands']
   };
   /* how a dish tastes and feels, in the order of the filters */
   const FEELS = ['spicy', 'sour', 'sweet', 'salty', 'savoury', 'smoky', 'bitter', 'fresh', 'herby', 'nutty', 'creamy', 'rich', 'crisp', 'light'];
@@ -42,10 +44,12 @@ const Cookbook = (() => {
       else if (m = /^(\d+)\. (.+)$/.exec(line)) { if (+m[1] !== r.steps.length + 1) bad.push('step number: ' + line.slice(0, 40)); st = { text: m[2], min: 0, wait: false, heat: '', done: '', b: [] }; r.steps.push(st); }
       else if (m = /^([a-z]+): (.+)$/.exec(line)) {
         const [, k, v] = m;
-        if (['kind', 'more', 'from', 'diet', 'serves', 'level', 'about', 'taste', 'family', 'keep', 'tip', 'veggie'].includes(k)) r[k] = v.trim();
+        if (['kind', 'more', 'from', 'region', 'diet', 'serves', 'level', 'about', 'taste', 'family', 'keep', 'tip', 'veggie'].includes(k)) r[k] = v.trim();
         else if (k === 'total' || k === 'active') { r[k] = +v; if (!(r[k] > 0)) bad.push(line); }
         else if (k === 'tools' || k === 'uses') r[k] = items(v); else if (k === 'also' || k === 'feel') r[k] = v.split(',').map(x => x.trim()).filter(Boolean);
         else if (k === 'ref') { const [t, u] = v.split('|').map(x => x.trim()); (r.refs ||= []).push({ t, u: /^https?:/.test(u || '') ? u : '' }); }
+        else if (k === 'place') { const [n, c, at] = v.split('|').map(x => x.trim()), p = (at || '').split(',').map(Number); if (!n || !c || p.length !== 2 || !p.every(isFinite)) bad.push('place: Restaurant or chef | City | latitude, longitude'); else r.spot = { name: n, city: c, at: p }; }
+        else if (k === 'of') r.of = v.trim();
         else if (k === 'made') (r.made ||= []).push(v.trim());
         else if (k === 'source') { const [a, b] = pair(v); r.src = [a, b]; if (!SOURCES[a]) bad.push(line); }
         else if (st && k === 'time') { const t = /^([\d.]+)( wait)?$/.exec(v.trim()); if (!t) bad.push(line); else { st.min = +t[1]; st.wait = !!t[2]; } }
@@ -81,7 +85,7 @@ const Cookbook = (() => {
   const clock = m => m < 1 ? Math.round(m * 60) + ' s' : m < 60 ? Math.round(m) + ' min' : m < 1440 ? `${Math.floor(m / 60)} h${m % 60 ? ' ' + String(Math.round(m % 60)).padStart(2, '0') : ''}` : `${Math.round(m / 1440 * 2) / 2} days`.replace(/^1 days/, '1 day').replace('.5', '½');
   /* the cook's private recipes come on top of the ones in dishes.js: the same name replaces, a new one is added */
   let L = null, more = []; const byId = new Map(), add = texts => { more = texts; L = null; };
-  const all = () => { if (!L) { byId.clear(); const own = more.flatMap(parse).filter(r => r.items.length && r.steps.length); own.forEach(r => { r.priv = true; }); const seen = new Map([...parse(typeof DISHES === 'string' ? DISHES : ''), ...own].map(r => [r.id, r])); L = [...seen.values()]; for (const r of L) { r.key = ' ' + flat([r.name, r.from, PLACES[r.place]?.[0] || '', ...r.also, r.family || '', ...r.kinds.map(k => KINDS[k]?.[0] || '')].join(' ')); r.foods = ' ' + flat([...r.items.map(i => i.t), ...r.feel].join(' ')); byId.set(r.id, r); } } return L; };
+  const all = () => { if (!L) { byId.clear(); const own = more.flatMap(parse).filter(r => r.items.length && r.steps.length); own.forEach(r => { r.priv = true; }); const seen = new Map([...parse(typeof DISHES === 'string' ? DISHES : ''), ...own].map(r => [r.id, r])); L = [...seen.values()]; for (const r of L) { r.key = ' ' + flat([r.name, r.from, r.region || '', PLACES[r.place]?.[0] || '', ...r.also, r.family || '', ...r.kinds.map(k => KINDS[k]?.[0] || '')].join(' ')); r.foods = ' ' + flat([...r.items.map(i => i.t), ...r.feel].join(' ')); byId.set(r.id, r); } } return L; };
   const get = id => { all(); return byId.get(id) || null; };
   /* ---------- an ingredient that is a recipe of its own ---------- */
   /* names are compared word by word, without plurals and without what only says how it is served */
