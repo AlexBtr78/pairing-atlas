@@ -94,7 +94,7 @@ const Cookbook = (() => {
   function behind(r, i) {
     const N = index(), ok = x => x && x.id !== r.id ? x : null; if (typeof i.see === 'string') { const x = ok(N.get(key(i.see))); if (x) return x; } const x = ok(named(i.t)); if (x) return x;
     const W = words(i.t), t = ' ' + W.join(' '), B = (r.uses || []).map(u => ok(N.get(key(u)))).filter(Boolean), main = b => ' ' + key(b.name.replace(/ \(.*/, '')), dull = W.every(w => DULL.test(w));
-    const b = B.find(b => main(b) === t) || (i.see ? ok(N.get(t.trim())) : null) || B.find(b => t.endsWith(main(b)) || W.length && (i.see || !dull) && main(b).endsWith(t)); if (b || !i.see) return b || null;
+    const b = B.find(b => main(b) === t) || (i.see ? ok(N.get(t.trim())) : null) || B.find(b => t.endsWith(main(b)) || W.length && (i.see || !dull) && main(b).endsWith(t)) || B.find(b => (' ' + words(i.how || '').join(' ') + ' ').includes(main(b) + ' ') && !r.items.some(x => x !== i && ' ' + words(x.t).join(' ') === main(b))); if (b || !i.see) return b || null;
     return B.map(b => [words(b.name).filter(w => w.length > 3 && !DULL.test(w) && W.includes(w)).length, b]).filter(x => x[0]).sort((a, b) => b[0] - a[0])[0]?.[1] || null;
   }
   /* one line that says where a recipe of the app is from, for a shared text */
