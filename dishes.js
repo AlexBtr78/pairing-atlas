@@ -8,12 +8,15 @@ const DISHES = `
 # Ratatouille
 kind: vegetables
 from: France
+region: Provence
 diet: vegan
 serves: 4
 total: 85
 active: 55
 level: easy
 source: W | Ratatouille_I
+made: The vegetables, salt, pepper and herbs, and the two simmers, first covered and then open, follow Wikibooks.
+made: Wikibooks only says enough oil to cover the bottom of the pot. The 90 ml, the weights and the canned tomatoes for winter are Claude's.
 also: aubergine, courgette, tomatoes, Provence, stew
 about: Eggplant and zucchini browned first, then stewed gently with tomatoes, pepper and herbs.
 taste: Soft, jammy vegetables in sweet tomato juices, silky with olive oil and herbs
@@ -68,6 +71,9 @@ total: 175
 active: 80
 level: medium
 source: W | Eggplant_Parmesan_(Melanzane_alla_Parmigiana)_II
+made: Eggplant, tomatoes, mozzarella, the hour in salt and 40 minutes at 180 °C follow Wikibooks. As there, the sauce goes only under and over the layers.
+made: Wikibooks gives no amount for the salt or the Parmesan, and no number of people. The 3 tbsp, 100 g and 8 servings are Claude's.
+made: Claude added the oil at 175 °C, the rest before cutting and the way to bake the slices without frying.
 also: aubergine, mozzarella, tomato, basil, baked, gratin
 about: Fried eggplant baked in layers with tomato sauce, basil, mozzarella and Parmesan.
 taste: Meltingly soft layers of oily eggplant, tangy tomato and stretchy, salty cheese
@@ -103,7 +109,7 @@ heat: medium-high
 done: Golden on both sides and soft in the middle.
 planb: Rather not fry | Brush the slices with 100 ml of oil and bake them on two lined baking sheets at 220 °C for 25 minutes. Turn them once.
 planb: No thermometer | Dip in the corner of a slice. The oil is ready when it bubbles briskly at once and does not smoke.
-6. Heat the oven to 180 °C and oil the dish. Spread a thin layer of tomato sauce, then overlapping eggplant, basil and mozzarella. Repeat until the eggplant is used up. End with sauce and the Parmesan.
+6. Heat the oven to 180 °C and oil the dish. Spread a third of the tomato sauce in it. Lay in overlapping eggplant, then basil and mozzarella, and repeat until the eggplant is used up. End with the rest of the sauce and the Parmesan.
 time: 14
 7. Bake on the middle shelf.
 time: 40 wait
@@ -124,6 +130,8 @@ total: 45
 active: 35
 level: medium
 source: W | Matar_Paneer
+made: Paneer, onions, tomatoes, peas, spices and the red chili oil poured on at the end follow Wikibooks, for 3 people.
+made: Wikibooks names garam masala without an amount: ½ tsp is Claude's. So are the simmering time for the peas and firm tofu in place of paneer.
 also: peas, curry, Indian cheese, mutter paneer, tomato
 about: Fried paneer cubes and green peas in a smooth tomato and onion gravy.
 taste: Tender mild cheese cubes and popping peas in a warm, gently sharp gravy
@@ -182,63 +190,72 @@ keep: 3 days in the fridge. Reheat gently with a splash of water.
 kind: vegetables
 from: India
 diet: vegetarian
-serves: 2
+serves: 4
 total: 50
-active: 35
+active: 40
 level: easy
 source: W | Paneer_Butter_Masala
-also: paneer makhani, curry, yogurt, ghee, tomato
-about: Fried paneer in a mild, spiced yogurt sauce with onion, tomato and bell pepper.
-taste: Buttery, tangy yogurt sauce, gently warm, around soft, golden, milky cheese chunks
-feel: creamy, savoury, sour
+ref: Paneer butter masala, Swasthi's Recipes | https://www.indianhealthyrecipes.com/paneer-butter-masala-restaurant-style/
+ref: Paneer butter masala, 196 flavors | https://www.196flavors.com/paneer-butter-masala/
+made: Wikibooks' version was dropped: paneer in 500 g of yogurt with 5 tsp of asafoetida, no butter and no cream. No published recipe we read looks like that.
+made: Tomatoes, cashews, spices, butter, cream, times and the blended sauce are Swasthi's. Her optional bay leaf, cinnamon and cloves are left out.
+made: 196 flavors makes the same sauce with twice the butter for its paneer, and more garlic. Browning the cheese first, as Wikibooks does, is a plan B.
+also: paneer makhani, curry, tomato, cashew, butter, cream
+about: Soft paneer in a smooth sauce of tomatoes, onion and cashews with butter and cream.
+taste: Buttery, tangy-sweet tomato sauce, gently warm, around soft, milky cheese cubes
+feel: creamy, rich, savoury
 family: Indian curries
-tools: chef; board; frying; spatula; saucepan; bowl; whisk
-- 3 tbsp | ghee | or vegetable oil
-- 200 g | paneer | in 2 cm cubes
-- 1 | onion | diced
-- 1 tsp | ginger paste
-- 2 tsp | garlic paste | about 3 cloves
-- 1 | bell pepper | diced
-- 2 | tomatoes | diced
-- ¼ tsp | asafoetida powder | also sold as hing
-- 1 tsp | ground cardamom | half of it for a milder taste
-- 1 tsp | ground turmeric
+tools: chef; board; frying; spatula; blender; sieve
+- 1 tbsp | vegetable oil
+- 130 g | onion | 1 medium, sliced
+- 5 cloves | garlic | peeled
+- 10 g | ginger | peeled and sliced
+- 350 g | ripe tomatoes | sliced
+- 30 g | cashews | unsalted
+- 1 tsp | salt
+- 1 tsp | mild red chili powder | Kashmiri if you can, or sweet paprika
+- 1 tsp | ground coriander
 - 1 tsp | garam masala
-- 1 tsp | chili powder
-- 1 tsp | ground cumin
-- 500 g | plain yogurt | full-fat, at room temperature
-- 1 tsp | lemon juice
-- ½ tsp | salt
-1. Heat 1 tbsp of the ghee in the frying pan. Fry the paneer until golden, then lift it into a bowl.
+- ¼ tsp | ground cardamom
+- 30 g | butter
+- 1 tsp | sugar
+- ½ tbsp | dried fenugreek leaves | also sold as kasuri methi, crushed between your palms
+- 250 g | paneer | in 2 cm cubes
+- 60 ml | whipping cream
+- 1 tbsp | cilantro | chopped
+1. Heat the oil in a deep frying pan. Cook the onion, garlic and ginger and stir often.
 time: 5
 heat: medium
-done: Golden on two or three sides.
-planb: No paneer | Use 200 g of firm tofu, pressed dry for 10 minutes, and fry it for about 8 minutes.
-2. Add 1 tbsp of ghee and the onion. Fry until golden, then stir in the ginger paste and garlic paste for the last minute.
-time: 9
+done: The onion is see-through, not brown.
+2. Add the tomatoes, cashews and salt. Cover the pan and cook. Add a splash of water if it gets dry.
+time: 7
 heat: medium
-done: Golden brown, and the garlic no longer smells raw.
-3. Add the bell pepper and tomatoes and cook until they soften. Set the pan aside.
-time: 5
+done: The tomatoes have collapsed into a mush.
+planb: Tomatoes are pale and hard | Use 300 g of canned peeled tomatoes and cook them for 10 minutes. Taste the sauce at the end, it may want another ½ tsp of sugar.
+planb: No cashews | Use 30 g of blanched almonds and blend a minute longer.
+3. Stir in the chili powder, coriander, garam masala and cardamom and fry them with the tomatoes.
+time: 3
 heat: medium
-4. Melt the last ghee in the saucepan. Stir in the asafoetida, cardamom, turmeric, garam masala, chili powder and cumin.
+done: The paste is thick and smells of toasted spice.
+4. Take the pan off the heat and let it cool for 10 minutes. Blend with 240 ml of cold water until completely smooth. Leave a gap in the blender lid so that steam can escape.
+time: 12
+done: Rub a drop between your fingers. You feel no grains.
+planb: No blender | Chop the onion, garlic and ginger very finely at the start. Use 2 tbsp of cashew or almond butter for the nuts, and push the sauce through a sieve.
+5. Melt the butter in the same pan. Pour in the sauce through a sieve, add 120 ml of water, cover and simmer. Stir every 3 minutes.
+time: 11
+heat: medium
+done: It is slightly thick but still flows, and small spots of butter shine on top.
+planb: Sauce spits or gets too thick | Turn the heat down and stir in hot water, 50 ml at a time.
+6. Turn the heat to low. Stir in the sugar, fenugreek leaves and paneer. Cover and warm the cheese through.
+time: 3
+heat: low
+done: The paneer is soft when you press it.
+planb: You like the paneer browned | Fry the cubes first in 1 tbsp of ghee for 5 minutes. Put them in hot salted water until this step, so that they stay soft.
+planb: No paneer | Use 250 g of firm tofu, pressed dry for 10 minutes, and fry it for 8 minutes before it goes in.
+7. Take the pan off the heat and stir in the cream. Taste for salt and scatter the cilantro on top.
 time: 1
-heat: low
-done: The spices foam lightly and smell warm.
-planb: No asafoetida | Fry ½ tsp of garlic paste in the ghee for 1 minute before the other spices go in. The taste is close.
-5. Take the saucepan off the heat. Whisk the yogurt smooth and stir it in by the spoonful. Put the pan back and warm it slowly, stirring all the time.
-time: 5
-heat: low
-done: Hot and evenly yellow, with no large bubbles.
-planb: Yogurt splits into grains | Stir 1 tsp of cornstarch into 1 tbsp of cold water. Whisk it in and simmer gently for 2 minutes until the sauce comes together.
-6. Add the onion mixture and the paneer. Simmer very gently and stir now and then. Do not let it boil.
-time: 15 wait
-heat: low
-done: The sauce coats the back of a spoon.
-planb: Sauce stays thin | Leave the lid off for 5 more minutes, or stir in 1 tsp of cornstarch mixed with 2 tbsp of cold milk.
-7. Season with the lemon juice and salt.
-keep: 2 days in the fridge. Reheat slowly, as a hard boil splits the yogurt.
-tip: Full-fat yogurt at room temperature splits far less easily than cold, low-fat yogurt.
+keep: 3 days in the fridge. Reheat gently with a splash of water.
+tip: Cook the paneer for no more than 3 minutes. Longer cooking makes it rubbery.
 
 # Aloo gobi
 kind: vegetables
@@ -249,6 +266,9 @@ total: 70
 active: 40
 level: easy
 source: W | Potato_and_Cauliflower_Curry_(Aloo_Gobi)
+made: Vegetables, tomatoes, spices, mint and lemon follow Wikibooks, with the smaller amount where it gives a range for chili and garam masala.
+made: Wikibooks lists 5 tablespoons of salt, about 90 g, which nobody could eat. This takes 1 tbsp for some 3 kg of vegetables.
+made: Wikibooks fries both vegetables open and gives no times. Here the potatoes start 10 minutes earlier and cook under a lid with 150 ml of water.
 also: potato, cauliflower, curry, tomato, turmeric
 about: Potatoes and cauliflower cooked in a thick tomato masala, finished with mint and lemon.
 taste: Soft potato and tender cauliflower coated in earthy, hot, tangy tomato paste
@@ -303,6 +323,9 @@ total: 540
 active: 25
 level: easy
 source: W | Chickpea_Curry_(Masaledaar_Chole)
+made: Chickpeas, onion, tomato, curry powder and spices follow Wikibooks, and so do the last 10 minutes in the gravy.
+made: Wikibooks cooks the chickpeas for three whistles of the pressure cooker. That is now 20 minutes under pressure, or 60 to 90 minutes in a pot.
+made: The 250 ml of cooking water and the spoonful of crushed chickpeas for a thicker gravy were added by Claude.
 also: chickpeas, curry, chole, pulses, tomato
 about: Soaked chickpeas simmered in a brown onion, tomato and curry gravy.
 taste: Nutty, firm-soft chickpeas in a dark, oniony gravy with rounded warming heat
@@ -353,12 +376,16 @@ tip: Take the onion to a real golden brown. Most of the flavour of the gravy com
 # Dal makhani
 kind: vegetables
 from: India
+region: Punjab
 diet: vegetarian
 serves: 5
 total: 610
 active: 40
 level: medium
 source: W | Dal_Makhani_(Black_Lentils_with_Cream)
+made: Lentils, beans, spices, tomatoes, cream and ghee follow Wikibooks. It calls for chili powder and salt without amounts: 1 tsp and 1½ tsp are Claude's.
+made: The 10 minutes of hard boiling are at the start here. Wikibooks mentions them only in a note on slow cookers, but raw kidney beans always need them.
+made: Wikibooks cooks the dal until soft without a time. The 75 minutes are Claude's estimate for soaked beans in an open pot.
 also: black lentils, urad dal, kidney beans, cream, Punjab
 about: Black lentils and kidney beans simmered soft, then enriched with spiced tomato, ghee and cream.
 taste: Thick, velvety black lentils, buttery and faintly smoky-sweet with slow-cooked tomato
@@ -425,6 +452,8 @@ total: 50
 active: 20
 level: easy
 source: W | Tadka_Dhal_(Spiced_Lentil_Curry)_II
+made: The dal, all the spices and the order in which they go into the oil follow Wikibooks, with the larger amount of chiles and tomatoes.
+made: Wikibooks says a pinch of salt; ½ tsp suits 100 g of dal. Red lentils and bay leaf as replacements are Claude's.
 also: lentils, dhal, moong, curry, curry leaves
 about: Soft moong dal with a hot spiced oil of mustard seeds, garlic and tomato.
 taste: Loose, mellow yellow lentils woken up by sizzling garlic and crackling seeds
@@ -481,26 +510,35 @@ kind: vegetables
 from: India
 diet: vegan
 serves: 4
-total: 570
-active: 35
+total: 575
+active: 40
 level: easy
 source: W | Rajma_(Sindhi_Kidney_Bean_Curry)
-also: kidney beans, curry, Sindhi, tomato, garam masala
-about: Kidney beans in a short, hot gravy of browned onion, tomato and chile.
-taste: Plump, floury beans in a punchy, brick-red gravy that warms the throat
+ref: Rajma masala, Swasthi's Recipes | https://www.indianhealthyrecipes.com/rajma-recipe-rajma-masala-recipe/
+ref: Kidney bean curry (rajma masala), SBS Food | https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/kidney-bean-curry-rajma-masala/3fe249wwv
+made: Soaking, the pinch of baking soda, the browned onion and the garam masala and pepper at the very end follow Wikibooks.
+made: Wikibooks gives 250 g of beans only 75 g of onion and 100 g of tomato, but at least 4 tbsp of hot ground spices. That was changed.
+made: Onion, tomatoes, coriander, cumin and turmeric now follow Swasthi, worked out for 250 g of beans. SBS Food uses the same can of tomatoes and 2 tsp of garam masala.
+also: kidney beans, curry, rajma masala, tomato, garam masala
+about: Kidney beans simmered in a thick gravy of browned onion, tomato and warm spices.
+taste: Plump, floury beans in a thick, tangy, brick-red gravy that warms the throat
 feel: spicy, savoury
 family: Beans
 tools: chef; board; bowl; pot; colander; frying; spatula
 - 250 g | dried kidney beans
 - 1 pinch | baking soda
 - 3 tbsp | vegetable oil
-- 75 g | onion | chopped
-- 100 g | tomato | chopped
-- 3 | green chiles | finely chopped, fewer for a mild curry
-- 1 tsp | salt
+- 150 g | onion | 1 large, finely chopped
+- 2 tsp | ginger-garlic paste | or half grated ginger, half crushed garlic
+- 2 | green chiles | finely chopped, fewer for a mild curry
+- 1 can (400 g) | chopped tomatoes
+- 2 tsp | ground coriander
+- 1 tsp | ground cumin
 - 1 tsp | red chili powder
+- ¼ tsp | ground turmeric
+- 1¼ tsp | salt
 - 2 tsp | garam masala
-- 1 tsp | black pepper | ground
+- ½ tsp | black pepper | ground
 1. Cover the kidney beans with 1.5 litres of cold water and soak them overnight. Drain and rinse them.
 time: 480 wait
 planb: Forgot to soak them | Boil them for 3 minutes, leave them covered off the heat for 1 hour, then drain. Go on with step 2.
@@ -509,21 +547,21 @@ planb: No time at all | Use 2 cans (400 g each) of kidney beans, rinsed. Start a
 time: 10
 heat: high
 done: Large rolling bubbles for the whole time.
-3. Turn the heat down and simmer until tender. Drain the beans, but keep 250 ml of the cooking water.
+3. Turn the heat down and simmer until tender. Drain the beans, but keep 500 ml of the cooking water.
 time: 50 wait
 heat: low
 done: A bean crushes easily and has no chalky centre.
 planb: Beans stay hard | Give them 20 to 30 more minutes with another pinch of baking soda. Add salt only when they are soft.
 4. Heat the oil in the frying pan and fry the onion.
-time: 8
+time: 9
 heat: medium
 done: Golden brown all over.
-5. Add the tomato and green chiles. Fry until the paste lets go of the oil.
-time: 6
+5. Stir in the ginger-garlic paste and green chiles for 1 minute. Add the tomatoes, coriander, cumin, chili powder and turmeric, and cook them down.
+time: 9
 heat: medium
-done: Oil shows at the edge of the pan.
-6. Add the beans, 100 ml of the cooking water, the salt and the chili powder. Simmer, and crush a few beans to thicken the gravy.
-time: 10
+done: A thick paste, with oil at the edge of the pan.
+6. Add the beans, 300 ml of the cooking water and the salt. Simmer, and crush a few beans to thicken the gravy.
+time: 12
 heat: medium
 done: The gravy clings to the beans.
 planb: Curry is too dry | Stir in more of the cooking water, 50 ml at a time, and simmer for 2 minutes after each.
@@ -541,6 +579,12 @@ total: 805
 active: 55
 level: medium
 source: W | Falafel
+ref: Falafel, RecipeTin Eats | https://www.recipetineats.com/falafel-recipe/
+ref: How to make falafel, The Mediterranean Dish | https://www.themediterraneandish.com/how-to-make-falafel/
+ref: Falafel, Wikipedia | https://en.wikipedia.org/wiki/Falafel
+made: Raw soaked chickpeas, onion, garlic, cayenne, baking powder, flour and a shallow pan of oil follow Wikibooks.
+made: Wikibooks has no salt at all. The 2½ tsp follow RecipeTin Eats, worked out for 400 g of chickpeas. Parsley, cumin and coriander were raised towards both published recipes.
+made: The half hour in the fridge is RecipeTin Eats'; The Mediterranean Dish chills for an hour. Egypt itself mostly uses fava beans, chickpeas are the Levantine way.
 also: chickpeas, fritters, pita, parsley, street food
 about: Small fritters of raw soaked chickpeas, onion, garlic and parsley, fried until brown.
 taste: Crunchy brown shell, crumbly green-flecked inside, earthy with cumin and garlic
@@ -550,12 +594,12 @@ tools: chef; board; bowl; colander; Food processor; frying; thermo; slotted; Kit
 - 400 g | dried chickpeas
 - 1 | onion | in chunks
 - 4 cloves | garlic | sliced
-- 4 tbsp | parsley | chopped
-- 1 tsp | ground coriander
-- 1 tsp | ground cumin
+- 50 g | parsley | leaves only, chopped
+- 2 tsp | ground coriander
+- 2 tsp | ground cumin
 - 1 tsp | cayenne pepper
 - 1 tsp | baking powder
-- 2 tsp | salt
+- 2½ tsp | salt
 - 50 g | flour
 - 300 ml | sunflower oil | for frying
 - 8 | pita breads | to serve
@@ -592,6 +636,9 @@ total: 145
 active: 50
 level: easy
 source: W | Lentil_Burgers
+made: Lentils, vegetables, garlic salt, dried parsley, eggs and the hour in the fridge follow Wikibooks, with 1 tbsp of Worcestershire sauce, its lower figure.
+made: Wikibooks leaves the breadcrumbs open, from ¼ to 1 cup. This starts with 60 g and goes up to 110 g.
+made: Eight patties of 2 cm, 71 °C in the middle because of the eggs, and the oven version are Claude's.
 also: pulses, patties, bun, carrot, celery
 about: Patties of mashed lentils, carrot and celery, chilled firm and fried to a crust.
 taste: Earthy, soft-centred patty with a browned crust and a salty garlic tang
@@ -652,8 +699,13 @@ total: 115
 active: 55
 level: medium
 source: W | Spanakopita
+ref: Easy Greek spinach pie, My Greek Dish | https://www.mygreekdish.com/recipe/spinach-feta-filo-pie/
+ref: Spanakopita with feta and cream cheese (in Greek), Akis Petretzikis | https://akispetretzikis.com/categories/almyres-pites-tartes/spanakopita-me-feta
+made: Spinach, onions, herbs, lemon, eggs, the 20 buttered sheets in three layers and 45 minutes at 180 °C follow Wikibooks.
+made: Wikibooks mixes only 110 g of feta with cottage cheese and Parmesan. Feta alone, 40 g for 100 g of spinach, is My Greek Dish's proportion.
+made: Akis Petretzikis goes further, with 500 g of feta and 200 g of cream cheese for 1 kg of spinach. Wikibooks' mixture stays as a plan B.
 also: spinach pie, feta, phyllo, filo, Greek pie
-about: Two layers of spinach, herbs and three cheeses between crisp buttered phyllo sheets.
+about: Two layers of spinach, feta and herbs between crisp buttered phyllo sheets.
 taste: Shattering buttery leaves around moist greens with a salty, lemony cheese bite
 feel: crisp, savoury, rich
 family: Pies
@@ -665,11 +717,9 @@ tools: chef; board; steamer; pot; frying; grater; Large bowl; Pastry brush; dish
 - 30 g | parsley | chopped
 - 1 tbsp | dill | chopped
 - ¼ tsp | nutmeg | freshly grated
-- ½ tsp | salt
+- ¼ tsp | salt
 - ¼ tsp | black pepper
-- 110 g | feta | crumbled
-- 170 g | cottage cheese | drained
-- 25 g | Parmesan | grated, or a rennet-free hard cheese to keep it vegetarian
+- 350 g | feta | crumbled
 - 1 tbsp | lemon juice
 - 4 | eggs | beaten
 - 150 g | clarified butter | melted
@@ -686,8 +736,9 @@ done: No more water runs out.
 time: 8
 heat: medium
 done: Soft, with no colour.
-4. Mix the onions, spinach, feta, cottage cheese, Parmesan and lemon juice in the large bowl. When it is no more than lukewarm, fold in the eggs.
+4. Mix the onions, spinach, feta and lemon juice in the large bowl. When it is no more than lukewarm, fold in the eggs.
 time: 5
+planb: Feta is too salty for you | Use 110 g of feta, 170 g of drained cottage cheese and 25 g of grated Parmesan, as Wikibooks does. The filling is milder and softer.
 5. Heat the oven to 180 °C. Butter a dish of about 23 x 30 cm. Line it with 8 sheets of phyllo pastry, brushing each with butter. Let the edges climb the sides.
 time: 10
 planb: Phyllo tears or dries out | Patch it with a buttered scrap, only the top sheet shows. Keep the unused sheets under a damp cloth.
@@ -715,6 +766,9 @@ total: 60
 active: 25
 level: easy
 source: W | Chili_(Vegan)
+made: Beans, corn, peppers, tomato paste, molasses and the 30 minutes under a lid follow Wikibooks. It is a mild chili: 2 tsp of chili powder for 8.
+made: The 500 ml of liquid is water; Wikibooks suggests as much vegetable broth, but only as an option. Without it the tomato paste burns.
+made: Wikibooks adds a large pinch of salt. This takes 1 tsp for five cans, and more at the end if you like.
 also: chilli sin carne, kidney beans, black beans, corn, molasses, stew
 about: Three kinds of beans in tomato and chili, dark and slightly sweet from molasses.
 taste: Hearty and dark, a sticky molasses sweetness under steady chilli warmth
@@ -763,6 +817,7 @@ planb: Chili is too thick | Stir in hot water, 100 ml at a time.
 time: 2
 heat: medium
 7. Taste, then season with the chili garlic sauce and more salt.
+planb: Too mild for you | Fry 1 tbsp of chili powder and 1 tsp of ground cumin in 1 tbsp of oil for 30 seconds. Stir this in and simmer for 5 minutes.
 keep: 4 days in the fridge, 3 months in the freezer. The taste is fuller on the second day.
 
 # Mesir wat (Ethiopian red lentil stew)
@@ -774,6 +829,9 @@ total: 60
 active: 25
 level: easy
 source: W | Mesir_Wat_(Spicy_Ethiopian_Lentil_Stew)
+made: Lentils, water, onion, garlic, berbere, tomato paste and the 20 minutes of simmering together follow Wikibooks.
+made: Wikibooks starts with ½ tsp of salt for 400 g of lentils. This takes 1 tsp, or less if the berbere is salted.
+made: The quick mixture that replaces a bought berbere, and the plan Bs for a stew that sticks or sets too thick, are Claude's.
 also: berbere, misir wot, pulses, injera, spicy
 about: Red lentils cooked down with onion, garlic and berbere into a thick stew.
 taste: Thick, spoon-coating red lentil mash with deep, slow-building chilli and spice
@@ -830,6 +888,9 @@ total: 55
 active: 30
 level: easy
 source: W | Atkilt_Wat_(Ethiopian_Cabbage_and_Potato_Stew)
+made: The vegetables, spices, ginger and the order of cooking follow Wikibooks.
+made: Wikibooks gives the potatoes and carrots 5 minutes with 60 ml of water before the cabbage goes in. This gives them 8 minutes with 100 ml, or they stay hard.
+made: Wikibooks salts to taste at the end. Here 1 tsp goes in with the cabbage, so that it draws out the juice.
 also: tikil gomen, carrots, turmeric, ginger, braised
 about: Cabbage, potatoes and carrots softened in their own steam with turmeric and ginger.
 taste: Sweet, yielding cabbage and potato, mild and golden with a ginger glow
@@ -879,25 +940,30 @@ tip: Leave the lid on. The cabbage cooks in its own juice, and extra water only 
 kind: side
 from: Kenya
 diet: vegan
-serves: 3
-total: 28
-active: 22
+serves: 4
+total: 35
+active: 30
 level: easy
 source: W | Sukuma_Wiki_(East_African_Greens)
+ref: Sukuma wiki, African Bites | https://www.africanbites.com/sukuma-wiki/
+ref: Sukuma wiki, 196 flavors | https://www.196flavors.com/sukuma-wiki/
+made: Spices, stock cube, garlic, lemon and the order of cooking follow Wikibooks, which calls nearly everything optional and gives no amount for onion or tomatoes.
+made: The large onion and three tomatoes are African Bites', whose recipe is nearly the same. Its minced beef is a plan B here.
+made: 196 flavors takes 900 g of greens for four with 100 ml of water, and only salt. This side dish has 500 g, which is Claude's choice.
 also: kale, collard greens, ugali, tomato, quick
 about: Ribbons of kale cooked fast with onion, tomato, smoked paprika and lemon.
 taste: Silky-chewy greens with smoky tomato, a little heat and a lemon lift
 feel: smoky, fresh, savoury
 tools: chef; board; dutch; spatula; juicer
 - 2 tbsp | vegetable oil
-- 1 | onion | chopped
+- 1 | onion | large, chopped
 - 2 cloves | garlic | finely chopped
-- 2 | tomatoes | diced
+- 3 | tomatoes | medium, diced
 - ½ tsp | ground coriander
 - ½ tsp | curry powder
 - 1 tbsp | smoked paprika
 - 1 | vegetable stock cube
-- 1 bunch | kale | about 300 g, thick stems removed, cut into thin ribbons
+- 500 g | kale | or collard greens, thick stems removed, cut into thin ribbons
 - ½ tsp | cayenne pepper
 - ½ | lemon | juice only
 - | salt
@@ -910,12 +976,12 @@ done: The onion is soft at the edges.
 time: 4
 heat: medium
 planb: You want a main dish | Now add 250 g of minced beef and fry it for 8 minutes, until it is brown and no pink is left (71 °C). It is then no longer vegan.
-3. Add the kale a handful at a time with 3 tbsp of water. Stir until each handful wilts.
-time: 3
+3. Add the kale a handful at a time with 100 ml of water. Stir until each handful wilts.
+time: 5
 heat: medium-high
-planb: No kale | Use 500 g of chard or spinach. Chard needs 4 minutes in step 4, spinach only 1.
+planb: No kale | Use 800 g of chard or spinach and no water. Chard needs 4 minutes in step 4, spinach only 1.
 4. Cook the greens, stirring often. Add a spoonful of water if the pot is dry.
-time: 7
+time: 8
 heat: medium
 done: Tender but still bright green.
 planb: Greens stay tough | Cover the pot, add 4 tbsp of water and cook for 5 to 10 more minutes. Collard greens often need this.
@@ -932,6 +998,11 @@ total: 60
 active: 48
 level: easy
 source: W | Ifisashi_(Zambian_Peanut_and_Spinach_Stew)
+ref: Ifisashi and nshima, 196 flavors | https://www.196flavors.com/zambia-ifisashi-and-nshima/
+ref: Ifisashi, Wikipedia | https://en.wikipedia.org/wiki/Ifisashi
+made: Raw peanuts ground to a paste, tomato, bell peppers, spices and 20 minutes of simmering follow Wikibooks. It leaves the water open; the 800 ml are Claude's.
+made: Wikibooks stirs just 2 cups of spinach, 100 g at most, into 290 g of peanuts. 196 flavors takes equal weights, and so does this.
+made: 196 flavors uses roasted peanuts, pumpkin, cabbage and sweet potato. Wikipedia describes the dish simply as greens and peanuts, eaten with nshima.
 also: groundnut, greens, visashi, nshima, bell pepper
 about: Spinach and peppers in a thick, creamy sauce of ground raw peanuts.
 taste: Thick, peanutty sauce, mildly hot and earthy, clinging to soft greens
@@ -949,7 +1020,7 @@ tools: chef; board; dutch; spatula; blender
 - 1 tsp | ground cumin
 - ½ tsp | paprika
 - 1 tsp | salt
-- 100 g | spinach | chopped
+- 300 g | spinach | washed and chopped
 1. Heat the oil and soften the onion and garlic.
 time: 5
 heat: medium
@@ -971,10 +1042,10 @@ time: 20
 heat: low
 done: As thick as heavy cream, and it no longer tastes of raw beans.
 planb: It catches on the bottom | Do not scrape. Pour the stew into a clean pot and add 100 ml of hot water.
-6. Stir in the spinach and cook until soft.
+6. Stir in the spinach by the handful, and cook until all of it is soft.
 time: 5
 heat: low
-planb: No spinach | Use 100 g of kale, chard or pumpkin leaves in thin ribbons, and cook them for 10 minutes.
+planb: No spinach | Use 300 g of kale, chard or pumpkin leaves in thin ribbons, and cook them for 10 minutes with 50 ml more water.
 7. Let the stew stand off the heat. It thickens a little more.
 time: 5 wait
 keep: 3 days in the fridge. Thin it with hot water when you reheat it.
@@ -983,12 +1054,18 @@ keep: 3 days in the fridge. Thin it with hot water when you reheat it.
 kind: side
 more: starter
 from: Italy
+region: Sicilia
 diet: vegan
 serves: 6
 total: 165
 active: 75
 level: medium
 source: W | Caponata_(Sicilian_Eggplant_and_Vegetables)
+ref: Caponata, GialloZafferano | https://www.giallozafferano.com/recipes/caponata-eggplant-salad.html
+ref: Aubergine caponata, Great Italian Chefs | https://www.greatitalianchefs.com/recipes/aubergine-caponata-recipe
+made: Vegetables, blanched celery, olives, pine nuts, vinegar, sugar and serving it cold follow Wikibooks. It says 2 servings; for 1 kg of eggplant GialloZafferano says 6.
+made: Wikibooks lists 170 g of salted capers, which would drown everything. GialloZafferano takes 50 g for the same eggplant, Great Italian Chefs only 1 tbsp.
+made: An hour in salt replaces Wikibooks' several hours. The oil at 175 °C and the oven version are Claude's.
 also: aubergine, Sicily, sweet and sour, capers, olives, antipasto
 about: Sicilian fried eggplant with celery, olives and capers in a sweet and sour sauce.
 taste: Sweet-sour eggplant with briny bursts of caper and olive, served cool
@@ -999,7 +1076,7 @@ tools: chef; board; paring; colander; pot; dutch; frying; thermo; slotted; spatu
 - 570 g | celery | stringy fibres pulled off
 - 400 ml | olive oil | 4 tbsp for the vegetables, the rest for frying
 - 300 g | onions | finely sliced
-- 170 g | salted capers | soaked for 20 minutes and rinsed well
+- 50 g | salted capers | soaked for 20 minutes and rinsed well
 - 50 g | pine nuts
 - 225 g | green olives | pitted
 - 300 g | tomatoes | peeled, seeded and chopped
@@ -1022,7 +1099,7 @@ time: 15
 heat: medium
 done: The tomatoes have melted into a thick sauce.
 planb: No good tomatoes | Use 250 ml of plain tomato sauce and cook it for 10 minutes.
-planb: Only capers in brine | Use 100 g, drained and rinsed twice. They need no soaking.
+planb: Only capers in brine | Use 50 g, drained and rinsed twice. They need no soaking.
 5. Fry the celery in 1 tbsp of oil until its edges colour. Set it aside.
 time: 4
 heat: medium-high
@@ -1046,14 +1123,19 @@ tip: Make it the day before. Sweet, sour and salty need a night to come together
 
 # Stuffed peppers with rice and cheese
 kind: vegetables
-from: Hungary
+from: Greece
 diet: vegetarian
 serves: 4
 total: 85
 active: 35
 level: easy
 source: W | Stuffed_Peppers_(Vegetarian)
-also: bell peppers, baked, olives, tomato, filled peppers
+ref: Griechische Paprikaschoten, Essen & Trinken | https://www.essen-und-trinken.de/rezepte/34340-rzpt-griechische-paprikaschoten
+ref: Gefüllte Peperoni vegetarisch (Piperiés jemistés), Swissmilk | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/LM200406_54_A/gefuellte-peperoni-vegetarisch-piperies-jemistes/
+made: Rice, green peppers, cheese, tomatoes, half a stock cube, parsley and olives follow Wikibooks. It only says to fill the peppers and cook them for 30 minutes.
+made: Wikibooks names no country. Essen & Trinken and Swissmilk bake rice and cheese in peppers with broth around them as a Greek dish, so it is placed in Greece.
+made: Swissmilk bakes whole peppers for 45 to 50 minutes at 180 °C. Here it is 43 minutes at 190 °C, the first 30 under foil.
+also: bell peppers, baked, olives, tomato, feta, piperies gemistes
 about: Green peppers filled with rice, cheese, olives and parsley, baked in tomato sauce.
 taste: Juicy, soft pepper shells holding herby, tangy rice with salty olive pockets
 feel: savoury, herby
@@ -1066,7 +1148,7 @@ tools: chef; board; saucepan; sieve; frying; grater; bowl; dish; Aluminium foil
 - 1 clove | garlic | chopped
 - 1 bunch | parsley | chopped
 - 50 g | black olives | pitted, sliced
-- 150 g | mild cheese | such as Gouda, grated
+- 150 g | mild cheese | such as Gouda, grated, or crumbled feta
 - 240 ml | puréed tomatoes
 - 1 tsp | paprika
 - | salt
@@ -1109,6 +1191,9 @@ total: 55
 active: 25
 level: easy
 source: W | Cauliflower_Cheese
+made: Cauliflower, 300 ml of white sauce, 100 g of Parmesan, breadcrumbs and 20 minutes at 200 °C follow Wikibooks.
+made: Wikibooks takes the white sauce as given. The one here, 30 g each of butter and flour for 300 ml of milk, is the usual thick one and Claude's.
+made: The tablespoon each of salt and pepper is now ½ tsp of pepper, since Parmesan is salty. The hour in salted water is 10 minutes.
 also: gratin, white sauce, béchamel, chou-fleur, Parmesan, baked
 about: Cauliflower florets under a thick cheese sauce, baked with a crumb crust.
 taste: Tender florets under a sharp, salty, velvety blanket with a crunchy lid
@@ -1161,6 +1246,9 @@ total: 55
 active: 50
 level: easy
 source: W | Latkes
+made: Potatoes, onion, egg, matzo meal and squeezing the shreds dry follow Wikibooks, and so do the applesauce and sour cream.
+made: Wikibooks fries in 2 tbsp of oil. A layer of 3 mm, 150 ml in all, gives crisp edges. Keeping the potato starch is Claude's addition too.
+made: Wikibooks speaks of the Jewish kitchens of Europe and the United States. Poland stands for them on the map; that was Claude's choice.
 also: potato pancakes, Hanukkah, Jewish cooking, rösti, applesauce
 about: Thin, crisp pancakes of grated potato and onion, with applesauce and sour cream.
 taste: Lacy, crackling potato edges, soft middle, cooled by sweet apple and tang
@@ -1207,6 +1295,9 @@ total: 70
 active: 50
 level: medium
 source: W | Aloo_Tikki_(Spiced_Potato_Patties)
+made: The name is Wikibooks', which files the recipe under Sindhi cooking. Halved potatoes are fried twice here; aloo tikki elsewhere means patties of mashed potato.
+made: Potatoes, chili, coriander, mango powder and the pressing between two fryings follow Wikibooks. The weight of the potatoes is Claude's.
+made: Wikibooks says low heat, then until golden. Claude set 140 °C and 180 °C, the frying times and the version without deep-frying.
 also: aloo tuk, amchur, snack, street food, deep-fried
 about: Halved potatoes fried soft, pressed flat, fried again crisp and dusted with spices.
 taste: Glassy crisp outside, fluffy within, with a tart, hot, dusty spice coating
@@ -1250,6 +1341,9 @@ total: 50
 active: 40
 level: easy
 source: W | Tofu_in_Spiced_Coconut_Sauce
+made: Spices, currants, sour cream, yogurt, coconut milk, almonds and the order of work follow Wikibooks. The weight of its one block of tofu, 400 g, is Claude's estimate.
+made: The butter, coconut milk and toasted coconut are optional in Wikibooks and all used here. It counts 6 to 8 people; for 400 g of tofu this says 4.
+made: Wikibooks names no country. India stands for the spices; sour cream and currants suggest a home cook elsewhere.
 also: curry, korma, cardamom, currants, almonds, yogurt
 about: Browned tofu with currants in a creamy sauce of yogurt, coconut and cardamom.
 taste: Cool-rich, mildly sweet sauce perfumed with cardamom around firm, browned bean curd
@@ -1314,6 +1408,9 @@ total: 185
 active: 115
 level: hard
 source: W | Dolma_(Stuffed_Grape_Leaves)
+made: Vegetables, beef, rice, tomato, allspice, salt, the sour water and the plate on top follow Wikibooks. Lemon juice for citric acid is its own advice.
+made: Wikibooks simmers for about 40 minutes. This takes 50, so that the middle of a stuffed pepper reaches 71 °C.
+made: Wikibooks only says Middle East. Iraq was Claude's guess, from the stuffed onions and the citric acid.
 also: vine leaves, beef, rice, stuffed onions, cabbage rolls, sarma
 about: Grape leaves, onions, cabbage and peppers filled with beef and rice, cooked sour.
 taste: Soft, tightly packed parcels, lip-puckering sour, meaty and warm with allspice
@@ -1377,69 +1474,84 @@ tip: Ask one or two people to help with the rolling. It halves the longest part 
 # Mapo tofu
 kind: vegetables
 from: China
+region: Sichuan
 diet: none
-serves: 2
+serves: 3
 total: 35
 active: 25
-level: easy
+level: medium
 source: W | Mapo_Tofu
-also: Sichuan, minced beef, doubanjiang, spicy, bean curd
+ref: Fuchsia Dunlop's mapo tofu, SBS Food | https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9
+ref: Mapo tofu, The Woks of Life | https://thewoksoflife.com/ma-po-tofu-real-deal/
+made: Tofu, mince, bean paste, garlic, ginger, rice wine and scallions are Wikibooks' amounts. Its sliced onion and tree ear mushrooms are gone, neither published recipe has them.
+made: The hot salted water for the tofu, the bean paste fried until the oil is red and the black beans come from Fuchsia Dunlop, who uses twice as many beans.
+made: Szechuan pepper: 1 tbsp in Wikibooks, 1 tsp in Dunlop's recipe, ½ to 1½ tbsp in The Woks of Life. This takes 2 tsp.
+also: minced beef, doubanjiang, fermented black beans, spicy, bean curd
 about: Silken tofu and minced beef in a red, numbing chili bean sauce.
 taste: Wobbly soft tofu and crumbled meat in an oily, tingling, fiery sauce
 feel: spicy, savoury
 family: Tofu
-tools: chef; board; Small bowl; wok; spatula; mortar; saucepan
-- 3 | dried tree ear mushrooms | or shiitake
-- 150 g | jasmine rice | steamed, to serve
-- 2 tbsp | vegetable oil
-- 1 | onion | sliced
-- 2 tsp | ginger | finely chopped
-- 1 tsp | chile flakes | up to 2 tsp if you like it hot
+tools: chef; board; saucepan; slotted; Small bowl; wok; spatula; mortar
+- 225 g | jasmine rice | raw weight, boiled, to serve
+- 500 g | silken tofu | in 2.5 cm cubes
+- 3 tbsp | vegetable oil
 - 200 g | minced beef | or minced pork
-- 4 cloves | garlic | finely chopped
 - 2 tbsp | chili bean paste | also sold as doubanjiang
-- 1 tbsp | soy sauce
+- 1 tbsp | fermented black beans | salted, rinsed and chopped
+- 1 tsp | chile flakes | up to 2 tsp if you like it hot
+- 4 cloves | garlic | finely chopped
+- 2 tsp | ginger | finely chopped
 - 1 tbsp | rice wine
-- 500 g | silken tofu | in 2 cm cubes
+- 1 tsp | soy sauce
+- ½ tsp | sugar
+- 2 tsp | cornstarch
 - 4 | scallions | in 2 cm pieces
-- 1 tbsp | Szechuan pepper | roasted and ground, half for a first try
-1. Soak the mushrooms in hot water, then cut off any hard parts and slice them. Put the rice on to steam now, so that it is ready with the tofu.
+- 2 tsp | Szechuan pepper | roasted and ground, half for a first try
+1. Put the rice on to boil. Heat a saucepan of lightly salted water until it steams but does not bubble. Slide in the tofu and leave it on the lowest heat until step 5.
 time: 10 wait
-2. Heat the oil in the wok. Fry the onion, ginger and chile flakes.
-time: 3
-heat: medium-high
-done: The onion is soft at the edges.
-3. Add the beef and garlic. Break up the lumps and fry until brown.
+heat: low
+done: The tofu is hot, a little firmer, and breaks less later.
+planb: Only firm tofu | Use it the same way. It holds together better in the wok, but is less creamy.
+2. Meanwhile heat 1 tbsp of the oil in the wok and fry the beef. Break up the lumps. Lift it out.
 time: 5
 heat: high
-done: Dry crumbs with no pink left (71 °C).
+done: Dry brown crumbs with no pink left (71 °C).
 planb: Meat stews in its juice | Leave it alone on the highest heat until the liquid is gone, then stir again.
-4. Turn the heat down and stir in the chili bean paste.
+3. Turn the heat down. Fry the chili bean paste in the rest of the oil and stir all the time.
 time: 1
 heat: medium
-done: The oil turns red.
+done: The oil turns deep red.
 planb: No chili bean paste | Use 1 tbsp of miso, 1 tbsp of chili paste such as sambal, and 1 tsp of soy sauce.
-5. Add the soy sauce, rice wine, mushrooms and 150 ml of water. Slide in the tofu. Simmer, and push it gently with the back of the spatula instead of stirring.
-time: 8
-heat: low
-done: The tofu is hot through and the sauce is slightly thick.
-planb: Sauce stays thin | Stir 2 tsp of cornstarch into 1 tbsp of cold water. Pour it in and simmer for 1 minute.
-6. Add the scallions and Szechuan pepper and cook briefly. Serve over the rice.
+4. Add the black beans, chile flakes, garlic and ginger and keep stirring.
 time: 1
-planb: No Szechuan pepper | Use ½ tsp each of ground coriander and cumin and a little black pepper. It tastes good, but does not numb.
+heat: medium
+done: It smells of garlic, and nothing has turned dark brown.
+planb: No fermented black beans | Use 1 tsp more soy sauce and ½ tsp of miso.
+5. Pour in 250 ml of water, the rice wine, soy sauce and sugar, and put the beef back. Lift the tofu out of its water and slide it in. Simmer, and push it gently instead of stirring.
+time: 5
+heat: medium
+6. Stir the cornstarch into 2 tbsp of cold water. Pour it in, half at a time, and add the scallions.
+time: 1
+heat: medium
+done: The sauce is glossy and clings to the tofu.
+planb: Sauce turns too thick | Shake in hot water, 2 tbsp at a time.
+7. Taste for salt. Sprinkle the Szechuan pepper on top and serve over the rice.
 veggie: Replace the beef with 200 g of finely chopped mushrooms, fried until dry and brown.
 keep: 2 days in the fridge.
-tip: Warm the tofu for 3 minutes in barely simmering salted water first. It then breaks far less in the wok.
+tip: Roast the Szechuan pepper in a dry pan for 1 minute and grind it just before you use it. Old powder does not numb.
 
 # Di san xian (Fried eggplant, potato and peppers)
 kind: vegetables
 from: China
+region: Dongbei
 diet: vegan
 serves: 3
 total: 35
 active: 32
 level: medium
 source: H | vegetable_dish/地三鲜/地三鲜
+made: All amounts, the order of frying and the 15 seconds for the peppers follow HowToCook. Its 10 ml of soy sauce are the 2 tsp here.
+made: HowToCook gives times but no oil temperature. The 175 °C, the oven version and miso as a stand-in for bean paste are Claude's.
 also: aubergine, three earthly treasures, Dongbei, stir-fry, green peppers
 about: Potato, eggplant and green peppers fried one by one, then glazed with bean sauce.
 taste: Creamy eggplant, fluffy potato and snappy peppers under a glossy salty-sweet glaze
@@ -1501,6 +1613,9 @@ total: 45
 active: 38
 level: medium
 source: H | vegetable_dish/红烧茄子
+made: Batter, soy sauce, garlic, salt and the order of work follow HowToCook, which works from the number of eggplants: 150 g of flour for each.
+made: HowToCook counts 0.7 of an eggplant for two; that became one of about 300 g. It heats the oil until it first smokes, this stays at 170 °C.
+made: HowToCook gives no times for frying or simmering. The 5 minutes a batch, the 8 minutes in the sauce and the oven version are Claude's.
 also: aubergine, tomato, battered, soy sauce, home-style
 about: Battered eggplant fried golden, then simmered in a tomato, garlic and soy sauce.
 taste: Puffy battered eggplant, custard-soft inside, soaked in mild garlicky tomato soy
@@ -1556,6 +1671,9 @@ total: 35
 active: 25
 level: easy
 source: H | vegetable_dish/脆皮豆腐
+made: Eggs, starch, the sauce with 200 ml of water, slices of 1.2 cm and the 3 minutes of hard boiling at the end follow HowToCook.
+made: HowToCook gives one block of tofu without a weight and 18 ml of oil. Here it is 400 g, fried in two batches with 3 tbsp.
+made: Pressing the tofu dry for 10 minutes was added by Claude, so that starch and egg stay on.
 also: pan-fried, bean curd, egg coating, oyster sauce, quick
 about: Tofu slices fried in cornstarch and egg, then boiled briefly in a sweet soy sauce.
 taste: Spongy golden slices with chewy edges, slick with a sweet, salty glaze
@@ -1670,6 +1788,9 @@ total: 45
 active: 35
 level: easy
 source: P | fall-vegetable-and-chickpea-curry
+made: Vegetables, chickpeas, curry paste, flour, milk and times follow Public Domain Recipes. It names salt without an amount; 1 tsp is Claude's.
+made: There the lime juice cooks with the chickpeas before the milk. Here it goes in at the end, because acid can curdle hot milk.
+made: Canada's dairy farmers publish a recipe of the same name, hence the country.
 also: autumn, sweet potato, zucchini, red curry paste, courgette, one pan
 about: Sweet potato, zucchini and chickpeas in a mild red curry sauce made with milk.
 taste: Sweet, soft vegetables in a mellow, milky red sauce brightened by lime
@@ -1724,12 +1845,16 @@ tip: Add the lime juice only at the end. In hot milk it can make the sauce curdl
 # Boeuf bourguignon
 kind: meat
 from: France
+region: Bourgogne
 diet: none
 serves: 5
 total: 220
 active: 60
 level: medium
 source: W | Boeuf_Bourguignon
+made: Beef, onions, carrots, mushrooms, the herbs with basil and rosemary and the slow simmer of 2 to 3 hours follow Wikibooks.
+made: Wikibooks leaves the wine between 2 and 4 cups. This takes a whole bottle, and water only to cover the meat.
+made: Boiling the sauce down at the end, the pressure cooker and the stock with grape juice instead of wine are Claude's.
 also: beef, red wine, stew, Burgundy, braised
 about: Beef braised slowly in red wine with onions, carrots and mushrooms.
 taste: Fork-tender beef in a dark, winey, glossy gravy with earthy mushrooms
@@ -1791,6 +1916,9 @@ total: 940
 active: 90
 level: medium
 source: W | Coq_au_Vin_II
+made: Nearly all amounts, egg and flour on the chicken, two bottles of Pinot Noir and the oven at 160 °C for 2 hours follow Wikibooks.
+made: Wikibooks browns the chicken first and chills it overnight in the wine. Half-cooked poultry should not wait like that, so the raw chicken is marinated and browned next day.
+made: Wikibooks salts very liberally without an amount. The 2 tsp for 1.2 kg are Claude's.
 also: chicken, red wine, stew, bacon, pearl onions
 about: Chicken marinated overnight, then braised in red wine with bacon and small onions.
 taste: Deep purple wine sauce, smoky bacon and soft chicken slipping from the bone
@@ -1854,12 +1982,18 @@ keep: 3 days in the fridge. Reheat until it steams all the way through.
 # Duck confit
 kind: meat
 from: France
+region: Gascogne
 diet: none
 serves: 4
 total: 1560
 active: 50
 level: medium
 source: W | Duck_Confit
+ref: Gascon-style duck confit, Saveur | https://www.saveur.com/gascon-style-duck-confit-recipe/
+ref: How to confit a duck leg, Great British Chefs | https://www.greatbritishchefs.com/how-to-cook/how-to-confit-duck-leg
+made: Salt, garlic, herbs, 12 hours in the fridge, 12 to 14 hours at 95 °C and a month under the fat follow Wikibooks.
+made: Its 1 tbsp of salt is 2 % of the duck. Saveur's Gascon recipe and Great British Chefs take 3 %, so do not use less.
+made: Leaving garlic and meat juices out of the storage pot, never keeping it at room temperature and the crisp skin in the pan were added by Claude.
 also: canard, legs, slow-cooked, preserved
 about: Salted duck legs baked very slowly under oil until the meat leaves the bone.
 taste: Crackly skin over silky, salty, intensely meaty shreds scented with garlic
@@ -1890,7 +2024,7 @@ planb: Oil does not cover it | Move everything to a narrower pot, or top up with
 time: 780 wait
 heat: oven 95 °C
 done: The meat pulls away from the bone and a fork goes in without effort.
-planb: Oven does not go so low | Bake at 150 °C for 2 hours 30 to 3 hours. The fat should only shiver, never bubble hard.
+planb: Oven does not go so low | Bake at 120 °C for 3 hours, as Great British Chefs does, or until the meat comes off the bone. The fat should only shiver.
 6. Lift out the legs with care: the fat is hot. Strain the fat, let it stand for 10 minutes, and pour it off the cloudy meat juices at the bottom.
 time: 15
 7. To eat now, lay the legs skin down in a cold frying pan and warm them slowly until the skin is crisp.
@@ -1912,6 +2046,9 @@ total: 50
 active: 30
 level: medium
 source: W | Pan-Seared_Duck_Breast_with_Cabernet_Reduction
+made: Scored skin, 10 minutes on the skin, 3 on the meat, 12 in the oven at 200 °C and the wine boiled down by half follow Wikibooks.
+made: Wikibooks starts in a hot pan and sets the wine alight. Here the duck starts cold, which melts more fat, and the wine only boils.
+made: The 8 minutes of rest and the two core temperatures are Claude's, and so is the 1 tsp of honey for a sharp sauce.
 also: magret, pan-seared, Cabernet, shallot, bistro
 about: Crisp-skinned duck breast with a quick sauce of shallot, garlic and Cabernet.
 taste: Crisp fatty skin, rosy juicy meat and a sharp, fruity wine sauce
@@ -1965,6 +2102,9 @@ total: 190
 active: 50
 level: easy
 source: P | stoofvlees
+made: Beef, onions, 660 ml of brown beer, herbs, syrup, bread and vinegar follow Public Domain Recipes. Mustard has no amount there; 2 tbsp are Claude's.
+made: It simmers for at least 2 hours, open until the sauce is thick, then covered. Here that is 1 hour open and 80 minutes covered.
+made: Apple butter or brown sugar for the syrup, and stock with sugar for half of the beer, are Claude's plan Bs.
 also: carbonnade, brown beer, onions, braised, mustard
 about: Beef stewed in brown beer and onions, thickened with a slice of mustard bread.
 taste: Malty, bittersweet brown gravy with a mustardy sweet-sour edge around soft beef
@@ -2019,12 +2159,16 @@ tip: In Belgium it comes with fries and a chicory salad.
 # Ossobuco alla milanese
 kind: meat
 from: Italy
+region: Lombardia
 diet: none
 serves: 4
 total: 170
 active: 55
 level: medium
 source: W | Ossobuco_Alla_Milanese
+made: Nearly everything follows Wikibooks: veal, vegetables, wine, tomato paste, anchovies and 2 hours at 180 °C, turned every half hour.
+made: Wikibooks leaves the gremolata to a note at the end. It is part of the recipe here, in Wikibooks' amounts.
+made: Snipping the skin when there is no string, and stock with lemon instead of wine, are Claude's.
 also: veal shank, braised, marrow bone, gremolata, white wine
 about: Veal shanks braised in white wine and stock, finished with lemon, garlic and parsley.
 taste: Gelatinous, spoon-tender veal and marrow, sharpened by raw lemon and garlic
@@ -2095,6 +2239,9 @@ total: 75
 active: 45
 level: medium
 source: W | Chicken_Parmesan
+made: Breading, Parmesan in two halves, 450 g of sauce, mozzarella and the oven at 180 °C follow Wikibooks.
+made: Wikibooks bakes for 30 minutes and 10 more with the mozzarella. For browned fillets of 12 mm that is too long: here it is 20 and 10, to 74 °C.
+made: Wikibooks takes ready seasoned crumbs. Plain crumbs with 2 tsp of oregano and basil replace them. It serves 4 with six fillets, this 6.
 also: parmigiana, breaded, tomato sauce, mozzarella, Italian-American
 about: Breaded chicken breast baked in tomato sauce under Parmesan and mozzarella.
 taste: Crunchy-coated juicy chicken softened under tart tomato and stretchy melted cheese
@@ -2151,20 +2298,25 @@ total: 35
 active: 35
 level: easy
 source: P | schnitzel
+ref: Wiener Schnitzel, GuteKüche | https://www.gutekueche.at/wiener-schnitzel-rezept-170
+ref: Wiener Schnitzel, Essen & Trinken | https://www.essen-und-trinken.de/rezepte/32466-rzpt-wiener-schnitzel
+made: Veal, flour, eggs, breadcrumbs and beating the meat to 5 mm follow Public Domain Recipes. It has paprika in the crumbs; the published recipes have none, so it is optional.
+made: The open collection fries four cutlets in 100 g of butter. GuteKüche from Austria lets them swim in 500 g of clarified butter, Essen & Trinken takes 200 g.
+made: The 300 g are Claude's middle way. The 170 °C and the swirling of the pan are GuteKüche's advice.
 also: veal, breaded cutlet, escalope, pan-fried
-about: Thin veal cutlets in egg and breadcrumbs, fried in clarified butter.
+about: Thin veal cutlets in egg and breadcrumbs, fried floating in clarified butter.
 taste: Wide, thin, rippled golden crust over tender veal, buttery with lemon squeeze
 feel: crisp, savoury
 family: Breaded cutlets
-tools: chef; board; pin; Baking paper; bowl; frying; tongs; Kitchen paper
+tools: chef; board; pin; Baking paper; bowl; frying; thermo; tongs; Kitchen paper
 - 4 | veal cutlets | from the leg, about 150 g each
 - 100 g | flour
 - 2 | eggs | beaten
 - 150 g | dry breadcrumbs
-- 1 tsp | paprika
+- 1 tsp | paprika | optional
 - | salt
 - | black pepper
-- 100 g | clarified butter | or ghee
+- 300 g | clarified butter | or ghee, or half neutral oil
 - 1 | lemon | in wedges
 1. Pat the veal dry. Lay it between two sheets of baking paper and beat it with a rolling pin until it is 5 mm thick.
 time: 8
@@ -2174,15 +2326,16 @@ time: 4
 3. Season the veal with salt and pepper. Turn it in the flour and shake it, then in the eggs, then in the breadcrumbs. Press only lightly.
 time: 6
 planb: Coating falls off | The meat was wet or waited too long. Dry it, turn it in flour again, and fry it straight after breading.
-4. Heat half of the clarified butter in a wide frying pan.
-time: 2
+4. Heat the clarified butter in a wide, deep frying pan to 170 °C. The cutlets must float in it. Never leave hot fat alone.
+time: 5
 heat: medium-high
-done: A breadcrumb sizzles as soon as it drops in.
-planb: No clarified butter | Use 60 ml of neutral oil with 40 g of butter. The oil keeps the butter from burning.
-5. Fry two cutlets for about 3 minutes on each side, moving the pan so that the fat washes over them. Wipe the pan, then do the same with the rest.
+done: A breadcrumb sizzles as soon as it drops in, and the fat does not smoke.
+planb: No clarified butter | Use 330 ml of neutral oil, and add 20 g of butter for the last minute of frying. Plain butter alone burns.
+planb: That is too much fat for you | Fry in 100 g, two cutlets in each half of it. The crust stays flatter and lies closer to the meat.
+5. Fry one or two cutlets at a time, about 3 minutes on each side. Keep swirling the pan so that the hot fat washes over them. Then fry the rest.
 time: 13
 heat: medium-high
-done: An even golden brown on both sides. The butter is never dark.
+done: An even golden brown, and the crust has puffed up in waves.
 6. Drain the cutlets on kitchen paper for a moment and serve with the lemon wedges.
 time: 1
 tip: Bread the cutlets just before they go into the pan. Then the crust stays loose and crisp.
@@ -2196,6 +2349,9 @@ total: 165
 active: 35
 level: easy
 source: W | Goulash
+made: Beef, onions, peppers, tomato, six whole garlic cloves, 2 tbsp of sweet paprika, bay leaf and the cooking in layers follow Wikibooks.
+made: Wikibooks simmers the meat until tender and gives no time. The 110 minutes, 1½ tsp of salt and 3 tbsp of oil are Claude's.
+made: The potatoes get 20 minutes instead of 15. Wikibooks mentions a pinch of caraway that many add; it would go in with the paprika.
 also: gulyás, pörkölt, beef stew, paprika, potatoes
 about: Beef cooked in layers with onions, peppers and sweet paprika, with potatoes at the end.
 taste: Thick, red, mellow-sweet paprika gravy around yielding beef and soft potatoes
@@ -2247,6 +2403,9 @@ total: 75
 active: 40
 level: easy
 source: W | Paprika_Chicken
+made: Chicken, onions, oil, sour cream and about 50 minutes of cooking, the last 15 without a lid, follow Wikibooks.
+made: Wikibooks leaves the paprika between 2 and 4 tbsp; this takes 3. It calls its recipe Americanised, with sour cream in place of lard.
+made: One chicken of 1.3 kg feeds 4 here, not the 6 to 8 of Wikibooks. The cream is warmed with gravy first, so that it does not split.
 also: paprikash, sour cream, braised, stew
 about: Chicken braised with onions and a lot of sweet paprika, finished with sour cream.
 taste: Rust-orange, velvety sauce, sweet with paprika, soured with cream, over tender bird
@@ -2305,6 +2464,9 @@ total: 100
 active: 45
 level: medium
 source: W | Traditional_Beef_Stroganoff
+made: Beef, butter, flour, strong stock, mustard, mushrooms and the hour under a lid follow Wikibooks.
+made: For sour cream and wine Wikibooks writes ⅓ cup and 160 ml, which do not match. This takes ⅓ cup, 80 ml of each.
+made: Wikibooks adds the sour cream together with the wine and heats both. Here it goes in last, off the heat, so that it does not split.
 also: mushrooms, sour cream, beef strips, noodles
 about: Strips of beef simmered in stock with mushrooms, mustard and sour cream.
 taste: Tangy, mustardy cream sauce with soft mushrooms and tender beef ribbons
@@ -2362,6 +2524,9 @@ total: 75
 active: 65
 level: medium
 source: W | Swedish_Meatballs_II
+made: The three meats, breadcrumbs, milk, onion, butter, parsley and the gravy with a spoon of coffee follow Wikibooks. Its half-and-half is single cream here.
+made: Wikibooks lists ¼ cup of ginger, surely a slip of the pen. This takes ¼ tsp.
+made: For 1.2 kg of mixture 1 tsp of salt is little, so there are 1½. The 100 ml of water in the gravy, and 71 °C, are Claude's.
 also: köttbullar, mince, cream sauce, beef, pork, veal
 about: Small, soft meatballs of three meats in a thin cream gravy.
 taste: Bouncy, mild little balls in smooth, pale gravy with a gingery whisper
@@ -2378,7 +2543,7 @@ tools: chef; board; Large bowl; Wide frying pan; spatula; whisk; thermo
 - 225 g | veal mince
 - 115 g | pork mince
 - 4 tbsp | parsley | chopped
-- 1 tsp | salt
+- 1½ tsp | salt
 - ¼ tsp | ground ginger
 - | black pepper
 == Gravy
@@ -2403,7 +2568,7 @@ time: 15
 heat: medium
 done: Light brown all round. The middle is still raw.
 planb: Pan is too small | Brown them on a lined baking sheet at 220 °C for 12 minutes, and make the gravy in a saucepan.
-6. Stir the flour into the fat in the pan for 1 minute. Whisk in 180 ml of single cream, the coffee and 100 ml of water, and scrape the bottom.
+6. Stir the flour into the fat in the pan for 1 minute. Whisk in 180 ml of single cream, the coffee and 100 ml of water, scrape the bottom, and taste for salt.
 time: 4
 heat: medium
 done: The gravy is smooth and starts to thicken.
@@ -2423,6 +2588,9 @@ total: 110
 active: 55
 level: easy
 source: W | Shepherd%27s_Pie_I
+made: Mince, potatoes, onion, flour, the 30 minutes in stock and mashing before the butter goes in follow Wikibooks.
+made: Wikibooks gives the stock as 2 cups and as 300 ml, which do not match. This takes 450 ml. Its hot oven became 200 °C.
+made: Carrots, cheese, milk and butter have no amounts there; these are Claude's. Wikibooks calls the pie Irish, here it is under United Kingdom.
 also: cottage pie, lamb mince, mashed potato, bake, hachis parmentier
 about: Lamb mince in gravy under a rough top of mashed potato, baked until brown.
 taste: Fluffy browned mash giving way to herby, juicy lamb and sweet carrot
@@ -2484,6 +2652,9 @@ total: 260
 active: 85
 level: medium
 source: W | Beef_and_Guinness_Casserole
+made: Beef, vegetables, stout, tomato, thyme, three hours in the oven and the champ underneath follow Wikibooks.
+made: Wikibooks grinds 2 tbsp of peppercorns. One is still peppery, as half of it goes into the mash. Butter, milk and potatoes for the champ are Claude's amounts.
+made: Wikibooks pours in about a litre of stock. This takes at most 750 ml, so that the sauce gets thick.
 also: stout, Irish stew, champ, mashed potato, braised
 about: Beef, root vegetables and stout baked for three hours, on mash with spring onions.
 taste: Dark, roasted, slightly bitter gravy over falling-apart beef and creamy potato
@@ -2550,6 +2721,9 @@ total: 170
 active: 75
 level: hard
 source: W | Roast_Beef
+made: The seared joint, the wine, the roasting minutes per pound and the potatoes shaken with flour and roasted in goose fat follow Wikibooks.
+made: The core temperatures are Claude's and count for more than the minutes. Wikibooks takes the beef out in the morning; an hour is enough, and safer.
+made: The beef rests for 20 minutes instead of 15 and the potatoes finish at 220 °C meanwhile, because at 180 °C they stay pale. There is twice the salt.
 also: Sunday roast, rib joint, sirloin, horseradish, red wine
 about: A seared rib joint with floured potatoes in goose fat and red wine gravy.
 taste: Pink, juicy slices, crunchy potatoes and sweet-salty gravy with a nose-clearing dab
@@ -2558,7 +2732,7 @@ family: Roasts
 tools: chef; board; carving; peeler; frying; roasting; Metal ovenproof pan; pot; colander; sieve; tongs; thermo; Aluminium foil
 - 1.5 kg | rib or sirloin beef joint | boned and rolled
 - 3 tbsp | flour
-- 1 tsp | salt | coarse
+- 2 tsp | salt | coarse
 - | black pepper
 - 3 tbsp | olive oil
 - 500 g | beef bones | optional
@@ -2619,6 +2793,9 @@ total: 75
 active: 25
 level: medium
 source: P | spatchcock-chicken
+made: Cutting and flattening, tarragon, paprika, oil and lemon under the skin and roasting at 230 °C follow Public Domain Recipes.
+made: It has 2 tsp of salt for two chickens, 3.2 kg in all. That is very little, so this takes 1 tbsp.
+made: It measures 74 °C in the breast after about 35 minutes. The thigh takes longer, so both are checked here. The collection names no country; the choice was Claude's.
 also: roast chicken, butterflied, flattened, lemon, tarragon, crapaudine
 about: Two chickens cut open and flattened, roasted hot with lemon and tarragon under the skin.
 taste: Bronzed, snappy skin and moist meat with aniseed herb and sharp citrus
@@ -2626,7 +2803,7 @@ feel: savoury, fresh, herby
 family: Roasts
 tools: chef; board; Poultry shears; Small bowl; sheet; Aluminium foil; thermo
 - 2 | whole chickens | about 1.6 kg each, wing tips removed
-- 2 tsp | salt
+- 1 tbsp | salt
 - 1 tsp | dried tarragon
 - 1 tsp | paprika
 - ¼ tsp | black pepper
@@ -2662,10 +2839,15 @@ kind: meat
 from: United Kingdom
 diet: none
 serves: 4
-total: 80
+total: 110
 active: 15
 level: easy
 source: W | Toad_in_the_Hole
+ref: Yorkshire pudding, Wikibooks Cookbook | https://en.wikibooks.org/wiki/Cookbook:Yorkshire_Pudding
+ref: Toad in the hole, RecipeTin Eats | https://www.recipetineats.com/toad-in-the-hole/
+made: Wikibooks asks for one batch of its Yorkshire pudding batter. This is it: 140 g of flour, 4 eggs, 200 ml of milk, an hour in the fridge.
+made: Wikibooks has only 250 g of sausages for four, RecipeTin Eats 700 g. The 450 g here, two sausages each, are Claude's middle way.
+made: Wikibooks bakes for 40 to 45 minutes at 200 °C. RecipeTin Eats needs 25 minutes at 220 °C; this takes that heat and 32 minutes.
 also: sausages, Yorkshire pudding, batter, bake
 about: Pork sausages baked in a tall, crisp Yorkshire pudding batter.
 taste: Puffy, crisp-edged batter, chewy underneath, hugging salty, browned, juicy sausages
@@ -2673,17 +2855,17 @@ feel: savoury, crisp
 tools: Large bowl; whisk; roasting; tongs
 - 140 g | flour
 - ½ tsp | salt
-- 3 | eggs
-- 250 ml | milk
+- 4 | eggs | medium, 200 g without the shells
+- 200 ml | milk
 - 8 | pork sausages | about 450 g
 - 3 tbsp | vegetable oil | or beef dripping
 1. Whisk the flour, salt and eggs to a smooth, thick paste. Whisk in the milk little by little.
 time: 5
 done: The batter is smooth and runs like thin cream.
-2. Let the batter rest at room temperature. Meanwhile heat the oven to 220 °C.
-time: 30 wait
+2. Cover the batter and let it rest in the fridge. Heat the oven to 220 °C for the last 20 minutes.
+time: 60 wait
 heat: oven 220 °C
-planb: No time to rest it | Heat the oven first, and mix the batter while the sausages roast. It rises a little less.
+planb: No time to rest it | Let it stand for just the 20 minutes that the oven needs. It rises a little less.
 3. Put the sausages and the oil in a metal roasting tin of about 30 x 20 cm, and roast them.
 time: 12 wait
 heat: oven 220 °C
@@ -2707,19 +2889,24 @@ kind: meat
 from: Greece
 diet: none
 serves: 8
-total: 170
-active: 85
+total: 175
+active: 90
 level: hard
 source: W | Greek_Moussaka
+ref: Moussaka, RecipeTin Eats | https://www.recipetineats.com/moussaka-greek-eggplant-beef-bake/
+ref: Traditional moussaka, My Greek Dish | https://www.mygreekdish.com/recipe/mousakas/
+made: Mince, tomatoes, wine, cinnamon, the cheese sauce with one egg and 45 minutes at 200 °C follow Wikibooks.
+made: Wikibooks has one aubergine for 1 kg of mince. RecipeTin Eats takes 1 kg for 700 g of mince, My Greek Dish six for 750 g. This takes 1 kg.
+made: Wikibooks salts only the aubergine. The 1½ tsp for the mince are Claude's, and so is 150 ml of oil, which Wikibooks leaves open.
 also: aubergine, eggplant, lamb mince, bechamel, bake
 about: Layers of fried aubergine and cinnamon-scented mince under a baked cheese sauce.
 taste: Silky eggplant, spiced meat and a set, custardy white top, gently sweet
 feel: rich, savoury, creamy
 family: Gratins
 tools: chef; board; colander; saucepan; Wide pan; frying; whisk; grater; Kitchen paper; Deep baking dish of 30 x 20 cm
-- 2 | aubergines | large, about 800 g, in 5 mm slices
+- 3 | aubergines | about 1 kg, in 5 mm slices
 - 1 tbsp | salt | for the aubergines
-- 100 ml | olive oil
+- 150 ml | olive oil
 - 1 | onion | large, chopped
 - 6 cloves | garlic | chopped
 - 1 kg | lamb mince | or beef mince
@@ -2729,6 +2916,7 @@ tools: chef; board; colander; saucepan; Wide pan; frying; whisk; grater; Kitchen
 - 2 tbsp | tomato paste
 - 250 ml | red wine
 - 1 tsp | sugar
+- 1½ tsp | salt | for the mince
 - 2 tbsp | parsley | chopped
 - 2 tbsp | basil | chopped, optional
 - | black pepper
@@ -2748,7 +2936,7 @@ planb: No hour to wait | Do not salt them. Brush the slices with olive oil and b
 time: 18
 heat: medium-high
 done: The mince is brown and sizzles in its own fat.
-3. Add the tomatoes, tomato paste, wine, sugar, parsley, basil and some pepper. Simmer without a lid, stirring now and then. Take out the bay leaves and cinnamon stick, and taste for salt.
+3. Add the tomatoes, tomato paste, wine, sugar, salt, parsley, basil and some pepper. Simmer without a lid, stirring now and then. Take out the bay leaves and cinnamon stick.
 time: 35 wait
 heat: medium
 done: Very thick. A spoon leaves a clear track and no liquid runs into it.
@@ -2760,7 +2948,7 @@ planb: Sauce has lumps | Whisk it hard off the heat, blend it for 20 seconds, or
 time: 12 wait
 done: No longer hot to the finger, so that the egg does not scramble.
 6. Heat the oven to 200 °C. Rinse the aubergines and pat them very dry. Fry them in the rest of the olive oil, in batches, about 2 minutes on each side. Drain them on kitchen paper.
-time: 20
+time: 25
 heat: medium-high
 done: Soft all through and brown in spots.
 planb: Aubergines drink all the oil | Do not add more. Brush the other slices thinly with oil and bake them at 220 °C for 20 minutes.
@@ -2785,6 +2973,9 @@ total: 165
 active: 45
 level: easy
 source: W | Cinnamon-braised_Chicken_(Kotopoulo_Kapama)
+made: Chicken, onions, tomatoes, cinnamon, wine and two slow hours without stirring follow Wikibooks, where it is one family's recipe from the island of Kythera.
+made: Wikibooks lists tomato paste and ground cloves but uses them in no step. Here they go in with the tomatoes.
+made: Whole legs, 1.2 kg for four, and the amounts of pasta and cheese are Claude's. Wikibooks says one piece of chicken per person.
 also: stew, tomato, red wine, spaghetti, Kythera
 about: Chicken legs simmered for two hours in tomato and red wine with cinnamon and cloves.
 taste: Warm, sweet-spiced tomato sauce, almost wintry, soaked into soft meat and pasta
@@ -2841,12 +3032,18 @@ keep: 3 days in the fridge, 3 months in the freezer, without the spaghetti.
 # Choucroute garnie (Sauerkraut with sausages and pork)
 kind: meat
 from: France
+region: Alsace
 diet: none
 serves: 4
 total: 140
 active: 30
 level: easy
 source: W | Choucroute_(Sauerkraut_with_Meat_and_Potatoes)
+ref: Choucroute alsacienne traditionnelle, 750g | https://www.750g.com/choucroute-alsacienne-r35184.htm
+ref: Choucroute garnie alsacienne, La cuisine d'Adeline on ChefSimon | https://chefsimon.com/gourmets/la-cuisine-d-adeline/recettes/choucroute-garnie-alsacienne
+made: Duck fat, onion, wine, garlic, clove, smoked pork, bacon, sausages and two hours of simmering follow Wikibooks.
+made: Wikibooks has 450 g of sauerkraut for four. ChefSimon and 750g count 250 g for each person, so this takes 1 kg, with more wine and juniper.
+made: The tablespoon of coriander seeds is down to 1 tsp; 750g has four pinches for 1.5 kg. Mustard seeds were cut too. Two or three small potatoes became 600 g.
 also: Alsace, cabbage, smoked pork, white wine, juniper
 about: Sauerkraut stewed in white wine with smoked pork, bacon, sausages and potatoes.
 taste: Mouth-puckering winey cabbage against smoky, fatty, salty meats and mellow potato
@@ -2855,16 +3052,16 @@ family: Braises and stews
 tools: chef; board; peeler; colander; dutch; saucepan; tongs; thermo
 - 1 tbsp | duck fat | or lard
 - 1 | onion | finely chopped
-- 450 g | sauerkraut | uncooked if you can get it
-- 240 ml | dry white wine | Riesling
-- 5 | juniper berries
+- 1 kg | sauerkraut | uncooked if you can get it
+- 300 ml | dry white wine | Riesling
+- 10 | juniper berries
 - 1 | clove
-- 1 tbsp | coriander seeds
-- ½ tbsp | black mustard seeds
+- 1 tsp | coriander seeds
+- 1 tsp | black mustard seeds
 - 2 cloves | garlic | crushed
 - 4 | smoked pork chops | on the bone, also called Kassler
 - 2 thick slices | bacon | in squares
-- 4 | potatoes | small, peeled
+- 600 g | potatoes | small and waxy, peeled
 - 4 | pork sausages
 1. Melt the duck fat in a large heavy pot and soften the onion in it.
 time: 6
@@ -2903,6 +3100,9 @@ total: 85
 active: 15
 level: easy
 source: W | Meatloaf_III
+made: Mince, crackers, eggs, tomato, onion, pepper and the hour at 180 °C follow Wikibooks.
+made: Wikibooks takes ½ tsp of salt, but American tomato sauce is salted already. Plain passata is not, so this takes 1 tsp.
+made: The 71 °C in the middle, the 10 minutes of rest and the small loaves for less time are Claude's.
 also: beef mince, baked, crackers, tomato
 about: Beef mince with crushed crackers, onion and tomato, baked as one loaf.
 taste: Dense, moist, plain-savoury slices with a browned crust and tomato tang
@@ -2915,7 +3115,7 @@ tools: chef; board; pin; Freezer bag; Large bowl; dish; thermo
 - 2 | eggs | beaten
 - 225 g | tomato passata
 - 75 g | onion | very finely chopped
-- ½ tsp | salt | 1 tsp if the passata is unsalted
+- 1 tsp | salt | ½ tsp if you use a salted tomato sauce
 - ¼ tsp | black pepper
 1. Heat the oven to 180 °C. Grease a baking dish with the oil.
 time: 3
@@ -3090,6 +3290,9 @@ total: 345
 active: 100
 level: hard
 source: W | Buttermilk_Fried_Chicken_with_Pan_Gravy
+made: Buttermilk and its spices, four hours in the fridge, two coats of flour with a rest between them and the pan gravy follow Wikibooks.
+made: Wikibooks has no salt in the marinade and leaves the coating open. The 2 tsp in each and the 300 g of flour are Claude's.
+made: Wikibooks waits until the oil smokes. That is dangerous and burns the crust, so this starts at 175 °C and goes on at 160 °C.
 also: Southern, deep-fried, crispy, pan gravy
 about: Chicken soaked in spiced buttermilk, floured twice and fried, with a brown pan gravy.
 taste: Loud crunch, juicy tangy meat, warm spice and a thick peppery gravy
@@ -3165,6 +3368,8 @@ total: 18
 active: 16
 level: easy
 source: P | hamburger-patties-all-beef
+made: Mince with 20 % fat, 450 g for four, a dry pan and salt only at the last moment follow Public Domain Recipes.
+made: It gives no amount for salt and seasonings and says to cook until done. The ¾ tsp, 4 minutes a side and 71 °C are Claude's.
 also: burger, beef mince, ground beef, quick
 about: Plain beef patties, seared in their own fat in a dry pan.
 taste: Simple, juicy, browned meat with a salty crust and faint onion sweetness
@@ -3205,53 +3410,57 @@ tip: Salt the outside only, and late. Salt mixed into the mince makes the patty 
 kind: meat
 more: starter
 from: United States
+region: Buffalo
 diet: none
 serves: 6
-total: 85
+total: 90
 active: 80
 level: medium
 source: W | Buffalo_Wings
-also: chicken, hot sauce, deep-fried, spicy, party food
-about: Fried chicken wings tossed in butter, smoky chilli sauce and tomato.
-taste: Crisp, slippery, orange wings with buttery, smoky, vinegary burn
-feel: spicy, smoky, rich
+ref: Buffalo wings, Saveur | https://www.saveur.com/article/Recipes/Buffalo-Wings/
+ref: Baked Buffalo wings, RecipeTin Eats | https://www.recipetineats.com/truly-crispy-oven-baked-buffalo-wings-my-wings-cookbook/
+made: The 48 wing pieces, 11 minutes at 180 °C and 115 g of butter follow Wikibooks. Its smoky chipotle sauce with tomato paste and soy is now a plan B.
+made: Saveur tells how the wings began at the Anchor Bar in Buffalo in 1964, tossed in just melted margarine and hot sauce. With butter, that is the sauce here.
+made: Saveur mixes 170 g of butter with 240 ml of hot sauce, RecipeTin Eats 60 g with 120 ml. Dip and oven version are RecipeTin Eats', slightly simplified.
+also: chicken, hot sauce, cayenne, deep-fried, spicy, blue cheese dip
+about: Fried chicken wings tossed in butter and cayenne pepper sauce, with blue cheese dip.
+taste: Crisp, slippery, orange wings with a buttery, vinegary burn and a cool salty dip
+feel: spicy, crisp, rich
 family: Fried chicken
-tools: Large bowl; deep; thermo; slotted; Wire rack; saucepan; whisk; Kitchen paper
+tools: Large bowl; Small bowl; deep; thermo; slotted; Wire rack; saucepan; whisk; Kitchen paper
 - 48 | chicken wing pieces | flats and drumettes, about 2 kg
-- 2 l | neutral oil | for deep frying
-== Seasoning
 - 2 tsp | salt
-- 1 tsp | paprika
-- 1 tsp | garlic powder
-- ½ tsp | black pepper
-== Sauce
+- 2 l | neutral oil | for deep frying
 - 115 g | unsalted butter
-- 120 ml | chipotle hot sauce
-- 4 tbsp | tomato paste
-- 1 tbsp | soy sauce
+- 180 ml | cayenne pepper sauce | the thin, vinegary American kind
+== Blue cheese dip
+- 75 g | blue cheese | soft, crumbled
+- 120 g | sour cream
+- 60 g | mayonnaise
+- 1 tbsp | lemon juice
 == To serve
-- 1 handful | chilli leaves | optional, or fresh coriander
-1. Heat the oven to 100 °C, to keep the wings warm later. Pat them very dry with kitchen paper and toss them with the seasoning.
+- 4 stalks | celery | cut into sticks
+1. Heat the oven to 100 °C, to keep the wings warm later. Pat them very dry with kitchen paper and toss them with the salt.
 time: 8
 heat: oven 100 °C
-2. Heat the oil to 180 °C in a deep pan, no more than half full. Do not leave it alone, and never put water on hot oil.
+2. Mash the blue cheese with the sour cream, then stir in the mayonnaise and lemon juice. Keep the dip cold.
+time: 5
+planb: Someone hates blue cheese | Use 75 g of crumbled feta, or leave out the cheese and stir in 1 grated clove of garlic and 1 tbsp of chopped chives.
+3. Heat the oil to 180 °C in a deep pan, no more than half full. Do not leave it alone, and never put water on hot oil.
 time: 10
 heat: medium-high
 planb: No thermometer | Hold a wooden spoon handle in the oil: many small bubbles must rise at once. If the oil smokes, take it off the heat.
-3. Fry 12 wings at a time for about 11 minutes. Let the oil come back to 180 °C before the next batch.
+4. Fry 12 wings at a time for about 11 minutes. Drain each batch on a rack in the warm oven, and let the oil come back to 180 °C before the next one.
 time: 55
 heat: medium-high
 done: Crisp and deep gold, at least 74 °C at the bone.
-planb: No deep frying | Toss the dry wings with 2 tablespoons of baking powder, not baking soda. Bake them on a rack at 220 °C for 45 to 50 minutes, turning once.
-4. Drain each batch on a rack and keep it warm in the oven.
-time: 2
-heat: oven 100 °C
-5. Meanwhile melt the butter over low heat. Whisk in the hot sauce, tomato paste and soy sauce until smooth. Warm it, but do not boil it.
-time: 5
+planb: No deep frying | Toss the dry wings with 5 tsp of baking powder, not baking soda. Bake them on a rack for 30 minutes at 120 °C, then 45 minutes at 220 °C.
+5. Meanwhile melt the butter over low heat and whisk in the cayenne pepper sauce until smooth. Warm it, but do not boil it.
+time: 4
 heat: low
-planb: No chipotle hot sauce | Use 90 ml of cayenne pepper sauce, 2 teaspoons of smoked paprika and 2 tablespoons of water.
+planb: No cayenne pepper sauce | Use 120 ml of chipotle hot sauce, 4 tbsp of tomato paste and 1 tbsp of soy sauce, as Wikibooks does. It is smoky and less sharp.
 planb: Butter separates | Take the sauce off the heat and whisk in 1 to 2 tablespoons of hot water.
-6. Toss the wings in the sauce in a large bowl. Scatter the chilli leaves on top and serve at once.
+6. Toss the wings in the sauce in a large bowl. Serve at once with the dip and the celery.
 time: 3
 keep: 3 days in the fridge. Reheat in the oven at 200 °C for 12 minutes.
 tip: Toss them in the sauce at the last minute. The crust goes soft in about 10 minutes.
@@ -3265,6 +3474,9 @@ total: 405
 active: 90
 level: medium
 source: W | Bigos_(Polish_Cabbage_Meat_Stew)
+made: Cabbage, sauerkraut, pork, sausage, bacon and the stewing in two stages follow Wikibooks.
+made: Mushrooms, bay leaves, pepper and salt have no amounts there. The 40 g of dried mushrooms and 2 tsp of salt are Claude's.
+made: Wikibooks stews on over three days or more and says the pot keeps without a fridge. This stops after 5½ hours and must be chilled, as warm stew spoils.
 also: sauerkraut, cabbage, sausage, bacon, pork, mushrooms
 about: Cabbage and sauerkraut stewed for hours with pork, smoked sausage, bacon and mushrooms.
 taste: Sour, smoky and dense, long-stewed until meat and cabbage nearly merge
@@ -3313,12 +3525,16 @@ tip: It is best on the second or third day, after another hour on low heat each 
 # Lancashire hotpot
 kind: meat
 from: United Kingdom
+region: Lancashire
 diet: none
 serves: 4
 total: 185
 active: 30
 level: easy
 source: W | Lancashire_Hotpot
+made: Lamb neck, potatoes, onion and herbs in layers, 500 ml of hot liquid and 170 °C follow Wikibooks. The stock cube is its own tip.
+made: Wikibooks bakes for at least an hour, but neck needs longer to get soft. Here it has 2 hours under a lid.
+made: The last 30 minutes at 200 °C without the lid, the butter on top and the 1 tsp of salt were added by Claude.
 also: lamb, mutton, potatoes, casserole, bake
 about: Diced lamb and onion baked slowly between layers of sliced potato.
 taste: Sweet, gentle lamb juices soaking soft potatoes beneath browned, crisp edges
@@ -3368,6 +3584,9 @@ total: 55
 active: 25
 level: medium
 source: W | Steak_au_Poivre_(Pepper_Steak)
+made: Fillet, 2 tbsp of cracked pepper, cognac, cream and the butter whisked in at the end follow Wikibooks.
+made: Wikibooks fries 5 minutes a side for medium rare. For steaks of 2.5 cm that is more than medium, so here it is 3 to 4 minutes and 52 °C.
+made: Wikibooks lights the cognac but calls that a show. Here it only boils, and a lid lies ready in case it catches.
 also: beef fillet, tenderloin, cognac, cream sauce, bistro
 about: Beef fillet in a crust of cracked pepper with a cognac cream sauce.
 taste: Fierce cracked-pepper crunch on tender beef, soothed by boozy, silky cream
@@ -3420,6 +3639,9 @@ total: 40
 active: 38
 level: medium
 source: W | Chicken_Marsala_II
+made: Chicken in egg and herb flour, the marsala boiled down to a quarter, stock, tomato paste and the last 7 minutes in the sauce follow Wikibooks.
+made: Wikibooks sets the marsala alight. Here it only boils down, for about 6 minutes, which is safer in a small kitchen.
+made: There are 2 tbsp of oil in place of 1, because the egg and flour drink it. Sherry or Madeira as replacements are Claude's.
 also: Italian-American, chicken breast, wine sauce, rosemary, quick
 about: Thin chicken breast in herb flour with a sauce of reduced dry marsala.
 taste: Tender chicken in a nutty-sweet, amber wine reduction, smooth and herbal
@@ -3469,10 +3691,16 @@ kind: meat
 from: United Kingdom
 diet: none
 serves: 4
-total: 75
-active: 40
+total: 235
+active: 45
 level: medium
 source: W | Chicken_Tikka_Masala
+ref: Chicken tikka, Wikibooks Cookbook | https://en.wikibooks.org/wiki/Cookbook:Chicken_Tikka
+ref: Chicken tikka masala, RecipeTin Eats | https://www.recipetineats.com/chicken-tikka-masala/
+ref: Chicken tikka masala, Swasthi's Recipes | https://www.indianhealthyrecipes.com/chicken-tikka-masala/
+made: The sauce is Wikibooks': tomatoes, onions, garlic, both pastes, vinegar and cream. It gives the cream as 50 ml and as 4 fl oz; this takes 100 ml.
+made: Wikibooks starts from 675 g of ready chicken tikka. The marinade is that of its own chicken tikka page, without the milk and fresh coriander.
+made: At least three hours in the fridge is RecipeTin Eats' rule. The hot oven instead of a grill is Swasthi's way, at 240 °C for about 20 minutes.
 also: curry, Indian, tandoori, tomato cream sauce, poulet
 about: Oven-charred spiced chicken in a tomato and cream sauce, the British curry-house classic.
 taste: Charred chicken edges in a tangy, creamy orange sauce with moderate heat
@@ -3480,9 +3708,17 @@ feel: creamy, spicy, smoky
 family: Indian curries
 tools: chef; board; Large bowl; sheet; Wire rack; wok; thermo
 == Chicken tikka
-- 900 g | boneless chicken thighs | in 4 cm pieces
+- 675 g | boneless chicken thighs | or breast, in 4 cm pieces
 - 150 g | plain yogurt
-- 2 tbsp | tandoori masala paste
+- 2 tbsp | lemon juice
+- 1 tbsp | tomato paste
+- 1 tbsp | vegetable oil
+- 4 cloves | garlic | crushed
+- 1 | red chilli | finely chopped
+- 2 tsp | paprika
+- 2 tsp | garam masala
+- 1 tsp | ground cumin
+- ½ tsp | ground turmeric
 - 1 tsp | salt
 == Sauce
 - 2 tbsp | vegetable oil
@@ -3500,11 +3736,12 @@ tools: chef; board; Large bowl; sheet; Wire rack; wok; thermo
 - 2 tbsp | fresh coriander | chopped
 == To serve
 - 4 | naan breads | or boiled rice
-1. Mix the chicken with the yogurt, the salt and the first 2 tbsp of tandoori paste. Cover and put it in the fridge. Heat the oven to 230 °C.
-time: 20 wait
+1. Mix everything for the chicken tikka in a large bowl, until each piece is coated. Cover it and leave it in the fridge for 3 hours, or overnight.
+time: 180 wait
+planb: No 3 hours to wait | Leave it for 20 minutes while the oven heats. The taste stays on the surface, but the charred edges are the same.
 planb: You have cooked chicken tikka | Take 675 g of it, start at step 3 and add it in step 6.
-2. Spread the chicken on a rack over a lined baking sheet. Roast it until the edges char.
-time: 16 wait
+2. Heat the oven to 230 °C. Spread the chicken on a rack over a lined baking sheet. Roast it until the edges char.
+time: 18 wait
 heat: oven 230 °C
 done: The thickest piece reads 74 °C inside.
 planb: No oven | Fry the chicken in two batches in a hot pan with 1 tbsp oil, 10 minutes per batch, until it reads 74 °C.
@@ -3516,7 +3753,7 @@ done: The crackling slows down.
 time: 10
 heat: medium
 done: The onions are soft and brown at the edges.
-5. Stir in the curry paste, the rest of the tandoori paste and 3 tbsp water. Fry them, stirring all the time.
+5. Stir in the curry paste, the tandoori paste and 3 tbsp water. Fry them, stirring all the time.
 time: 2
 heat: medium
 done: It smells toasted and oil shows at the edges.
@@ -3542,6 +3779,9 @@ total: 130
 active: 45
 level: medium
 source: W | Murghi_Korma_(Chicken_Korma)
+made: Chicken, marinade, whole spices, golden onions put back on top, coconut cream, saffron cream and rosewater follow Wikibooks.
+made: Wikibooks has only 1 tbsp of yogurt, so there is little liquid. The 100 ml of hot water at the start were added by Claude, against sticking.
+made: Salt and pepper have no amounts there, and the chicken cooks until done. The 1 tsp, ½ tsp and 25 minutes to 74 °C are Claude's.
 also: curry, mild, saffron, coconut, almonds, poulet
 about: Mild chicken curry with yogurt, coconut, saffron cream and sweet fried onions.
 taste: Fragrant, faintly sweet, pale golden gravy, soft and nutty without fire
@@ -3605,69 +3845,97 @@ tip: Keep the onions golden. Dark brown onions turn the whole sauce bitter.
 # Butter chicken (Murgh makhani)
 kind: meat
 from: India
+region: Delhi
 diet: none
 serves: 4
-total: 75
-active: 35
+total: 80
+active: 45
 level: easy
 source: W | Indian_Butter_Chicken_I
-also: curry, tandoori, tomato, cream, poulet
-about: Yogurt-marinated chicken simmered in a thick sauce of tomato paste, butter and cream.
+ref: Butter chicken, Swasthi's Recipes | https://www.indianhealthyrecipes.com/butter-chicken/
+ref: Butter chicken, RecipeTin Eats | https://www.recipetineats.com/butter-chicken/
+made: Wikibooks has 50 g of tandoori powder for 500 g of chicken and up to 200 g of tomato paste for the sauce. Both were dropped as too strong.
+made: Marinade, spices, browning in butter and fenugreek leaves now follow Swasthi. Her cashews are replaced by more cream, which she allows.
+made: One cup of passata is what Swasthi and RecipeTin Eats both use. The onion with cinnamon and the birthplace, a restaurant in Delhi, are from Wikibooks.
+also: curry, tomato, cream, fenugreek leaves, poulet
+about: Yogurt-marinated chicken browned in butter, then simmered in a tomato and cream sauce.
 taste: Buttery, tomato-red, mildly sweet and tangy sauce, velvety over juicy meat
 feel: creamy, rich, savoury
 family: Indian curries
-tools: chef; board; grater; Large bowl; Large frying pan with lid; thermo
+tools: chef; board; grater; Large bowl; Large frying pan with lid; tongs; thermo
 - 500 g | boneless chicken thighs | in 3 cm cubes
-- 50 g | tandoori masala powder | 30 g if yours contains salt
-- 120 g | plain yogurt | unsweetened
-- 1 | lemon | small, juiced
-- 30 g | butter
-- 1 | onion | large, finely sliced
+- 45 g | butter
+- 1 | onion | medium, finely sliced
 - ¼ tsp | ground cinnamon
-- 3 cloves | garlic | crushed
-- 2 tsp | fresh ginger | grated
-- 1 tsp | ground turmeric
-- 1 tbsp | ground coriander
-- 2 tsp | chilli powder | 1 tsp for a mild sauce
-- 150 g | tomato paste
-- 100 ml | double cream
-1. Mix the chicken with the tandoori masala, yogurt and lemon juice until every piece is coated. Cover and put it in the fridge for 30 minutes, or overnight.
+- 2 cloves | garlic | crushed
+- 1 tsp | fresh ginger | grated
+- 1 tsp | mild chilli powder | Kashmiri if you can, 2 tsp for more heat
+- 1 tsp | ground coriander
+- 1 tsp | garam masala
+- 250 ml | tomato passata
+- 160 ml | whipping cream
+- ½ tsp | salt
+- 1 tsp | sugar
+- ½ tbsp | dried fenugreek leaves | also sold as kasuri methi
+== Marinade
+- 80 g | Greek yogurt
+- 1 tbsp | lemon juice
+- 2 cloves | garlic | crushed
+- 1 tsp | fresh ginger | grated
+- ½ tsp | mild chilli powder
+- 1 tsp | garam masala
+- 1 tsp | ground coriander
+- ½ tsp | ground cumin
+- ¼ tsp | ground turmeric
+- ½ tsp | salt
+1. Mix the chicken with everything for the marinade. Cover and put it in the fridge for 30 minutes, or better overnight.
 time: 30 wait
-planb: No tandoori masala powder | Mix 2 tbsp sweet paprika, 1 tbsp ground cumin, 1 tbsp ground coriander, 2 tsp garam masala, 1 tsp ground ginger and 1 tsp salt.
-2. Melt the butter in a wide pan until it foams. Add the onion and the cinnamon and fry them, stirring often.
+planb: You have tandoori masala powder | Use 2 tbsp of it in place of the dry spices and salt in the marinade.
+2. Melt a third of the butter in a wide pan. Fry the chicken in two batches, about 2 minutes a side, and lift it out.
+time: 9
+heat: medium-high
+done: The marinade has dried onto the chicken, with some brown spots. The inside is still raw.
+planb: Chicken stews in its marinade | Take half of it out and turn the heat up. The liquid must boil away before it can brown.
+3. Melt the rest of the butter. Fry the onion and cinnamon and stir often.
+time: 8
+heat: medium
+done: The onion is soft and light golden.
+4. Stir in the garlic and ginger for 1 minute. Turn the heat to low and add the chilli powder, coriander and garam masala.
+time: 1.5
+heat: low
+done: It smells fragrant, not sharp.
+planb: The spices catch and darken | Add 3 tbsp water at once and scrape. If it smells burnt, throw it out and start again from step 3, because the bitterness stays.
+5. Pour in the passata and 120 ml of water. Half cover the pan and simmer. Stir now and then.
 time: 10
 heat: medium
-done: The onion is soft and starts to brown.
-3. Stir in the garlic, ginger, turmeric, coriander and chilli powder. Fry them, stirring all the time.
-time: 1
-heat: medium
-done: It smells fragrant, not sharp.
-planb: The spices catch and darken | Add 3 tbsp water at once and scrape. If it smells burnt, throw it out and start again from step 2, because the bitterness stays.
-4. Add the chicken with its marinade. Keep it moving until the outside has turned white.
-time: 5
-heat: medium-high
-5. Stir in the tomato paste and 150 ml water until the sauce is smooth.
-time: 2
-heat: medium
-6. Stir in the cream, cover, and simmer for 12 minutes. Stir twice, because the thick sauce likes to stick.
-time: 12 wait
+done: Thick, darker red, with small spots of fat on top.
+planb: You want it silky as in a restaurant | Blend the sauce smooth now, with a gap in the lid for the steam, and pour it back.
+planb: No passata | Use 60 g of tomato paste stirred into 200 ml of water.
+6. Put the chicken back with its juices, pour in the cream, cover, and simmer gently.
+time: 8 wait
 heat: low
 done: The largest piece reads 74 °C inside.
-planb: No cream | Take 100 ml full-fat coconut milk, or stir in 40 g cold butter off the heat at the very end.
-7. Taste, and add salt if it needs it. Loosen the sauce with a splash of hot water if it is too thick.
-veggie: Use 500 g paneer cubes, add them in step 6 and simmer for 5 minutes.
+planb: No cream | Take 160 ml of full-fat coconut milk, or 30 cashews soaked in hot water and blended with 120 ml of water.
+7. Stir in the salt, sugar and fenugreek leaves, rubbed between your palms. Taste, and loosen the sauce with hot water if it is too thick.
+time: 1
+planb: No fenugreek leaves | Leave the sauce as it is, and add ½ tsp more garam masala at the end for fragrance.
+veggie: Use 500 g of paneer cubes. Skip the frying, add them in step 6 and simmer for 5 minutes.
 keep: 3 days in the fridge, 2 months in the freezer.
-tip: Tomato paste loses its raw, tinny taste only when it simmers for the full time.
+tip: Do not cook the chicken through in step 2. It finishes in the sauce and stays juicy.
 
 # Chicken vindaloo
 kind: meat
 from: India
+region: Goa
 diet: none
 serves: 4
 total: 65
 active: 50
 level: medium
 source: W | Chicken_Vindaloo
+made: Onions fried dark with vinegar and blended, the garlic and chilli paste, pepper and mustard seeds follow Wikibooks.
+made: Wikibooks simmers chicken breast for 30 to 40 minutes, which dries it out. Here it has 15, to 74 °C. Salt went from ½ to 1 tsp.
+made: Wikibooks notes that Goans make vindaloo with fat pork and nothing else. This is the restaurant version with chicken.
 also: Goa, curry, hot, vinegar, poulet
 about: Hot Goan curry built on dark fried onions, vinegar, garlic and crushed pepper.
 taste: Sharp, vinegary, garlic-heavy heat that bites hard and lingers long
@@ -3690,7 +3958,7 @@ tools: chef; board; Large frying pan with lid; slotted; blender; mortar; Small b
 - ½ tsp | ground cinnamon
 - 1½ tsp | black peppercorns
 - 1 tsp | black mustard seeds
-- ½ tsp | coarse salt
+- 1 tsp | coarse salt
 1. Heat 3 tbsp of the oil and fry the onions, stirring often. Turn the heat down if they darken in spots.
 time: 18
 heat: medium
@@ -3731,6 +3999,9 @@ total: 270
 active: 70
 level: medium
 source: W | Rendang_(Indonesian_Beef_and_Coconut_Stew)
+made: Beef, spice paste, the hour of marinating and the coconut milk added little by little follow Wikibooks.
+made: Wikibooks cooks 1 kg of beef in 2 litres of coconut milk. Canned milk is very fat, so this takes 1.2 litres and 800 ml of water.
+made: The last 15 minutes, when the beef fries in the coconut oil and turns dark, were added by Claude. Wikibooks stops at a thick sauce and counts 10 servings.
 also: coconut milk, lemongrass, galangal, slow-cooked, boeuf, curry
 about: Beef cooked for hours in coconut milk until the sauce is thick and dark.
 taste: Nearly dry, chewy-tender and coconut-dark, layered with slow, aromatic heat
@@ -3785,10 +4056,15 @@ kind: meat
 from: Thailand
 diet: none
 serves: 4
-total: 45
+total: 35
 active: 20
 level: easy
 source: W | Thai_Green_Curry_with_Chicken
+ref: Thai green curry chicken, Hot Thai Kitchen | https://hot-thai-kitchen.com/green-curry-new-2/
+ref: Thai green curry, RecipeTin Eats | https://www.recipetineats.com/thai-green-curry/
+made: Chicken, coconut milk, lime leaves, lemongrass, sugar, lime juice, coriander and the few minutes of rest follow Wikibooks.
+made: Wikibooks has 2 tbsp of curry paste for 750 g of chicken, this 4. Hot Thai Kitchen takes 3½ for 450 g, RecipeTin Eats 4 to 6 for 350 g.
+made: Wikibooks simmers for 25 to 30 minutes. Hot Thai Kitchen needs 10 to 15 for thighs, and RecipeTin Eats warns that the sauce darkens if it cooks on.
 also: gaeng keow wan, coconut milk, lime leaves, lemongrass, poulet
 about: Chicken simmered in green curry paste and coconut milk, finished with lime and coriander.
 taste: Sweet, soupy coconut liquid with sharp green heat and citrus perfume
@@ -3796,7 +4072,7 @@ feel: spicy, creamy, fresh
 family: Thai curries
 tools: chef; board; pin; wok; thermo
 - 1 tbsp | vegetable oil
-- 2 tbsp | green curry paste | more for a hotter curry
+- 4 tbsp | green curry paste | 3 tbsp if yours is very hot or salty
 - 1 tbsp | soft brown sugar
 - 2 stalks | lemongrass | thick ends bashed with a rolling pin
 - 750 g | boneless chicken thighs | in 3 cm chunks
@@ -3807,7 +4083,7 @@ tools: chef; board; pin; wok; thermo
 - 1 | lime | juiced
 - 300 g | jasmine rice | raw weight, boiled, to serve
 1. Heat the oil in a wok. Fry the curry paste, sugar and lemongrass, stirring all the time.
-time: 1
+time: 2
 heat: medium-high
 done: The paste smells strong and the sugar has melted.
 planb: No lemongrass | Use 3 wide strips of lemon peel without the white part, and take them out at the end.
@@ -3815,11 +4091,11 @@ planb: No lemongrass | Use 3 wide strips of lemon peel without the white part, a
 time: 3
 heat: medium
 planb: No lime leaves | Stir in the grated zest of 1 lime together with the lime juice at the end.
-3. Pour in the coconut milk and the fish sauce. Bring it to a simmer and cook it uncovered for 25 minutes. Boil the rice meanwhile.
-time: 25 wait
+3. Pour in the coconut milk and the fish sauce. Bring it to a simmer and cook it uncovered for 15 minutes. Boil the rice meanwhile.
+time: 15 wait
 heat: low
 done: The chicken reads 74 °C and the sauce is slightly thick.
-planb: You only have chicken breast | Simmer the sauce alone for 12 minutes, add the breast in 2 cm pieces and cook 8 to 10 minutes, to 74 °C.
+planb: You only have chicken breast | Simmer the sauce alone for 8 minutes, add the breast in 2 cm pieces and cook about 7 minutes, to 74 °C.
 4. Take the pan off the heat and lift out the lemongrass. Stir in the coriander and half the lime juice. Taste, and add more lime or fish sauce.
 time: 1
 planb: It is too hot to eat | Stir in 100 ml more coconut milk and 1 tsp sugar, then warm it through.
@@ -3838,6 +4114,11 @@ total: 40
 active: 20
 level: easy
 source: W | Pad_Kra_Pao_Gai_(Thai_Basil_Chicken_Stir_Fry)
+ref: How to pad kra pao anything, Hot Thai Kitchen | https://hot-thai-kitchen.com/pad-kra-pao-anything/
+ref: Thai basil chicken, RecipeTin Eats | https://www.recipetineats.com/thai-basil-chicken-stir-fry/
+made: Minced chicken, garlic, chillies, green beans, fish sauce, oyster sauce, the high heat and the fried egg follow Wikibooks.
+made: Wikibooks has only 15 to 20 basil leaves for 500 g of chicken. Hot Thai Kitchen takes 1½ cups for 300 g; 40 g is close to that.
+made: The pinch of sugar became 1 tsp, since both published recipes balance their salty sauces with sugar.
 also: stir-fry, minced chicken, chilli, fried egg, green beans
 about: Minced chicken fried fast with chillies, garlic, beans and basil, under a fried egg.
 taste: Salty, scorching crumbled chicken with aniseed leaves and a runny, rich yolk
@@ -3853,8 +4134,8 @@ tools: chef; board; saucepan; wok; spatula
 - 125 g | green beans | finely chopped
 - 2 tbsp | fish sauce
 - 3 tbsp | oyster sauce
-- 1 pinch | sugar
-- 20 | Thai basil leaves | or sweet basil
+- 1 tsp | sugar
+- 40 g | Thai basil | leaves only, two big handfuls, or holy basil if you find it
 1. Bring the rice and 450 ml water to the boil. Cover, cook on low heat for 12 minutes, then leave it off the heat for 10 minutes with the lid on.
 time: 22 wait
 heat: low
@@ -3878,7 +4159,7 @@ heat: high
 done: The chicken is cooked through, 74 °C, and the sauce is glossy.
 planb: No oyster sauce | Use 2 tbsp light soy sauce and 2 tsp sugar.
 6. Turn the heat off. Stir in the basil until it wilts, about 5 seconds. Serve on the rice with an egg on top.
-planb: No Thai basil | Use sweet basil and 2 or 3 torn mint leaves. That comes closer to the peppery taste.
+planb: No Thai basil | Use the same amount of sweet basil and 5 torn mint leaves. That comes closer to the peppery taste.
 veggie: Use 500 g firm tofu, crumbled and pressed dry, with light soy sauce and mushroom sauce for the fish and oyster sauces.
 keep: 2 days in the fridge, without the egg. Cool the rice within an hour.
 tip: Chop and measure everything first. From hot oil to plate takes 7 minutes.
@@ -3886,14 +4167,20 @@ tip: Chop and measure everything first. From hot oil to plate takes 7 minutes.
 # Kung pao chicken (Gong bao ji ding)
 kind: meat
 from: China
+region: Sichuan
 diet: none
 serves: 2
 total: 95
 active: 35
 level: medium
 source: H | meat_dish/宫保鸡丁/宫保鸡丁
+ref: Adam Liaw's gong bao ji ding, SBS Food | https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/gong-bao-ji-ding/jpq2gww0w
+ref: Kung pao chicken, The Woks of Life | https://thewoksoflife.com/kung-pao-chicken/
+made: Chicken, marinade, the water steeped with spring onion and ginger, and the chillies toasted dry follow HowToCook's simple version.
+made: HowToCook has only 2 g of sugar and 5 g of vinegar. The tablespoon each of soy sauce, black vinegar and sugar is Adam Liaw's sauce at SBS Food.
+made: HowToCook's 150 g of peanuts were halved. Liaw takes ½ cup for two, The Woks of Life 1 cup for four.
 also: Sichuan, stir-fry, peanuts, dried chillies, poulet
-about: Diced chicken with peanuts, toasted chillies and Sichuan pepper in a light vinegar sauce.
+about: Diced chicken with peanuts, toasted chillies and Sichuan pepper in a sweet and sour sauce.
 taste: Tingling, lip-numbing heat with tangy-sweet gloss and crunchy nuts between tender dice
 feel: spicy, nutty, savoury
 family: Stir-fries
@@ -3902,9 +4189,9 @@ tools: chef; board; bowl; Small bowl; wok; spatula; thermo
 - 10 g | fresh ginger | sliced
 - 350 g | boneless chicken thighs | in 1.5 cm dice
 - 10 g | dried red chillies | in 1 cm pieces, seeds shaken out
-- 1 tbsp | Sichuan peppercorns
+- 1 tbsp | Sichuan peppercorns | half for a first try
 - 1½ tbsp | vegetable oil
-- 150 g | roasted peanuts | unsalted, skinned
+- 75 g | roasted peanuts | unsalted, skinned
 - 2 tsp | sesame oil
 == Marinade
 - ⅓ tsp | salt
@@ -3912,9 +4199,9 @@ tools: chef; board; bowl; Small bowl; wok; spatula; thermo
 - 1 tbsp | Shaoxing rice wine
 - 15 g | cornflour
 == Sauce
-- 2 tsp | light soy sauce
-- 1 tsp | black rice vinegar
-- ½ tsp | sugar
+- 1 tbsp | light soy sauce
+- 1 tbsp | black rice vinegar
+- 1 tbsp | sugar
 - ½ tsp | chicken stock powder
 - 10 g | cornflour
 1. Pour 100 ml boiling water over the green parts of the spring onions and half of the ginger. Let it cool, then strain it and keep the water.
@@ -3925,7 +4212,7 @@ done: The chicken feels sticky and has taken up all the water.
 planb: No hour to wait | Leave it for 15 minutes while you cut and measure the rest. It is a little less tender.
 3. Stir the sauce ingredients with 50 ml cold water in a small bowl.
 time: 2
-planb: No black rice vinegar | Use 1 tsp balsamic vinegar, or 1 tsp cider vinegar with 1 pinch sugar.
+planb: No black rice vinegar | Use 2 tsp of balsamic and 1 tsp of cider or white wine vinegar.
 4. Toast the chillies in a dry wok, then lift them out. Toast the peppercorns the same way and lift them out.
 time: 2
 heat: low
@@ -3947,7 +4234,7 @@ planb: You only have raw peanuts | Fry them in the oil over gentle heat for 5 mi
 8. Take the wok off the heat, stir in the sesame oil and serve at once.
 veggie: Use 350 g firm tofu, pressed and fried until golden, and vegetable stock powder.
 keep: 2 days in the fridge. The peanuts go soft.
-tip: For the sweeter, sharper restaurant taste, use 1 tbsp vinegar and 1 tbsp sugar in the sauce.
+tip: Have everything cut and mixed next to the stove before step 5. From there it takes six minutes.
 
 # Red-braised pork belly (Hong shao rou)
 kind: meat
@@ -3958,6 +4245,9 @@ total: 100
 active: 30
 level: medium
 source: W | Hongshao_Rou_(Red_Braised_Pork_Belly)
+made: Pork, caramel, stock, soy sauce, rice wine, ginger, star anise and boiling the sauce down at the end follow Wikibooks.
+made: Wikibooks simmers for 40 minutes. Here it is an hour, so that the skin of 3 cm cubes gets soft.
+made: Wikibooks melts the sugar over high heat. Caramel burns in seconds there, so this uses medium heat and dries the pork first, against spitting.
 also: soy sauce, star anise, caramel, braised, porc
 about: Pork belly cubes braised in caramel, soy sauce, rice wine and star anise.
 taste: Quivering fat and soft meat in sticky, mahogany, caramel-salty syrup
