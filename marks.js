@@ -29,8 +29,8 @@ const Marks = (() => {
     root.addEventListener('click', ev => {
       const b = ev.target.closest('[data-m]'); if (!b) return; const v = b.dataset.v;
       if (b.dataset.m === 'tool') return Know.toolSheet(v); if (b.dataset.m === 'how') return Know.howSheet(v);
-      const i = r.items[+v], e = itemEnt(i), q = amountOf(i, k()), how = howOf(i, k());
-      openSheet(`${e ? `<span class="balls">${ball(e.group)}</span>` : ''}<h2>${esc(M.cap(i.t))}</h2>${q || how ? `<p class="howmuch">${[q && `<b>${esc(q)}</b>`, how && esc(how)].filter(Boolean).join(', ')}</p>` : '<p>No amount is given.</p>'}${i.g ? `<p class="fine">Listed under ${esc(i.g)}</p>` : ''}${e ? `<div class="act"><a class="btn" href="#${e.slug}">About ${esc(e.label)}</a></div>` : ''}`);
+      const i = r.items[+v], e = itemEnt(i), q = amountOf(i, k()), how = howOf(i, k()), base = Cookbook.behind(r, i);
+      openSheet(`${e ? `<span class="balls">${ball(e.group)}</span>` : ''}<h2>${esc(M.cap(i.t))}</h2>${q || how ? `<p class="howmuch">${[q && `<b>${esc(q)}</b>`, how && esc(how)].filter(Boolean).join(', ')}</p>` : '<p>No amount is given.</p>'}${i.g ? `<p class="fine">Listed under ${esc(i.g)}</p>` : ''}${e || base ? `<div class="act">${base ? `<a class="btn main" href="#${base.id}">Open its recipe</a>` : ''}${e ? `<a class="btn" href="#${e.slug}">About ${esc(e.label)}</a>` : ''}</div>` : ''}`);
     });
   }
   return { find, html, bind };

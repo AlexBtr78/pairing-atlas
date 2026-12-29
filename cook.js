@@ -74,7 +74,7 @@ const Cooking = (() => {
     }
     now.move = d => { const n = now.at + d; if (n < 0 || n > S.length) return false; now.at = n; save(id, now); page(d); return true; };
     $('#cprev').onclick = () => now.move(-1); $('#cnext').onclick = () => { if (now.at < S.length) return now.move(1); const v = $('#cnote').value; save(id, null); now = null; if (v.trim()) { comment(id, v); sayThere('Kept with your comments.'); } if (behind() < 0) go(toR(id), 1); else goBack(); };
-    Marks.bind($('#cp1'), r, () => k); $('#call').onclick = () => openSheet(`<h2>All ingredients</h2><p class="fine">${baseOf(r) ? esc(M.cap(forWhom(r))) : ''}</p>${ings(r.items.map((_, x) => x))}${r.tools.length ? `<h3>To get out</h3>${toolShelves(r.tools).map(([s, L]) => `<p><b>${s}.</b> ${esc(L.map(x => toolName(x[0])).join(', '))}</p>`).join('')}` : ''}`);
+    Marks.bind($('#cp1'), r, () => k); $('#call').onclick = () => openSheet(`<h2>All ingredients</h2><p class="fine">${baseOf(r) ? esc(M.cap(forWhom(r))) : ''}</p>${byFamily(r, k, 1)}${r.tools.length ? `<h3>To get out</h3>${toolShelves(r.tools).map(([s, L]) => `<p><b>${s}.</b> ${esc(L.map(x => toolName(x[0])).join(', '))}</p>`).join('')}` : ''}`);
     page(0); save(id, now); awake();
   }
   /* a slide to the left is the next step. One to the right is the step before, or leaves (app.js) */

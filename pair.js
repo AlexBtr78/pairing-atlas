@@ -61,6 +61,14 @@ const sayPairs = G => {
 const clashes = L => L.length ? `<div class="warn"><b>The book advises against</b>${L.map(([a, b]) => `<p><button class="lnk" data-pair="${a.id}|${b.id}">${esc(M.cap(a.label))} with ${esc(b.label)}</button></p>`).join('')}</div>` : '';
 const gapBox = (G, n) => G.length ? `<div class="gaps"><b>Never together in the book</b>${G.map(([e, L]) => `<p class="gap1"><b>${esc(M.cap(e.label))}</b> ${n > 2 && L.length === n - 1 ? 'with any of the others' : `with ${L.map((x, i) => `<span class="nw"><button class="lnk" data-pair="${e.id}|${x.id}">${esc(x.label)}</button>${i < L.length - 1 ? ',' : ''}</span>`).join(' ')}`}</p>`).join('')}<p class="fine">Not a warning, the book just does not pair them.</p></div>` : '';
 const bindPairs = root => $$('[data-pair]', root).forEach(b => b.onclick = () => pairSheet(...b.dataset.pair.split('|').map(i => M.ents[+i])));
+/* the recipes that suit the mix, best first, to swipe through. The first time this is worked out takes a moment, so the page does not wait for it */
+function mixRecipes(box) {
+  const E = picks.filter(isFood), draw = () => {
+    if (!box.isConnected || !E.length) return; const w = forMix(E); mixReady = true; if (!w.L.length) return; const one = w.of === 1;
+    box.innerHTML = `<div class="lh"><h2>${one ? `Recipes with ${esc(E[0].label)}` : w.n > 1 ? 'Recipes for this mix' : 'Recipes with one of them'}</h2>${w.L.length > 3 ? `<a class="lnk" href="#${one ? 'with-' + E[0].slug : 'with-mix'}">All ${w.L.length}</a>` : ''}</div><ul class="strip rms">${w.L.slice(0, 12).map(x => Shelf.mini(x.r, one ? '' : useWords(x, E))).join('')}</ul>`;
+  }; if (mixReady) draw(); else setTimeout(draw, 60);
+}
+let mixReady = false;
 /* one ingredient: all of its matches, best first. More: what goes with all of them, or with as many as can be */
 function together(out) {
   const n = picks.length, e = picks[0], one = n === 1; picks.forEach(p => { recent = [p.slug, ...recent.filter(s => s !== p.slug)].slice(0, 12); }); store.set('recent', recent);
@@ -69,15 +77,16 @@ function together(out) {
   /* with a big mix nothing may suit them all, so then the most of them */
   let m = n; while (m > 1 && !ok.some(r => r.n === m)) m--; const W = one ? wordsOf(e) : ok.filter(r => r.n === m).map(asWord), near = m > 2 ? ok.filter(r => r.n === m - 1).map(asWord) : [], top = G.yes[0], say = sayPairs(G);
   const goes = m === n ? `Goes with ${n === 2 ? 'both' : `all ${n}`}` : m > 1 ? `Goes with ${m} of your ${n}` : 'Goes with one of them', avoid = one ? e.charts.flatMap(c => c.avoid) : [], bad = one ? [...e.bad].filter(([, r]) => !r.lines.some(i => avoid.includes(i))) : [], not = one ? [...e.bad.keys()].map(id => M.ents[id].label) : [];
-  out.innerHTML = `<div class="act two"><button id="tobox" class="main">Make a recipe</button><a class="btn" id="dishes" hidden></a></div>
+  out.innerHTML = `<div class="act two"><button id="tobox" class="main">Make a recipe</button></div>
   ${one && (avoid.length || bad.length) ? `<button class="warn one" id="avoid"><b>${not.length ? `Not with ${esc(nameMany(not))}` : 'The book has a warning'}</b>${chev}</button>` : ''}
   ${clashes(G.bad)}${gapBox(G.gaps, n)}${say ? `<details class="pd"><summary><span><b>${say}</b>${n > 2 && top ? `<small>Best of all ${esc(top[0].label)} and ${esc(top[1].label)}</small>` : ''}</span></summary><ul class="pairs">${G.yes.map(([a, b, q]) => `<li><button data-pair="${a.id}|${b.id}"><span>${esc(M.cap(a.label))} and ${esc(b.label)}</span>${marks(a, b, q)}</button></li>`).join('')}</ul></details>` : ''}
+  <section id="mixrec"></section>
   <div id="cp"></div>${one && !e.x ? aiBox(e) : ''}
   ${near.length ? `<details class="plain"><summary>Goes with all but one <small>${near.length}</small></summary><div id="near"></div></details>` : ''}
   ${aff.length ? `<details class="plain"><summary>Groups printed in the book <small>${aff.length}</small></summary><div id="affs"></div></details>` : ''}
   ${warn.length ? `<details class="plain warned"><summary>Better left out <small>${warn.length}</small></summary>${warn.map(r => `<p class="print"><button class="lnk" data-bad="${r.e.id}">${esc(M.cap(r.e.label))}</button> with ${esc(listNames(r.bad.map(p => p.label)))}</p>`).join('')}</details>` : ''}
   <div class="act"><button id="empty" class="quiet">Start over</button></div>`;
-  setTimeout(() => { const b = $('#dishes'), w = b && here === 'pair' && withMix(picks); if (!w?.n || !one && w.n < 2) return; b.href = one ? '#with-' + e.slug : '#with-mix'; b.textContent = one || w.n === w.of ? count(w.L.length, 'recipe') : `${count(w.L.length, 'recipe')} with ${w.n} of them`; b.hidden = false; }, 60);
+  mixRecipes($('#mixrec'));
   bindPairs(out); $('#empty').onclick = () => { const was = picks; setPicks([], ''); scrollTo(0, 0); toast('Empty again.', ['Undo', () => setPicks(was, '')]); }; $('#tobox').onclick = toBox; $('#avoid')?.addEventListener('click', () => avoidSheet(e, avoid, bad)); $$('[data-bad]').forEach(b => b.onclick = () => comboSheet(R.find(r => r.e.id === +b.dataset.bad)));
   const onWord = w => one ? wordSheet(e, w) : comboSheet(w.r), first = L => { const T = best(worth(L), 8, 2); return [...T, ...ranked(L).filter(w => !T.includes(w))]; };
   if (!W.length) $('#cp').innerHTML = '<p class="none">Nothing is known to go with it yet.</p>';

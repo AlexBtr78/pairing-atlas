@@ -30,13 +30,15 @@ const Cookbook = (() => {
 
   const flat = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/ø/g, 'o').replace(/[^a-z0-9]+/g, ' ').trim();
   const pair = s => { const i = s.indexOf('|'); return i < 0 ? ['', s.trim()] : [s.slice(0, i).trim(), s.slice(i + 1).trim()]; }, items = s => s.split(';').map(x => x.trim()).filter(Boolean);
+  /* "see the recipe, or any chilli crisp": the app links the recipe by itself, so only the rest is shown. see: the name, when the note gives one */
+  const SEE = /[,;]?\s*(?:\b(?:or|and) )?\bsee (?:the|that|those) (?:[a-z]+ ){0,5}?recipes?(?: ([A-Z][^,;|]*))?/, note = s => { const m = SEE.exec(s || ''); return m ? { how: (s.slice(0, m.index) + s.slice(m.index + m[0].length)).replace(/^[\s,;]+/, '').replace(/\s+([,;])/g, '$1').trim(), see: (m[1] || '').trim() || true } : { how: s || '' }; };
   function one(block) {
     const r = { name: '', items: [], steps: [], tools: [], also: [], feel: [], uses: [] }, bad = []; let g = '', st = null;
     for (const line of block.split('\n').map(l => l.trim()).filter(Boolean)) {
       let m;
       if (line.startsWith('# ')) r.name = line.slice(2).trim();
       else if (line.startsWith('== ')) g = line.slice(3).trim();
-      else if (line.startsWith('- ')) { const p = line.slice(2).split('|').map(x => x.trim()); if (p.length < 2 || p.length > 3 || !p[1]) bad.push('ingredient line: ' + line); r.items.push({ q: p[0], t: p[1] || '', how: p[2] || '', g }); }
+      else if (line.startsWith('- ')) { const p = line.slice(2).split('|').map(x => x.trim()); if (p.length < 2 || p.length > 3 || !p[1]) bad.push('ingredient line: ' + line); r.items.push({ q: p[0], t: p[1] || '', ...note(p[2]), g }); }
       else if (m = /^(\d+)\. (.+)$/.exec(line)) { if (+m[1] !== r.steps.length + 1) bad.push('step number: ' + line.slice(0, 40)); st = { text: m[2], min: 0, wait: false, heat: '', done: '', b: [] }; r.steps.push(st); }
       else if (m = /^([a-z]+): (.+)$/.exec(line)) {
         const [, k, v] = m;
@@ -81,6 +83,20 @@ const Cookbook = (() => {
   let L = null, more = []; const byId = new Map(), add = texts => { more = texts; L = null; };
   const all = () => { if (!L) { byId.clear(); const own = more.flatMap(parse).filter(r => r.items.length && r.steps.length); own.forEach(r => { r.priv = true; }); const seen = new Map([...parse(typeof DISHES === 'string' ? DISHES : ''), ...own].map(r => [r.id, r])); L = [...seen.values()]; for (const r of L) { r.key = ' ' + flat([r.name, r.from, PLACES[r.place]?.[0] || '', ...r.also, r.family || '', ...r.kinds.map(k => KINDS[k]?.[0] || '')].join(' ')); r.foods = ' ' + flat([...r.items.map(i => i.t), ...r.feel].join(' ')); byId.set(r.id, r); } } return L; };
   const get = id => { all(); return byId.get(id) || null; };
+  /* ---------- an ingredient that is a recipe of its own ---------- */
+  /* names are compared word by word, without plurals and without what only says how it is served */
+  const words = s => flat(s).split(' ').map(w => /^chil(?:l?i|e)(?:e?s)?$/.test(w) ? 'chilli' : w.replace(/ies$/, 'y').replace(/([^s])s$/, '$1')).filter(w => w && !/^(?:homemade|cooked|fresh|warm|hot|cold|leftover|good|your)$/.test(w)), key = s => words(s).join(' ');
+  const BASE = /^(?:sauce|broth|larder|bread)$/, DULL = /^(?:oil|sauce|noodle|stock|broth|paste|dough|rice|bread|salt|powder|water|vinegar|butter|soup|cream|chilli|meat)$/;
+  let names = null, namesOf = null; const index = () => { const L = all(); if (namesOf !== L) { namesOf = L; names = new Map(); for (const r of L) { const m = /^(.+?) \(([^()]+)\)$/.exec(r.name); for (const n of m ? [r.name, m[1], m[2]] : [r.name]) { const k = key(n), was = names.get(k); if (!was || BASE.test(r.kind) && !BASE.test(was.kind)) names.set(k, r); } } } return names; };
+  /* a basic by its name: "nuoc cham", "naan breads" */
+  const named = t => { const N = index(), k = key(t), r = N.get(k) || N.get(k.replace(/ bread$/, '')); return r && BASE.test(r.kind) ? r : null; };
+  /* the recipe behind one ingredient of r, if the cookbook has it: the one its note names, one of that name, or one that r says it is built on */
+  function behind(r, i) {
+    const N = index(), ok = x => x && x.id !== r.id ? x : null; if (typeof i.see === 'string') { const x = ok(N.get(key(i.see))); if (x) return x; } const x = ok(named(i.t)); if (x) return x;
+    const W = words(i.t), t = ' ' + W.join(' '), B = (r.uses || []).map(u => ok(N.get(key(u)))).filter(Boolean), main = b => ' ' + key(b.name.replace(/ \(.*/, '')), dull = W.every(w => DULL.test(w));
+    const b = B.find(b => main(b) === t) || (i.see ? ok(N.get(t.trim())) : null) || B.find(b => t.endsWith(main(b)) || W.length && (i.see || !dull) && main(b).endsWith(t)); if (b || !i.see) return b || null;
+    return B.map(b => [words(b.name).filter(w => w.length > 3 && !DULL.test(w) && W.includes(w)).length, b]).filter(x => x[0]).sort((a, b) => b[0] - a[0])[0]?.[1] || null;
+  }
   /* one line that says where a recipe of the app is from, for a shared text */
   const credit = id => { const r = get(id), S = r && SOURCES[r.src[0]]; return S ? [S[0], S[1](r.src[1]), S[2]].filter(Boolean).join(', ') : ''; };
   const veg = r => r.diet === 'vegetarian' || r.diet === 'vegan';
@@ -89,6 +105,6 @@ const Cookbook = (() => {
     const w = flat(q).split(' ').filter(Boolean); if (!w.length) return [];
     return all().map(r => { const n = ' ' + flat(r.name); let s = 0; const food = r.foods + more(r); for (const x of w) { const f = ' ' + x, whole = t => (t + ' ').includes(f + ' ') ? .5 : 0; if (n.startsWith(f)) s += 6 + whole(n); else if (n.includes(f)) s += 5 + whole(n); else if (r.key.includes(f)) s += 3 + whole(r.key); else if (food.includes(f)) s += 1 + whole(food); else return null; } return [s, r]; }).filter(Boolean).sort((a, b) => b[0] - a[0] || a[1].name.localeCompare(b[1].name)).map(x => x[1]);
   }
-  return { add, KINDS, PLACES, SOURCES, FEELS, readSteps, writeSteps, credit, all, get, parse, search, veg, clock, flat, placeOf };
+  return { add, named, behind, note, KINDS, PLACES, SOURCES, FEELS, readSteps, writeSteps, credit, all, get, parse, search, veg, clock, flat, placeOf };
 })();
 if (typeof module !== 'undefined') module.exports = Cookbook;
